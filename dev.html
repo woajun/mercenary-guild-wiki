@@ -391,7 +391,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>막는 양</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">다음 공격 하나를 막는다</td><td>3.5초</td><td>50%</td></tr><tr><th class="lv">2단계</th><td class="eff">더 많이 막는다</td><td>3.25초</td><td>55%</td></tr><tr><th class="lv">3단계</th><td class="eff">막은 적을 밀쳐낸다</td><td>3초</td><td>60%</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 막는다</td><td>2.75초</td><td>65%</td></tr><tr><th class="lv">5단계</th><td class="eff">막는 순간 옆 아군도 잠깐 보호한다</td><td>2.5초</td><td>70%</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 2칸</p>
-  <ul class="tips"><li>Lv이 올라도 끝까지 0은 안 됨 (Lv1 50% → Lv5 70%)</li><li>밀쳐내기는 Lv3부터</li></ul>
+  <ul class="tips"><li>Lv이 올라도 끝까지 0은 안 됨 (Lv1 50% → Lv5 70%)</li><li>밀쳐내기는 Lv3부터</li><li>자동: 막기가 꺼져 있고 앞에 적이 있을 때</li><li>지속 피해는 못 줄임</li></ul>
 </div><div class="sk" id="sk-ground_slam">
   <div class="sk-h"><img class="ic" src="dev_icons/s_ground_slam.png" alt=""><b>지면 강타</b><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
@@ -415,7 +415,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>지속</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">동료를 노린 원거리 공격을 대신 막는다</td><td>14초</td><td>4초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 막는다</td><td>13초</td><td>4.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">막은 공격의 피해를 더 줄인다</td><td>12초</td><td>5초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>11초</td><td>5.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">막아 낸 공격 하나마다 쏜 적에게 되쏜다</td><td>10초</td><td>6초</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 10칸</p>
-  <ul class="tips"><li>동료를 노린 원거리 공격·광선·투사체를 대신 맞음 — 후열 지키기</li><li>막을 때마다 그 길목으로 폴짝 점프해 공중에서 막음</li></ul>
+  <ul class="tips"><li>동료를 노린 원거리 공격·광선·투사체를 대신 맞음 — 후열 지키기</li><li>막을 때마다 그 길목으로 폴짝 점프해 공중에서 막음</li><li>자동: 알아챈 원거리 몬스터, 또는 던지기·거미줄·노려보기·깃털 기술을 가진 적이 있을 때 (동료가 있을 때만)</li><li>뿌리 묶기(땅속)·급강하·전원 기술은 못 막음</li><li>Lv3: 막는 동안 받는 피해 −20%</li></ul>
 </div></div></details><details class="note job" open data-job="blade"><summary><img class="ic" src="dev_icons/w_greatsword.png" alt=""><b>검사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_cleave">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleave.png" alt=""><b>베기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
@@ -424,7 +424,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">앞의 적을 벤다</td><td class="dm"><b>18</b></td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>21</b></td><td>2.75초</td></tr><tr><th class="lv">3단계</th><td class="eff">맞은 적이 살짝 밀려난다</td><td class="dm"><b>24</b></td><td>2.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 더 강해진다</td><td class="dm"><b>29</b></td><td>2.25초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 번 더 베어 낸다</td><td class="dm"><b>33</b></td><td>2초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
   <p class="fx">고정: 사거리 2칸</p>
-  
+  <ul class="tips"><li>대상: 앞 2.5칸 안 적 모두</li><li>Lv3: 맞은 적이 살짝 밀려남 / Lv5: 0.2초 뒤 같은 위력으로 한 번 더</li></ul>
 </div><div class="sk" id="sk-w_stab">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_stab.png" alt=""><b>찌르기</b><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
@@ -432,7 +432,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">앞의 적 하나를 깊게 찌른다</td><td class="dm"><b>22</b></td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 자주 찌른다</td><td class="dm"><b>24</b></td><td>2.75초</td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>26</b></td><td>2.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>29</b></td><td>2.25초</td></tr><tr><th class="lv">5단계</th><td class="eff">뒤의 적까지 꿰뚫는다</td><td class="dm"><b>31</b></td><td>2초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 31 → <b>68</b></p>
   <p class="fx">고정: 사거리 2칸 · 치명 +10%</p>
-  
+  <ul class="tips"><li>대상: 가장 가까운 앞 적 하나</li><li>치명타 10%, Lv3부터 +15%p</li><li>Lv5: 바로 뒤 1.5칸 안 한 마리도 같은 위력으로</li></ul>
 </div><div class="sk" id="sk-whirl">
   <div class="sk-h"><img class="ic" src="dev_icons/s_whirl.png" alt=""><b>회전베기</b><span class="op">습득 조건: 직업 Lv 8</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span></div>
@@ -440,7 +440,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">돌며 주변 적을 모두 벤다</td><td class="dm"><b>16</b></td><td>6초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>20</b></td><td>5초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>24</b></td><td>4초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 돈다</td><td class="dm"><b>29</b></td><td>3.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 바퀴 더 돈다</td><td class="dm"><b>33</b></td><td>3초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
   <p class="fx">고정: 사거리 2칸</p>
-  
+  <ul class="tips"><li>대상: 앞뒤 2.5칸 안 적 모두 — 뒤로 돌아온 적도 벰</li><li>Lv3: 범위 ×1.3 / Lv5: 0.25초 뒤 한 바퀴 더</li></ul>
 </div><div class="sk" id="sk-w_parry">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_parry.png" alt=""><b>받아치기</b><span class="op">습득 조건: 직업 Lv 12</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
@@ -457,7 +457,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>범위</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">뛰어올라 내려찍어 기절시킨다</td><td class="dm"><b>37</b></td><td>5.5초</td><td>1칸</td><td>1초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>44</b></td><td>4.75초</td><td>1.5칸</td><td>1.2초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>51</b></td><td>4초</td><td>2칸</td><td>1.4초</td></tr><tr><th class="lv">4단계</th><td class="eff">기절이 길어진다</td><td class="dm"><b>60</b></td><td>3.5초</td><td>2.5칸</td><td>1.6초</td></tr><tr><th class="lv">5단계</th><td class="eff">착지한 자리에 충격파가 한 번 더 퍼진다</td><td class="dm"><b>68</b></td><td>3초</td><td>3칸</td><td>1.8초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 68 → <b>150</b></p>
   <p class="fx">고정: 사거리 2칸</p>
-  
+  <ul class="tips"><li>가장 가까운 적 자리에 착지 → 거기서 앞쪽 범위 안 모두 기절</li><li>기절은 강한 적일수록 짧음 (보스 ×0.3)</li><li>Lv5: 0.3초 뒤 1.5배 범위에 위력 절반 충격파</li></ul>
 </div><div class="sk" id="sk-w_fullswing">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_fullswing.png" alt=""><b>풀스윙</b><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">행동 정지</span></div>
@@ -465,7 +465,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">크게 휘둘러 적을 날려 보낸다</td><td class="dm"><b>27</b></td><td>7초</td><td>0.6초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 멀리 날린다</td><td class="dm"><b>30</b></td><td>6.5초</td><td>0.7초</td></tr><tr><th class="lv">3단계</th><td class="eff">날아간 적이 뒤의 적과 부딪혀 함께 기절한다</td><td class="dm"><b>32</b></td><td>6초</td><td>0.8초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>35</b></td><td>5.5초</td><td>0.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 번 더 되돌려 휘두른다</td><td class="dm"><b>37</b></td><td>5초</td><td>1초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 37 → <b>82</b></p>
   <p class="fx">고정: 사거리 2칸</p>
-  
+  <ul class="tips"><li>대상: 가장 가까운 앞 적 하나 — 날리고 기절</li><li>가벼운 적은 튕겨 오름, 고대 엔트는 꿈쩍 않음</li><li>Lv3: 날아간 적 뒤 2칸 안 한 마리도 기절 + 위력 40%</li><li>Lv5: 0.35초 뒤 위력 80%로 되돌려 한 번 더</li></ul>
 </div><div class="sk" id="sk-w_tornado">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_tornado.png" alt=""><b>회오리</b><span class="op">습득 조건: 직업 Lv 8</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">행동 정지</span></div>
@@ -473,7 +473,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>범위</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">제자리에서 돌며 주변을 휩쓴다</td><td class="dm"><b>8</b></td><td>8초</td><td>1칸</td><td>0.6초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 돈다</td><td class="dm"><b>9</b></td><td>7초</td><td>1.25칸</td><td>0.7초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>10</b></td><td>6초</td><td>1.5칸</td><td>0.8초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>11</b></td><td>5.5초</td><td>1.75칸</td><td>0.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">도는 동안 주변 적을 끌어당긴다</td><td class="dm"><b>12</b></td><td>5초</td><td>2칸</td><td>1초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 12 → <b>26</b></p>
   <p class="fx">고정: 사거리 2칸</p>
-  
+  <ul class="tips"><li>0.4초마다 한 바퀴, 도는 동안 다른 공격·스킬 안 함</li><li>앞뒤 적 모두 치지만 밀쳐내는 건 앞쪽 적만</li><li>Lv5: 범위 1.5배 안 적을 끌어당김 (엔트는 안 끌려옴)</li></ul>
 </div></div></details><details class="note job" open data-job="dagger"><summary><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>암살자</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 5개</span></summary>
 <div class="sks"><div class="sk" id="sk-dagger:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>고속베기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
@@ -482,7 +482,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">양손 칼로 X자를 그어 두 번 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 빨리 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">4단계</th><td class="eff">더 빨리 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">5단계</th><td class="eff">세 번째 칼질이 붙는다</td><td class="dm"><b>13</b> ×2</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 13 → <b>29</b></p>
   
-  
+  <ul class="tips"><li>한 번 공격에 두 번 긋기: 한 번 위력은 절반, 치명타는 따로</li><li>Lv3: 치명타 +10%p / Lv5: 세 번째 칼질</li></ul>
 </div><div class="sk" id="sk-w_lifesteal">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_lifesteal.png" alt=""><b>흡혈</b><span class="kd">패시브</span><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">자신</span><span class="ef">회복</span></div>
@@ -498,7 +498,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>마지막 일격</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">그림자처럼 오가며 폭 안의 적을 모두 벤다</td><td class="dm"><b>6</b> ×4</td><td>10초</td><td>×1.5</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>6</b> ×4</td><td>9.5초</td><td>×1.65</td></tr><tr><th class="lv">3단계</th><td class="eff">폭이 넓어진다</td><td class="dm"><b>7</b> ×4</td><td>9초</td><td>×1.8</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>7</b> ×4</td><td>8.5초</td><td>×2</td></tr><tr><th class="lv">5단계</th><td class="eff">마지막 일격 뒤 그림자 분신이 한 번 더 벤다</td><td class="dm"><b>8</b> ×4</td><td>8초</td><td>×2.2</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 8 → <b>18</b></p>
   <p class="fx">고정: 사거리 4칸 · 범위 2칸 · 타수 4 · 치명 +10%</p>
-  <ul class="tips"><li>자리를 옮겨도 교전 유지, 원래 자리에 보라 그림자</li></ul>
+  <ul class="tips"><li>자리를 옮겨도 교전 유지, 원래 자리에 보라 그림자</li><li>그동안 맞지도 밀리지도 않음 — 엔트 나무채찍도 피함</li></ul>
 </div><div class="sk" id="sk-w_daggerfall">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_daggerfall.png" alt=""><b>비수 강하</b><span class="op">습득 조건: 직업 Lv 12</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
@@ -514,7 +514,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>지속</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">모습을 감추고 다음 공격을 치명으로</td><td>14초</td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 숨는다</td><td>13초</td><td>3.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">은신 중 이동이 빨라진다</td><td>12초</td><td>4초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>11초</td><td>4.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">은신이 풀릴 때 주변 적이 잠깐 혼란에 빠진다</td><td>10초</td><td>5초</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 8칸</p>
-  <ul class="tips"><li>숨은 동안 적이 노리지 못하고 시야에 들어가도 못 알아챔</li><li>은신 중 첫 공격은 치명 확정 + 큰 피해, 공격하면 풀림</li></ul>
+  <ul class="tips"><li>숨은 동안 적이 노리지 못하고 시야에 들어가도 못 알아챔</li><li>은신 중 첫 공격은 치명 확정 + 큰 피해, 공격하면 풀림</li><li>자동: 체력 60% 아래이거나 비수 강하가 곧 준비될 때</li></ul>
 </div></div></details><details class="note job" open data-job="bow"><summary><img class="ic" src="dev_icons/w_bow.png" alt=""><b>궁수</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-bow:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_bow.png" alt=""><b>샷</b><span class="op">습득 조건: 직업 Lv 1</span></div>
@@ -523,7 +523,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나에 화살 한 발을 쏜다</td><td class="dm"><b>10</b></td></tr><tr><th class="lv">2단계</th><td class="eff">더 빨리 쏜다</td><td class="dm"><b>12</b></td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>15</b></td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>18</b></td></tr><tr><th class="lv">5단계</th><td class="eff">화살이 적 하나를 꿰뚫고 지나간다</td><td class="dm"><b>20</b></td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 20 → <b>38</b></p>
   
-  
+  <ul class="tips"><li>대상: 가장 가까운 적</li><li>Lv3: 치명타 +10%p / Lv5: 뒤 2칸 안 한 마리 꿰뚫음</li></ul>
 </div><div class="sk" id="sk-w_rapid">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_rapid.png" alt=""><b>속사</b><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span></div>
@@ -531,7 +531,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">빠르게 여러 발을 쏜다</td><td class="dm"><b>8</b> ×3</td><td>9초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>9</b> ×3</td><td>8초</td></tr><tr><th class="lv">3단계</th><td class="eff">한 발 더 쏜다</td><td class="dm"><b>10</b> ×3</td><td>7초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>11</b> ×3</td><td>6초</td></tr><tr><th class="lv">5단계</th><td class="eff">마지막 화살이 맞은 적을 밀쳐낸다</td><td class="dm"><b>12</b> ×3</td><td>5초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 12 → <b>23</b></p>
   <p class="fx">고정: 사거리 9칸 · 타수 3</p>
-  
+  <ul class="tips"><li>0.15초 간격, 쏠 때마다 가장 가까운 적을 다시 고름</li><li>Lv3: 4발 / Lv5: 마지막 화살이 밀쳐냄</li></ul>
 </div><div class="sk" id="sk-w_arrowrain">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_arrowrain.png" alt=""><b>에로우레인</b><span class="op">습득 조건: 직업 Lv 8</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">둔화</span></div>
@@ -539,7 +539,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">하늘로 쏘아 넓은 곳에 화살비를 내린다</td><td class="dm"><b>5</b></td><td>14초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>6</b></td><td>13초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>6</b></td><td>12초</td></tr><tr><th class="lv">4단계</th><td class="eff">한 번 더 쏟아진다</td><td class="dm"><b>6</b></td><td>11초</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 적이 잠깐 느려진다</td><td class="dm"><b>7</b></td><td>10초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 7 → <b>13</b></p>
   <p class="fx">고정: 사거리 9칸 · 발 5</p>
-  
+  <ul class="tips"><li>적이 가장 많이 모인 곳 둘레 2.5칸에 0.22초 간격으로 쏟아짐</li><li>땅속 적은 안 맞음</li><li>Lv3: 범위 ×1.3 / Lv4: 한 번 더 / Lv5: 맞은 적 1.5초 둔화 30%</li></ul>
 </div><div class="sk" id="sk-w_snipe">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_snipe.png" alt=""><b>정조준</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 12</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
@@ -556,7 +556,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>지속 피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">화염구를 모아 적 하나를 태운다</td><td class="dm"><b>24</b></td><td>2.8초</td><td>×0.4</td></tr><tr><th class="lv">2단계</th><td class="eff">캐스팅이 빨라진다</td><td class="dm"><b>26</b></td><td>2.6초</td><td>×0.45</td></tr><tr><th class="lv">3단계</th><td class="eff">화상이 더 오래간다</td><td class="dm"><b>29</b></td><td>2.4초</td><td>×0.5</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>31</b></td><td>2.2초</td><td>×0.55</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 곳 주변까지 불이 튄다</td><td class="dm"><b>33</b></td><td>2초</td><td>×0.6</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 33 → <b>63</b></p>
   <p class="fx">고정: 캐스팅 1초 · 사거리 6칸 · 지속 3초</p>
-  <ul class="tips"><li>캐스팅: 맞으면 30% 확률로 취소, 취소되면 쿨 절반만</li><li>화상: 고대 엔트에게 ×4 (단단함 대신 불에 약함)</li></ul>
+  <ul class="tips"><li>캐스팅: 맞으면 30% 확률로 취소, 취소되면 쿨 절반만</li><li>화상: 고대 엔트에게 ×4 (단단함 대신 불에 약함)</li><li>대상: 가장 가까운 앞 적</li></ul>
 </div><div class="sk" id="sk-w_icicle">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_icicle.png" alt=""><b>아이시클샷</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">마법</span><span class="ef">행동 정지</span></div>
@@ -572,7 +572,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>지속 피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">운석을 모아 넓은 곳을 불태운다</td><td class="dm"><b>55</b></td><td>16초</td><td>×0.8</td></tr><tr><th class="lv">2단계</th><td class="eff">캐스팅이 빨라진다</td><td class="dm"><b>60</b></td><td>15초</td><td>×0.9</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>66</b></td><td>14초</td><td>×1</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>72</b></td><td>13초</td><td>×1.1</td></tr><tr><th class="lv">5단계</th><td class="eff">떨어진 자리에 불바다가 잠깐 남는다</td><td class="dm"><b>77</b></td><td>12초</td><td>×1.2</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 77 → <b>146</b></p>
   <p class="fx">고정: 캐스팅 3초 · 사거리 8칸 · 지속 3초</p>
-  <ul class="tips"><li>캐스팅 3초: 몰래 접근 중엔 맞기 전까지 안 들킴 → 다른 스킬과 손으로 연계</li><li>화상: 고대 엔트에게 ×4</li></ul>
+  <ul class="tips"><li>캐스팅 3초: 몰래 접근 중엔 맞기 전까지 안 들킴 → 다른 스킬과 손으로 연계</li><li>화상: 고대 엔트에게 ×4</li><li>대상: 적이 가장 많이 모인 곳</li></ul>
 </div></div></details><details class="note job" open data-job="rod"><summary><img class="ic" src="dev_icons/w_alchemy_rod.png" alt=""><b>환술사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_sleep">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_sleep.png" alt=""><b>슬립</b><span class="op">습득 조건: 직업 Lv 1</span></div>
@@ -581,7 +581,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>대상</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">주변 적을 재운다</td><td>9초</td><td>2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 재운다</td><td>8.5초</td><td>2.5</td></tr><tr><th class="lv">3단계</th><td class="eff">재울 수 있는 적이 늘어난다</td><td>8초</td><td>3</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>7.5초</td><td>3</td></tr><tr><th class="lv">5단계</th><td class="eff">잠든 적을 깨우는 첫 공격 피해가 커진다</td><td>7초</td><td>3</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 8칸 · 범위 1칸 · 수면 6초</p>
-  <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴 → 재워 두고 메테오</li><li>맞으면 깸, 보스는 수면 시간 ×0.3</li></ul>
+  <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴 → 재워 두고 메테오</li><li>맞으면 깸, 보스는 수면 시간 ×0.3</li><li>대상: 안 잠든 적이 가장 많이 모인 곳, 가까운 순서로 재움</li><li>잠든 적은 공격·기술·소환 모두 멈춤</li></ul>
 </div><div class="sk" id="sk-w_seal">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_seal.png" alt=""><b>봉인</b><span class="op">습득 조건: 직업 Lv 4</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span></div>
@@ -589,7 +589,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나의 특수 기술을 막는다</td><td>12초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 막는다</td><td>11.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">봉인된 적이 조금 느려진다</td><td>11초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>10.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">봉인이 풀릴 때 기술 쿨이 처음부터 다시 돈다</td><td>10초</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 8칸 · 봉인 5초</p>
-  <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴</li><li>보스에게도 통함: 머리 위 다음 기술이 자물쇠·그림자 멈춤 → 기술 타이밍 공략</li></ul>
+  <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴</li><li>보스에게도 통함: 머리 위 다음 기술이 자물쇠·그림자 멈춤 → 기술 타이밍 공략</li><li>대상: 특수 기술(소환 포함)이 있는 적 먼저, 그중 보스</li><li>봉인 동안 그 차례 기술은 보통 공격으로, 기술 쿨(엔트)·새끼 소환(거미 여왕)도 멈춤</li></ul>
 </div><div class="sk" id="sk-w_expose">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_expose.png" alt=""><b>약점 노출</b><span class="op">습득 조건: 직업 Lv 8</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">약화</span></div>
@@ -605,7 +605,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>대상</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">주변 적을 홀려 서로 때리게 한다</td><td>12초</td><td>2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 홀린다</td><td>11.5초</td><td>2.5</td></tr><tr><th class="lv">3단계</th><td class="eff">홀릴 수 있는 적이 늘어난다</td><td>11초</td><td>3</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>10.5초</td><td>3</td></tr><tr><th class="lv">5단계</th><td class="eff">홀린 적끼리 주는 피해가 커진다</td><td>10초</td><td>3</td></tr></tbody></table></div>
   
   <p class="fx">고정: 사거리 8칸 · 범위 1칸 · 홀림 4초</p>
-  <ul class="tips"><li>홀린 적끼리 서로 때리거나 허공을 공격, 보스는 짧게, 머리 위 보라 소용돌이</li></ul>
+  <ul class="tips"><li>홀린 적끼리 서로 때리거나 허공을 공격, 보스는 짧게, 머리 위 보라 소용돌이</li><li>대상: 안 홀린 적이 가장 많이 모인 곳</li><li>홀린 적은 2.5칸 안 다른 몬스터를 공격 ×0.8로 침 (Lv5 ×1.6배)</li></ul>
 </div></div></details><details class="note job" open data-job="relic"><summary><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>사제</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-relic:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>치유의 빛</b><span class="op">습득 조건: 직업 Lv 1</span></div>
@@ -622,7 +622,7 @@ body:not(.show-pending) .pending { display: none; }
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나에 빛을 쏜다</td><td class="dm"><b>8</b></td><td>2.2초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>8</b></td><td>2.1초</td></tr><tr><th class="lv">3단계</th><td class="eff">영체에게 더 아프다</td><td class="dm"><b>9</b></td><td>2초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 빨리 쏜다</td><td class="dm"><b>10</b></td><td>1.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 적 옆의 적에게도 빛이 튄다</td><td class="dm"><b>10</b></td><td>1.8초</td></tr></tbody></table></div>
   <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%, 체력 1점마다 +1%. 예) 지능 30·체력 30인 사제의 5단계 피해 10 → <b>22</b></p>
   <p class="fx">고정: 사거리 6칸</p>
-  <ul class="tips"><li>Lv3: 영체(망령·고스트)에게 더 아픔</li></ul>
+  <ul class="tips"><li>Lv3: 영체(망령·고스트)에게 더 아픔</li><li>대상: 가장 가까운 앞 적</li></ul>
 </div><div class="sk" id="sk-w_cleanse">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleanse.png" alt=""><b>정화</b><span class="op">습득 조건: 직업 Lv 8</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">회복</span></div>
@@ -663,148 +663,148 @@ body:not(.show-pending) .pending { display: none; }
   <div class="jtabs"><button type="button" class="jtab mtab" data-g="F" aria-selected="false">F랭크</button><button type="button" class="jtab mtab" data-g="E" aria-selected="false">E랭크</button><button type="button" class="jtab mtab" data-g="D" aria-selected="false">D랭크</button><button type="button" class="jtab mtab" data-g="C" aria-selected="false">C랭크</button><button type="button" class="jtab mtab" data-g="B" aria-selected="false">B랭크</button><button type="button" class="jtab mtab" data-g="A" aria-selected="false">A랭크</button><button type="button" class="jtab mtab" data-g="S" aria-selected="false">S랭크</button><button type="button" class="jtab mtab" data-g="일반" aria-selected="false">일반 몬스터</button></div>
   <div class="sks"><div class="sk mon" id="mon-king_slime" data-g="F">
   <div class="mh"><img class="mimg" src="dev_icons/m_king_slime.png" alt=""><div><div class="sk-h"><b>킹 슬라임</b><span class="kd">중간 보스</span><span class="kd">분열</span></div><p class="fx st2">체력 <b>164</b> · 공격 <b>7</b> · 속도 30 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 F랭크 · 80G · 함께: 슬라임 2</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">여러 마리 함께 베기</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>몸통 박치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.6초마다</td></tr><tr><td><b>점프 짓누르기</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span></td><td>×0.8</td><td class="eff">뛰어올라 짓눌러 모두에게 피해</td></tr><tr><td><b>끈적 점액</b></td><td>뒤 2명</td><td><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">둔화</span></td><td>×0.4</td><td class="eff">끈적이를 뿌려 느리게 한다 · 둔화 3초</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 분열: 쓰러뜨리면 작은 슬라임으로 갈라진다. 회전베기처럼 여러 마리를 함께 베는 공격이 좋다.</p>
-  <ul class="tips"><li>쓰러지면 슬라임 3마리로 갈라짐</li><li>지원 조건 없는 현상금 — F → E 승급 대상</li></ul>
+  <ul class="tips"><li>쓰러지면 슬라임 3마리로 갈라짐 → 슬라임마다 또 꼬마 2마리 (꼬마 최대 6마리)</li><li>세 번째 공격마다 점프 짓누르기(전원) → 끈적 점액(뒤 2명 둔화 40% 3초) 번갈아</li><li>지원 조건 없는 현상금 — F → E 승급 대상</li></ul>
 </div><div class="sk mon" id="mon-wolf_rider" data-g="E">
   <div class="mh"><img class="mimg" src="dev_icons/m_wolf_rider.png" alt=""><div><div class="sk-h"><b>늑대 탄 고블린</b><span class="kd">중간 보스</span></div><p class="fx st2">체력 <b>281</b> · 공격 <b>10</b> · 속도 75 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 E랭크 · 160G · 함께: 고블린 2</p></div></div>
-  
+  <div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>들이받기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.1초마다</td></tr><tr><td><b>돌진</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1.2</td><td class="eff">맨 앞으로 돌진해 밀쳐낸다</td></tr><tr><td><b>창 찌르기</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1.8</td><td class="eff">맨 앞을 강하게 찌른다</td></tr><tr><td><b>늑대 물어뜯기</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">지속 피해</span></td><td>×0.8</td><td class="eff">맨 앞을 문다 · 지속 피해 4초</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>세 번째 공격마다 돌진(맨 앞 밀침) → 창 찌르기(×1.8) → 물어뜯기(출혈 4초) 차례로</li><li>기술이 모두 맨 앞만 노림 — 방패전사를 앞에</li></ul>
 </div><div class="sk mon" id="mon-orc_chief" data-g="E">
   <div class="mh"><img class="mimg" src="dev_icons/m_orc_chief.png" alt=""><div><div class="sk-h"><b>오크 족장</b><span class="kd">중간 보스</span></div><p class="fx st2">체력 <b>540</b> · 공격 <b>17</b> · 속도 40 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 E랭크 · 320G · 함께: 오크 2</p></div></div>
-  
+  <div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>돌도끼 휘두르기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.7초마다</td></tr><tr><td><b>함성</b></td><td>보스와 무리</td><td><span class="ef">자신</span><span class="ef">강화</span></td><td></td><td class="eff">함성으로 보스와 무리의 공격이 오른다</td></tr><tr><td><b>도끼 내려찍기</b></td><td>앞 1명</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1.5</td><td class="eff">앞 용병을 내려찍는다</td></tr><tr><td><b>돌진</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1</td><td class="eff">맨 앞으로 돌진해 밀쳐낸다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>세 번째 공격마다 함성 → 도끼 내려찍기(×1.5) → 돌진(맨 앞 밀침) 차례로</li><li>함성: 5초 동안 자신과 무리 모두 공격 +20%</li><li>무리를 먼저 줄이면 함성이 덜 아픔</li></ul>
 </div><div class="sk mon" id="mon-giant_spider" data-g="E">
   <div class="mh"><img class="mimg" src="dev_icons/m_giant_spider.png" alt=""><div><div class="sk-h"><b>거대 거미</b><span class="kd">중간 보스</span></div><p class="fx st2">체력 <b>555</b> · 공격 <b>16</b> · 속도 55 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 E랭크 · 450G · 함께: 새끼 거미 3</p></div></div>
-  
+  <div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>물기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.3초마다</td></tr><tr><td><b>독 물기</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">지속 피해</span></td><td>×0.6</td><td class="eff">맨 앞을 문다 · 지속 피해 4초</td></tr><tr><td><b>거미줄 발사</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">묶음</span></td><td>×0.2</td><td class="eff">거미줄을 쏴 묶는다 · 기절 1.2초</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 거미줄: 물린 용병은 몇 초 동안 공격이 느려진다. 탱커가 앞에서 받아 내자.</p>
-  <ul class="tips"><li>거미줄: 3초 동안 공격·스킬 −45%</li></ul>
+  <ul class="tips"><li>물릴 때마다(평소·기술 모두) 3초 동안 공격·스킬 −45%</li><li>세 번째 공격마다 독 물기(맨 앞 독 4초) → 거미줄 발사(맨 뒤 1.2초 기절) 번갈아</li><li>거미줄 발사는 투사체 — 가로막기로 막을 수 있음</li></ul>
 </div><div class="sk mon" id="mon-ogre" data-g="E">
   <div class="mh"><img class="mimg" src="dev_icons/m_ogre.png" alt=""><div><div class="sk-h"><b>오우거</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>948</b> · 공격 <b>23</b> · 속도 32 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 E랭크 · 600G · 함께: 고블린 2</p></div></div>
-  
+  <div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>짓밟기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">2초마다</td></tr><tr><td><b>몽둥이 내려찍기</b></td><td>앞 3명</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×0.8</td><td class="eff">앞 용병을 내려찍는다</td></tr><tr><td><b>바위 던지기</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×1.2</td><td class="eff">앞줄 위로 포물선을 그려 돌을 던진다 (후열 우선)</td></tr><tr><td><b>분노</b></td><td>자신</td><td><span class="ef">자신</span><span class="ef">강화</span></td><td></td><td class="eff">분노해 잠깐 빨라진다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>세 번째 공격마다 몽둥이 내려찍기(앞 3명) → 바위 던지기(맨 뒤 ×1.2) → 분노 차례로</li><li>분노: 5초 동안 공격 간격 ×0.75 · 이동 ×1.3</li><li>바위는 가로막기로 막을 수 있음</li></ul>
 </div><div class="sk mon" id="mon-gold_goblin" data-g="E">
   <div class="mh"><img class="mimg" src="dev_icons/m_gold_goblin.png" alt=""><div><div class="sk-h"><b>황금 고블린</b><span class="kd">중간 보스</span><span class="kd">도망</span></div><p class="fx st2">체력 <b>474</b> · 공격 <b>6</b> · 속도 95 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 E랭크 · 900G · 함께: 고블린 2</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">약점 노출 Lv5 → 연막 못 씀</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>흑요석 쌍단검 휘두르기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">0.9초마다</td></tr><tr><td><b>금화 뿌리기</b></td><td>뒤 4명</td><td><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">둔화</span></td><td>×0.2</td><td class="eff">끈적이를 뿌려 느리게 한다 · 둔화 3초</td></tr><tr><td><b>연막</b></td><td>자신</td><td><span class="ef">자신</span><span class="ef">숨기</span></td><td></td><td class="eff">연막 속에 숨어 잠깐 맞지 않는다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 도망: 맞으면 뒤로 뛰어 달아난다. 20초 안에 못 잡으면 사라진다. 공격이 빠르고 센 용병을 앞에.</p>
-  <ul class="tips"><li>맞으면 도망칠 궁리: 첫 타격 후 20초 안에 못 잡으면 사라짐</li><li>잡으면 골드 대량 (+처치 300G)</li><li>연막 동안 안 맞음 — 탐지·약점 노출 Lv5로 무시</li></ul>
+  <ul class="tips"><li>맞으면 도망칠 궁리: 첫 타격 후 20초 안에 못 잡으면 사라지고 현상금 실패</li><li>맞을 때마다 30% 확률로 뒤로 폴짝 (약 2칸)</li><li>잡으면 골드 대량 (+처치 300G)</li><li>연막 2.5초: 안 맞고 노려지지도 않음 — 약점 노출 Lv5가 걸려 있으면 못 씀</li><li>금화 뿌리기: 뒤 4명 둔화 40% 3초</li><li>공격은 약하고 (×0.6) 빠름 (0.9초마다)</li></ul>
 </div><div class="sk mon" id="mon-spider_queen" data-g="D">
   <div class="mh"><img class="mimg" src="dev_icons/m_spider_queen.png" alt=""><div><div class="sk-h"><b>거미 여왕</b><span class="kd">중간 보스</span></div><p class="fx st2">체력 <b>1,051</b> · 공격 <b>28</b> · 속도 40 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 D랭크 · 1,200G · 함께: 새끼 거미 4</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">봉인·기절·잠 동안 소환 멈춤</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>물기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.5초마다</td></tr><tr><td><b>독 분사</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">마법</span><span class="ef">지속 피해</span></td><td>×0.25</td><td class="eff">독 숨결을 모두에게 뿜는다 · 지속 피해 4초</td></tr><tr><td><b>거미줄 고치</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">묶음</span></td><td>×0.2</td><td class="eff">거미줄을 쏴 묶는다 · 기절 1.6초</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 새끼 소환: 싸우는 동안 새끼 거미를 계속 낳는다. 여러 마리를 함께 베는 공격이 좋다.</p>
-  <ul class="tips"><li>7초마다 새끼 거미 2마리 소환</li></ul>
+  <ul class="tips"><li>7초마다 새끼 거미 2마리 소환</li><li>봉인·기절·잠 동안은 소환 시간도 멈춤</li><li>물릴 때마다 3초 동안 공격·스킬 −45%</li><li>세 번째 공격마다 독 분사(전원 독 4초) → 거미줄 고치(맨 뒤 1.6초 기절) 번갈아</li></ul>
 </div><div class="sk mon" id="mon-troll" data-g="D">
   <div class="mh"><img class="mimg" src="dev_icons/m_troll.png" alt=""><div><div class="sk-h"><b>숲 트롤</b><span class="kd">중간 보스</span></div><p class="fx st2">체력 <b>1,405</b> · 공격 <b>37</b> · 속도 38 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 D랭크 · 1,300G · 혼자</p></div></div>
-  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">지속 피해(독·화상·출혈) 중엔 재생 멈춤</span></div>
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">지속 피해(독·화상·출혈) 중엔 재생 멈춤</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.45</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>내려치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.7초마다</td></tr><tr><td><b>바위 던지기</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×1.1</td><td class="eff">앞줄 위로 포물선을 그려 돌을 던진다 (후열 우선)</td></tr><tr><td><b>몸통 박치기</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1.2</td><td class="eff">맨 앞으로 돌진해 밀쳐낸다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 재생: 체력이 계속 찬다. 출혈·독·화상을 입히면 그동안 재생이 멈춘다.</p>
-  <ul class="tips"><li>초당 최대 체력 2.5% 재생</li></ul>
+  <ul class="tips"><li>초당 최대 체력 2.5% 재생</li><li>세 번째 공격마다 바위 던지기(맨 뒤) → 몸통 박치기(맨 앞 밀침) 번갈아</li><li>바위는 가로막기로 막을 수 있음</li></ul>
 </div><div class="sk mon" id="mon-twin_ogre" data-g="C">
   <div class="mh"><img class="mimg" src="dev_icons/m_twin_ogre.png" alt=""><div><div class="sk-h"><b>트윈헤드 오우거</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>2,712</b> · 공격 <b>35</b> · 속도 28 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 C랭크 · 2,000G · 함께: 오크 2</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">머리 다툼 2초: 받는 피해 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>짓밟기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.6초마다</td></tr><tr><td><b>몽둥이 휩쓸기</b></td><td>앞 3명</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1.2</td><td class="eff">앞 셋을 가로로 휩쓸어 밀쳐낸다</td></tr><tr><td><b>쌍두 포효</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span><span class="ef">행동 정지</span></td><td>×0.4</td><td class="eff">포효 충격파로 모두 기절 · 기절 1초</td></tr><tr><td><b>도약 내려찍기</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span></td><td>×0.9</td><td class="eff">뛰어올라 착지하며 모두에게 피해</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 두 머리가 가끔 서로 다투며 박치기한다: 그 2초 동안은 공격하지 않고 받는 피해가 1.5배. 세 번째 공격마다 휩쓸기(앞 셋 밀쳐냄) · 쌍두 포효(모두 1초 기절) · 도약 내려찍기(모두 피해)를 돌아가며 쓴다.</p>
-  <ul class="tips"><li>12초마다 두 머리가 박치기하며 2초 멈춤 — 그동안 받는 피해 ×1.5 (공략 틈)</li><li>세 번째 공격마다 기술을 돌아가며</li></ul>
+  <ul class="tips"><li>12초마다 두 머리가 박치기하며 2초 멈춤 — 그동안 받는 피해 ×1.5 (공략 틈)</li><li>세 번째 공격마다 휩쓸기(앞 3명 밀침) → 쌍두 포효(전원 1초 기절) → 도약 내려찍기(전원) 차례로</li></ul>
 </div><div class="sk mon" id="mon-cyclops" data-g="C">
   <div class="mh"><img class="mimg" src="dev_icons/m_cyclops.png" alt=""><div><div class="sk-h"><b>동굴의 사이클롭스</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>3,507</b> · 공격 <b>87</b> · 속도 30 · 사거리 근접 · 시야 3칸</p><p class="fx">현상금 C랭크 · 4,000G · 혼자</p></div></div>
-  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">눈 — 궁수 정조준</span></div>
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">눈 — 궁수 정조준</span><span class="gc ok">잠든 채 첫 공격 ×3</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>짓밟기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">2.2초마다</td></tr><tr><td><b>내려찍기</b></td><td>앞 2명</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">행동 정지</span></td><td>×1</td><td class="eff">앞 둘을 내려찍어 기절시킨다 · 기절 1초</td></tr><tr><td><b>바위 투척</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×1.5</td><td class="eff">앞줄 위로 포물선을 그려 돌을 던진다 (후열 우선)</td></tr><tr><td><b>외눈 노려보기</b></td><td>맨 뒤</td><td><span class="ef">광선</span><span class="ef">마법</span><span class="ef">행동 정지</span></td><td>×0.4</td><td class="eff">노려봐서 굳게 한다 · 기절 1.5초</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 잠: 처음엔 자고 있어 첫 공격이 3배로 들어간다. 깨어나면 세 번째마다 땅을 내려찍어 앞의 둘을 기절시킨다.</p>
-  <ul class="tips"><li>잠든 채 시작: 첫 공격 ×3</li><li>정조준이 눈에 꽂히면 눈을 감싸 쥐고 비틀 → 약 8초 동안 외눈 노려보기 못 씀</li><li>수배지 약점 칸은 처음 &#x27;??&#x27; → 한 번 맞히면 &#x27;약점: 눈&#x27;</li><li>시야 3칸 — 몰래 접근하기 좋은 첫 보스</li><li>3번째 공격마다 앞 둘 1초 기절</li></ul>
+  <ul class="tips"><li>잠든 채 시작: 자는 동안 시야 0 — 다가가도 안 깸, 맞으면 깸 (첫 공격 ×3)</li><li>지속 피해로 깨우면 ×3 없음</li><li>깨면 시야 3칸</li><li>세 번째 공격마다 내려찍기(앞 2명 1초 기절) → 바위 투척(맨 뒤) → 외눈 노려보기(맨 뒤 1.5초 굳음) 차례로</li><li>바위 투척·노려보기는 가로막기로 막을 수 있음</li><li>정조준이 눈에 꽂히면 눈을 감싸 쥐고 비틀 → 약 8초 동안 외눈 노려보기 못 씀 (그 차례는 보통 공격)</li><li>수배지 약점 칸은 처음 &#x27;??&#x27; → 한 번 맞히면 &#x27;약점: 눈&#x27;</li></ul>
 </div><div class="sk mon" id="mon-wyvern" data-g="C">
   <div class="mh"><img class="mimg" src="dev_icons/m_wyvern.png" alt=""><div><div class="sk-h"><b>와이번</b><span class="kd">보스</span><span class="kd">비행</span></div><p class="fx st2">체력 <b>3,358</b> · 공격 <b>82</b> · 속도 55 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 C랭크 · 4,200G · 혼자</p></div></div>
-  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">원거리 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">근접 ×0.6</span></div>
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">원거리 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">근접 ×0.6</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>찌르기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.6초마다</td></tr><tr><td><b>급강하</b></td><td>맨 뒤</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1.8</td><td class="eff">맨 뒤 용병에게 내리꽂힌다</td></tr><tr><td><b>날개 돌풍</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×0.4</td><td class="eff">날개 돌풍으로 모두를 약하게 치고 밀쳐낸다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 비행: 근접 피해 60%, 원거리 피해 150%. 꼬리에 찔리면 독. 사제로 버티며 궁수로 떨어뜨리자.</p>
-  
+  <ul class="tips"><li>맞을 때마다 독 4초 (꼬리·기술 모두)</li><li>세 번째 공격마다 급강하(맨 뒤 ×1.8) → 날개 돌풍(전원 밀침) 번갈아</li><li>근접 = 검사·망치전사·암살자·방패전사, 마법은 그대로</li></ul>
 </div><div class="sk mon" id="mon-ancient_ent" data-g="B">
   <div class="mh"><img class="mimg" src="dev_icons/m_ancient_ent.png" alt=""><div><div class="sk-h"><b>고대 엔트</b><span class="kd">보스</span><span class="kd">단단함</span></div><p class="fx st2">체력 <b>5,739</b> · 공격 <b>69</b> · 속도 22 · 사거리 6칸 · 시야 6칸</p><p class="fx">현상금 B랭크 · 8,000G · 혼자</p></div></div>
-  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">화상 ×4</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">직접 피해 ×0.5</span></div>
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">화상 ×4</span><span class="gc ok">약점 노출 Lv5 → 단단함 무시</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">직접 피해 ×0.5</span><span class="gc no2">독·출혈도 ×0.5</span><span class="gc no2">밀쳐내기 안 됨</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>나무채찍</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1.3</td><td class="eff">용병 전원을 크게 쳐서 뒤로 날려 보낸다</td></tr><tr><td><b>뿌리 묶기</b></td><td>앞 2명</td><td><span class="ef">땅속</span><span class="ef">물리</span><span class="ef">묶음</span></td><td>×0.3</td><td class="eff">발밑에서 뿌리가 솟아 발을 묶는다 (공격은 가능) · 묶음 3초</td></tr><tr><td><b>돌 던지기</b></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×1</td><td class="eff">앞줄 위로 포물선을 그려 돌을 던진다 (후열 우선)</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 나무껍질: 직접 공격은 50%만 들어간다. 화상은 4배로 탄다 · 뿌리내려 움직이지도 밀리지도 않고, 평소 공격 없이 채찍·뿌리·돌 던지기만 5초마다 쓴다. 화염 마법을 가져가자.</p>
-  <ul class="tips"><li>평소 공격 없음: 기술 3개만 각각 쿨 5초</li><li>제자리에 뿌리내림 — 움직이지 않고 밀쳐지지도 않음</li><li>화상 중엔 몸 전체에 빨간 기</li><li>뿌리 묶기는 받아치기로 막을 수 있음 (적용 전)</li></ul>
+  <ul class="tips"><li>평소 공격 없음: 기술 3개가 각각 쿨 5초, 약 7칸 안에 용병이 오면 차례로</li><li>나무채찍: 전원을 뒤로 약 5칸 날림 — 받아친 용병·그림자 난무 중인 용병은 안 날아감</li><li>뿌리 묶기: 앞 2명 3초 묶음 — 지금은 받아치기·가로막기 모두 못 막음 (받아치기로 막기는 적용 전)</li><li>돌 던지기는 가로막기로 막을 수 있음</li><li>봉인 동안 기술 쿨도 멈춤</li><li>제자리에 뿌리내림 — 움직이지 않고 밀쳐지지도 않음</li><li>화상 중엔 몸 전체에 빨간 기</li></ul>
 </div><div class="sk mon" id="mon-werewolf" data-g="B">
   <div class="mh"><img class="mimg" src="dev_icons/m_werewolf.png" alt=""><div><div class="sk-h"><b>늑대인간 우두머리</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>5,618</b> · 공격 <b>112</b> · 속도 100 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 B랭크 · 8,000G · 함께: 숲 늑대 3</p></div></div>
-  
+  <div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>덮치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">0.8초마다</td></tr><tr><td><b>할퀴며 돌진</b></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">지속 피해</span></td><td>×1.3</td><td class="eff">맨 앞으로 돌진해 밀쳐낸다 · 지속 피해 3초</td></tr><tr><td><b>울부짖음</b></td><td>소환</td><td><span class="ef">자신</span><span class="ef">소환</span></td><td></td><td class="eff">울부짖어 늑대를 부른다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 광폭: 체력이 40% 아래로 떨어지면 공격이 세지고 빨라진다. 그 전에 몰아치거나 치유를 두텁게.</p>
-  <ul class="tips"><li>체력 40% 이하면 광폭: 공격 ×1.5</li><li>울부짖음으로 늑대 소환</li></ul>
+  <ul class="tips"><li>체력 40% 이하면 광폭: 공격 ×1.5, 공격 간격 ×0.65</li><li>아주 빠름: 속도 100, 0.8초마다 공격</li><li>세 번째 공격마다 할퀴며 돌진(맨 앞 밀침 + 출혈) → 울부짖음(숲 늑대 2마리) 번갈아</li><li>몬스터가 6마리 이상이면 울부짖어도 늑대가 안 옴</li></ul>
 </div><div class="sk mon" id="mon-basilisk" data-g="A">
   <div class="mh"><img class="mimg" src="dev_icons/m_basilisk.png" alt=""><div><div class="sk-h"><b>바실리스크</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>6,111</b> · 공격 <b>109</b> · 속도 35 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 A랭크 · 15,000G · 혼자</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">약점 노출 Lv5 → 모래 숨기 못 씀</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>물기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.6초마다</td></tr><tr><td><b>석화 시선</b></td><td>전원</td><td><span class="ef">광선</span><span class="ef">마법</span><span class="ef">행동 정지</span></td><td>×0.3</td><td class="eff">모두를 노려봐 잠깐 돌로 굳힌다 · 기절 1.6초</td></tr><tr><td><b>독 꼬리 휩쓸기</b></td><td>앞 3명</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">지속 피해</span></td><td>×0.5</td><td class="eff">앞 셋을 가로로 휩쓸어 밀쳐낸다 · 지속 피해 4초</td></tr><tr><td><b>모래 숨기</b></td><td>자신</td><td><span class="ef">자신</span><span class="ef">숨기</span></td><td></td><td class="eff">모래 속에 숨어 잠깐 맞지 않는다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 석화 시선: 네 번째마다 눈이 빛나며 용병 모두가 잠깐 굳는다. 굳는 동안 버틸 방패전사와 사제를.</p>
-  <ul class="tips"><li>4번째 공격마다 석화 시선 1.6초 (모두 기절)</li><li>모래 숨기 동안 안 맞음 — 탐지로 드러냄</li></ul>
+  <ul class="tips"><li>세 번째 공격마다 석화 시선(전원 1.6초 굳음) → 독 꼬리 휩쓸기(앞 3명 밀침 + 독) → 모래 숨기 차례로</li><li>석화 시선은 3번째 공격, 그 뒤 9번째 공격마다</li><li>모래 숨기 2.5초: 안 맞고 노려지지도 않음 — 약점 노출 Lv5가 걸려 있으면 못 숨음</li><li>석화 시선 차례에 봉인돼 있으면 보통 공격으로 바뀜</li></ul>
 </div><div class="sk mon" id="mon-griffon" data-g="A">
   <div class="mh"><img class="mimg" src="dev_icons/m_griffon.png" alt=""><div><div class="sk-h"><b>그리폰</b><span class="kd">보스</span><span class="kd">비행</span></div><p class="fx st2">체력 <b>8,389</b> · 공격 <b>147</b> · 속도 80 · 사거리 근접 · 시야 7칸</p><p class="fx">현상금 A랭크 · 15,000G · 혼자</p></div></div>
-  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">원거리 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">근접 ×0.6</span></div>
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">원거리 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">근접 ×0.6</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>덮치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.4초마다</td></tr><tr><td><b>급강하</b></td><td>맨 뒤</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×2.2</td><td class="eff">맨 뒤 용병에게 내리꽂힌다</td></tr><tr><td><b>날개 돌풍</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×0.4</td><td class="eff">날개 돌풍으로 모두를 약하게 치고 밀쳐낸다</td></tr><tr><td><b>깃털 쏘기</b></td><td>무작위 5발</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×0.35</td><td class="eff">깃털을 여러 발 쏜다</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 비행 · 급강하: 근접 피해 60%, 원거리 피해 150%. 세 번째마다 맨 뒤 용병에게 내리꽂힌다.</p>
-  <ul class="tips"><li>3번째마다 맨 뒤 용병에게 급강하 ×2.2 — 방패를 뒤로</li></ul>
+  <ul class="tips"><li>세 번째 공격마다 급강하(맨 뒤 ×2.2) → 날개 돌풍(전원 밀침) → 깃털 쏘기(뒤 2명에 5발) 차례로 — 방패를 뒤로</li><li>깃털은 가로막기로 막을 수 있음</li><li>시야 7칸 — 몰래 다가가기 어려움</li></ul>
 </div><div class="sk mon" id="mon-green_dragon" data-g="S">
   <div class="mh"><img class="mimg" src="dev_icons/m_green_dragon.png" alt=""><div><div class="sk-h"><b>숲의 녹룡</b><span class="kd">보스</span></div><p class="fx st2">체력 <b>11,349</b> · 공격 <b>122</b> · 속도 24 · 사거리 근접 · 시야 6칸</p><p class="fx">현상금 S랭크 · 30,000G · 혼자</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">공중: 원거리 ×1.5</span></div><div class="gd"><span class="gl no">저항</span><span class="gc no2">공중: 근접 ×0.25</span><span class="gc no2">행동 정지 ×0.3</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>숨결</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">2초마다</td></tr><tr><td><b>독 숨결</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">마법</span><span class="ef">지속 피해</span></td><td>×0.55</td><td class="eff">독 숨결을 모두에게 뿜는다 · 지속 피해 5초</td></tr><tr><td><b>꼬리 휩쓸기</b></td><td>앞 3명</td><td><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span></td><td>×1</td><td class="eff">앞 셋을 가로로 휩쓸어 밀쳐낸다</td></tr><tr><td><b>포효</b></td><td>전원</td><td><span class="ef">범위</span><span class="ef">물리</span><span class="ef">행동 정지</span></td><td>×0.3</td><td class="eff">포효 충격파로 모두 기절 · 기절 0.6초</td></tr></tbody></table></div>
   <p class="fx">길드 메모: 독 숨결: 세 번째마다 용병 모두에게 독. 체력 66%·33%에서 날아올라 몇 초 동안 칼이 거의 닿지 않는다. 원거리 공격과 마법을 준비하자.</p>
-  <ul class="tips"><li>체력 66%·33%에서 8초 공중 페이즈: 근접 ×0.25, 매 공격 숨결</li><li>3번째마다 독 숨결</li></ul>
+  <ul class="tips"><li>체력 66%·33%에서 8초 날아오름: 근접 ×0.25 · 원거리 ×1.5 · 매 공격 독 숨결</li><li>날아오르는 순간 기절이 풀림</li><li>땅에선 세 번째 공격마다 독 숨결(전원 독 5초) → 꼬리 휩쓸기(앞 3명 밀침) → 포효(전원 0.6초 기절) 차례로</li></ul>
 </div><div class="sk mon" id="mon-horn_rabbit" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_horn_rabbit.png" alt=""><div><div class="sk-h"><b>뿔토끼</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>18~25</b> · 공격 <b>2~3</b> · 속도 80 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>들이받기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>처음 만나는 가장 약한 적 (체력 ×0.6 · 공격 ×0.6)</li><li>기술 없이 맨 앞 용병을 들이받기만</li></ul>
 </div><div class="sk mon" id="mon-slime" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_slime.png" alt=""><div><div class="sk-h"><b>슬라임</b><span class="kd">일반</span><span class="kd">분열</span></div><p class="fx st2">체력 <b>35~48</b> · 공격 <b>4</b> · 속도 40 · 사거리 근접 · 시야 6칸</p></div></div>
-  
+  <div class="gd"><span class="gl ok">약점</span><span class="gc ok">여러 마리 함께 베기</span></div>
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>몸통 박치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.3초마다</td></tr></tbody></table></div>
   
-  <ul class="tips"><li>쓰러지면 꼬마 슬라임 2마리로 갈라짐 — 회전베기처럼 여러 마리를 함께 베는 공격이 좋음</li></ul>
+  <ul class="tips"><li>쓰러지면 꼬마 슬라임 2마리로 갈라짐 — 회전베기처럼 여러 마리를 함께 베는 공격이 좋음</li><li>느림 (속도 40)</li></ul>
 </div><div class="sk mon" id="mon-mini_slime" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_mini_slime.png" alt=""><div><div class="sk-h"><b>꼬마 슬라임</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>9</b> · 공격 <b>2</b> · 속도 55 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>몸통 박치기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.1초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>슬라임이 쓰러지면 나옴 — 다시 갈라지지는 않음</li><li>약하지만 슬라임보다 빠름 (속도 55)</li></ul>
 </div><div class="sk mon" id="mon-goblin" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_goblin.png" alt=""><div><div class="sk-h"><b>고블린</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>43~69</b> · 공격 <b>6~8</b> · 속도 70 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>돌창 휘두르기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>평범한 근접: 맨 앞 용병을 돌창으로</li><li>황금 고블린·오우거 현상금에 2마리씩 따라옴</li></ul>
 </div><div class="sk mon" id="mon-goblin_slinger" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_goblin_slinger.png" alt=""><div><div class="sk-h"><b>투석 고블린</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>34~74</b> · 공격 <b>5~9</b> · 속도 60 · 사거리 5칸 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>돌 휘두르기</b> <span class="muted">평소</span></td><td>맨 뒤</td><td><span class="ef">투사체</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.4초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>사거리 약 5칸 원거리: 맨 뒤 용병부터 노림 (앞줄 위로 포물선)</li><li>돌은 가로막기로 대신 막을 수 있음</li></ul>
 </div><div class="sk mon" id="mon-forest_wolf" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_forest_wolf.png" alt=""><div><div class="sk-h"><b>숲 늑대</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>51~81</b> · 공격 <b>7~10</b> · 속도 90 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>물기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>빠름 (속도 90) — 금방 붙음</li><li>늑대인간 우두머리가 울부짖으면 2마리씩 더 옴</li></ul>
 </div><div class="sk mon" id="mon-orc" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_orc.png" alt=""><div><div class="sk-h"><b>오크</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>139~222</b> · 공격 <b>11~16</b> · 속도 45 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>돌도끼 휘두르기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1.5초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>느리지만 (속도 45) 단단하고 아픔 (체력 ×1.8 · 공격 ×1.4)</li><li>오크 족장·트윈헤드 현상금에 2마리씩</li></ul>
 </div><div class="sk mon" id="mon-spiderling" data-g="일반">
   <div class="mh"><img class="mimg" src="dev_icons/m_spiderling.png" alt=""><div><div class="sk-h"><b>새끼 거미</b><span class="kd">일반</span></div><p class="fx st2">체력 <b>12</b> · 공격 <b>2</b> · 속도 85 · 사거리 근접 · 시야 6칸</p></div></div>
   
   <div class="tw"><table><thead><tr><th>기술</th><th>대상</th><th>태그</th><th>피해</th><th>설명</th></tr></thead><tbody><tr><td><b>물기</b> <span class="muted">평소</span></td><td>맨 앞</td><td><span class="ef">근접</span><span class="ef">물리</span></td><td>×1</td><td class="eff">1초마다</td></tr></tbody></table></div>
   
-  
+  <ul class="tips"><li>거대 거미·거미 여왕과 함께 나오고, 여왕이 계속 낳음</li><li>약함 (체력 ×0.45) — 범위 공격으로 정리</li><li>물려도 느려지지 않음 (느려짐은 큰 거미만)</li></ul>
 </div></div>
   <script>
 (() => {
