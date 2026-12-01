@@ -9,7 +9,7 @@
  "capture_note": "side-session-notes/…/dagger_rain_cap.gd. 단검비: --capsolo (암살자 혼자 + 샘플 몬스터 하나를 2칸 앞에 고정, 공격·이동 안 함·안 죽음) --portrait --skiproute --weapons=dual_blades --bounty=chief_0_3 --loadout=w_daggerrain, Lv5 --joblv=12 / Lv1 --joblv=4, 처음 2초(화면 밝아짐)는 건너뜀. 카드·패시브 장면: 4명 파티 --weapons=dual_blades,greatsword,big_shield,holy_book --pasjobs=all:12. 수치(SkillData w_daggerrain, PassiveData)는 기획이 정할 값. 용병 모습은 실행마다 무작위",
  "view_scale": 1,
  "scale": 1,
- "updated": "2026-12-02T18:00:00+09:00",
+ "updated": "2026-12-02T06:55:00+09:00",
  "items": [
   {
    "id": "rain_lv5",
