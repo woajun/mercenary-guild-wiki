@@ -1503,6 +1503,20 @@ h2 small, .looks h4 small, .mo-body h4 small { color: var(--muted); font-weight:
   <div class="jtabs" role="tablist"><button type="button" role="tab" class="ltab" data-lk="stance" aria-selected="false">자세</button><button type="button" role="tab" class="ltab" data-lk="hair" aria-selected="false">머리 스타일</button><button type="button" role="tab" class="ltab" data-lk="outfit" aria-selected="false">복장</button><button type="button" role="tab" class="ltab" data-lk="weapon" aria-selected="false">무기</button><button type="button" role="tab" class="ltab" data-lk="scenes" aria-selected="false">배경·탈것</button></div>
   <div id="looks-body" class="looks"></div>
 </section><style>
+.rm { position: relative; display: grid; gap: 0; margin: 8px 40px 8px 0; }
+.rm-svg { color: var(--link); position: absolute; inset: 0; width: calc(100% + 40px); height: 100%; pointer-events: none; overflow: visible; }
+.rm-box { border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; background: var(--bg); position: relative; }
+.rm-box.again { border-style: dashed; }
+.rm-h { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rm-n { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--fg); color: var(--bg); font-size: 12px; font-weight: 700; }
+.rm-h b { font-size: 15px; }
+.rm-bs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 4px; align-items: center; }
+.rm-b { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; }
+.rm-b img { width: 26px; height: 26px; object-fit: contain; image-rendering: pixelated; }
+.rm-b.lock { opacity: .5; }
+.rm-end { font-size: 13px; font-weight: 700; color: var(--s-run); }
+.rm-arrow { text-align: center; color: var(--muted); line-height: 18px; font-size: 14px; }
+.rm-issue { margin: 6px 0 0; font-size: 13px; border-left: 3px solid var(--s-plan); padding-left: 8px; }
 .c-work { border-color: var(--s-run); color: var(--s-run); font-weight: 700; }
 .c-wait { border-color: var(--s-plan); color: var(--s-plan); font-weight: 700; }
 .rv .c-good, .rv .c-bad { font-weight: 700; }
@@ -1544,7 +1558,7 @@ details.rv[open] > summary::before { content: "▾"; }
 .rv-scroll img { display: block; max-width: none; image-rendering: pixelated; }
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
-  <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 작업 중 0 · 검수 대기 3 · 완료 2 · 형식은 tools/dev_review.py 맨 위</small></h2>
+  <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 작업 중 0 · 검수 대기 4 · 완료 2 · 형식은 tools/dev_review.py 맨 위</small></h2>
   <div class="sks"><details class="sk rv" id="rv-cheer" data-k="cheer:검수 대기" open>
   <summary class="sk-h"><b>클리어 세 박자 (멈춤 → 환호 → 승리 자세)</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 2</span><span class="op">review/cheer/ · 2개</span></summary>
   <p class="aux">보스 처치 → 0.6초 멈춤(전투 대기) → 1초 환호(제자리 폴짝, 0.1초씩 어긋남) → 승리 자세 뒤 클리어! · 게임 2배</p>
@@ -1562,7 +1576,7 @@ details.rv[open] > summary::before { content: "▾"; }
 </details><details class="sk rv" id="rv-outpost" data-k="outpost:검수 대기" open>
   <summary class="sk-h"><b>전초기지 7곳 (몬스터 위치별 홈 배경)</b><span class="chip c-wait">검수 대기</span><span class="op">review/outpost/ · 7개</span></summary>
   <p class="aux">게시판에서 고른 수배지의 지역에 따라 홈 배경이 바뀜 · 가는 길 지형 그림을 그대로 쓰고 소품만 얹음 · 불빛 3장(보간 없음)</p>
-  <div class="rv-grid"><div class="rv-item big"><p class="rv-name">숲 가장자리 — 숲속 야영지</p><p class="aux">지금 홈 야영지 그대로 (불꽃만 3장으로 끊어 흔들림) · 수배지: 슬라임 소탕·우두머리 2·킹 슬라임</p>
+  <div class="rv-grid"><div class="rv-item big"><p class="rv-name">숲 가장자리 — 숲속 야영지</p><p class="aux">지금 홈 야영지 그대로 (불꽃만 3장으로 끊어 흔들림) · 수배지: 우두머리 둘·킹 슬라임</p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/edge_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div><div class="rv-item big"><p class="rv-name">숲길 — 사냥꾼 오두막</p><p class="aux">통나무 오두막(벽에 지도·불 켜진 창·굴뚝 연기), 가죽 말리는 틀, 이빨 덫 둘 · 수배지: 고블린·늑대·오크·황금 고블린·트롤 등 9곳</p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/path_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div><div class="rv-item big"><p class="rv-name">어두운 숲 — 횃불 야영지</p><p class="aux">거미줄을 걷어 낸 천막(귀퉁이에 한 조각, 옆에 걷어 낸 더미), 횃불 넷(장이 서로 어긋남) · 수배지: 거대 거미·거미 여왕</p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/dark_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div><div class="rv-item big"><p class="rv-name">바위 언덕·산 — 바위 그늘 야영지</p><p class="aux">천막 위로 드리운 큰 바위, 바위에 박은 쐐기와 밧줄, 사린 밧줄·곡괭이·갈고리 · 수배지: 오우거·트윈헤드 오우거·와이번·그리폰</p>
@@ -1570,6 +1584,30 @@ details.rv[open] > summary::before { content: "▾"; }
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/cave_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div><div class="rv-item big"><p class="rv-name">늪·밤의 숲 — 늪가 망루</p><p class="aux">안개 속 높은 망루(꼭대기 등불·사다리), 달빛 줄기, 늪 웅덩이 · 수배지: 바실리스크·웨어울프</p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/tower_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div><div class="rv-item big"><p class="rv-name">불탄 땅 — 최전선 요새</p><p class="aux">재 날리는 폐허 속 목책과 문 망대, 줄무늬 군막, 쇠 화로 둘, 보급 상자, 멀리 꼭대기가 붉게 빛나는 산 · 수배지: 고대 엔트·레드 드래곤</p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">비포<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/home_before.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div><div class="rv-arow"><span class="rv-side">애프터<small>6장 · 0.16초씩 (0.96초)</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/outpost/fort_after.png" data-cx="0" data-fw="360" data-fh="640" data-n="6" data-gap="0" data-axis="x" data-cols="0" data-ms="250" data-k="1.0" data-w="2160" data-h="640" data-t="160,160,160,160,160,160" style="width:360px;height:640px"></div></figure></div></div></div></div>
+</details><details class="sk rv" id="rv-roadmap" data-k="roadmap:검수 대기" open>
+  <summary class="sk-h"><b>전초기지 로드맵 (모든 수배지 도는 흐름)</b><span class="chip c-wait">검수 대기</span><span class="op">review/roadmap/</span></summary>
+  <p class="aux">기획 그림 (캡처 아님) · 수배지 21장을 빠짐없이 도는 길 · 소탕 의뢰 3장은 지움</p>
+  <div class="rm"><svg class="rm-svg" aria-hidden="true"></svg><div class="rm-box" data-i="1">
+  <div class="rm-h"><span class="rm-n">1</span><b>숲 가장자리</b><span class="chip c-neutral">F</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_horn_rabbit.png" alt="" loading="lazy"><span>우두머리 뿔토끼</span><span class="chip rk-F c-grade">F</span></span><span class="rm-b"><img src="dev_icons/m_horn_rabbit.png" alt="" loading="lazy"><span>외눈 뿔토끼</span><span class="chip rk-F c-grade">F</span></span><span class="rm-b"><img src="dev_icons/m_king_slime.png" alt="" loading="lazy"><span>킹 슬라임</span><span class="chip rk-F c-grade">F</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="2">
+  <div class="rm-h"><span class="rm-n">2</span><b>숲길</b><span class="chip c-neutral">E~D</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_goblin.png" alt="" loading="lazy"><span>우두머리 고블린</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_wolf_rider.png" alt="" loading="lazy"><span>늑대 탄 고블린</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_forest_wolf.png" alt="" loading="lazy"><span>우두머리 숲 늑대</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_orc.png" alt="" loading="lazy"><span>우두머리 오크</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_orc_chief.png" alt="" loading="lazy"><span>오크 족장</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_gold_goblin.png" alt="" loading="lazy"><span>황금 고블린</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_troll.png" alt="" loading="lazy"><span>숲 트롤</span><span class="chip rk-D c-grade">D</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="3">
+  <div class="rm-h"><span class="rm-n">3</span><b>어두운 숲</b><span class="chip c-neutral">E~D</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_giant_spider.png" alt="" loading="lazy"><span>거대 거미</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_spider_queen.png" alt="" loading="lazy"><span>거미 여왕</span><span class="chip rk-D c-grade">D</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="4">
+  <div class="rm-h"><span class="rm-n">4</span><b>바위 언덕·산</b> <span class="aux">(처음)</span><span class="chip c-neutral">E~C</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_ogre.png" alt="" loading="lazy"><span>오우거</span><span class="chip rk-E c-grade">E</span></span><span class="rm-b"><img src="dev_icons/m_twin_ogre.png" alt="" loading="lazy"><span>트윈헤드 오우거</span><span class="chip rk-C c-grade">C</span></span><span class="rm-b"><img src="dev_icons/m_wyvern.png" alt="" loading="lazy"><span>와이번</span><span class="chip rk-C c-grade">C</span></span><span class="rm-b lock"><img src="dev_icons/m_griffon.png" alt="" loading="lazy"><span>그리폰</span><span class="chip rk-A c-grade">A</span>🔒</span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="5">
+  <div class="rm-h"><span class="rm-n">5</span><b>동굴 앞</b><span class="chip c-neutral">C</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_cyclops.png" alt="" loading="lazy"><span>동굴의 사이클롭스</span><span class="chip rk-C c-grade">C</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="6">
+  <div class="rm-h"><span class="rm-n">6</span><b>불탄 땅</b> <span class="aux">(처음)</span><span class="chip c-neutral">B</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_ancient_ent.png" alt="" loading="lazy"><span>고대 엔트</span><span class="chip rk-B c-grade">B</span></span><span class="rm-b lock"><img src="dev_icons/m_green_dragon.png" alt="" loading="lazy"><span>레드 드래곤</span><span class="chip rk-S c-grade">S</span>🔒</span></div></div><div class="rm-arrow">↓</div><div class="rm-box" data-i="7">
+  <div class="rm-h"><span class="rm-n">7</span><b>늪·밤의 숲</b><span class="chip c-neutral">B~A</span></div>
+  <div class="rm-bs"><span class="rm-b"><img src="dev_icons/m_werewolf.png" alt="" loading="lazy"><span>늑대인간 우두머리</span><span class="chip rk-B c-grade">B</span></span><span class="rm-b"><img src="dev_icons/m_basilisk.png" alt="" loading="lazy"><span>바실리스크</span><span class="chip rk-A c-grade">A</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box again" data-i="8" data-back="4">
+  <div class="rm-h"><span class="rm-n">8</span><b>바위 언덕·산</b> <span class="aux">(다시)</span><span class="chip c-neutral">A</span><span class="aux">↺ 4번에 다시 옴</span></div>
+  <div class="rm-bs">🔓 <span class="rm-b"><img src="dev_icons/m_griffon.png" alt="" loading="lazy"><span>그리폰</span><span class="chip rk-A c-grade">A</span></span></div></div><div class="rm-arrow">↓</div><div class="rm-box again" data-i="9" data-back="6">
+  <div class="rm-h"><span class="rm-n">9</span><b>불탄 땅</b> <span class="aux">(마지막)</span><span class="chip c-neutral">S</span><span class="aux">↺ 6번에 다시 옴</span></div>
+  <div class="rm-bs">🔓 <span class="rm-b"><img src="dev_icons/m_green_dragon.png" alt="" loading="lazy"><span>레드 드래곤</span><span class="chip rk-S c-grade">S</span></span><span class="rm-end">→ 혼자 도전</span></div></div></div>
+  <p class="aux">수배지 21장 · 실선 = 차례 · 점선 = 랭크가 올라 다시 오는 곳</p>
+  <ul class="tips"><li>&#x27;이동&#x27; 버튼이 새 수배지가 있는 가장 가까운 전초기지로</li><li>지도 배지 = 지금 깰 수 있는 안 깬 수배지 수</li><li>랭크가 오르면 &#x27;새로 열림: 바위 언덕 · 그리폰&#x27;</li></ul><p class="rm-issue"><b>검토</b> 바위 언덕·산은 E~A로 폭이 넓어 한참 뒤에 다시 옴 — 그리폰을 옮기거나 &#x27;능선 위 둥지&#x27; 전초기지를 따로 둘지 검토</p>
 </details><details class="sk rv" id="rv-lineup" data-k="lineup:검수 완료">
   <summary class="sk-h"><b>8직업 한 줄 비교</b><span class="chip c-good">검수 완료</span><span class="aux">완료 7</span><span class="op">review/lineup/ · 7개</span></summary>
   <p class="aux">왼쪽부터 방패전사·검사·망치전사·암살자·궁수·마법사·환술사·사제 · 게임 2배</p>
@@ -1828,6 +1866,20 @@ window.addEventListener('hashchange', openHash); openHash();
   }
   arm(document);  // 현상금 카드의 보스 기술 장면
   // 검수 탭 움직이는 재생: 시트의 칸·장을 같은 시계로 넘긴다 (보간 없음, 비포·애프터 같은 박자). 화면에 들어올 때 그림을 불러옴
+  const rmDraw = () => document.querySelectorAll('.rm').forEach(rm => {  // 로드맵: 다시 오는 곳을 오른쪽 점선으로 잇기
+    const svg = rm.querySelector('.rm-svg'); if (!svg || !rm.offsetParent) return;
+    const r0 = rm.getBoundingClientRect(); let p = '';
+    rm.querySelectorAll('.rm-box[data-back]').forEach((b, k) => {
+      const a = rm.querySelector(`.rm-box[data-i="${b.dataset.back}"]`); if (!a) return;
+      const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(), x = r0.width + 10 + k * 14;
+      const y1 = ra.top - r0.top + ra.height / 2, y2 = rb.top - r0.top + rb.height / 2;
+      p += `<path d="M${r0.width} ${y1} H${x} V${y2} H${r0.width + 4}" fill="none" stroke="currentColor" stroke-dasharray="4 3" stroke-width="1.5"/><path d="M${r0.width + 4} ${y2 - 4} L${r0.width} ${y2} L${r0.width + 4} ${y2 + 4}" fill="none" stroke="currentColor" stroke-width="1.5"/>`;
+    });
+    svg.innerHTML = p;
+  });
+  rmDraw(); addEventListener('resize', rmDraw);
+  document.querySelectorAll('details.rv').forEach(d => d.addEventListener('toggle', rmDraw));
+  document.querySelectorAll('.tab[data-topic]').forEach(t => t.addEventListener('click', () => setTimeout(rmDraw, 0)));
   document.querySelectorAll('details.rv[data-k]').forEach(d => {  // 검수 묶음 접고 펴기: 브라우저에 기억 (상태가 바뀌면 키가 달라져 기본으로 돌아감)
     try { const v = localStorage.getItem('rvOpen:' + d.dataset.k); if (v !== null) d.open = v === '1'; } catch (er) {}
     d.addEventListener('toggle', () => { try { localStorage.setItem('rvOpen:' + d.dataset.k, d.open ? '1' : '0'); } catch (er) {} });
