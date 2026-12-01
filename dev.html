@@ -182,7 +182,7 @@ body:not(.show-pending) .pending { display: none; }
     <h1>개발 노트</h1>
     <div class="meta"><span>용병단 키우기 · 노트 35개</span><span>갱신 2026-12-01</span><button id="next-new" type="button" hidden>새 줄 <b></b>개 ↓</button><a href="./play/">게임</a></div>
   </header>
-  <nav class="tabs" aria-label="주제"><a class="tab" href="#" data-topic="" aria-current="true">전체</a><a class="tab" href="#t-원칙" data-topic="원칙">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-재능" data-topic="재능">재능<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병" data-topic="용병">용병<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-시장" data-topic="시장">시장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기">결정 대기<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 목록" data-topic="스킬 목록">스킬 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-몬스터 목록" data-topic="몬스터 목록">몬스터 목록<i class="dot" aria-hidden="true"></i></a></nav>
+  <nav class="tabs" aria-label="주제"><a class="tab" href="#" data-topic="" aria-current="true">전체</a><a class="tab" href="#t-원칙" data-topic="원칙">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-재능" data-topic="재능">재능<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병" data-topic="용병">용병<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-시장" data-topic="시장">시장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기">결정 대기<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 목록" data-topic="스킬 목록">스킬 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-몬스터 목록" data-topic="몬스터 목록">몬스터 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금 목록" data-topic="현상금 목록">현상금 목록<i class="dot" aria-hidden="true"></i></a></nav>
   <div class="filters" role="group" aria-label="보기"><button data-f="" aria-pressed="true">전체</button><button data-f="pending" aria-pressed="false">적용 전 <b></b></button></div>
 
   
@@ -852,6 +852,390 @@ body:not(.show-pending) .pending { display: none; }
   if (hit) hit.scrollIntoView();
   const fix = () => { const tb = document.querySelector('.tabs'); if (tb) document.documentElement.style.setProperty('--tabs-h', tb.offsetHeight + 'px'); };
   fix(); addEventListener('resize', fix);
+})();
+</script>
+</section><style>
+.rt { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.rlen { font-size: 12px; color: var(--muted); margin-right: 4px; letter-spacing: -1px; }
+.rs { font-size: 12px; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; background: var(--panel); }
+.rs.rl { border-color: currentColor; font-weight: 700; }
+.ra { color: var(--muted); font-size: 12px; }
+.rn { font-size: 12px; color: var(--muted); margin-left: 4px; }
+.terr { display: grid; gap: 4px; margin: 0 0 12px; font-size: 13px; }
+.terr summary { cursor: pointer; font-weight: 700; }
+.terr li { margin: 2px 0; }
+.btabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 12px; position: sticky; top: var(--tabs-h, 48px); z-index: 1; background: var(--bg); padding: 6px 0; }
+.btab { font: inherit; font-size: 14px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+.btab[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.btab small { color: inherit; opacity: .7; margin-left: 3px; }
+.btys { display: grid; gap: 14px; padding: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.bty { --ink: #4a3522; --ink-2: #7a6040; background: #f1e4c3; color: var(--ink); border: 1px solid #c9b48a; border-radius: 3px; padding: 12px 14px; box-shadow: 0 1px 0 #d8c69c, 2px 3px 0 rgba(0,0,0,.08); font-size: 13px; line-height: 1.55; }
+.bty:nth-child(odd) { transform: rotate(-.3deg); } .bty:nth-child(even) { transform: rotate(.3deg); }
+.bty p { margin: 4px 0 0; }
+.bh { display: flex; gap: 10px; align-items: center; border-bottom: 1px dashed #b9a274; padding-bottom: 6px; }
+.bh small { display: block; font-size: 11px; color: var(--ink-2); letter-spacing: .05em; }
+.bh b { font-family: var(--font-display); font-size: 22px; font-weight: 400; line-height: 1.1; }
+.bs { font-family: var(--font-display); font-size: 18px; border: 2px solid currentColor; border-radius: 4px; padding: 0 6px; transform: rotate(-6deg); flex: none; }
+.bbody { display: flex; gap: 10px; margin-top: 8px; }
+.bimg { flex: none; }
+.bimg img { width: 84px; height: 84px; object-fit: contain; image-rendering: pixelated; filter: sepia(.55) contrast(1.05); background: #e7d6ad; border-radius: 2px; }
+.bi { min-width: 0; }
+.bg { color: #7a4a10; } .bg b { font-size: 16px; }
+.bmeta { color: var(--ink-2); font-size: 12px; }
+.bfs { display: flex; gap: 4px; flex-wrap: wrap; }
+.bf { font-size: 12px; border: 1px solid var(--ink-2); border-radius: 999px; padding: 0 7px; cursor: help; }
+.bk { font-weight: 700; margin-right: 6px; color: var(--ink-2); font-size: 12px; }
+.bb { font-size: 15px; text-align: center; margin: 8px 0 2px !important; }
+.bm { background: rgba(122, 74, 16, .08); border-radius: 2px; padding: 2px 6px; }
+.bmore { text-align: right; font-size: 12px; }
+.bty, .mon[id^="mon-"] { scroll-margin-top: 110px; }
+.bty a.bl, .bty a.bl:visited { color: #2f5d8a; }
+.bty .rk-A { color: #d84a4a !important; } .bty .rk-S { color: #b8901a !important; } .bty .rk-F { color: #8a8a8a !important; }
+</style>
+<section class="group" id="t-현상금 목록" aria-labelledby="h-현상금 목록">
+  <h2 id="h-현상금 목록">현상금 목록 <small>숲속 야영지 게시판 수배지 24장 · 게임 데이터에서 자동 (tools/bounties.json) · 재사냥은 현상금 절반 · 특징에 마우스를 올리면 설명</small></h2>
+  <details class="terr" open><summary>숲 전체 지형 26곳 (기획 · 굵게 = 대상이 있는 곳)</summary><ul><li><span class="rs">숲 가장자리 풀밭</span> <a class="bl" href="#bty-sweep_0_0"><b>슬라임 떼</b></a> · <a class="bl" href="#bty-chief_0_0"><b>우두머리 뿔토끼</b></a> · <a class="bl" href="#bty-chief_0_1"><b>외눈 뿔토끼</b></a></li><li><span class="rs">숲길</span> <a class="bl" href="#bty-sweep_0_1">숲 늑대 무리</a> · <a class="bl" href="#bty-sweep_0_2">고블린 패거리</a> · <a class="bl" href="#bty-chief_0_2">우두머리 고블린</a> · <a class="bl" href="#bty-wolf_rider"><b>늑대 탄 고블린</b></a> · <a class="bl" href="#bty-chief_0_3">우두머리 숲 늑대</a></li><li><span class="rs">숲 속 빈터</span> <a class="bl" href="#bty-sweep_0_1"><b>숲 늑대 무리</b></a></li><li><span class="rs">고블린 흔적이 있는 덤불</span> <a class="bl" href="#bty-sweep_0_2"><b>고블린 패거리</b></a> · <a class="bl" href="#bty-chief_0_2"><b>우두머리 고블린</b></a></li><li><span class="rs">숲 가장자리 약초밭</span> <a class="bl" href="#bty-king_slime"><b>킹 슬라임</b></a></li><li><span class="rs">늑대 굴 앞</span> <a class="bl" href="#bty-chief_0_3"><b>우두머리 숲 늑대</b></a></li><li><span class="rs">숲</span> <a class="bl" href="#bty-chief_0_4">우두머리 오크</a> · <a class="bl" href="#bty-orc_chief">오크 족장</a> · <a class="bl" href="#bty-gold_goblin"><b>황금 고블린</b></a> · <a class="bl" href="#bty-ogre">오우거</a> · <a class="bl" href="#bty-giant_spider">거대 거미</a> · <a class="bl" href="#bty-troll">숲 트롤</a> · <a class="bl" href="#bty-cyclops">동굴의 사이클롭스</a> · <a class="bl" href="#bty-wyvern">와이번</a> · <a class="bl" href="#bty-basilisk">바실리스크</a></li><li><span class="rs">목책 두른 오크 야영지</span> <a class="bl" href="#bty-chief_0_4"><b>우두머리 오크</b></a> · <a class="bl" href="#bty-orc_chief"><b>오크 족장</b></a></li><li><span class="rs">바위 언덕</span> <a class="bl" href="#bty-ogre"><b>오우거</b></a> · <a class="bl" href="#bty-twin_ogre">트윈헤드 오우거</a></li><li><span class="rs">거미줄 덮인 어두운 숲</span> <a class="bl" href="#bty-giant_spider"><b>거대 거미</b></a></li><li><span class="rs">거대한 바위 골짜기</span> <a class="bl" href="#bty-twin_ogre"><b>트윈헤드 오우거</b></a></li><li><span class="rs">어두운 숲</span> <a class="bl" href="#bty-spider_queen">거미 여왕</a></li><li><span class="rs">고치가 매달린 거미 둥지</span> <a class="bl" href="#bty-spider_queen"><b>거미 여왕</b></a></li><li><span class="rs">개울과 다리 밑</span> <a class="bl" href="#bty-troll"><b>숲 트롤</b></a></li><li><span class="rs">불에 그을린 숲</span> <a class="bl" href="#bty-ancient_ent">고대 엔트</a></li><li><span class="rs">오래된 거목 공터</span> <a class="bl" href="#bty-ancient_ent"><b>고대 엔트</b></a></li><li><span class="rs">동굴 입구</span> <a class="bl" href="#bty-cyclops">동굴의 사이클롭스</a></li><li><span class="rs">어두운 동굴 안</span> <a class="bl" href="#bty-cyclops"><b>동굴의 사이클롭스</b></a></li><li><span class="rs">바위 절벽</span> <a class="bl" href="#bty-wyvern"><b>와이번</b></a></li><li><span class="rs">늪지 폐허</span> <a class="bl" href="#bty-basilisk"><b>바실리스크</b></a></li><li><span class="rs">불탄 숲</span> <a class="bl" href="#bty-green_dragon">숲의 녹룡</a></li><li><span class="rs">재가 날리는 폐허</span> <a class="bl" href="#bty-green_dragon">숲의 녹룡</a></li><li><span class="rs">용암이 비치는 동굴 앞</span> <a class="bl" href="#bty-green_dragon"><b>숲의 녹룡</b></a></li><li><span class="rs">밤의 숲</span> <a class="bl" href="#bty-werewolf"><b>늑대인간 우두머리</b></a></li><li><span class="rs">산길</span> <a class="bl" href="#bty-griffon">그리폰</a></li><li><span class="rs">능선 위 둥지</span> <a class="bl" href="#bty-griffon"><b>그리폰</b></a></li></ul></details>
+  <div class="btabs"><button type="button" class="btab" data-g="F" aria-selected="false">F급<small>4</small></button><button type="button" class="btab" data-g="E" aria-selected="false">E급<small>10</small></button><button type="button" class="btab" data-g="D" aria-selected="false">D급<small>2</small></button><button type="button" class="btab" data-g="C" aria-selected="false">C급<small>3</small></button><button type="button" class="btab" data-g="B" aria-selected="false">B급<small>2</small></button><button type="button" class="btab" data-g="A" aria-selected="false">A급<small>2</small></button><button type="button" class="btab" data-g="S" aria-selected="false">S급<small>1</small></button></div>
+  <div class="btys"><div class="bty" id="bty-sweep_0_0" data-g="F">
+  <div class="bh"><span class="bs rk-F">F급</span><div><small>소탕 의뢰 · 현 상 수 배</small><b>슬라임 떼</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-slime" title="몬스터 목록에서 보기"><img src="dev_icons/m_slime.png" alt="슬라임 떼" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>13G</b> · 재사냥 6G</p>
+    <p class="bmeta">조건 없음 · 세기 Lv 1 · 함께: 혼자 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲 가장자리 풀밭</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 관리인</p>
+  <p class="bb">슬라임은 분열합니다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-slime">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-chief_0_0" data-g="F">
+  <div class="bh"><span class="bs rk-F">F급</span><div><small>우두머리 · 현 상 수 배</small><b>우두머리 뿔토끼</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-horn_rabbit" title="몬스터 목록에서 보기"><img src="dev_icons/m_horn_rabbit.png" alt="우두머리 뿔토끼" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>26G</b> · 재사냥 13G</p>
+    <p class="bmeta">조건 없음 · 세기 Lv 1 · 함께: <a class="bl" href="#mon-horn_rabbit">뿔토끼</a> 2 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲 가장자리 풀밭</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 상인들</p>
+  <p><span class="bk">피해</span>뿔토끼 떼를 이끄는 놈이 나타난 뒤로 무리가 훨씬 거칠어졌다. 나무꾼들이 숲에 들어가지 못한다.</p><p><span class="bk">사유</span>우두머리만 잡으면 무리는 흩어진다. 경험이 적은 용병단에게도 맡겨 볼 만한 일이다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-horn_rabbit">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-chief_0_1" data-g="F">
+  <div class="bh"><span class="bs rk-F">F급</span><div><small>우두머리 · 현 상 수 배</small><b>외눈 뿔토끼</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-horn_rabbit" title="몬스터 목록에서 보기"><img src="dev_icons/m_horn_rabbit.png" alt="외눈 뿔토끼" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>32G</b> · 재사냥 16G</p>
+    <p class="bmeta">조건 없음 · 세기 Lv 2 · 함께: <a class="bl" href="#mon-horn_rabbit">뿔토끼</a> 2 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲 가장자리 풀밭</span> </p>
+  <p><span class="bk">의뢰인</span>근처 마을 주민 모임</p>
+  <p><span class="bk">피해</span>보통보다 두 배는 큰 뿔토끼 한 마리가 마을 근처를 어슬렁거린다. 밤마다 가축이 하나씩 사라진다.</p><p><span class="bk">사유</span>길이 막히면 장이 서지 않는다. 상인들이 조금씩 돈을 모아 걸었다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-horn_rabbit">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-king_slime" data-g="F">
+  <div class="bh"><span class="bs rk-F">F급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>킹 슬라임</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-king_slime" title="몬스터 목록에서 보기"><img src="dev_icons/m_king_slime.png" alt="킹 슬라임" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>80G</b> · 재사냥 40G</p>
+    <p class="bmeta">용병단 F랭크부터 · 세기 Lv 3 · 함께: <a class="bl" href="#mon-slime">슬라임</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="쓰러지면 작은 개체로 갈라진다">분열</span><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲 가장자리 약초밭</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 약초꾼 미라</p>
+  <p><span class="bk">피해</span>약초밭이 끈적한 점액으로 뒤덮였다. 베어 낸 슬라임이 둘로, 다시 넷으로 늘어나 밭을 다 먹어 치웠다.</p><p><span class="bk">사유</span>덩어리 한가운데 왕관 쓴 놈이 있다. 그놈을 없애야 번식이 멈춘다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>분열: 쓰러뜨리면 작은 슬라임으로 갈라진다. 회전베기처럼 여러 마리를 함께 베는 공격이 좋다.</p><p class="bm"><span class="bk">공략 한 줄</span>여럿을 함께 베는 공격으로 갈라진 새끼까지 한 번에 쓸어라.</p>
+  <p class="bmore"><a class="bl" href="#mon-king_slime">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-sweep_0_1" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>소탕 의뢰 · 현 상 수 배</small><b>숲 늑대 무리</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-forest_wolf" title="몬스터 목록에서 보기"><img src="dev_icons/m_forest_wolf.png" alt="숲 늑대 무리" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>25G</b> · 재사냥 12G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 5 · 웨이브 2 · 함께: 혼자 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs">숲길</span><span class="ra">→</span><span class="rs rl">숲 속 빈터</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 관리인</p>
+  <p><span class="bk">피해</span>숲속 야영지 근처에 숲 늑대이(가) 자꾸 나타난다</p><p><span class="bk">사유</span>길을 다니기 어렵다. 모두 잡아 주길 바란다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-forest_wolf">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-sweep_0_2" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>소탕 의뢰 · 현 상 수 배</small><b>고블린 패거리</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-goblin" title="몬스터 목록에서 보기"><img src="dev_icons/m_goblin.png" alt="고블린 패거리" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>22G</b> · 재사냥 11G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 4 · 웨이브 2 · 함께: 혼자 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs">숲길</span><span class="ra">→</span><span class="rs rl">고블린 흔적이 있는 덤불</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 관리인</p>
+  <p><span class="bk">피해</span>숲속 야영지 근처에 고블린이(가) 자꾸 나타난다</p><p><span class="bk">사유</span>길을 다니기 어렵다. 모두 잡아 주길 바란다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-goblin">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-chief_0_2" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>우두머리 · 현 상 수 배</small><b>우두머리 고블린</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-goblin" title="몬스터 목록에서 보기"><img src="dev_icons/m_goblin.png" alt="우두머리 고블린" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>44G</b> · 재사냥 22G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 4 · 함께: <a class="bl" href="#mon-goblin">고블린</a> 2 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs">숲길</span><span class="ra">→</span><span class="rs rl">고블린 흔적이 있는 덤불</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 상인들</p>
+  <p><span class="bk">피해</span>고블린 떼를 이끄는 놈이 나타난 뒤로 무리가 훨씬 거칠어졌다. 나무꾼들이 숲에 들어가지 못한다.</p><p><span class="bk">사유</span>우두머리만 잡으면 무리는 흩어진다. 경험이 적은 용병단에게도 맡겨 볼 만한 일이다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-goblin">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-wolf_rider" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>늑대 탄 고블린</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-wolf_rider" title="몬스터 목록에서 보기"><img src="dev_icons/m_wolf_rider.png" alt="늑대 탄 고블린" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>160G</b> · 재사냥 80G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 5 · 함께: <a class="bl" href="#mon-goblin">고블린</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲길</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 사냥꾼 조합</p>
+  <p><span class="bk">피해</span>늑대를 탄 고블린이 사냥길을 돌며 덫과 사냥감을 빼앗아 간다. 쫓아가도 늑대 발을 따라잡을 수 없다.</p><p><span class="bk">사유</span>고블린 무리가 저놈을 따라 움직인다. 대장을 잡으면 숲 서쪽이 조용해진다.</p>
+  <p class="bm"><span class="bk">공략 한 줄</span>돌진에 밀려 진형이 흩어진다. 방패전사를 맨 앞에 두면 버틴다.</p>
+  <p class="bmore"><a class="bl" href="#mon-wolf_rider">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-chief_0_3" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>우두머리 · 현 상 수 배</small><b>우두머리 숲 늑대</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-forest_wolf" title="몬스터 목록에서 보기"><img src="dev_icons/m_forest_wolf.png" alt="우두머리 숲 늑대" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>56G</b> · 재사냥 28G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 6 · 함께: <a class="bl" href="#mon-forest_wolf">숲 늑대</a> 3 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲길</span><span class="ra">→</span><span class="rs rl">늑대 굴 앞</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 관리인</p>
+  <p><span class="bk">피해</span>숲 늑대 무리의 우두머리가 길목을 막고 지나가는 이들을 덮친다. 이번 주에만 짐수레 세 대가 뒤집혔다.</p><p><span class="bk">사유</span>큰 현상금은 아니지만 마을로선 급하다. 실력을 쌓고 싶은 용병단이라면 해 볼 만하다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-forest_wolf">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-chief_0_4" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>우두머리 · 현 상 수 배</small><b>우두머리 오크</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-orc" title="몬스터 목록에서 보기"><img src="dev_icons/m_orc.png" alt="우두머리 오크" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>62G</b> · 재사냥 31G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 7 · 함께: <a class="bl" href="#mon-orc">오크</a> 3 · 시야 6칸</p>
+    
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">목책 두른 오크 야영지</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 상인들</p>
+  <p><span class="bk">피해</span>오크 떼를 이끄는 놈이 나타난 뒤로 무리가 훨씬 거칠어졌다. 나무꾼들이 숲에 들어가지 못한다.</p><p><span class="bk">사유</span>우두머리만 잡으면 무리는 흩어진다. 경험이 적은 용병단에게도 맡겨 볼 만한 일이다.</p>
+  
+  <p class="bmore"><a class="bl" href="#mon-orc">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-orc_chief" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>오크 족장</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-orc_chief" title="몬스터 목록에서 보기"><img src="dev_icons/m_orc_chief.png" alt="오크 족장" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>320G</b> · 재사냥 160G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 8 · 함께: <a class="bl" href="#mon-orc">오크</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">목책 두른 오크 야영지</span> </p>
+  <p><span class="bk">의뢰인</span>숲 나무꾼 마을</p>
+  <p><span class="bk">피해</span>오크들이 벌목장을 차지하고 통나무를 쌓아 요새를 만들었다. 나무꾼 셋이 도끼에 다쳤다.</p><p><span class="bk">사유</span>족장이 쓰러지면 오크들은 흩어진다. 마을이 겨울 땔감을 걸었다.</p>
+  <p class="bm"><span class="bk">공략 한 줄</span>함성 뒤엔 졸개가 세진다. 족장부터 빠르게 끊어라.</p>
+  <p class="bmore"><a class="bl" href="#mon-orc_chief">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-gold_goblin" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>황금 고블린</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-gold_goblin" title="몬스터 목록에서 보기"><img src="dev_icons/m_gold_goblin.png" alt="황금 고블린" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>900G</b> · 재사냥 450G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 9 · 함께: <a class="bl" href="#mon-goblin">고블린</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="맞으면 달아나고, 늦으면 사라진다">도망</span><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="짧음">▰▱▱▱ 짧음</span> <span class="rs rl">숲</span> <span class="rn">도망치면 더 깊은 숲으로</span></p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 행상인 보로</p>
+  <p><span class="bk">피해</span>밤사이 금빛 고블린이 짐마차를 털어 금화 자루를 통째로 들고 갔다. 쫓아가면 깔깔 웃으며 펄쩍펄쩍 달아난다.</p><p><span class="bk">사유</span>되찾은 금화는 잡은 사람 몫이다. 단, 겁을 먹으면 금세 숲 속으로 사라지니 빨리 끝내라.</p>
+  <p class="bm"><span class="bk">길드 메모</span>도망: 맞으면 뒤로 뛰어 달아난다. 20초 안에 못 잡으면 사라진다. 공격이 빠르고 센 용병을 앞에.</p><p class="bm"><span class="bk">공략 한 줄</span>20초 안에 끝내야 한다. 빠르고 센 공격만 데려가라.</p>
+  <p class="bmore"><a class="bl" href="#mon-gold_goblin">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-ogre" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>오우거</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-ogre" title="몬스터 목록에서 보기"><img src="dev_icons/m_ogre.png" alt="오우거" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>600G</b> · 재사냥 300G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 9 · 함께: <a class="bl" href="#mon-goblin">고블린</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="체력이 줄면 빨라지고 세진다">광폭</span><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">바위 언덕</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 촌장 그라스</p>
+  <p><span class="bk">피해</span>숲 깊은 곳 오우거가 내려와 야영지 울타리를 몽둥이로 부쉈다. 땅이 울릴 때마다 아이들이 운다.</p><p><span class="bk">사유</span>이놈을 잡는 용병단이라면 숲 밖, 다른 대륙으로 나가도 된다는 증표가 된다.</p>
+  <p class="bm"><span class="bk">공략 한 줄</span>내려찍기가 앞 셋을 친다. 앞줄 체력이 승부다.</p>
+  <p class="bmore"><a class="bl" href="#mon-ogre">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-giant_spider" data-g="E">
+  <div class="bh"><span class="bs rk-E">E급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>거대 거미</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-giant_spider" title="몬스터 목록에서 보기"><img src="dev_icons/m_giant_spider.png" alt="거대 거미" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>450G</b> · 재사냥 225G</p>
+    <p class="bmeta">용병단 E랭크부터 · 세기 Lv 10 · 함께: <a class="bl" href="#mon-spiderling">새끼 거미</a> 3 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">거미줄 덮인 어두운 숲</span> </p>
+  <p><span class="bk">의뢰인</span>숲 약초꾼 모임</p>
+  <p><span class="bk">피해</span>약초 골짜기가 하얀 거미줄로 뒤덮였다. 줄에 걸린 약초꾼 둘이 겨우 빠져나왔다.</p><p><span class="bk">사유</span>골짜기를 못 쓰면 야영지 상처약이 바닥난다. 줄을 끊고 큰 놈을 잡아 달라.</p>
+  <p class="bm"><span class="bk">길드 메모</span>거미줄: 물린 용병은 몇 초 동안 공격이 느려진다. 탱커가 앞에서 받아 내자.</p><p class="bm"><span class="bk">공략 한 줄</span>거미줄에 걸리면 느려진다. 정화가 있으면 편하다.</p>
+  <p class="bmore"><a class="bl" href="#mon-giant_spider">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-spider_queen" data-g="D">
+  <div class="bh"><span class="bs rk-D">D급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>거미 여왕</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-spider_queen" title="몬스터 목록에서 보기"><img src="dev_icons/m_spider_queen.png" alt="거미 여왕" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>1,200G</b> · 재사냥 600G</p>
+    <p class="bmeta">용병단 D랭크부터 · 세기 Lv 14 · 함께: <a class="bl" href="#mon-spiderling">새끼 거미</a> 4 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="싸우는 동안 졸개를 부른다">소환</span><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">어두운 숲</span><span class="ra">→</span><span class="rs rl">고치가 매달린 거미 둥지</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 촌장 그라스</p>
+  <p><span class="bk">피해</span>고목 동굴에서 새끼 거미가 끝없이 쏟아져 나와 야영지 울타리를 넘는다. 아무리 잡아도 줄지 않는다.</p><p><span class="bk">사유</span>동굴 안쪽 어미를 잡아야 끝난다. 거미를 쓸어 낼 줄 아는 용병단을 찾는다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>새끼 소환: 싸우는 동안 새끼 거미를 계속 낳는다. 여러 마리를 함께 베는 공격이 좋다.</p><p class="bm"><span class="bk">공략 한 줄</span>새끼가 끝없이 나온다. 광역 공격과 봉인으로 소환을 막아라.</p>
+  <p class="bmore"><a class="bl" href="#mon-spider_queen">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-troll" data-g="D">
+  <div class="bh"><span class="bs rk-D">D급</span><div><small>현상금 · 중간 보스 · 현 상 수 배</small><b>숲 트롤</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-troll" title="몬스터 목록에서 보기"><img src="dev_icons/m_troll.png" alt="숲 트롤" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>1,300G</b> · 재사냥 650G</p>
+    <p class="bmeta">용병단 D랭크부터 · 세기 Lv 15 · 함께: 혼자 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="체력이 계속 찬다 · 지속 피해로 멈춘다">재생</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">개울과 다리 밑</span> </p>
+  <p><span class="bk">의뢰인</span>숲 나무꾼 마을</p>
+  <p><span class="bk">피해</span>다리 밑 트롤이 지나는 수레마다 통행료로 짐을 반씩 빼앗는다. 도끼로 베어도 다음 날이면 멀쩡하다.</p><p><span class="bk">사유</span>상처가 아물기 전에 끝장을 내야 한다. 마을이 한 해 목재 값을 걸었다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>재생: 체력이 계속 찬다. 출혈·독·화상을 입히면 그동안 재생이 멈춘다.</p><p class="bm"><span class="bk">공략 한 줄</span>출혈·독·화상을 걸어 두면 재생이 멈춘다.</p>
+  <p class="bmore"><a class="bl" href="#mon-troll">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-twin_ogre" data-g="C">
+  <div class="bh"><span class="bs rk-C">C급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>트윈헤드 오우거</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-twin_ogre" title="몬스터 목록에서 보기"><img src="dev_icons/m_twin_ogre.png" alt="트윈헤드 오우거" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>2,000G</b> · 재사냥 1,000G</p>
+    <p class="bmeta">용병단 C랭크부터 · 세기 Lv 10 · 함께: <a class="bl" href="#mon-orc">오크</a> 2 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">바위 언덕</span><span class="ra">→</span><span class="rs rl">거대한 바위 골짜기</span> </p>
+  <p><span class="bk">의뢰인</span>숲 모든 마을</p>
+  <p><span class="bk">피해</span>머리 둘 달린 오우거가 숲 한가운데 둥지를 틀었다. 오우거들조차 그놈을 피해 숲 가장자리로 내려온다.</p><p><span class="bk">사유</span>숲의 지배자. 숲에서만 큰 용병단으로는 어림없다. 바깥 세상에서 강해져 돌아오라는 말이 돈다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>두 머리가 가끔 서로 다투며 박치기한다: 그 2초 동안은 공격하지 않고 받는 피해가 1.5배. 세 번째 공격마다 휩쓸기(앞 셋 밀쳐냄) · 쌍두 포효(모두 1초 기절) · 도약 내려찍기(모두 피해)를 돌아가며 쓴다.</p><p class="bm"><span class="bk">공략 한 줄</span>두 머리가 다툴 때가 기회다. 그 2초에 큰 기술을 몰아 넣어라.</p>
+  <p class="bmore"><a class="bl" href="#mon-twin_ogre">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-cyclops" data-g="C">
+  <div class="bh"><span class="bs rk-C">C급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>동굴의 사이클롭스</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-cyclops" title="몬스터 목록에서 보기"><img src="dev_icons/m_cyclops.png" alt="동굴의 사이클롭스" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>4,000G</b> · 재사냥 2,000G</p>
+    <p class="bmeta">용병단 C랭크부터 · 세기 Lv 21 · 함께: 혼자 · 시야 3칸</p>
+    <p class="bfs"><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs">동굴 입구</span><span class="ra">→</span><span class="rs rl">어두운 동굴 안</span> <span class="rn">동굴 깊은 곳에서 자고 있음 — 몰래 다가가 첫 공격</span></p>
+  <p><span class="bk">의뢰인</span>숲 광부 조합</p>
+  <p><span class="bk">피해</span>폐광 깊은 곳에 외눈 거인이 잠들어 있다. 코 고는 소리에 갱도가 무너져 광부 넷이 갇혔다가 나왔다.</p><p><span class="bk">사유</span>깨어나면 숲이 끝장난다. 잠든 틈에 첫 일격을 크게 넣을 수 있는 용병단만 오라.</p>
+  <p class="bm"><span class="bk">길드 메모</span>잠: 처음엔 자고 있어 첫 공격이 3배로 들어간다. 깨어나면 세 번째마다 땅을 내려찍어 앞의 둘을 기절시킨다.</p><p class="bm"><span class="bk">공략 한 줄</span>잠든 첫 일격이 3배다. 가장 센 기술로 깨워라.</p>
+  <p class="bmore"><a class="bl" href="#mon-cyclops">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-wyvern" data-g="C">
+  <div class="bh"><span class="bs rk-C">C급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>와이번</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-wyvern" title="몬스터 목록에서 보기"><img src="dev_icons/m_wyvern.png" alt="와이번" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>4,200G</b> · 재사냥 2,100G</p>
+    <p class="bmeta">용병단 C랭크부터 · 세기 Lv 22 · 함께: 혼자 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="늘 떠 있다 · 근접 60%, 원거리 150%">비행</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">바위 절벽</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 양치기 모임</p>
+  <p><span class="bk">피해</span>절벽 둥지의 와이번이 날마다 내려와 양을 채 간다. 쫓던 목동이 독침에 찔려 사흘을 앓았다.</p><p><span class="bk">사유</span>하늘에 뜬 놈을 칼로는 못 잡는다. 활 잘 쏘는 용병을 데려오라.</p>
+  <p class="bm"><span class="bk">길드 메모</span>비행: 근접 피해 60%, 원거리 피해 150%. 꼬리에 찔리면 독. 사제로 버티며 궁수로 떨어뜨리자.</p><p class="bm"><span class="bk">공략 한 줄</span>칼은 잘 안 닿는다. 궁수와 마법사로 떨어뜨려라.</p>
+  <p class="bmore"><a class="bl" href="#mon-wyvern">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-ancient_ent" data-g="B">
+  <div class="bh"><span class="bs rk-B">B급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>고대 엔트</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-ancient_ent" title="몬스터 목록에서 보기"><img src="dev_icons/m_ancient_ent.png" alt="고대 엔트" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>8,000G</b> · 재사냥 4,000G</p>
+    <p class="bmeta">용병단 B랭크부터 · 세기 Lv 21 · 함께: 혼자 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="직접 공격이 덜 들어간다">단단함</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">불에 그을린 숲</span><span class="ra">→</span><span class="rs rl">오래된 거목 공터</span> </p>
+  <p><span class="bk">의뢰인</span>숲 드루이드 회합</p>
+  <p><span class="bk">피해</span>산불에 그을린 고대 엔트가 미쳐 날뛴다. 걸음마다 길이 막히고, 밟힌 야영 천막이 셋이다.</p><p><span class="bk">사유</span>숲의 어르신이지만 이제는 멈춰야 한다. 드루이드들이 아껴 둔 보물을 내놓았다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>나무껍질: 직접 공격은 50%만 들어간다. 화상은 4배로 탄다 · 뿌리내려 움직이지도 밀리지도 않고, 평소 공격 없이 채찍·뿌리·돌 던지기만 5초마다 쓴다. 화염 마법을 가져가자.</p><p class="bm"><span class="bk">공략 한 줄</span>제자리에서 돌을 던지고 채찍으로 날려 보낸다. 화상은 4배 — 파이어볼을 챙겨라.</p>
+  <p class="bmore"><a class="bl" href="#mon-ancient_ent">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-werewolf" data-g="B">
+  <div class="bh"><span class="bs rk-B">B급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>늑대인간 우두머리</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-werewolf" title="몬스터 목록에서 보기"><img src="dev_icons/m_werewolf.png" alt="늑대인간 우두머리" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>8,000G</b> · 재사냥 4,000G</p>
+    <p class="bmeta">용병단 B랭크부터 · 세기 Lv 24 · 함께: <a class="bl" href="#mon-forest_wolf">숲 늑대</a> 3 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="싸우는 동안 졸개를 부른다">소환</span><span class="bf" title="체력이 줄면 빨라지고 세진다">광폭</span><span class="bf" title="졸개 무리와 함께 나온다">무리</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="보통">▰▰▱▱ 보통</span> <span class="rs rl">밤의 숲</span> </p>
+  <p><span class="bk">의뢰인</span>숲속 야영지 파수꾼</p>
+  <p><span class="bk">피해</span>보름달마다 늑대 울음이 들리고, 파수꾼이 하나씩 사라진다. 남은 발자국은 늑대였다가 사람이 된다.</p><p><span class="bk">사유</span>다음 보름달 전에 우두머리를 잡아야 한다. 은빛 칼날을 쥘 용병단을 찾는다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>광폭: 체력이 40% 아래로 떨어지면 공격이 세지고 빨라진다. 그 전에 몰아치거나 치유를 두텁게.</p><p class="bm"><span class="bk">공략 한 줄</span>울부짖으면 늑대가 온다. 봉인이 통한다.</p>
+  <p class="bmore"><a class="bl" href="#mon-werewolf">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-basilisk" data-g="A">
+  <div class="bh"><span class="bs rk-A">A급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>바실리스크</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-basilisk" title="몬스터 목록에서 보기"><img src="dev_icons/m_basilisk.png" alt="바실리스크" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>15,000G</b> · 재사냥 7,500G</p>
+    <p class="bmeta">용병단 A랭크부터 · 세기 Lv 23 · 함께: 혼자 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">숲</span><span class="ra">→</span><span class="rs rl">늪지 폐허</span> </p>
+  <p><span class="bk">의뢰인</span>숲 석공 마을</p>
+  <p><span class="bk">피해</span>늪가에 사람 모양 석상이 늘어 간다. 모두 실종된 나무꾼과 사냥꾼의 얼굴을 하고 있다.</p><p><span class="bk">사유</span>눈을 마주치면 끝이다. 석상이 된 사람들을 되돌릴 방법도 그놈의 눈에 있다고 한다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>석화 시선: 네 번째마다 눈이 빛나며 용병 모두가 잠깐 굳는다. 굳는 동안 버틸 방패전사와 사제를.</p><p class="bm"><span class="bk">공략 한 줄</span>석화 시선에 앞줄이 굳는다. 정화와 막기로 버텨라.</p>
+  <p class="bmore"><a class="bl" href="#mon-basilisk">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-griffon" data-g="A">
+  <div class="bh"><span class="bs rk-A">A급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>그리폰</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-griffon" title="몬스터 목록에서 보기"><img src="dev_icons/m_griffon.png" alt="그리폰" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>15,000G</b> · 재사냥 7,500G</p>
+    <p class="bmeta">용병단 A랭크부터 · 세기 Lv 26 · 함께: 혼자 · 시야 7칸</p>
+    <p class="bfs"><span class="bf" title="늘 떠 있다 · 근접 60%, 원거리 150%">비행</span><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="긺">▰▰▰▱ 긺</span> <span class="rs">산길</span><span class="ra">→</span><span class="rs rl">능선 위 둥지</span> </p>
+  <p><span class="bk">의뢰인</span>모험가 길드 숲 지부</p>
+  <p><span class="bk">피해</span>산꼭대기 그리폰이 길드 전령 독수리를 모조리 잡아먹었다. 이제는 짐을 진 사람까지 낚아챈다.</p><p><span class="bk">사유</span>하늘의 왕을 땅으로 끌어내릴 용병단. 길드가 지부 금고를 열었다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>비행 · 급강하: 근접 피해 60%, 원거리 피해 150%. 세 번째마다 맨 뒤 용병에게 내리꽂힌다.</p><p class="bm"><span class="bk">공략 한 줄</span>하늘에서 내리꽂는다. 원거리 딜러를 여럿 데려가라.</p>
+  <p class="bmore"><a class="bl" href="#mon-griffon">몬스터 목록 ▸</a></p>
+</div><div class="bty" id="bty-green_dragon" data-g="S">
+  <div class="bh"><span class="bs rk-S">S급</span><div><small>현상금 · 보스 · 현 상 수 배</small><b>숲의 녹룡</b></div></div>
+  <div class="bbody"><a class="bimg" href="#mon-green_dragon" title="몬스터 목록에서 보기"><img src="dev_icons/m_green_dragon.png" alt="숲의 녹룡" loading="lazy"></a>
+  <div class="bi">
+    <p class="bg">첫 사냥 <b>30,000G</b> · 재사냥 15,000G</p>
+    <p class="bmeta">용병단 S랭크부터 · 세기 Lv 23 · 함께: 혼자 · 시야 6칸</p>
+    <p class="bfs"><span class="bf" title="여럿을 한꺼번에 치는 기술이 있다">광역 기술</span><span class="bf" title="맞으면 잠깐 움직이지 못한다">기절 기술</span></p>
+  </div></div>
+  <p class="rt"><span class="bk">가는 길</span><span class="rlen" title="가장 긺">▰▰▰▰ 가장 긺</span> <span class="rs">불탄 숲</span><span class="ra">→</span><span class="rs">재가 날리는 폐허</span><span class="ra">→</span><span class="rs rl">용암이 비치는 동굴 앞</span> <span class="rn">레드 드래곤이 하늘에서 내려옴</span></p>
+  <p><span class="bk">의뢰인</span>숲 모든 마을과 모험가 길드</p>
+  <p><span class="bk">피해</span>숲 가장 깊은 늪에서 녹룡이 깨어났다. 독 숨결이 지나간 자리는 나무가 하얗게 말라 죽는다.</p><p><span class="bk">사유</span>숲 최고의 현상금. 이 용을 잡은 용병단의 이름은 숲의 모든 노래에 남는다.</p>
+  <p class="bm"><span class="bk">길드 메모</span>독 숨결: 세 번째마다 용병 모두에게 독. 체력 66%·33%에서 날아올라 몇 초 동안 칼이 거의 닿지 않는다. 원거리 공격과 마법을 준비하자.</p><p class="bm"><span class="bk">공략 한 줄</span>독 숨결이 길게 탄다. 회복 둘, 정화 하나는 있어야 한다.</p>
+  <p class="bmore"><a class="bl" href="#mon-green_dragon">몬스터 목록 ▸</a></p>
+</div></div>
+  <script>
+(() => {
+  const tabs = document.querySelectorAll('.btab'), cards = document.querySelectorAll('.bty[data-g]');
+  const pick = g => {
+    tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.g === g)));
+    cards.forEach(c => { c.hidden = c.dataset.g !== g; });
+    try { localStorage.setItem('btyg', g); } catch (e) {}
+  };
+  tabs.forEach(t => t.addEventListener('click', () => pick(t.dataset.g)));
+  const h = decodeURIComponent(location.hash.slice(1));
+  const hit = h.startsWith('bty-') && document.getElementById(h);
+  let first = tabs[0] && tabs[0].dataset.g;
+  try { first = localStorage.getItem('btyg') || first; } catch (e) {}
+  pick(hit ? hit.dataset.g : first);
+  if (hit) hit.scrollIntoView();
+  // 몬스터 목록 링크: 주제 탭을 바꾸고(hashchange) 그 몬스터의 랭크 탭을 고른 뒤 스크롤
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest('.bty a[href^="#mon-"]');
+    if (!a) return;
+    const card = document.getElementById(a.getAttribute('href').slice(1));
+    if (!card) return;
+    ev.preventDefault();
+    location.hash = card.id;
+    const mt = document.querySelector('.mtab[data-g="' + card.dataset.g + '"]');
+    if (mt) mt.click();
+    setTimeout(() => card.scrollIntoView({block: 'start'}), 0);
+  });
 })();
 </script>
 </section>
