@@ -1,0 +1,328 @@
+{
+ "title": "몬스터 그림·모션 옛것으로 되돌리기",
+ "status": "검수 대기",
+ "branch": "claude/monster-revert-e3f21f",
+ "desc": "before = 지금 main(오늘 새 그림), after = 되돌린 결과, ref = baf1893 옛 그림. 창 없이(headless) 유닛 도트를 뽑아 찍은 그림이라 화면 효과 선(낫 자국·채찍 줄기·불빛)은 없고, 사람형 적의 무기는 손에 쥔 자리 대신 그림 기준 자리에 찍힘. before의 새 그림 모션은 한 순간만 찍힘.",
+ "items": [
+  {
+   "name": "뿔토끼",
+   "id": "horn_rabbit",
+   "before": "horn_rabbit_before.png",
+   "after": "horn_rabbit_after.png",
+   "ref": "horn_rabbit_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "슬라임",
+   "id": "slime",
+   "before": "slime_before.png",
+   "after": "slime_after.png",
+   "ref": "slime_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "꼬마 슬라임",
+   "id": "mini_slime",
+   "before": "mini_slime_before.png",
+   "after": "mini_slime_after.png",
+   "ref": "mini_slime_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "고블린",
+   "id": "goblin",
+   "before": "goblin_before.png",
+   "after": "goblin_after.png",
+   "ref": "goblin_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "투석 고블린",
+   "id": "goblin_slinger",
+   "before": "goblin_slinger_before.png",
+   "after": "goblin_slinger_after.png",
+   "ref": "goblin_slinger_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "숲 늑대",
+   "id": "forest_wolf",
+   "before": "forest_wolf_before.png",
+   "after": "forest_wolf_after.png",
+   "ref": "forest_wolf_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오크",
+   "id": "orc",
+   "before": "orc_before.png",
+   "after": "orc_after.png",
+   "ref": "orc_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "킹 슬라임",
+   "id": "king_slime",
+   "before": "king_slime_before.png",
+   "after": "king_slime_after.png",
+   "ref": "king_slime_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "늑대 탄 고블린",
+   "id": "wolf_rider",
+   "before": "wolf_rider_before.png",
+   "after": "wolf_rider_after.png",
+   "ref": "wolf_rider_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오크 족장",
+   "id": "orc_chief",
+   "before": "orc_chief_before.png",
+   "after": "orc_chief_after.png",
+   "ref": "orc_chief_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오우거",
+   "id": "ogre",
+   "before": "ogre_before.png",
+   "after": "ogre_after.png",
+   "ref": "ogre_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "트윈헤드 오우거",
+   "id": "twin_ogre",
+   "before": "twin_ogre_before.png",
+   "after": "twin_ogre_after.png",
+   "ref": "twin_ogre_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "황금 고블린",
+   "id": "gold_goblin",
+   "before": "gold_goblin_before.png",
+   "after": "gold_goblin_after.png",
+   "ref": "gold_goblin_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "거대 거미",
+   "id": "giant_spider",
+   "before": "giant_spider_before.png",
+   "after": "giant_spider_after.png",
+   "ref": "giant_spider_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "새끼 거미",
+   "id": "spiderling",
+   "before": "spiderling_before.png",
+   "after": "spiderling_after.png",
+   "ref": "spiderling_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "거미 여왕",
+   "id": "spider_queen",
+   "before": "spider_queen_before.png",
+   "after": "spider_queen_after.png",
+   "ref": "spider_queen_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "숲 트롤",
+   "id": "troll",
+   "before": "troll_before.png",
+   "after": "troll_after.png",
+   "ref": "troll_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "동굴의 사이클롭스",
+   "id": "cyclops",
+   "before": "cyclops_before.png",
+   "after": "cyclops_after.png",
+   "ref": "cyclops_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "와이번",
+   "id": "wyvern",
+   "before": "wyvern_before.png",
+   "after": "wyvern_after.png",
+   "ref": "wyvern_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "고대 엔트",
+   "id": "ancient_ent",
+   "before": "ancient_ent_before.png",
+   "after": "ancient_ent_after.png",
+   "ref": "ancient_ent_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "늑대인간 우두머리",
+   "id": "werewolf",
+   "before": "werewolf_before.png",
+   "after": "werewolf_after.png",
+   "ref": "werewolf_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "바실리스크",
+   "id": "basilisk",
+   "before": "basilisk_before.png",
+   "after": "basilisk_after.png",
+   "ref": "basilisk_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "그리폰",
+   "id": "griffon",
+   "before": "griffon_before.png",
+   "after": "griffon_after.png",
+   "ref": "griffon_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "레드 드래곤",
+   "id": "green_dragon",
+   "before": "green_dragon_before.png",
+   "after": "green_dragon_after.png",
+   "ref": "green_dragon_ref.png",
+   "note": "옛 녹룡 그림을 그대로 쓰고 색만 붉게 (ref는 baf1893의 녹룡 색). 몸 크기도 옛 녹룡 96×86"
+  },
+  {
+   "name": "레드 드래곤 · 독 숨결 동작",
+   "id": "pose_dragon_breath",
+   "before": "pose_dragon_breath_before.png",
+   "after": "pose_dragon_breath_after.png",
+   "ref": "pose_dragon_breath_ref.png",
+   "note": "옛 녹룡 그림을 그대로 쓰고 색만 붉게 (ref는 baf1893의 녹룡 색). 몸 크기도 옛 녹룡 96×86"
+  },
+  {
+   "name": "레드 드래곤 · 꼬리 휩쓸기 동작",
+   "id": "pose_dragon_tail",
+   "before": "pose_dragon_tail_before.png",
+   "after": "pose_dragon_tail_after.png",
+   "ref": "pose_dragon_tail_ref.png",
+   "note": "옛 녹룡 그림을 그대로 쓰고 색만 붉게 (ref는 baf1893의 녹룡 색). 몸 크기도 옛 녹룡 96×86"
+  },
+  {
+   "name": "레드 드래곤 · 포효 동작",
+   "id": "pose_dragon_roar",
+   "before": "pose_dragon_roar_before.png",
+   "after": "pose_dragon_roar_after.png",
+   "ref": "pose_dragon_roar_ref.png",
+   "note": "옛 녹룡 그림을 그대로 쓰고 색만 붉게 (ref는 baf1893의 녹룡 색). 몸 크기도 옛 녹룡 96×86"
+  },
+  {
+   "name": "트윈헤드 오우거 · 포효 동작",
+   "id": "pose_twin_roar",
+   "before": "pose_twin_roar_before.png",
+   "after": "pose_twin_roar_after.png",
+   "ref": "pose_twin_roar_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "트윈헤드 오우거 · 몽둥이 휩쓸기 동작",
+   "id": "pose_twin_sweep",
+   "before": "pose_twin_sweep_before.png",
+   "after": "pose_twin_sweep_after.png",
+   "ref": "pose_twin_sweep_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "거대 거미 · 앞발 내려찍기 동작",
+   "id": "pose_spider_strike",
+   "before": "pose_spider_strike_before.png",
+   "after": "pose_spider_strike_after.png",
+   "ref": "pose_spider_strike_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "동굴의 사이클롭스 · 땅 울리기 동작",
+   "id": "pose_cyclops_quake",
+   "before": "pose_cyclops_quake_before.png",
+   "after": "pose_cyclops_quake_after.png",
+   "ref": "pose_cyclops_quake_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "고대 엔트 · 나무채찍 동작",
+   "id": "pose_ent_whip",
+   "before": "pose_ent_whip_before.png",
+   "after": "pose_ent_whip_after.png",
+   "ref": "pose_ent_whip_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "킹 슬라임 · 뛰어 짓누르기 동작",
+   "id": "pose_king_slime_leap",
+   "before": "pose_king_slime_leap_before.png",
+   "after": "pose_king_slime_leap_after.png",
+   "ref": "pose_king_slime_leap_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "늑대인간 우두머리 · 울부짖기 동작",
+   "id": "pose_werewolf_howl",
+   "before": "pose_werewolf_howl_before.png",
+   "after": "pose_werewolf_howl_after.png",
+   "ref": "pose_werewolf_howl_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "그리폰 · 급강하 동작",
+   "id": "pose_griffon_dive",
+   "before": "pose_griffon_dive_before.png",
+   "after": "pose_griffon_dive_after.png",
+   "ref": "pose_griffon_dive_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오우거 · 내려찍기 동작",
+   "id": "pose_ogre_smash",
+   "before": "pose_ogre_smash_before.png",
+   "after": "pose_ogre_smash_after.png",
+   "ref": "pose_ogre_smash_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오크 족장 · 함성 동작",
+   "id": "pose_orc_chief_roar",
+   "before": "pose_orc_chief_roar_before.png",
+   "after": "pose_orc_chief_roar_after.png",
+   "ref": "pose_orc_chief_roar_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "오우거 · 쓰러짐",
+   "id": "death_ogre",
+   "before": "death_ogre_before.png",
+   "after": "death_ogre_after.png",
+   "ref": "death_ogre_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  },
+  {
+   "name": "레드 드래곤 · 쓰러짐",
+   "id": "death_dragon",
+   "before": "death_dragon_before.png",
+   "after": "death_dragon_after.png",
+   "ref": "death_dragon_ref.png",
+   "note": "옛 녹룡 그림을 그대로 쓰고 색만 붉게 (ref는 baf1893의 녹룡 색). 몸 크기도 옛 녹룡 96×86 — 그래서 쓰러진 위치가 ref와 조금 다름"
+  },
+  {
+   "name": "거대 거미 · 쓰러짐",
+   "id": "death_spider",
+   "before": "death_spider_before.png",
+   "after": "death_spider_after.png",
+   "ref": "death_spider_ref.png",
+   "note": "baf1893과 도트·자세 같음"
+  }
+ ]
+}
