@@ -123,5 +123,7 @@
    "note": "산길 → 능선 위 둥지 · 긺 (25초)"
   }
  ],
- "view": "scroll"
+ "view": "scroll",
+ "scale": 2,
+ "view_scale": 1
 }
