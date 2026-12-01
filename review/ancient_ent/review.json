@@ -11,7 +11,7 @@
   300
  ],
  "updated": "2026-12-02",
- "capture_note": "실제 사냥 --portrait --bounty=ancient_ent --skiproute --mercgod --weapons=shield,blade,bow,relic. 비포 f4ca8f2(임시 worktree), 애프터 13dc010. 채찍·뿌리·가지: side-session-notes/boss_skill_cap.gd (--fixed-fps 60, 기술 때만 체력 20배, 뿌리는 56장 = 묶인 3초 + 풀림, 360×640 전체 + crop). 쓰러짐: basilisk_death_cap.gd (벽시계, 14초까지 안 쓰러지면 kill_monster, 위 300px). 전투 난수라 기술 시각·용병 반응은 실행마다 조금 다름 · 그로기(boss-fix 세션, b4df811): side-session-notes/boss_skill_cap.gd --only=groggy --pre=8 --max=60 (그로기 시작 8장 전부터 60장, --fixed-fps 60, 기술 체력 20배) · 파티 mage_staff --joblv=8",
+ "capture_note": "실제 사냥 --portrait --bounty=ancient_ent --skiproute --mercgod --weapons=shield,blade,bow,relic. 비포 f4ca8f2(임시 worktree), 애프터 13dc010. 채찍·뿌리·가지: side-session-notes/boss_skill_cap.gd (--fixed-fps 60, 기술 때만 체력 20배, 뿌리는 56장 = 묶인 3초 + 풀림, 360×640 전체 + crop). 쓰러짐: basilisk_death_cap.gd (벽시계, 14초까지 안 쓰러지면 kill_monster, 위 300px). 전투 난수라 기술 시각·용병 반응은 실행마다 조금 다름 · 그로기(boss-fix 세션, b4df811): side-session-notes/boss_skill_cap.gd --only=groggy --pre=8 --max=60 (그로기 시작 8장 전부터 60장, --fixed-fps 60, 기술 체력 20배) · 파티 mage_staff --joblv=8 · 뿌리 묶기 2안 애프터 5b48e50 (60장, --max=60)",
  "items": [
   {
    "id": "ancient_ent_whip",
@@ -63,10 +63,10 @@
    "step": 67,
    "status": "검수 대기",
    "branch": "claude/boss-fix-0e50d5",
-   "name": "뿌리 묶기 · 잘 보이게",
-   "frames": 56,
+   "name": "뿌리 묶기 (2안: 팔을 땅에 꽂음)",
+   "frames": 60,
    "fh": 640,
-   "commit": "13dc010",
+   "commit": "5b48e50",
    "labels": [
     "대기",
     "대기",
@@ -76,13 +76,17 @@
     "예비 동작",
     "예비 동작",
     "예비 동작",
+    "예비 동작",
+    "예비 동작",
+    "예비 동작",
+    "예비 동작",
     "타격",
     "타격",
     "타격",
-    "끝난 뒤",
-    "끝난 뒤",
-    "끝난 뒤",
-    "끝난 뒤",
+    "타격",
+    "타격",
+    "타격",
+    "타격",
     "끝난 뒤",
     "끝난 뒤",
     "끝난 뒤",
@@ -125,7 +129,7 @@
     "끝난 뒤",
     "끝난 뒤"
    ],
-   "desc": "비포: 엔트 발밑 작은 반원 셋 + 용병 발밑 1px 뿌리 (거의 안 보임) · 애프터: 앞 두 용병 발밑 예고 금 → 흙 불룩 → 굵은 뿌리 셋이 높이 솟음 → 다리에 감겨 묶인 3초 동안 그대로 → 풀리면 가라앉음 한 장. 진한 갈색 2px + 밝은 테두리. 땅속·묶음 태그·시간 그대로. 엔트 몸 동작(stomp 들썩)은 그대로"
+   "desc": "비포(main): 엔트가 통째로 6px 들썩, 발밑 작은 반원 + 용병 발밑 1px 뿌리 (거의 안 보임) · 애프터: 엔트가 앞 가지 팔을 치켜들어 내려쳐 땅에 꽂음(금·흙 튐) → 앞 두 용병 발밑 불룩+금 한 장 → 굵은 뿌리 셋이 머리보다 살짝 높이 솟음(흙 튐) → 끝이 말려 내려와 몸·다리를 감아 묶음, 묶인 3초 동안 그대로, 팔도 땅속 → 풀리면 뿌리 가라앉고 팔 뽑음. 진한 갈색 2px + 밝은 테두리, 태그·시간 그대로. 확인할 것: 팔이 땅에 닿으려고 끝 가지 한 마디가 더 펴짐(옛 팔 두 마디 + 한 마디) · 묶인 동안 다음 기술(가지 찌르기·채찍)이 오면 그 팔을 쓰느라 먼저 뽑힘"
   },
   {
    "id": "ancient_ent_branch",
