@@ -1,10 +1,10 @@
 {
-  "title": "끌어내림: 나는 적을 땅으로 (회오리·비수 강하)",
+  "title": "끌어내림: 나는 적을 땅으로 (회오리·비수 강하·에로우레인)",
   "status": "검수 대기",
   "by": "끌어내림 세션 (knockdown)",
   "branch": "claude/knockdown-b4086d",
   "desc": "애프터만 · 실제 전투(와이번) · 실제 속도(33ms마다 한 장) · 게임 1배 · 전투 부분만 (게임 y120~290). 보스 공중 페이즈(레드 드래곤)는 시간 ×0.5 (1.5초)",
-  "capture_note": "side-session-notes/…/knockdown_cap.gd · --bounty=wyvern --skiproute --mercgod, 회오리: --joblv=16 --weapons=rune_hammer,big_shield,bow,holy_book / 비수 강하: --divetest --divelv=3. 용병 모습은 실행마다 무작위",
+  "capture_note": "side-session-notes/…/knockdown_cap.gd · --bounty=wyvern --skiproute --mercgod, 회오리: --joblv=16 --weapons=rune_hammer,big_shield,bow,holy_book / 비수 강하: --divetest --divelv=3. 용병 모습은 실행마다 무작위 / 에로우레인: --joblv=16 --weapons=big_shield,bow,holy_book,staff",
   "view_scale": 1,
   "scale": 1,
   "items": [
@@ -151,7 +151,45 @@
       "scale": 1,
       "desc": "3초 뒤 날갯짓 한 장 → 두 장 끊어 원래 높이",
       "status": "검수 대기"
+    },
+    {
+      "id": "kd_rain_down",
+      "name": "에로우레인 → 와이번 끌어내림",
+      "after": "knockdown_rain_down.png",
+      "frames": 24,
+      "fw": 360,
+      "fh": 170,
+      "step": 33,
+      "real_ms": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "scale": 1,
+      "desc": "궁수 에로우레인 화살비에 맞는 순간 '추락!' → 두 장 끊어 땅 → 쿵 + 흙먼지. 같은 태그 규칙 (약 3초, 보스 공중 페이즈 ×0.5). 땅에 있는 동안은 원거리 ×1.5도 없음",
+      "status": "검수 대기"
     }
   ],
-  "updated": "2026-12-01T23:51:05+09:00"
+  "updated": "2026-12-02T00:06:58+09:00"
 }
