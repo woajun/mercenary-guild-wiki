@@ -11,7 +11,7 @@
   300
  ],
  "updated": "2026-12-02",
- "capture_note": "실제 사냥 --portrait --bounty=ancient_ent --skiproute --mercgod --weapons=shield,blade,bow,relic. 비포 f4ca8f2(임시 worktree), 애프터 13dc010. 채찍·뿌리·가지: side-session-notes/boss_skill_cap.gd (--fixed-fps 60, 기술 때만 체력 20배, 뿌리는 56장 = 묶인 3초 + 풀림, 360×640 전체 + crop). 쓰러짐: basilisk_death_cap.gd (벽시계, 14초까지 안 쓰러지면 kill_monster, 위 300px). 전투 난수라 기술 시각·용병 반응은 실행마다 조금 다름 · 그로기(boss-fix 세션, b4df811): side-session-notes/boss_skill_cap.gd --only=groggy --pre=8 --max=60 (그로기 시작 8장 전부터 60장, --fixed-fps 60, 기술 체력 20배) · 파티 mage_staff --joblv=8 · 뿌리 묶기 2안 애프터 5b48e50 (60장, --max=60) · 팔 길이 고침 애프터 a8da701 (가지 찌르기·뿌리 묶기 다시 찍음)",
+ "capture_note": "실제 사냥 --portrait --bounty=ancient_ent --skiproute --mercgod --weapons=shield,blade,bow,relic. 비포 f4ca8f2(임시 worktree), 애프터 13dc010. 채찍·뿌리·가지: side-session-notes/boss_skill_cap.gd (--fixed-fps 60, 기술 때만 체력 20배, 뿌리는 56장 = 묶인 3초 + 풀림, 360×640 전체 + crop). 쓰러짐: basilisk_death_cap.gd (벽시계, 14초까지 안 쓰러지면 kill_monster, 위 300px). 전투 난수라 기술 시각·용병 반응은 실행마다 조금 다름 · 그로기(boss-fix 세션, b4df811): side-session-notes/boss_skill_cap.gd --only=groggy --pre=8 --max=60 (그로기 시작 8장 전부터 60장, --fixed-fps 60, 기술 체력 20배) · 파티 mage_staff --joblv=8 · 뿌리 묶기 2안 애프터 5b48e50 (60장, --max=60) · 팔 길이 고침 애프터 a8da701 (가지 찌르기·뿌리 묶기 다시 찍음) · 가지 찌르기 3차(가는 연두 가지) bcd129f",
  "items": [
   {
    "id": "ancient_ent_whip",
@@ -142,7 +142,7 @@
    "name": "가지 찌르기 (돌 던지기 대신, 팔 길이 그대로)",
    "frames": 25,
    "fh": 640,
-   "commit": "a8da701",
+   "commit": "bcd129f",
    "labels": [
     "대기",
     "대기",
@@ -155,13 +155,13 @@
     "예비 동작",
     "예비 동작",
     "예비 동작",
+    "예비 동작",
     "타격",
     "타격",
     "타격",
     "타격",
     "타격",
     "타격",
-    "끝난 뒤",
     "끝난 뒤",
     "끝난 뒤",
     "끝난 뒤",
@@ -170,7 +170,7 @@
     "끝난 뒤",
     "끝난 뒤"
    ],
-   "desc": "비포: 돌 던지기 — 나무째 들썩, 허공에서 작은 돌 · 애프터: 앞 가지 팔을 뒤로 당겨 겨눔(멈춤) → 팔(옛 길이 그대로)을 대상 쪽으로 곧게 뻗고, 손목 옹이에서 따로 돋은 가는 새 가지(1px, 밝은 색, 잎)가 반 → 끝까지 쏘아 나가 맨 뒤 용병 찌름 + 나뭇조각 → 반 → 거둠. 근접 태그(받아치기 됨·가로막기 안 됨), 피해·후열 대상 그대로. 엔트는 뿌리박혀 있어 몸을 앞으로 옮기지 않음"
+   "desc": "비포: 돌 던지기 — 나무째 들썩, 허공에서 작은 돌 · 애프터: 앞 가지 팔을 뒤로 당겨 겨눔(멈춤) → 팔(옛 길이 그대로, 갈색 2px)을 대상 쪽으로 뻗고, 손에서 화면 1px 밝은 노란 연두 새 가지(외곽선 없음, 작은 잎·가시 몇 개)가 반 → 끝까지 쏘아 나가 맨 뒤 용병 찌름 + 나뭇조각 → 반 → 짧게 거둠. 근접 태그(받아치기 됨·가로막기 안 됨), 피해·후열 대상 그대로"
   },
   {
    "id": "ancient_ent_death",
