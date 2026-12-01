@@ -1,0 +1,68 @@
+{
+ "title": "용병 자세: 검사·방패전사",
+ "status": "검수 대기",
+ "branch": "claude/merc-1-260d65",
+ "desc": "게임 2배, 숲 땅색 배경. 왼쪽부터 인간 F · 엘프 C · 드워프 S. before = 지금 게임(자세 없음, 모든 상황이 같은 그림), after = 자세 적용. 몸·무기 도트는 그대로 쓰고 위치·각도(90° 단위)·웅크림(다리 한 줄)만 바꿈. 스킬 모션은 그대로.",
+ "items": [
+  {
+   "name": "검사 · 이동 (서기)",
+   "before": "blade_move_before.png",
+   "after": "blade_move_after.png",
+   "note": "칼을 어깨에 비스듬히 걸침 — 칼날은 머리 뒤로(몸 뒤에 그림). 무기 그림은 그대로, 90° 돌리고 위치만 옮김"
+  },
+  {
+   "name": "검사 · 이동 (걷기)",
+   "before": "blade_walk_before.png",
+   "after": "blade_walk_after.png",
+   "note": "걷는 동안도 어깨에 걸친 채 (다리·1px 들썩임은 지금 그대로)"
+  },
+  {
+   "name": "검사 · 전투 대기",
+   "before": "blade_battle_before.png",
+   "after": "blade_battle_after.png",
+   "note": "몸을 한 줄 낮추고(웅크림) 칼을 앞으로 내밀어 중단 겨눔, 0.5초마다 1px 들썩"
+  },
+  {
+   "name": "검사 · 승리",
+   "before": "blade_victory_before.png",
+   "after": "blade_victory_after.png",
+   "note": "칼을 땅에 비스듬히 꽂고 손잡이에 손 — 땅 아래는 그리지 않음, 종족 키와 상관없이 같은 깊이"
+  },
+  {
+   "name": "검사 · 이어지는 동작",
+   "before": "blade_move_before.png",
+   "after": "blade_transition_after.png",
+   "note": "지금은 자세가 없어 한 그림. 이후: 이동 → 전투 대기 → 승리 → 이동, 사이 그림 2장을 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 90° 칸으로만 돔)"
+  },
+  {
+   "name": "방패전사 · 이동 (서기)",
+   "before": "shield_move_before.png",
+   "after": "shield_move_after.png",
+   "note": "방패를 옆구리(허리 높이, 조금 뒤)에 낌"
+  },
+  {
+   "name": "방패전사 · 이동 (걷기)",
+   "before": "shield_walk_before.png",
+   "after": "shield_walk_after.png",
+   "note": "걷는 동안도 옆구리에 낀 채"
+  },
+  {
+   "name": "방패전사 · 전투 대기",
+   "before": "shield_battle_before.png",
+   "after": "shield_battle_after.png",
+   "note": "몸을 한 줄 낮추고 방패를 앞에 세움"
+  },
+  {
+   "name": "방패전사 · 승리",
+   "before": "shield_victory_before.png",
+   "after": "shield_victory_after.png",
+   "note": "방패를 머리 높이로 들어 올림, 0.5초마다 한 칸 들썩 (2장)"
+  },
+  {
+   "name": "방패전사 · 이어지는 동작",
+   "before": "shield_move_before.png",
+   "after": "shield_transition_after.png",
+   "note": "지금은 자세가 없어 한 그림. 이후: 이동 → 전투 대기 → 승리 → 이동, 사이 그림 3장을 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 90° 칸으로만 돔) — 무거운 방패라 한 장 더"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "title": "용병 자세: 궁수·마법사",
+ "status": "검수 대기",
+ "branch": "claude/merc-3-6c8ed5",
+ "desc": "before = 지금 게임(자세 구분 없음: 이동은 걷기, 대기·승리는 서 있는 그림), after = 새 자세(용병 1의 자세 틀로 그림, 이어지는 동작이 끝난 모습). 게임 2배, 땅색 배경, 한 그림에 두 장(왼쪽 1장·오른쪽 2장). 몸·무기 도트는 그대로, 위치·각도만 + 걸린 화살·끝 빛·올린 팔만 덧그림. 스킬 모션은 그대로. 궁수 대기의 곧은 시위 숨기기는 자세 틀의 'hide' 키가 필요해 용병 1에 요청함 (캡처는 그 한 줄을 임시로 붙여 찍음).",
+ "items": [
+  {
+   "name": "궁수 · 이동",
+   "id": "bow_move",
+   "before": "bow_move_before.png",
+   "after": "bow_move_after.png",
+   "note": "활을 손에 늘어뜨려 허리 아래 옆으로 비스듬히 낮게 (몸 앞을 세로로 가리지 않게). 2장: 걸음마다 1px 출렁"
+  },
+  {
+   "name": "궁수 · 전투 대기",
+   "id": "bow_ready",
+   "before": "bow_ready_before.png",
+   "after": "bow_ready_after.png",
+   "note": "화살을 건 채 반쯤 당김: 당긴 시위(V)·걸린 화살·당기는 손. 2장: 3px ↔ 4px 팽팽하게 버팀"
+  },
+  {
+   "name": "궁수 · 승리",
+   "id": "bow_win",
+   "before": "bow_win_before.png",
+   "after": "bow_win_after.png",
+   "note": "활을 머리 위로 (위로 휜 활 + 얼굴 앞으로 올린 팔). 2장: 1px 들썩"
+  },
+  {
+   "name": "마법사 · 이동",
+   "id": "staff_move",
+   "before": "staff_move_before.png",
+   "after": "staff_move_after.png",
+   "note": "지팡이 밑동을 발 앞 땅에 짚고 머리를 앞으로 기울여 기대듯 (세운 가로등 모양 아님, 환술사 로드는 땅에 닿지 않음). 2장: 걸음마다 짚었다 1px 듦"
+  },
+  {
+   "name": "마법사 · 전투 대기",
+   "id": "staff_ready",
+   "before": "staff_ready_before.png",
+   "after": "staff_ready_after.png",
+   "note": "지팡이를 눕혀 끝을 앞(적)으로 겨눔, 끝에 빛. 2장: 작은 빛 ↔ 십자 빛"
+  },
+  {
+   "name": "마법사 · 승리",
+   "id": "staff_win",
+   "before": "staff_win_before.png",
+   "after": "staff_win_after.png",
+   "note": "지팡이를 높이 들고 끝에 큰 빛. 2장: 빛 깜빡"
+  }
+ ]
+}

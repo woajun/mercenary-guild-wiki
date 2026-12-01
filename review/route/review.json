@@ -1,0 +1,126 @@
+{
+  "title": "가는 길 이어진 지형",
+  "status": "검수 대기",
+  "items": [
+    {
+      "name": "슬라임 떼",
+      "after": "sweep_0_0_after.png",
+      "note": "숲 가장자리 풀밭 · 짧음 (8초)"
+    },
+    {
+      "name": "숲 늑대 무리",
+      "after": "sweep_0_1_after.png",
+      "note": "숲길 → 숲 속 빈터 · 짧음 (8초)"
+    },
+    {
+      "name": "고블린 패거리",
+      "after": "sweep_0_2_after.png",
+      "note": "숲길 → 고블린 흔적이 있는 덤불 · 짧음 (8초)"
+    },
+    {
+      "name": "우두머리 뿔토끼",
+      "after": "chief_0_0_after.png",
+      "note": "숲 가장자리 풀밭 · 짧음 (8초)"
+    },
+    {
+      "name": "외눈 뿔토끼",
+      "after": "chief_0_1_after.png",
+      "note": "숲 가장자리 풀밭 · 짧음 (8초)"
+    },
+    {
+      "name": "킹 슬라임",
+      "after": "king_slime_after.png",
+      "note": "숲 가장자리 약초밭 · 짧음 (8초)"
+    },
+    {
+      "name": "우두머리 고블린",
+      "after": "chief_0_2_after.png",
+      "note": "숲길 → 고블린 흔적이 있는 덤불 · 짧음 (8초)"
+    },
+    {
+      "name": "늑대 탄 고블린",
+      "after": "wolf_rider_after.png",
+      "note": "숲길 · 짧음 (8초)"
+    },
+    {
+      "name": "우두머리 숲 늑대",
+      "after": "chief_0_3_after.png",
+      "note": "숲길 → 늑대 굴 앞 · 보통 (15초)"
+    },
+    {
+      "name": "우두머리 오크",
+      "after": "chief_0_4_after.png",
+      "note": "숲 → 목책 두른 오크 야영지 · 보통 (15초)"
+    },
+    {
+      "name": "오크 족장",
+      "after": "orc_chief_after.png",
+      "note": "숲 → 목책 두른 오크 야영지 · 보통 (15초)"
+    },
+    {
+      "name": "황금 고블린",
+      "after": "gold_goblin_after.png",
+      "note": "숲 · 짧음 (8초) — 도망치면 더 깊은 숲으로"
+    },
+    {
+      "name": "오우거",
+      "after": "ogre_after.png",
+      "note": "숲 → 바위 언덕 · 보통 (15초)"
+    },
+    {
+      "name": "거대 거미",
+      "after": "giant_spider_after.png",
+      "note": "숲 → 거미줄 덮인 어두운 숲 · 보통 (15초)"
+    },
+    {
+      "name": "트윈헤드 오우거",
+      "after": "twin_ogre_after.png",
+      "note": "바위 언덕 → 거대한 바위 골짜기 · 긺 (25초)"
+    },
+    {
+      "name": "거미 여왕",
+      "after": "spider_queen_after.png",
+      "note": "어두운 숲 → 고치가 매달린 거미 둥지 · 긺 (25초)"
+    },
+    {
+      "name": "숲 트롤",
+      "after": "troll_after.png",
+      "note": "숲 → 개울과 다리 밑 · 보통 (15초)"
+    },
+    {
+      "name": "고대 엔트",
+      "after": "ancient_ent_after.png",
+      "note": "불에 그을린 숲 → 오래된 거목 공터 · 긺 (25초)"
+    },
+    {
+      "name": "동굴의 사이클롭스",
+      "after": "cyclops_after.png",
+      "note": "숲 → 동굴 입구 → 어두운 동굴 안 · 긺 (25초) — 동굴 깊은 곳에서 자고 있음 — 몰래 다가가 첫 공격"
+    },
+    {
+      "name": "와이번",
+      "after": "wyvern_after.png",
+      "note": "숲 → 바위 절벽 · 보통 (15초)"
+    },
+    {
+      "name": "바실리스크",
+      "after": "basilisk_after.png",
+      "note": "숲 → 늪지 폐허 · 긺 (25초)"
+    },
+    {
+      "name": "레드 드래곤",
+      "after": "green_dragon_after.png",
+      "note": "불탄 숲 → 재가 날리는 폐허 → 용암이 비치는 동굴 앞 · 가장 긺 (40초) — 레드 드래곤이 동굴 앞에서 똬리를 틀고 잠들어 있음"
+    },
+    {
+      "name": "늑대인간 우두머리",
+      "after": "werewolf_after.png",
+      "note": "밤의 숲 · 보통 (15초)"
+    },
+    {
+      "name": "그리폰",
+      "after": "griffon_after.png",
+      "note": "산길 → 능선 위 둥지 · 긺 (25초)"
+    }
+  ]
+}
