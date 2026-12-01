@@ -1438,6 +1438,7 @@ h2 small, .looks h4 small, .mo-body h4 small { color: var(--muted); font-weight:
   <div class="jtabs" role="tablist"><button type="button" role="tab" class="ltab" data-lk="stance" aria-selected="false">자세</button><button type="button" role="tab" class="ltab" data-lk="hair" aria-selected="false">머리 스타일</button><button type="button" role="tab" class="ltab" data-lk="outfit" aria-selected="false">복장</button><button type="button" role="tab" class="ltab" data-lk="weapon" aria-selected="false">무기</button><button type="button" role="tab" class="ltab" data-lk="scenes" aria-selected="false">배경·탈것</button></div>
   <div id="looks-body" class="looks"></div>
 </section><style>
+.c-work { border-color: var(--s-run); color: var(--s-run); font-weight: 700; }
 .c-wait { border-color: var(--s-plan); color: var(--s-plan); font-weight: 700; }
 .rv .c-good, .rv .c-bad { font-weight: 700; }
 .rv-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 8px; }
@@ -1478,7 +1479,7 @@ details.rv[open] > summary::before { content: "▾"; }
 .rv-scroll img { display: block; max-width: none; image-rendering: pixelated; }
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
-  <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 검수 대기 0묶음 · 완료 2묶음 · 형식은 tools/dev_review.py 맨 위</small></h2>
+  <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 작업 중 1 · 검수 대기 0 · 완료 2 · 형식은 tools/dev_review.py 맨 위</small></h2>
   <div class="sks"><details class="sk rv" id="rv-lineup" data-k="lineup">
   <summary class="sk-h"><b>8직업 한 줄 비교</b><span class="chip c-good">검수 완료</span><span class="aux">완료 7</span><span class="op">review/lineup/ · 7개</span></summary>
   <p class="aux">왼쪽부터 방패전사·검사·망치전사·암살자·궁수·마법사·환술사·사제 · 게임 2배</p>
@@ -1490,6 +1491,10 @@ details.rv[open] > summary::before { content: "▾"; }
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">애프터<small>9장 · 실제 속도 0.5 · 0.5 · 0.09 · 0.09 · 0.09 · 0.167 · 0.167 · 0.167 · 0.167초</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/lineup/battle_move_after.png" data-cx="0" data-fw="560" data-fh="100" data-n="9" data-gap="0" data-axis="x" data-ms="90" data-k="1.0" data-w="5040" data-h="100" data-t="500,500,90,90,90,167,167,167,167" data-labels="전투 대기 1|전투 대기 2|사이 1|사이 2|사이 3|걷기 1|걷기 2|걷기 1|걷기 2" style="width:560px;height:100px"></div><figcaption class=rv-lab>전투 대기 1</figcaption></figure></div></div></div><div class="rv-item big"><p class="rv-name">이동→승리 (8직업)<span class="chip c-good">검수 완료</span></p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">애프터<small>9장 · 실제 속도 0.167 · 0.167 · 0.09 · 0.09 · 0.09 · 0.5 · 0.5 · 0.5 · 0.5초</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/lineup/move_victory_after.png" data-cx="0" data-fw="560" data-fh="100" data-n="9" data-gap="0" data-axis="x" data-ms="90" data-k="1.0" data-w="5040" data-h="100" data-t="167,167,90,90,90,500,500,500,500" data-labels="걷기 1|걷기 2|사이 1|사이 2|사이 3|승리 1|승리 2|승리 1|승리 2" style="width:560px;height:100px"></div><figcaption class=rv-lab>걷기 1</figcaption></figure></div></div></div><div class="rv-item big"><p class="rv-name">전투 대기→승리 (8직업)<span class="chip c-good">검수 완료</span></p>
   <div class="rv-anims"><div class="rv-arow"><span class="rv-side">애프터<small>9장 · 실제 속도 0.5 · 0.5 · 0.09 · 0.09 · 0.09 · 0.5 · 0.5 · 0.5 · 0.5초</small></span><figure class="rv-cell"><div class="rv-anim" data-src="review/lineup/battle_victory_after.png" data-cx="0" data-fw="560" data-fh="100" data-n="9" data-gap="0" data-axis="x" data-ms="90" data-k="1.0" data-w="5040" data-h="100" data-t="500,500,90,90,90,500,500,500,500" data-labels="전투 대기 1|전투 대기 2|사이 1|사이 2|사이 3|승리 1|승리 2|승리 1|승리 2" style="width:560px;height:100px"></div><figcaption class=rv-lab>전투 대기 1</figcaption></figure></div></div></div></div>
+</details><details class="sk rv" id="rv-dagger5" data-k="dagger5" open>
+  <summary class="sk-h"><b>비수 강하 Lv5: 돌아오는 길을 기술로 (두 안)</b><span class="chip c-work">작업 중</span><span class="aux">비수 강하 Lv5 세션</span><span class="op">review/dagger5/</span></summary>
+  <p class="aux">지금(두 번 강하) · A 그림자 질주 · B 공중제비 단검비 — 실제 전투 화면, 게임 2배</p>
+  <p class="aux">아직 그림이 없어요 — 다 찍으면 검수 대기로 바뀌어요.</p>
 </details><details class="sk rv" id="rv-horn" data-k="horn">
   <summary class="sk-h"><b>마족 뿔: 더듬이 → 뿔 (안 셋)</b><span class="chip c-good">검수 완료</span><span class="aux">완료 9</span><span class="op">review/horn/ · 9개</span></summary>
   <p class="aux">A랭크 마족 · 게임 2배 · 안 셋 중 하나 고르기</p>
