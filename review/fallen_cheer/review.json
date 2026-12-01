@@ -3,7 +3,7 @@
  "status": "검수 대기",
  "branch": "claude/fallen-cheer-0e97ee",
  "desc": "비포: 처치 뒤 용병이 뒤로 걸어감 | 애프터: 그 자리 그대로 + 맨 앞 용병이 쓰러진 몸 위로 폴짝폴짝 올라가 환호 · 게임 1배",
- "capture_note": "실제 사냥 --portrait --bounty=<id> --skiproute --mercgod --weapons=greatsword,big_shield,bow,mage_staff, 360×640 게임 1배·실제 속도, 위 40~280px만. 싸움이 붙고 3초 뒤 캡처 스크립트가 보스 체력을 1로(빨리 처치), 테스트 자동 확인(1.2초)을 막고 '클리어!'를 3.8초 띄움. 83ms마다 한 장. 비포 = main dcdae9f. 용병 모습은 실행마다 무작위. 캡처: side-session-notes/fallen_cheer_cap.gd",
+ "capture_note": "실제 사냥 --portrait --bounty=<id> --skiproute --mercgod --weapons=greatsword,big_shield,bow,mage_staff, 360×640 게임 1배·실제 속도, 위 40~280px만. 싸움이 붙고 3초 뒤 캡처 스크립트가 보스 체력을 1로(빨리 처치), 테스트 자동 확인(1.2초)을 막고 '클리어!'를 3.8초 띄움. 83ms마다 한 장. 비포 = main dcdae9f. 애프터 = 이 브랜치(boss-fix 합침: 엔트 '쪼개져 넘어진 고목', 랭크 승급 글 한 번만). 용병 모습은 실행마다 무작위. 캡처: side-session-notes/fallen_cheer_cap.gd",
  "items": [
   {
    "id": "ancient_ent",
@@ -175,7 +175,7 @@
     83,
     83
    ],
-   "note": "엔트(main의 옛 쓰러짐 그림, boss-fix의 '쓰러진 고목'과는 아직 안 합침) — 높이는 쓰러진 그림에서 바로 읽어서 새 그림을 합쳐도 따라감",
+   "note": "애프터는 새 쓰러짐(쪼개져 넘어진 고목) — 맨 앞 용병이 넘어진 줄기 위 평평한 곳으로 폴짝폴짝. 비포는 지금 main(옛 통째 90° 쓰러짐)",
    "status": "검수 대기"
   },
   {

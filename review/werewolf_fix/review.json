@@ -7,7 +7,7 @@
  "view_scale": 1,
  "scale": 1,
  "updated": "2026-12-02",
- "capture_note": "side-session-notes/night_boss2_cap.gd (boss_motion_cap.gd + 공중 페이즈 sky_*·--sky) --portrait --bounty=<id> --skiproute --mercgod --weapons=shield,blade,bow,relic, 60fps 고정, 67ms마다 한 장, 위 300px. 비포 = main 003dd60 (임시 worktree), 애프터 = 이 브랜치. 대상 체력 20배(쓰러짐은 첫 공격 뒤 2%). 전투 난수라 기술 시각·용병 반응은 조금씩 다름. 맞을 때(번쩍 + 1px 흔들림)는 그대로 — 모든 항목 안에 보임",
+ "capture_note": "side-session-notes/night_boss2_cap.gd (boss_motion_cap.gd + 공중 페이즈 sky_*·--sky) --portrait --bounty=<id> --skiproute --mercgod --weapons=shield,blade,bow,relic, 60fps 고정, 67ms마다 한 장, 위 300px. 비포 = main 003dd60 (임시 worktree), 애프터 = 이 브랜치. 대상 체력 20배(쓰러짐은 첫 공격 뒤 2%). 전투 난수라 기술 시각·용병 반응은 조금씩 다름. 맞을 때(번쩍 + 1px 흔들림)는 그대로 — 모든 항목 안에 보임 · 2차(사전 검수 반영): night_boss2_cap.gd --solo(늑대인간 무리 없이) · --after=8(브레스)",
  "items": [
   {
    "id": "werewolf_fix_fly",
@@ -67,7 +67,7 @@
     "예비 동작",
     "예비 동작",
     "예비 동작",
-    "타격",
+    "예비 동작",
     "타격",
     "타격",
     "타격",
@@ -87,7 +87,7 @@
     "효과",
     "효과"
    ],
-   "desc": "비포: 그림 전체가 9px 앞·8px 위로 부드럽게 뛰었다 돌아옴 · 애프터: p_crouch 웅크려 두 팔 뒤로 → p_leap 뛰어올라 두 팔을 듦 → p_slash 내려앉으며 할큄(흰 자국 두 장) → p_back 물러섬. 조각만 옮김, 팔 길이 그대로",
+   "desc": "비포: 그림 전체가 9px 앞·8px 위로 부드럽게 뛰었다 돌아옴 · 애프터: p_crouch 웅크려 두 팔 뒤로 → p_leap 뛰어올라 두 팔을 듦 → p_slash 내려앉으며 할큄(흰 자국 두 장) → p_back 물러섬. 조각만 옮김, 팔 길이 그대로 · 다시 찍음(2차): 함께 나온 늑대 무리를 지우고 늑대인간만 (--solo)",
    "status": "검수 대기",
    "branch": "claude/night-boss-2-362b2e"
   },
@@ -128,7 +128,7 @@
     "효과",
     "효과"
    ],
-   "desc": "비포: 웅크림·늘어남(크기)·기울기를 보간 · 애프터: c_crouch 낮게 웅크림 → c_hold 무릎을 꿇듯 더 낮게 버팀(예고 멈춤) → c_rake 튀어나가며 두 팔로 할큄(멈칫 3장) → c_after 휘두른 팔. B랭크: 맞는 순간 화면 3px 흔들림 + 맞은 용병 1px 튐 (번쩍임 없음). 앞으로 나갔다 오는 이동은 그대로(게임 타이밍)",
+   "desc": "비포: 웅크림·늘어남(크기)·기울기를 보간 · 애프터: c_crouch 낮게 웅크림 → c_hold 무릎을 꿇듯 더 낮게 버팀(예고 멈춤) → c_rake 튀어나가며 두 팔로 할큄(멈칫 3장) → c_after 휘두른 팔. B랭크: 맞는 순간 화면 3px 흔들림 + 맞은 용병 1px 튐 (번쩍임 없음). 앞으로 나갔다 오는 이동은 그대로(게임 타이밍) · 다시 찍음(2차): 함께 나온 늑대 무리를 지우고 늑대인간만 (--solo)",
    "status": "검수 대기",
    "branch": "claude/night-boss-2-362b2e"
   },

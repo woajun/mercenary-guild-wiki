@@ -11,7 +11,7 @@
   300
  ],
  "updated": "2026-12-02",
- "capture_note": "main.tscn 그대로 --portrait --bounty=<id> --skiproute --mercgod --weapons=shield,blade,bow,relic, 60fps 고정, 33ms(2프레임)마다 한 장. 대상 몬스터 체력 30배(쓰러짐 전까지), 현상금 대상 체력 50배(먼저 쓰러지면 무리가 달아나서). 쓰러짐은 공격·맞음을 찍은 뒤 체력 1 → 0.6초 안에 안 맞으면 게임 처치 흐름(take_damage → kill_monster)으로. 투석 고블린은 수배지에 없어 chief_0_2 싸움에 한 마리 들여보냄, 뒷줄이라 안 맞으면 맞음은 피해 1. 비포 = 003dd60, 애프터 = d086dab. 전투 난수라 비포·애프터의 용병 반응·시각은 조금 다름. 캡처: side-session-notes/normals_cap.gd · normals_cap_all.sh · normals_stage_sheet.gd",
+ "capture_note": "main.tscn 그대로 --portrait --bounty=<id> --skiproute --mercgod --weapons=shield,blade,bow,relic, 60fps 고정, 33ms(2프레임)마다 한 장. 대상 몬스터 체력 30배(쓰러짐 전까지), 현상금 대상 체력 50배(먼저 쓰러지면 무리가 달아나서). 쓰러짐은 공격·맞음을 찍은 뒤 체력 1 → 0.6초 안에 안 맞으면 게임 처치 흐름(take_damage → kill_monster)으로. 투석 고블린은 수배지에 없어 chief_0_2 싸움에 한 마리 들여보냄, 뒷줄이라 안 맞으면 맞음은 피해 1. 비포 = 003dd60, 애프터 = d086dab (뿔토끼·고블린·투석 고블린·새끼 거미는 쓰러짐 고친 5751ce4로 다시 찍음). 전투 난수라 비포·애프터의 용병 반응·시각은 조금 다름. 캡처: side-session-notes/normals_cap.gd · normals_cap_all.sh · normals_stage_sheet.gd",
  "items": [
   {
    "id": "stages",
@@ -32,7 +32,7 @@
    "desc": "줄: 뿔토끼 · 슬라임 · 꼬마 슬라임 · 고블린 · 투석 고블린 · 숲 늑대 · 새끼 거미. 비포의 쓰러짐 열은 실제 게임에선 보이지 않음 (처치되면 바로 사라짐)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "horn_rabbit_appear",
@@ -122,7 +122,7 @@
    "desc": "걷기 그림은 그대로 (2장). 몸이 뜨는 1px를 발 든 장에 맞춤 (비포는 따로 도는 8Hz라 걸음과 어긋나 덜컥임)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "horn_rabbit_attack",
@@ -188,7 +188,7 @@
    "desc": "비포: 몸 통째 부드럽게 미끄러져 7px 돌진(1px씩 보간) · 애프터: 웅크림(몸 1px 낮춤·귀 뒤로) → 뛰어듦(앞발 앞·뒷발 뒤로 뻗고 2px 뜸) → 들이받음(뿔 앞, 발밑 흙먼지 1px 점) → 돌아옴, 장면 4장",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "horn_rabbit_hit",
@@ -238,7 +238,7 @@
    "desc": "비포: 흰 번쩍임 + 1px 좌우 떨림(50Hz) · 애프터: 흰 번쩍임 + 반 걸음 뒤로 움찔 한 장 (떨림 없음, 뿔토끼는 귀를 눕힘·늑대는 고개를 쳐듦). 밀려나는 거리(넉백)는 게임 그대로",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "horn_rabbit_death",
@@ -301,10 +301,10 @@
     "쓰러짐",
     "쓰러짐"
    ],
-   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 옆으로 털썩: 움찔(눈 감음) → 발 거두고 낮춤·귀 늘어짐 → 털썩(흙먼지) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
+   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 털썩 엎드림: 움찔(귀 눕힘) → 발 거두고 1px 낮춤·귀를 등 위에 가로로 납작(기울이지 않음, 눈 감음) → 흙먼지 → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "slime_appear",
@@ -938,7 +938,7 @@
    "desc": "걷기 그림은 그대로 (2장). 몸이 뜨는 1px를 발 든 장에 맞춤 (비포는 따로 도는 8Hz라 걸음과 어긋나 덜컥임)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_attack",
@@ -1004,7 +1004,7 @@
    "desc": "비포: 창이 부드럽게 앞뒤로 미끄러지고 몸이 2px 보간 · 애프터: 창 당김 → 내지름 → 끝까지 뻗고 머묾 → 반쯤 거둠, 몸은 반 걸음씩 (장면 고정)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_hit",
@@ -1054,7 +1054,7 @@
    "desc": "비포: 흰 번쩍임 + 1px 좌우 떨림(50Hz) · 애프터: 흰 번쩍임 + 반 걸음 뒤로 움찔 한 장 (떨림 없음, 뿔토끼는 귀를 눕힘·늑대는 고개를 쳐듦). 밀려나는 거리(넉백)는 게임 그대로",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_death",
@@ -1117,10 +1117,10 @@
     "쓰러짐",
     "쓰러짐"
    ],
-   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 움찔 → 무릎 꿇음(창을 앞 땅에 떨굼) → 뒤로 누움(흙먼지) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
+   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 움찔(창은 손에 쥔 채) → 무릎 꿇음(창을 앞 땅에 떨굼) → 주저앉아 고개 떨굼(흙먼지, 돌리지 않고 조각만 내림) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_slinger_appear",
@@ -1210,7 +1210,7 @@
    "desc": "걷기 그림은 그대로 (2장). 몸이 뜨는 1px를 발 든 장에 맞춤 (비포는 따로 도는 8Hz라 걸음과 어긋나 덜컥임)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_slinger_attack",
@@ -1276,7 +1276,7 @@
    "desc": "비포: 손의 돌이 곡선으로 미끄러지고, 던진 뒤에도 손에 돌이 남아 같은 돌이 둘 · 애프터: 돌을 어깨 뒤로 → 휘둘러 놓음 → 빈손 (다 끝나면 다시 쥠)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_slinger_hit",
@@ -1326,7 +1326,7 @@
    "desc": "비포: 흰 번쩍임 + 1px 좌우 떨림(50Hz) · 애프터: 흰 번쩍임 + 반 걸음 뒤로 움찔 한 장 (떨림 없음, 뿔토끼는 귀를 눕힘·늑대는 고개를 쳐듦). 밀려나는 거리(넉백)는 게임 그대로",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "goblin_slinger_death",
@@ -1389,10 +1389,10 @@
     "쓰러짐",
     "쓰러짐"
    ],
-   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 움찔 → 무릎 꿇음(돌을 떨굼) → 뒤로 누움(흙먼지) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
+   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 움찔(돌은 손에) → 무릎 꿇음(돌을 떨굼) → 주저앉아 고개 떨굼(흙먼지, 돌리지 않음) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "forest_wolf_appear",
@@ -1754,7 +1754,7 @@
    "desc": "걷기 그림은 그대로 (2장). 몸이 뜨는 1px를 발 든 장에 맞춤 (비포는 따로 도는 8Hz라 걸음과 어긋나 덜컥임)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "spiderling_attack",
@@ -1820,7 +1820,7 @@
    "desc": "비포: 몸 통째 3px 부드럽게 앞뒤 · 애프터: 앞발 끝을 듦(다리 길이 그대로) → 엄니 내밀고 뛰어듦 → 묾 → 돌아옴",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "spiderling_hit",
@@ -1870,7 +1870,7 @@
    "desc": "비포: 흰 번쩍임 + 1px 좌우 떨림(50Hz) · 애프터: 흰 번쩍임 + 반 걸음 뒤로 움찔 한 장 (떨림 없음, 뿔토끼는 귀를 눕힘·늑대는 고개를 쳐듦). 밀려나는 거리(넉백)는 게임 그대로",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   },
   {
    "id": "spiderling_death",
@@ -1933,10 +1933,10 @@
     "쓰러짐",
     "쓰러짐"
    ],
-   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 다리 오므림(공중) → 땅에 털썩 → 흙먼지 → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
+   "desc": "비포: 처치되는 순간 한 장에 사라짐 · 애프터: 움찔(다리 그대로) → 무릎 꺾여 반쯤 접힘 → 배를 땅에 대고 다리를 옆으로 늘어뜨림(흙먼지) → 반투명 → 사라짐 (0.5초, 장면 4장, 흙먼지는 1px 점 몇 개)",
    "status": "검수 대기",
    "branch": "claude/night-normals-fix-968e03",
-   "commit": "d086dab"
+   "commit": "5751ce4"
   }
  ]
 }
