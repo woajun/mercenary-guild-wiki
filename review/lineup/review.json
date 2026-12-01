@@ -1,0 +1,70 @@
+{
+ "title": "8직업 한 줄 비교",
+ "status": "검수 대기",
+ "desc": "왼쪽부터 방패전사·검사·망치전사·암살자·궁수·마법사·환술사·사제 (인간 C랭크, 게임 2배). merc-1~4 브랜치를 임시로 합친 상태에서 찍음 (main에는 합치지 않음). 모두 같은 순간에 자세를 바꿔 같은 박자: 사이 그림은 0.09초마다, 사이 그림이 2장인 직업은 3번째 칸에서 이미 도착. 전환 뒤 반복 2장을 두 번.",
+ "branches": {
+  "merc-1": "claude/merc-1-260d65 0931a68",
+  "merc-2": "claude/merc-2-3f5496 a67c60c",
+  "merc-3": "claude/merc-3-6c8ed5 1fd589b",
+  "merc-4": "claude/merc-4-235dca e71b359"
+ },
+ "items": [
+  {
+   "id": "lineup_victory",
+   "name": "이동→승리, 승리 반복 (8직업)",
+   "after": "victory_after.png",
+   "frames": 8,
+   "fw": 560,
+   "fh": 100,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "승리 1",
+    "승리 2",
+    "승리 1",
+    "승리 2"
+   ],
+   "status": "검수 대기"
+  },
+  {
+   "id": "lineup_battle",
+   "name": "이동→전투 대기, 전투 대기 반복 (8직업)",
+   "after": "battle_after.png",
+   "frames": 8,
+   "fw": 560,
+   "fh": 100,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "전투 대기 1",
+    "전투 대기 2",
+    "전투 대기 1",
+    "전투 대기 2"
+   ],
+   "status": "검수 대기"
+  },
+  {
+   "id": "lineup_move",
+   "name": "이동 걷기 (8직업)",
+   "after": "move_after.png",
+   "frames": 2,
+   "fw": 560,
+   "fh": 100,
+   "hold": 167,
+   "step": 90,
+   "labels": [
+    "걷기 1",
+    "걷기 2"
+   ],
+   "status": "검수 대기"
+  }
+ ]
+}
