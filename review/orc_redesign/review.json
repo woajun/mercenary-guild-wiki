@@ -1,0 +1,17 @@
+{
+  "title": "오크 디자인 개편",
+  "status": "검수 대기",
+  "by": "밤 보스 3 (오크) 세션",
+  "note": "'까까머리 좀비 같다' → 튼튼하고 거친 전사로. 잿빛 초록 대머리를 없애고: 짙고 건강한 초록 살, 튀어나온 아래턱과 위로 솟은 두 엄니, 모히칸(족장은 상투 + 뼈 고리), 굽은 등과 털 망토가 솟은 어깨·뼈 어깨받이, 가죽 끈·이빨 목걸이·털 허리치마, 고기칼 도끼. 족장: 더 큰 몸, 털 망토, 붉은 전투 칠, 금 고리 낀 긴 엄니. 사람형 몸(_compose_merc) 위에 오크 부위만 덧그림 (용병 그림 그대로), 도트 밀도 그대로",
+  "desc": "오크 · 오크 족장 (우두머리 오크·트윈헤드 오우거 무리도 같은 그림)",
+  "view_scale": 1,
+  "scale": 1,
+  "updated": "2026-12-02",
+  "capture_note": "서 있기: Unit 한 줄 (게임 2배, 정지), 왼쪽부터 고블린(크기 비교) · 오크 · 오크(걷기 두 번째 장) · 오크 족장 · 오크 족장(걷기). 전투: 실제 사냥 --bounty=orc_chief --skiproute --portrait, 족장 평소 공격 직전 한 장, 전투 칸 위 300px, 게임 1배. 비포 = main 003dd60, 애프터 = 브랜치 claude/night-boss-3-orc-756f14 d0d6b9f. 캡처 스크립트: side-session-notes/night-boss-3-orc/orc_lineup_cap.gd · motion_cap.gd",
+  "items": [
+    {"id": "orc_stand", "name": "서 있기 (게임 2배)", "before": "lineup_before.png", "after": "lineup_after.png", "scale": 2, "view_scale": 2, "status": "검수 대기",
+     "desc": "비포: 잿빛 초록 살에 까만 짧은 머리, 엄니는 입 안 점 몇 개, 족장은 뼈 뿔 투구 · 애프터: 짙은 초록, 아래턱이 앞으로 나와 두 엄니가 윗입술 밖으로, 모히칸 갈기(톱니), 고개를 앞으로 숙인 굽은 자세, 털 망토가 뒷목까지 솟은 어깨 + 뼈 어깨받이, 털 허리치마, 고기칼 도끼. 족장: 상투·뼈 고리, 눈가·뺨·가슴 붉은 칠, 엄니 금 고리, 긴 털 망토"},
+    {"id": "orc_battle", "name": "전투 장면 (게임 1배)", "before": "battle_before.png", "after": "battle_after.png", "scale": 1, "view_scale": 1, "status": "검수 대기",
+     "desc": "오크 족장 + 오크 둘 대 용병 넷 (실제 사냥 화면)"}
+  ]
+}

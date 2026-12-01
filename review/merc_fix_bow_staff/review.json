@@ -4,7 +4,7 @@
   "by": "night-merc-3 (궁수·마법사)",
   "branch": "claude/night-merc-3-e79856",
   "desc": "왼쪽 지금 · 오른쪽 고친 것 · 실제 사냥(늑대 탄 고블린) · 게임 1배 · 실제 속도(67ms마다 한 장) · 전투 부분만 (게임 y40~270)",
-  "capture_note": "tools/skill_motion_cap.gd 그대로 (--bounty=wolf_rider --skiproute --mercgod, 파티 방패·대형검·대상·성서, 몬스터 체력 20배). before = main 003dd60, after = claude/night-merc-3-e79856. 용병 모습은 실행마다 무작위. 짧은 쪽은 마지막 장 되풀이.",
+  "capture_note": "tools/skill_motion_cap.gd 그대로 (--bounty=wolf_rider --skiproute --mercgod, 파티 방패·대형검·대상·성서, 몬스터 체력 20배). before = main 003dd60, after = claude/night-merc-3-e79856 59dcf17. 용병 모습은 실행마다 무작위. 짧은 쪽은 마지막 장 되풀이.",
   "view_scale": 1,
   "scale": 1,
   "group": "용병 모션",
@@ -755,5 +755,6 @@
       "desc": "Lv1: 캐스팅 3초, 불바다 없음",
       "status": "검수 대기"
     }
-  ]
+  ],
+  "commit": "59dcf17"
 }
