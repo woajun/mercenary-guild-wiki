@@ -188,13 +188,75 @@ body:not(.show-pending) .pending { display: none; }
 .tools { display: flex; gap: 8px; flex-wrap: wrap; }
 .tools button { font: inherit; font-size: 13px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
 .tools button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+/* ===== 한 가지 규칙 (PC 820px 기준) =====
+   제목: 페이지 22 · 섹션 20 · 카드 16 굵게 / 본문 14 / 핵심 수치 줄 13 본문색 / 보조 글 12.5 회색 / 칩 12 한 모양 */
+body { font-size: 14px; line-height: 1.6; }
+.wrap { max-width: 980px; padding: 10px 20px 48px; gap: 14px; }
+header { border-bottom-width: 1px; padding-bottom: 6px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+h1 { font-size: 22px; }
+.meta { font-size: 12.5px; }
+.tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding: 6px 0; gap: 4px; }
+.tab { flex: none; font-size: 13px; padding: 2px 10px; }
+.filters { margin-top: -8px; }
+.filters button { font-size: 12.5px; padding: 1px 9px; }
+h2 { font-size: 20px; margin: 0 0 4px; }
+h2 small { font-size: 12.5px; }
+.group { gap: 6px; scroll-margin-top: 44px; }
+.group + .group { padding-top: 14px; }
+.jtabs, .btabs { top: var(--tabs-h, 40px); padding: 4px 0; margin: 0 0 6px; gap: 4px; }
+.jtab, .btab, .ltab { font: inherit; font-size: 13px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.jtab .ic { width: 20px; height: 20px; }
+.ltab[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+/* 카드: 같은 테두리·여백. 제목 줄 = [아이콘] 제목 · 칩들 ……… 오른쪽 끝 정보 · 버튼 (한 줄, 같은 높이) */
+.sks { gap: 10px; padding: 10px; }
+.sk, .note { border-radius: 6px; }
+.sk { padding: 10px 12px; }
+.sk-h, .note.job > summary { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; margin: 0 0 6px; min-height: 26px; }
+.note.job > summary { margin: 0; padding: 8px 12px; }
+.sk-h b, .mon .sk-h b, .ct, .note .title { font-size: 16px; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.sk-h .ic, .job .ic { width: 26px; height: 26px; }
+.sk-h .op, .note.job > summary .kv:last-of-type { margin-left: auto; }
+.sk-h .mo-hint, .note.job > summary .mo-hint { margin-left: 8px; }
+.kv { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; white-space: nowrap; }
+.kv .k { color: var(--muted); font-size: 12.5px; }
+/* 칩: 태그·약점·특징·종류·스탯 — 모두 12px, 높이 18px, 둥근 알약 */
+.kd, .ef, .st, .chip, .bf, .pending, .ask, .mo-hint, .op.rk { font-size: 12px; line-height: 18px; padding: 0 8px; border-radius: 999px; border-width: 1px; white-space: nowrap; font-weight: 500; }
+.st { border: 1px solid transparent; font-weight: 700; }
+.ef { margin-right: 4px; }
+.mo-hint { font-weight: 400; }
+/* 핵심 수치 줄: 본문색 13px, 숫자 굵게 */
+.st2, .bmeta { font-size: 13px; color: var(--fg); }
+.st2 b, .bmeta b { font-weight: 700; }
+/* 보조 글: 회색 12.5px — 스탯 예시·고정 수치·길드 메모·현상금 줄 */
+.fx, .gd, .muted, .op, .count, .rn { font-size: 12.5px; color: var(--muted); }
+.fx { margin: 6px 0 0; line-height: 1.5; }
+.fx.sub b { color: var(--fg); }
+/* ★ 기믹: 작은 목록 */
+.tips { margin: 6px 0 0; padding-left: 1.3em; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.tips li { margin: 1px 0; }
+.tips li::marker { font-size: 11px; }
+/* 표: 머리는 회색 12px, 단계·수치 칸은 내용 폭만큼 오른쪽 정렬, 설명 칸이 나머지 */
+.sk table { font-size: 13px; }
+.sk thead th { font-size: 12px; color: var(--muted); font-weight: 400; }
+.sk th, .sk td { padding: 3px 8px; vertical-align: top; }
+.sk th.lv { width: 1%; text-align: right; color: var(--muted); font-weight: 400; }
+.sk .nm, .sk td.dm { width: 1%; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sk td.eff, .sk th.eff { width: auto; white-space: normal; min-width: 0; }
+.mh { gap: 12px; margin-bottom: 6px; }
+.mimg { width: 80px; height: 80px; }
+.looks { display: grid; gap: 4px; }
+.mh > div { flex: 1; min-width: 0; }
+.mon .sk-h .mo-hint { margin-left: auto; }
+.looks h4 { margin: 10px 0 6px; font-size: 15px; }
+.looks h4 small, .mo-body h4 small { font-weight: 400; color: var(--muted); font-size: 12.5px; }
 </style>
 <div class="wrap">
   <header>
     <h1>개발 노트</h1>
     <div class="meta"><span>용병단 키우기 · 노트 36개</span><span>갱신 2026-12-01</span><button id="next-new" type="button" hidden>새 줄 <b></b>개 ↓</button><a href="./play/">게임</a></div>
   </header>
-  <nav class="tabs" aria-label="주제"><a class="tab" href="#" data-topic="" aria-current="true">전체</a><a class="tab" href="#t-원칙" data-topic="원칙">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-재능" data-topic="재능">재능<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병" data-topic="용병">용병<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-시장" data-topic="시장">시장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기">결정 대기<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 목록" data-topic="스킬 목록">스킬 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-몬스터 목록" data-topic="몬스터 목록">몬스터 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금 목록" data-topic="현상금 목록">현상금 목록<i class="dot" aria-hidden="true"></i></a></nav>
+  <nav class="tabs" aria-label="주제"><a class="tab" href="#" data-topic="" aria-current="true">전체</a><a class="tab" href="#t-원칙" data-topic="원칙">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-재능" data-topic="재능">재능<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병" data-topic="용병">용병<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-시장" data-topic="시장">시장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기">결정 대기<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 목록" data-topic="스킬 목록">스킬 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-몬스터 목록" data-topic="몬스터 목록">몬스터 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금 목록" data-topic="현상금 목록">현상금 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-외형" data-topic="외형">외형<i class="dot" aria-hidden="true"></i></a></nav>
   <div class="filters" role="group" aria-label="보기"><button data-f="" aria-pressed="true">전체</button><button data-f="pending" aria-pressed="false">적용 전 <b></b></button></div>
 
   
@@ -429,259 +491,259 @@ body:not(.show-pending) .pending { display: none; }
 <section class="group" id="t-스킬 목록" aria-labelledby="h-스킬 목록">
   <h2 id="h-스킬 목록">스킬 목록 <small>게임 데이터에서 자동 · 기믹은 data/skill_notes.json</small></h2>
   <div class="jtabs" role="tablist"><button type="button" role="tab" class="jtab" data-job="shield" aria-selected="true"><img class="ic" src="dev_icons/w_big_shield.png" alt="">방패전사</button><button type="button" role="tab" class="jtab" data-job="blade" aria-selected="false"><img class="ic" src="dev_icons/w_greatsword.png" alt="">검사</button><button type="button" role="tab" class="jtab" data-job="blunt" aria-selected="false"><img class="ic" src="dev_icons/w_rune_hammer.png" alt="">망치전사</button><button type="button" role="tab" class="jtab" data-job="dagger" aria-selected="false"><img class="ic" src="dev_icons/w_dual_blades.png" alt="">암살자</button><button type="button" role="tab" class="jtab" data-job="bow" aria-selected="false"><img class="ic" src="dev_icons/w_bow.png" alt="">궁수</button><button type="button" role="tab" class="jtab" data-job="staff" aria-selected="false"><img class="ic" src="dev_icons/w_mage_staff.png" alt="">마법사</button><button type="button" role="tab" class="jtab" data-job="rod" aria-selected="false"><img class="ic" src="dev_icons/w_alchemy_rod.png" alt="">환술사</button><button type="button" role="tab" class="jtab" data-job="relic" aria-selected="false"><img class="ic" src="dev_icons/w_holy_book.png" alt="">사제</button></div>
-  <details class="note job" open data-job="shield"><summary><img class="ic" src="dev_icons/w_big_shield.png" alt=""><b>방패전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
+  <details class="note job" open data-job="shield"><summary><img class="ic" src="dev_icons/w_big_shield.png" alt=""><b class="ct">방패전사</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-str">힘</span></span><span class="kv"><span class="k">스킬</span>4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_block">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_block.png" alt=""><b>막기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_block.png" alt=""><b>막기</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">자신</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>막는 양</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">다음 공격 하나를 막는다</td><td>3.5초</td><td>50%</td></tr><tr><th class="lv">2단계</th><td class="eff">더 많이 막는다</td><td>3.25초</td><td>55%</td></tr><tr><th class="lv">3단계</th><td class="eff">막은 적을 밀쳐낸다</td><td>3초</td><td>60%</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 막는다</td><td>2.75초</td><td>65%</td></tr><tr><th class="lv">5단계</th><td class="eff">막는 순간 옆 아군도 잠깐 보호한다</td><td>2.5초</td><td>70%</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">막는 양</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">3.5초</td><td class="nm">50%</td><td class="eff">다음 공격 하나를 막는다</td></tr><tr><th class="lv">2</th><td class="nm">3.25초</td><td class="nm">55%</td><td class="eff">더 많이 막는다</td></tr><tr><th class="lv">3</th><td class="nm">3초</td><td class="nm">60%</td><td class="eff">막은 적을 밀쳐낸다</td></tr><tr><th class="lv">4</th><td class="nm">2.75초</td><td class="nm">65%</td><td class="eff">더 자주 막는다</td></tr><tr><th class="lv">5</th><td class="nm">2.5초</td><td class="nm">70%</td><td class="eff">막는 순간 옆 아군도 잠깐 보호한다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 2칸</p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>Lv이 올라도 끝까지 0은 안 됨 (Lv1 50% → Lv5 70%)</li><li>밀쳐내기는 Lv3부터</li><li>자동: 막기가 꺼져 있고 앞에 적이 있을 때</li><li>지속 피해는 못 줄임</li></ul>
 </div><div class="sk" id="sk-ground_slam">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_ground_slam.png" alt=""><b>지면 강타</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_ground_slam.png" alt=""><b>지면 강타</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">땅을 내리쳐 앞의 적을 기절시킨다</td><td class="dm"><b>5</b></td><td>12초</td><td>1.2초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>6</b></td><td>10초</td><td>1.4초</td></tr><tr><th class="lv">3단계</th><td class="eff">기절이 길어진다</td><td class="dm"><b>8</b></td><td>8초</td><td>1.6초</td></tr><tr><th class="lv">4단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>10</b></td><td>7초</td><td>1.8초</td></tr><tr><th class="lv">5단계</th><td class="eff">땅속에 숨은 적까지 끌어낸다</td><td class="dm"><b>11</b></td><td>6초</td><td>2초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 방패전사의 5단계 피해 11 → <b>24</b></p>
-  <p class="fx">고정: 사거리 5칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">기절</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>5</b></td><td class="nm">12초</td><td class="nm">1.2초</td><td class="eff">땅을 내리쳐 앞의 적을 기절시킨다</td></tr><tr><th class="lv">2</th><td class="dm"><b>6</b></td><td class="nm">10초</td><td class="nm">1.4초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>8</b></td><td class="nm">8초</td><td class="nm">1.6초</td><td class="eff">기절이 길어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>10</b></td><td class="nm">7초</td><td class="nm">1.8초</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>11</b></td><td class="nm">6초</td><td class="nm">2초</td><td class="eff">땅속에 숨은 적까지 끌어낸다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 방패전사의 5단계 피해 11 → <b>24</b></p>
+  <p class="fx">고정 수치 · 사거리 5칸</p>
   <ul class="tips"><li>Lv5: 땅속에 숨은 적(모래 웜)을 끌어냄</li></ul>
 </div><div class="sk" id="sk-w_giant">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_giant.png" alt=""><b>거대화</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_giant.png" alt=""><b>거대화</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">자신</span><span class="ef">강화</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>받는 피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">몸이 커져 받는 피해가 줄고 적이 나를 노린다</td><td>24초</td><td>−30%</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 커진다</td><td>23초</td><td>−32%</td></tr><tr><th class="lv">3단계</th><td class="eff">커지는 순간 주변 적을 밀쳐낸다</td><td>22초</td><td>−35%</td></tr><tr><th class="lv">4단계</th><td class="eff">받는 피해가 더 줄어든다</td><td>21초</td><td>−38%</td></tr><tr><th class="lv">5단계</th><td class="eff">커진 동안 맞을 때마다 체력이 조금씩 찬다</td><td>20초</td><td>−40%</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">받는 피해</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">24초</td><td class="nm">−30%</td><td class="eff">몸이 커져 받는 피해가 줄고 적이 나를 노린다</td></tr><tr><th class="lv">2</th><td class="nm">23초</td><td class="nm">−32%</td><td class="eff">더 오래 커진다</td></tr><tr><th class="lv">3</th><td class="nm">22초</td><td class="nm">−35%</td><td class="eff">커지는 순간 주변 적을 밀쳐낸다</td></tr><tr><th class="lv">4</th><td class="nm">21초</td><td class="nm">−38%</td><td class="eff">받는 피해가 더 줄어든다</td></tr><tr><th class="lv">5</th><td class="nm">20초</td><td class="nm">−40%</td><td class="eff">커진 동안 맞을 때마다 체력이 조금씩 찬다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 3칸 · 지속 6초</p>
+  <p class="fx">고정 수치 · 사거리 3칸 · 지속 6초</p>
   <ul class="tips"><li>커진 동안 근처 적이 이 용병을 노림(도발)</li></ul>
 </div><div class="sk" id="sk-w_intercept">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_intercept.png" alt=""><b>가로막기</b><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_intercept.png" alt=""><b>가로막기</b><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">자신</span></div>
   <div class="gd"><span class="gl ok">막음</span><span class="gc ok">투사체</span><span class="gc ok">광선</span></div>
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>지속</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">동료를 노린 원거리 공격을 대신 막는다</td><td>14초</td><td>4초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 막는다</td><td>13초</td><td>4.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">막은 공격의 피해를 더 줄인다</td><td>12초</td><td>5초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>11초</td><td>5.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">막아 낸 공격 하나마다 쏜 적에게 되쏜다</td><td>10초</td><td>6초</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">지속</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">14초</td><td class="nm">4초</td><td class="eff">동료를 노린 원거리 공격을 대신 막는다</td></tr><tr><th class="lv">2</th><td class="nm">13초</td><td class="nm">4.5초</td><td class="eff">더 오래 막는다</td></tr><tr><th class="lv">3</th><td class="nm">12초</td><td class="nm">5초</td><td class="eff">막은 공격의 피해를 더 줄인다</td></tr><tr><th class="lv">4</th><td class="nm">11초</td><td class="nm">5.5초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">10초</td><td class="nm">6초</td><td class="eff">막아 낸 공격 하나마다 쏜 적에게 되쏜다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 10칸</p>
+  <p class="fx">고정 수치 · 사거리 10칸</p>
   <ul class="tips"><li>동료를 노린 원거리 공격·광선·투사체를 대신 맞음 — 후열 지키기</li><li>막을 때마다 그 길목으로 폴짝 점프해 공중에서 막음</li><li>자동: 알아챈 원거리 몬스터, 또는 던지기·거미줄·노려보기·깃털 기술을 가진 적이 있을 때 (동료가 있을 때만)</li><li>뿌리 묶기(땅속)·급강하·전원 기술은 못 막음</li><li>Lv3: 막는 동안 받는 피해 −20%</li></ul>
-</div></div></details><details class="note job" open data-job="blade"><summary><img class="ic" src="dev_icons/w_greatsword.png" alt=""><b>검사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="blade"><summary><img class="ic" src="dev_icons/w_greatsword.png" alt=""><b class="ct">검사</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-str">힘</span></span><span class="kv"><span class="k">스킬</span>4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_cleave">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleave.png" alt=""><b>베기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleave.png" alt=""><b>베기</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">앞의 적을 벤다</td><td class="dm"><b>18</b></td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>21</b></td><td>2.75초</td></tr><tr><th class="lv">3단계</th><td class="eff">맞은 적이 살짝 밀려난다</td><td class="dm"><b>24</b></td><td>2.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 더 강해진다</td><td class="dm"><b>29</b></td><td>2.25초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 번 더 베어 낸다</td><td class="dm"><b>33</b></td><td>2초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>18</b></td><td class="nm">3초</td><td class="eff">앞의 적을 벤다</td></tr><tr><th class="lv">2</th><td class="dm"><b>21</b></td><td class="nm">2.75초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>24</b></td><td class="nm">2.5초</td><td class="eff">맞은 적이 살짝 밀려난다</td></tr><tr><th class="lv">4</th><td class="dm"><b>29</b></td><td class="nm">2.25초</td><td class="eff">피해가 더 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>33</b></td><td class="nm">2초</td><td class="eff">한 번 더 베어 낸다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>대상: 앞 2.5칸 안 적 모두</li><li>Lv3: 맞은 적이 살짝 밀려남 / Lv5: 0.2초 뒤 같은 위력으로 한 번 더</li></ul>
 </div><div class="sk" id="sk-w_stab">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_stab.png" alt=""><b>찌르기</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_stab.png" alt=""><b>찌르기</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">앞의 적 하나를 깊게 찌른다</td><td class="dm"><b>22</b></td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 자주 찌른다</td><td class="dm"><b>24</b></td><td>2.75초</td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>26</b></td><td>2.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>29</b></td><td>2.25초</td></tr><tr><th class="lv">5단계</th><td class="eff">뒤의 적까지 꿰뚫는다</td><td class="dm"><b>31</b></td><td>2초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 31 → <b>68</b></p>
-  <p class="fx">고정: 사거리 2칸 · 치명 +10%</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>22</b></td><td class="nm">3초</td><td class="eff">앞의 적 하나를 깊게 찌른다</td></tr><tr><th class="lv">2</th><td class="dm"><b>24</b></td><td class="nm">2.75초</td><td class="eff">더 자주 찌른다</td></tr><tr><th class="lv">3</th><td class="dm"><b>26</b></td><td class="nm">2.5초</td><td class="eff">치명타가 잘 난다</td></tr><tr><th class="lv">4</th><td class="dm"><b>29</b></td><td class="nm">2.25초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>31</b></td><td class="nm">2초</td><td class="eff">뒤의 적까지 꿰뚫는다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 31 → <b>68</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸 · 치명 +10%</p>
   <ul class="tips"><li>대상: 가장 가까운 앞 적 하나</li><li>치명타 10%, Lv3부터 +15%p</li><li>Lv5: 바로 뒤 1.5칸 안 한 마리도 같은 위력으로</li></ul>
 </div><div class="sk" id="sk-whirl">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_whirl.png" alt=""><b>회전베기</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_whirl.png" alt=""><b>회전베기</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">돌며 주변 적을 모두 벤다</td><td class="dm"><b>16</b></td><td>6초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>20</b></td><td>5초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>24</b></td><td>4초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 돈다</td><td class="dm"><b>29</b></td><td>3.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 바퀴 더 돈다</td><td class="dm"><b>33</b></td><td>3초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>16</b></td><td class="nm">6초</td><td class="eff">돌며 주변 적을 모두 벤다</td></tr><tr><th class="lv">2</th><td class="dm"><b>20</b></td><td class="nm">5초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>24</b></td><td class="nm">4초</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>29</b></td><td class="nm">3.5초</td><td class="eff">더 자주 돈다</td></tr><tr><th class="lv">5</th><td class="dm"><b>33</b></td><td class="nm">3초</td><td class="eff">한 바퀴 더 돈다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 33 → <b>73</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>대상: 앞뒤 2.5칸 안 적 모두 — 뒤로 돌아온 적도 벰</li><li>Lv3: 범위 ×1.3 / Lv5: 0.25초 뒤 한 바퀴 더</li></ul>
 </div><div class="sk" id="sk-w_parry">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_parry.png" alt=""><b>받아치기</b><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_parry.png" alt=""><b>받아치기</b><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
   <div class="gd"><span class="gl ok">막음</span><span class="gc ok">근접</span><span class="gc ok">땅속</span></div>
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>자세</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">공격을 쳐내고 바로 반격한다</td><td class="dm"><b>33</b></td><td>8초</td><td>0.5초</td></tr><tr><th class="lv">2단계</th><td class="eff">자세가 조금 길어진다</td><td class="dm"><b>36</b></td><td>7.5초</td><td>0.55초</td></tr><tr><th class="lv">3단계</th><td class="eff">반격이 강해진다</td><td class="dm"><b>38</b></td><td>7초</td><td>0.6초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>41</b></td><td>6.5초</td><td>0.65초</td></tr><tr><th class="lv">5단계</th><td class="eff">받아친 공격의 피해를 그대로 돌려준다</td><td class="dm"><b>44</b></td><td>6초</td><td>0.7초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 44 → <b>97</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">자세</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>33</b></td><td class="nm">8초</td><td class="nm">0.5초</td><td class="eff">공격을 쳐내고 바로 반격한다</td></tr><tr><th class="lv">2</th><td class="dm"><b>36</b></td><td class="nm">7.5초</td><td class="nm">0.55초</td><td class="eff">자세가 조금 길어진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>38</b></td><td class="nm">7초</td><td class="nm">0.6초</td><td class="eff">반격이 강해진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>41</b></td><td class="nm">6.5초</td><td class="nm">0.65초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="dm"><b>44</b></td><td class="nm">6초</td><td class="nm">0.7초</td><td class="eff">받아친 공격의 피해를 그대로 돌려준다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 민첩 1점마다 +1%. 예) 힘 30·민첩 30인 검사의 5단계 피해 44 → <b>97</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>보스 기술이 들어오기 직전 약 0.5초에 써야 쳐냄, 어긋나면 쿨만 돎</li><li>자동이면 그 기술이 나를 노리고 위 칸(막음)에 해당할 때만 씀</li><li>나를 노린 근접·땅속 한 방이면 효과가 무엇이든 쳐냄 — 뿌리 묶기도 (적용 전)</li></ul>
-</div></div></details><details class="note job" open data-job="blunt"><summary><img class="ic" src="dev_icons/w_rune_hammer.png" alt=""><b>망치전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 3개</span></summary>
+</div></div></details><details class="note job" open data-job="blunt"><summary><img class="ic" src="dev_icons/w_rune_hammer.png" alt=""><b class="ct">망치전사</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-str">힘</span></span><span class="kv"><span class="k">스킬</span>3개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_smash">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_smash.png" alt=""><b>내려찍기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_smash.png" alt=""><b>내려찍기</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>범위</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">뛰어올라 내려찍어 기절시킨다</td><td class="dm"><b>37</b></td><td>5.5초</td><td>1칸</td><td>1초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>44</b></td><td>4.75초</td><td>1.5칸</td><td>1.2초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>51</b></td><td>4초</td><td>2칸</td><td>1.4초</td></tr><tr><th class="lv">4단계</th><td class="eff">기절이 길어진다</td><td class="dm"><b>60</b></td><td>3.5초</td><td>2.5칸</td><td>1.6초</td></tr><tr><th class="lv">5단계</th><td class="eff">착지한 자리에 충격파가 한 번 더 퍼진다</td><td class="dm"><b>68</b></td><td>3초</td><td>3칸</td><td>1.8초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 68 → <b>150</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">범위</th><th class="nm">기절</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>37</b></td><td class="nm">5.5초</td><td class="nm">1칸</td><td class="nm">1초</td><td class="eff">뛰어올라 내려찍어 기절시킨다</td></tr><tr><th class="lv">2</th><td class="dm"><b>44</b></td><td class="nm">4.75초</td><td class="nm">1.5칸</td><td class="nm">1.2초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>51</b></td><td class="nm">4초</td><td class="nm">2칸</td><td class="nm">1.4초</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>60</b></td><td class="nm">3.5초</td><td class="nm">2.5칸</td><td class="nm">1.6초</td><td class="eff">기절이 길어진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>68</b></td><td class="nm">3초</td><td class="nm">3칸</td><td class="nm">1.8초</td><td class="eff">착지한 자리에 충격파가 한 번 더 퍼진다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 68 → <b>150</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>가장 가까운 적 자리에 착지 → 거기서 앞쪽 범위 안 모두 기절</li><li>기절은 강한 적일수록 짧음 (보스 ×0.3)</li><li>Lv5: 0.3초 뒤 1.5배 범위에 위력 절반 충격파</li></ul>
 </div><div class="sk" id="sk-w_fullswing">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_fullswing.png" alt=""><b>풀스윙</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_fullswing.png" alt=""><b>풀스윙</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">크게 휘둘러 적을 날려 보낸다</td><td class="dm"><b>27</b></td><td>7초</td><td>0.6초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 멀리 날린다</td><td class="dm"><b>30</b></td><td>6.5초</td><td>0.7초</td></tr><tr><th class="lv">3단계</th><td class="eff">날아간 적이 뒤의 적과 부딪혀 함께 기절한다</td><td class="dm"><b>32</b></td><td>6초</td><td>0.8초</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>35</b></td><td>5.5초</td><td>0.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">한 번 더 되돌려 휘두른다</td><td class="dm"><b>37</b></td><td>5초</td><td>1초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 37 → <b>82</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">기절</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>27</b></td><td class="nm">7초</td><td class="nm">0.6초</td><td class="eff">크게 휘둘러 적을 날려 보낸다</td></tr><tr><th class="lv">2</th><td class="dm"><b>30</b></td><td class="nm">6.5초</td><td class="nm">0.7초</td><td class="eff">더 멀리 날린다</td></tr><tr><th class="lv">3</th><td class="dm"><b>32</b></td><td class="nm">6초</td><td class="nm">0.8초</td><td class="eff">날아간 적이 뒤의 적과 부딪혀 함께 기절한다</td></tr><tr><th class="lv">4</th><td class="dm"><b>35</b></td><td class="nm">5.5초</td><td class="nm">0.9초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>37</b></td><td class="nm">5초</td><td class="nm">1초</td><td class="eff">한 번 더 되돌려 휘두른다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 37 → <b>82</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>대상: 가장 가까운 앞 적 하나 — 날리고 기절</li><li>가벼운 적은 튕겨 오름, 고대 엔트는 꿈쩍 않음</li><li>Lv3: 날아간 적 뒤 2칸 안 한 마리도 기절 + 위력 40%</li><li>Lv5: 0.35초 뒤 위력 80%로 되돌려 한 번 더</li></ul>
 </div><div class="sk" id="sk-w_tornado">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_tornado.png" alt=""><b>회오리</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_tornado.png" alt=""><b>회오리</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">넉백</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>범위</th><th>기절</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">제자리에서 돌며 주변을 휩쓴다</td><td class="dm"><b>8</b></td><td>8초</td><td>1칸</td><td>0.6초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 돈다</td><td class="dm"><b>9</b></td><td>7초</td><td>1.25칸</td><td>0.7초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>10</b></td><td>6초</td><td>1.5칸</td><td>0.8초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>11</b></td><td>5.5초</td><td>1.75칸</td><td>0.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">도는 동안 주변 적을 끌어당긴다</td><td class="dm"><b>12</b></td><td>5초</td><td>2칸</td><td>1초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 12 → <b>26</b></p>
-  <p class="fx">고정: 사거리 2칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">범위</th><th class="nm">기절</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>8</b></td><td class="nm">8초</td><td class="nm">1칸</td><td class="nm">0.6초</td><td class="eff">제자리에서 돌며 주변을 휩쓴다</td></tr><tr><th class="lv">2</th><td class="dm"><b>9</b></td><td class="nm">7초</td><td class="nm">1.25칸</td><td class="nm">0.7초</td><td class="eff">더 오래 돈다</td></tr><tr><th class="lv">3</th><td class="dm"><b>10</b></td><td class="nm">6초</td><td class="nm">1.5칸</td><td class="nm">0.8초</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>11</b></td><td class="nm">5.5초</td><td class="nm">1.75칸</td><td class="nm">0.9초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="dm"><b>12</b></td><td class="nm">5초</td><td class="nm">2칸</td><td class="nm">1초</td><td class="eff">도는 동안 주변 적을 끌어당긴다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 힘 1점마다 +3%, 체력 1점마다 +1%. 예) 힘 30·체력 30인 망치전사의 5단계 피해 12 → <b>26</b></p>
+  <p class="fx">고정 수치 · 사거리 2칸</p>
   <ul class="tips"><li>0.4초마다 한 바퀴, 도는 동안 다른 공격·스킬 안 함</li><li>앞뒤 적 모두 치지만 밀쳐내는 건 앞쪽 적만</li><li>Lv5: 범위 1.5배 안 적을 끌어당김 (엔트는 안 끌려옴)</li></ul>
-</div></div></details><details class="note job" open data-job="dagger"><summary><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>암살자</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 5개</span></summary>
+</div></div></details><details class="note job" open data-job="dagger"><summary><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b class="ct">암살자</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-agi">민첩</span></span><span class="kv"><span class="k">스킬</span>5개</span></summary>
 <div class="sks"><div class="sk" id="sk-dagger:basic">
-  <div class="sk-h"><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>고속베기</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>고속베기</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">근접</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">양손 칼로 X자를 그어 두 번 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 빨리 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">4단계</th><td class="eff">더 빨리 벤다</td><td class="dm"><b>13</b> ×2</td></tr><tr><th class="lv">5단계</th><td class="eff">세 번째 칼질이 붙는다</td><td class="dm"><b>13</b> ×2</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 13 → <b>29</b></p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">간격</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>13</b> ×2</td><td class="nm">0.8초</td><td class="eff">양손 칼로 X자를 그어 두 번 벤다</td></tr><tr><th class="lv">2</th><td class="dm"><b>13</b> ×2</td><td class="nm">0.7초</td><td class="eff">더 빨리 벤다</td></tr><tr><th class="lv">3</th><td class="dm"><b>13</b> ×2</td><td class="nm">0.6초</td><td class="eff">치명타가 잘 난다</td></tr><tr><th class="lv">4</th><td class="dm"><b>13</b> ×2</td><td class="nm">0.525초</td><td class="eff">더 빨리 벤다</td></tr><tr><th class="lv">5</th><td class="dm"><b>13</b> ×2</td><td class="nm">0.45초</td><td class="eff">세 번째 칼질이 붙는다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 13 → <b>29</b></p>
   
   <ul class="tips"><li>한 번 공격에 두 번 긋기: 한 번 위력은 절반, 치명타는 따로</li><li>Lv3: 치명타 +10%p / Lv5: 세 번째 칼질</li></ul>
 </div><div class="sk" id="sk-w_lifesteal">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_lifesteal.png" alt=""><b>흡혈</b><span class="kd">패시브</span><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_lifesteal.png" alt=""><b>흡혈</b><span class="kd">패시브</span><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">자신</span><span class="ef">회복</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>흡혈</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">준 피해의 일부만큼 체력이 찬다</td><td>8%</td></tr><tr><th class="lv">2단계</th><td class="eff">더 많이 찬다</td><td>10%</td></tr><tr><th class="lv">3단계</th><td class="eff">체력이 낮을수록 더 많이 찬다</td><td>12%</td></tr><tr><th class="lv">4단계</th><td class="eff">더 많이 찬다</td><td>14%</td></tr><tr><th class="lv">5단계</th><td class="eff">체력이 가득 차면 남는 만큼 보호막이 된다</td><td>16%</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">흡혈</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">8%</td><td class="eff">준 피해의 일부만큼 체력이 찬다</td></tr><tr><th class="lv">2</th><td class="nm">10%</td><td class="eff">더 많이 찬다</td></tr><tr><th class="lv">3</th><td class="nm">12%</td><td class="eff">체력이 낮을수록 더 많이 찬다</td></tr><tr><th class="lv">4</th><td class="nm">14%</td><td class="eff">더 많이 찬다</td></tr><tr><th class="lv">5</th><td class="nm">16%</td><td class="eff">체력이 가득 차면 남는 만큼 보호막이 된다</td></tr></tbody></table></div>
   
   
   <ul class="tips"><li>패시브: 들고 갈 3칸 중 한 칸을 차지, 회복할 때 옅은 초록으로 반짝</li></ul>
 </div><div class="sk" id="sk-w_shadow">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_shadow.png" alt=""><b>그림자 난무</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_shadow.png" alt=""><b>그림자 난무</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>마지막 일격</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">그림자처럼 오가며 폭 안의 적을 모두 벤다</td><td class="dm"><b>6</b> ×4</td><td>10초</td><td>×1.5</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>6</b> ×4</td><td>9.5초</td><td>×1.65</td></tr><tr><th class="lv">3단계</th><td class="eff">폭이 넓어진다</td><td class="dm"><b>7</b> ×4</td><td>9초</td><td>×1.8</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>7</b> ×4</td><td>8.5초</td><td>×2</td></tr><tr><th class="lv">5단계</th><td class="eff">마지막 일격 뒤 그림자 분신이 한 번 더 벤다</td><td class="dm"><b>8</b> ×4</td><td>8초</td><td>×2.2</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 8 → <b>18</b></p>
-  <p class="fx">고정: 사거리 4칸 · 범위 2칸 · 타수 4 · 치명 +10%</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">마지막 일격</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>6</b> ×4</td><td class="nm">10초</td><td class="nm">×1.5</td><td class="eff">그림자처럼 오가며 폭 안의 적을 모두 벤다</td></tr><tr><th class="lv">2</th><td class="dm"><b>6</b> ×4</td><td class="nm">9.5초</td><td class="nm">×1.65</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>7</b> ×4</td><td class="nm">9초</td><td class="nm">×1.8</td><td class="eff">폭이 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>7</b> ×4</td><td class="nm">8.5초</td><td class="nm">×2</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="dm"><b>8</b> ×4</td><td class="nm">8초</td><td class="nm">×2.2</td><td class="eff">마지막 일격 뒤 그림자 분신이 한 번 더 벤다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 8 → <b>18</b></p>
+  <p class="fx">고정 수치 · 사거리 4칸 · 범위 2칸 · 타수 4 · 치명 +10%</p>
   <ul class="tips"><li>자리를 옮겨도 교전 유지, 원래 자리에 보라 그림자</li><li>그동안 맞지도 밀리지도 않음 — 엔트 나무채찍도 피함</li></ul>
 </div><div class="sk" id="sk-w_daggerfall">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_daggerfall.png" alt=""><b>비수 강하</b><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_daggerfall.png" alt=""><b>비수 강하</b><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">단검을 던져 순간이동해 내려찍는다</td><td class="dm"><b>34</b></td><td>12초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>37</b></td><td>11.25초</td></tr><tr><th class="lv">3단계</th><td class="eff">맞은 곳 주변까지 찍는다</td><td class="dm"><b>40</b></td><td>10.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>43</b></td><td>9.75초</td></tr><tr><th class="lv">5단계</th><td class="eff">단검이 두 적에게 나뉘어 날아가 두 번 강하한다</td><td class="dm"><b>46</b></td><td>9초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 46 → <b>100</b></p>
-  <p class="fx">고정: 사거리 8칸 · 최소 사거리 2칸 · 범위 0.5칸 · 기절 0.3초 · 치명 +10%</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>34</b></td><td class="nm">12초</td><td class="eff">단검을 던져 순간이동해 내려찍는다</td></tr><tr><th class="lv">2</th><td class="dm"><b>37</b></td><td class="nm">11.25초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>40</b></td><td class="nm">10.5초</td><td class="eff">맞은 곳 주변까지 찍는다</td></tr><tr><th class="lv">4</th><td class="dm"><b>43</b></td><td class="nm">9.75초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="dm"><b>46</b></td><td class="nm">9초</td><td class="eff">단검이 두 적에게 나뉘어 날아가 두 번 강하한다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%, 힘 1점마다 +1%. 예) 민첩 30·힘 30인 암살자의 5단계 피해 46 → <b>100</b></p>
+  <p class="fx">고정 수치 · 사거리 8칸 · 최소 사거리 2칸 · 범위 0.5칸 · 기절 0.3초 · 치명 +10%</p>
   <ul class="tips"><li>대상이 2칸 이상 ~ 8칸 안일 때만 (2칸 미만은 못 씀)</li><li>그 안의 보스 먼저, 없으면 가장 먼 적</li><li>쓰는 동안 넉백 무시</li><li>Lv5: 돌아온 뒤 다른 적에게 연달아 한 번 더</li></ul>
 </div><div class="sk" id="sk-w_stealth">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_stealth.png" alt=""><b>은신</b><span class="op">습득 조건: 직업 Lv 16</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_stealth.png" alt=""><b>은신</b><span class="op">직업 Lv 16에 열림</span></div>
   <div class="tg"><span class="ef">자신</span><span class="ef">숨기</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>지속</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">모습을 감추고 다음 공격을 치명으로</td><td>14초</td><td>3초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 숨는다</td><td>13초</td><td>3.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">은신 중 이동이 빨라진다</td><td>12초</td><td>4초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>11초</td><td>4.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">은신이 풀릴 때 주변 적이 잠깐 혼란에 빠진다</td><td>10초</td><td>5초</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">지속</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">14초</td><td class="nm">3초</td><td class="eff">모습을 감추고 다음 공격을 치명으로</td></tr><tr><th class="lv">2</th><td class="nm">13초</td><td class="nm">3.5초</td><td class="eff">더 오래 숨는다</td></tr><tr><th class="lv">3</th><td class="nm">12초</td><td class="nm">4초</td><td class="eff">은신 중 이동이 빨라진다</td></tr><tr><th class="lv">4</th><td class="nm">11초</td><td class="nm">4.5초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">10초</td><td class="nm">5초</td><td class="eff">은신이 풀릴 때 주변 적이 잠깐 혼란에 빠진다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 8칸</p>
+  <p class="fx">고정 수치 · 사거리 8칸</p>
   <ul class="tips"><li>숨은 동안 적이 노리지 못하고 시야에 들어가도 못 알아챔</li><li>은신 중 첫 공격은 치명 확정 + 큰 피해, 공격하면 풀림</li><li>자동: 체력 60% 아래이거나 비수 강하가 곧 준비될 때</li></ul>
-</div></div></details><details class="note job" open data-job="bow"><summary><img class="ic" src="dev_icons/w_bow.png" alt=""><b>궁수</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="bow"><summary><img class="ic" src="dev_icons/w_bow.png" alt=""><b class="ct">궁수</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-agi">민첩</span></span><span class="kv"><span class="k">스킬</span>4개</span></summary>
 <div class="sks"><div class="sk" id="sk-bow:basic">
-  <div class="sk-h"><img class="ic" src="dev_icons/w_bow.png" alt=""><b>샷</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/w_bow.png" alt=""><b>샷</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나에 화살 한 발을 쏜다</td><td class="dm"><b>10</b></td></tr><tr><th class="lv">2단계</th><td class="eff">더 빨리 쏜다</td><td class="dm"><b>12</b></td></tr><tr><th class="lv">3단계</th><td class="eff">치명타가 잘 난다</td><td class="dm"><b>15</b></td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>18</b></td></tr><tr><th class="lv">5단계</th><td class="eff">화살이 적 하나를 꿰뚫고 지나간다</td><td class="dm"><b>20</b></td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 20 → <b>38</b></p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>10</b></td><td class="eff">적 하나에 화살 한 발을 쏜다</td></tr><tr><th class="lv">2</th><td class="dm"><b>12</b></td><td class="eff">더 빨리 쏜다</td></tr><tr><th class="lv">3</th><td class="dm"><b>15</b></td><td class="eff">치명타가 잘 난다</td></tr><tr><th class="lv">4</th><td class="dm"><b>18</b></td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>20</b></td><td class="eff">화살이 적 하나를 꿰뚫고 지나간다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 20 → <b>38</b></p>
   
   <ul class="tips"><li>대상: 가장 가까운 적</li><li>Lv3: 치명타 +10%p / Lv5: 뒤 2칸 안 한 마리 꿰뚫음</li></ul>
 </div><div class="sk" id="sk-w_rapid">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_rapid.png" alt=""><b>속사</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_rapid.png" alt=""><b>속사</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">빠르게 여러 발을 쏜다</td><td class="dm"><b>8</b> ×3</td><td>9초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>9</b> ×3</td><td>8초</td></tr><tr><th class="lv">3단계</th><td class="eff">한 발 더 쏜다</td><td class="dm"><b>10</b> ×3</td><td>7초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td class="dm"><b>11</b> ×3</td><td>6초</td></tr><tr><th class="lv">5단계</th><td class="eff">마지막 화살이 맞은 적을 밀쳐낸다</td><td class="dm"><b>12</b> ×3</td><td>5초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 12 → <b>23</b></p>
-  <p class="fx">고정: 사거리 9칸 · 타수 3</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>8</b> ×3</td><td class="nm">9초</td><td class="eff">빠르게 여러 발을 쏜다</td></tr><tr><th class="lv">2</th><td class="dm"><b>9</b> ×3</td><td class="nm">8초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>10</b> ×3</td><td class="nm">7초</td><td class="eff">한 발 더 쏜다</td></tr><tr><th class="lv">4</th><td class="dm"><b>11</b> ×3</td><td class="nm">6초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="dm"><b>12</b> ×3</td><td class="nm">5초</td><td class="eff">마지막 화살이 맞은 적을 밀쳐낸다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 12 → <b>23</b></p>
+  <p class="fx">고정 수치 · 사거리 9칸 · 타수 3</p>
   <ul class="tips"><li>0.15초 간격, 쏠 때마다 가장 가까운 적을 다시 고름</li><li>Lv3: 4발 / Lv5: 마지막 화살이 밀쳐냄</li></ul>
 </div><div class="sk" id="sk-w_arrowrain">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_arrowrain.png" alt=""><b>에로우레인</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_arrowrain.png" alt=""><b>에로우레인</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">물리</span><span class="ef">둔화</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">하늘로 쏘아 넓은 곳에 화살비를 내린다</td><td class="dm"><b>5</b></td><td>14초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>6</b></td><td>13초</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>6</b></td><td>12초</td></tr><tr><th class="lv">4단계</th><td class="eff">한 번 더 쏟아진다</td><td class="dm"><b>6</b></td><td>11초</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 적이 잠깐 느려진다</td><td class="dm"><b>7</b></td><td>10초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 7 → <b>13</b></p>
-  <p class="fx">고정: 사거리 9칸 · 발 5</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>5</b></td><td class="nm">14초</td><td class="eff">하늘로 쏘아 넓은 곳에 화살비를 내린다</td></tr><tr><th class="lv">2</th><td class="dm"><b>6</b></td><td class="nm">13초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>6</b></td><td class="nm">12초</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>6</b></td><td class="nm">11초</td><td class="eff">한 번 더 쏟아진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>7</b></td><td class="nm">10초</td><td class="eff">맞은 적이 잠깐 느려진다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 7 → <b>13</b></p>
+  <p class="fx">고정 수치 · 사거리 9칸 · 발 5</p>
   <ul class="tips"><li>적이 가장 많이 모인 곳 둘레 2.5칸에 0.22초 간격으로 쏟아짐</li><li>땅속 적은 안 맞음</li><li>Lv3: 범위 ×1.3 / Lv4: 한 번 더 / Lv5: 맞은 적 1.5초 둔화 30%</li></ul>
 </div><div class="sk" id="sk-w_snipe">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_snipe.png" alt=""><b>정조준</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_snipe.png" alt=""><b>정조준</b><span class="kd">캐스팅</span><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">물리</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">시위를 당겨 아주 먼 적 하나에 강한 한 발</td><td class="dm"><b>40</b></td><td>10초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>43</b></td><td>9.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">맞은 적이 잠깐 기절한다</td><td class="dm"><b>46</b></td><td>9초</td></tr><tr><th class="lv">4단계</th><td class="eff">당기는 시간이 짧아진다</td><td class="dm"><b>49</b></td><td>8.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">반드시 치명타가 난다</td><td class="dm"><b>52</b></td><td>8초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 52 → <b>99</b></p>
-  <p class="fx">고정: 캐스팅 1.5초 · 사거리 15칸 · 기절 0.6초 · 치명 +20%</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>40</b></td><td class="nm">10초</td><td class="eff">시위를 당겨 아주 먼 적 하나에 강한 한 발</td></tr><tr><th class="lv">2</th><td class="dm"><b>43</b></td><td class="nm">9.5초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>46</b></td><td class="nm">9초</td><td class="eff">맞은 적이 잠깐 기절한다</td></tr><tr><th class="lv">4</th><td class="dm"><b>49</b></td><td class="nm">8.5초</td><td class="eff">당기는 시간이 짧아진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>52</b></td><td class="nm">8초</td><td class="eff">반드시 치명타가 난다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 민첩 1점마다 +3%. 예) 민첩 30인 궁수의 5단계 피해 52 → <b>99</b></p>
+  <p class="fx">고정 수치 · 캐스팅 1.5초 · 사거리 15칸 · 기절 0.6초 · 치명 +20%</p>
   <ul class="tips"><li>사이클롭스: 눈에 꽂히면 눈을 감싸 쥐고 비틀 → 약 8초 동안 외눈 노려보기(광선) 못 씀</li><li>사이클롭스 수배지 약점 &#x27;??&#x27; → 한 번 맞히면 &#x27;약점: 눈&#x27; 밝혀짐</li><li>당기는 동안 제자리 — 몰래 접근 첫 발로 좋음</li></ul>
-</div></div></details><details class="note job" open data-job="staff"><summary><img class="ic" src="dev_icons/w_mage_staff.png" alt=""><b>마법사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 3개</span></summary>
+</div></div></details><details class="note job" open data-job="staff"><summary><img class="ic" src="dev_icons/w_mage_staff.png" alt=""><b class="ct">마법사</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-int">지능</span></span><span class="kv"><span class="k">스킬</span>3개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_fireball">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_fireball.png" alt=""><b>파이어볼</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_fireball.png" alt=""><b>파이어볼</b><span class="kd">캐스팅</span><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">마법</span><span class="ef">지속 피해</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>지속 피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">화염구를 모아 적 하나를 태운다</td><td class="dm"><b>24</b></td><td>2.8초</td><td>×0.4</td></tr><tr><th class="lv">2단계</th><td class="eff">캐스팅이 빨라진다</td><td class="dm"><b>26</b></td><td>2.6초</td><td>×0.45</td></tr><tr><th class="lv">3단계</th><td class="eff">화상이 더 오래간다</td><td class="dm"><b>29</b></td><td>2.4초</td><td>×0.5</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>31</b></td><td>2.2초</td><td>×0.55</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 곳 주변까지 불이 튄다</td><td class="dm"><b>33</b></td><td>2초</td><td>×0.6</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 33 → <b>63</b></p>
-  <p class="fx">고정: 캐스팅 1초 · 사거리 6칸 · 지속 3초</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">지속 피해</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>24</b></td><td class="nm">2.8초</td><td class="nm">×0.4</td><td class="eff">화염구를 모아 적 하나를 태운다</td></tr><tr><th class="lv">2</th><td class="dm"><b>26</b></td><td class="nm">2.6초</td><td class="nm">×0.45</td><td class="eff">캐스팅이 빨라진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>29</b></td><td class="nm">2.4초</td><td class="nm">×0.5</td><td class="eff">화상이 더 오래간다</td></tr><tr><th class="lv">4</th><td class="dm"><b>31</b></td><td class="nm">2.2초</td><td class="nm">×0.55</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>33</b></td><td class="nm">2초</td><td class="nm">×0.6</td><td class="eff">맞은 곳 주변까지 불이 튄다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 33 → <b>63</b></p>
+  <p class="fx">고정 수치 · 캐스팅 1초 · 사거리 6칸 · 지속 3초</p>
   <ul class="tips"><li>캐스팅: 맞으면 30% 확률로 취소, 취소되면 쿨 절반만</li><li>화상: 고대 엔트에게 ×4 (단단함 대신 불에 약함)</li><li>대상: 가장 가까운 앞 적</li></ul>
 </div><div class="sk" id="sk-w_icicle">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_icicle.png" alt=""><b>아이시클샷</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_icicle.png" alt=""><b>아이시클샷</b><span class="kd">캐스팅</span><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">투사체</span><span class="ef">마법</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>얼림</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">고드름을 쏘아 주변 적을 얼린다</td><td class="dm"><b>22</b></td><td>8초</td><td>1.2초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>24</b></td><td>7.5초</td><td>1.35초</td></tr><tr><th class="lv">3단계</th><td class="eff">얼림이 길어진다</td><td class="dm"><b>26</b></td><td>7초</td><td>1.5초</td></tr><tr><th class="lv">4단계</th><td class="eff">대상이 늘어난다</td><td class="dm"><b>29</b></td><td>6.5초</td><td>1.65초</td></tr><tr><th class="lv">5단계</th><td class="eff">얼어 있는 적에게 피해가 두 배</td><td class="dm"><b>31</b></td><td>6초</td><td>1.8초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 31 → <b>59</b></p>
-  <p class="fx">고정: 캐스팅 1.5초 · 사거리 7칸 · 범위 1칸 · 대상 3</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">얼림</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>22</b></td><td class="nm">8초</td><td class="nm">1.2초</td><td class="eff">고드름을 쏘아 주변 적을 얼린다</td></tr><tr><th class="lv">2</th><td class="dm"><b>24</b></td><td class="nm">7.5초</td><td class="nm">1.35초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>26</b></td><td class="nm">7초</td><td class="nm">1.5초</td><td class="eff">얼림이 길어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>29</b></td><td class="nm">6.5초</td><td class="nm">1.65초</td><td class="eff">대상이 늘어난다</td></tr><tr><th class="lv">5</th><td class="dm"><b>31</b></td><td class="nm">6초</td><td class="nm">1.8초</td><td class="eff">얼어 있는 적에게 피해가 두 배</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 31 → <b>59</b></p>
+  <p class="fx">고정 수치 · 캐스팅 1.5초 · 사거리 7칸 · 범위 1칸 · 대상 3</p>
   <ul class="tips"><li>캐스팅: 맞으면 30% 확률로 취소</li></ul>
 </div><div class="sk" id="sk-w_meteor">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_meteor.png" alt=""><b>메테오</b><span class="kd">캐스팅</span><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_meteor.png" alt=""><b>메테오</b><span class="kd">캐스팅</span><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">마법</span><span class="ef">지속 피해</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th><th>지속 피해</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">운석을 모아 넓은 곳을 불태운다</td><td class="dm"><b>55</b></td><td>16초</td><td>×0.8</td></tr><tr><th class="lv">2단계</th><td class="eff">캐스팅이 빨라진다</td><td class="dm"><b>60</b></td><td>15초</td><td>×0.9</td></tr><tr><th class="lv">3단계</th><td class="eff">범위가 넓어진다</td><td class="dm"><b>66</b></td><td>14초</td><td>×1</td></tr><tr><th class="lv">4단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>72</b></td><td>13초</td><td>×1.1</td></tr><tr><th class="lv">5단계</th><td class="eff">떨어진 자리에 불바다가 잠깐 남는다</td><td class="dm"><b>77</b></td><td>12초</td><td>×1.2</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 77 → <b>146</b></p>
-  <p class="fx">고정: 캐스팅 3초 · 사거리 8칸 · 지속 3초</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="nm">지속 피해</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>55</b></td><td class="nm">16초</td><td class="nm">×0.8</td><td class="eff">운석을 모아 넓은 곳을 불태운다</td></tr><tr><th class="lv">2</th><td class="dm"><b>60</b></td><td class="nm">15초</td><td class="nm">×0.9</td><td class="eff">캐스팅이 빨라진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>66</b></td><td class="nm">14초</td><td class="nm">×1</td><td class="eff">범위가 넓어진다</td></tr><tr><th class="lv">4</th><td class="dm"><b>72</b></td><td class="nm">13초</td><td class="nm">×1.1</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">5</th><td class="dm"><b>77</b></td><td class="nm">12초</td><td class="nm">×1.2</td><td class="eff">떨어진 자리에 불바다가 잠깐 남는다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%. 예) 지능 30인 마법사의 5단계 피해 77 → <b>146</b></p>
+  <p class="fx">고정 수치 · 캐스팅 3초 · 사거리 8칸 · 지속 3초</p>
   <ul class="tips"><li>캐스팅 3초: 몰래 접근 중엔 맞기 전까지 안 들킴 → 다른 스킬과 손으로 연계</li><li>화상: 고대 엔트에게 ×4</li><li>대상: 적이 가장 많이 모인 곳</li></ul>
-</div></div></details><details class="note job" open data-job="rod"><summary><img class="ic" src="dev_icons/w_alchemy_rod.png" alt=""><b>환술사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="rod"><summary><img class="ic" src="dev_icons/w_alchemy_rod.png" alt=""><b class="ct">환술사</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-int">지능</span></span><span class="kv"><span class="k">스킬</span>4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_sleep">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_sleep.png" alt=""><b>슬립</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_sleep.png" alt=""><b>슬립</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">마법</span><span class="ef">행동 정지</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>대상</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">주변 적을 재운다</td><td>9초</td><td>2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 재운다</td><td>8.5초</td><td>2.5</td></tr><tr><th class="lv">3단계</th><td class="eff">재울 수 있는 적이 늘어난다</td><td>8초</td><td>3</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>7.5초</td><td>3</td></tr><tr><th class="lv">5단계</th><td class="eff">잠든 적을 깨우는 첫 공격 피해가 커진다</td><td>7초</td><td>3</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">대상</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">9초</td><td class="nm">2</td><td class="eff">주변 적을 재운다</td></tr><tr><th class="lv">2</th><td class="nm">8.5초</td><td class="nm">2.5</td><td class="eff">더 오래 재운다</td></tr><tr><th class="lv">3</th><td class="nm">8초</td><td class="nm">3</td><td class="eff">재울 수 있는 적이 늘어난다</td></tr><tr><th class="lv">4</th><td class="nm">7.5초</td><td class="nm">3</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">7초</td><td class="nm">3</td><td class="eff">잠든 적을 깨우는 첫 공격 피해가 커진다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 8칸 · 범위 1칸 · 수면 6초</p>
+  <p class="fx">고정 수치 · 사거리 8칸 · 범위 1칸 · 수면 6초</p>
   <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴 → 재워 두고 메테오</li><li>맞으면 깸, 보스는 수면 시간 ×0.3</li><li>대상: 안 잠든 적이 가장 많이 모인 곳, 가까운 순서로 재움</li><li>잠든 적은 공격·기술·소환 모두 멈춤</li></ul>
 </div><div class="sk" id="sk-w_seal">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_seal.png" alt=""><b>봉인</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_seal.png" alt=""><b>봉인</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나의 특수 기술을 막는다</td><td>12초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 막는다</td><td>11.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">봉인된 적이 조금 느려진다</td><td>11초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>10.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">봉인이 풀릴 때 기술 쿨이 처음부터 다시 돈다</td><td>10초</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">12초</td><td class="eff">적 하나의 특수 기술을 막는다</td></tr><tr><th class="lv">2</th><td class="nm">11.5초</td><td class="eff">더 오래 막는다</td></tr><tr><th class="lv">3</th><td class="nm">11초</td><td class="eff">봉인된 적이 조금 느려진다</td></tr><tr><th class="lv">4</th><td class="nm">10.5초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">10초</td><td class="eff">봉인이 풀릴 때 기술 쿨이 처음부터 다시 돈다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 8칸 · 봉인 5초</p>
+  <p class="fx">고정 수치 · 사거리 8칸 · 봉인 5초</p>
   <ul class="tips"><li>피해가 없어 몰래 접근 중 맞혀도 안 들킴</li><li>보스에게도 통함: 머리 위 다음 기술이 자물쇠·그림자 멈춤 → 기술 타이밍 공략</li><li>대상: 특수 기술(소환 포함)이 있는 적 먼저, 그중 보스</li><li>봉인 동안 그 차례 기술은 보통 공격으로, 기술 쿨(엔트)·새끼 소환(거미 여왕)도 멈춤</li></ul>
 </div><div class="sk" id="sk-w_expose">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_expose.png" alt=""><b>약점 노출</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_expose.png" alt=""><b>약점 노출</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">약화</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적의 약점을 드러내 다음 피해를 키운다</td><td>10초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 남는다</td><td>9.5초</td></tr><tr><th class="lv">3단계</th><td class="eff">약점이 두 번까지 버틴다</td><td>9초</td></tr><tr><th class="lv">4단계</th><td class="eff">배율이 커진다</td><td>8.5초</td></tr><tr><th class="lv">5단계</th><td class="eff">약점이 드러난 적은 받아칠 수도 막을 수도 없다</td><td>8초</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">10초</td><td class="eff">적의 약점을 드러내 다음 피해를 키운다</td></tr><tr><th class="lv">2</th><td class="nm">9.5초</td><td class="eff">더 오래 남는다</td></tr><tr><th class="lv">3</th><td class="nm">9초</td><td class="eff">약점이 두 번까지 버틴다</td></tr><tr><th class="lv">4</th><td class="nm">8.5초</td><td class="eff">배율이 커진다</td></tr><tr><th class="lv">5</th><td class="nm">8초</td><td class="eff">약점이 드러난 적은 받아칠 수도 막을 수도 없다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 8칸 · 지속 8초 · 약점 배율 ×2</p>
+  <p class="fx">고정 수치 · 사거리 8칸 · 지속 8초 · 약점 배율 ×2</p>
   <ul class="tips"><li>금 간 방패 표시, 다음 피해 한 번 ×2 → 메테오·그림자 난무와 연계</li><li>Lv5: 드러난 동안 연막·모래 숨기 못 씀 + 단단함 무시</li></ul>
 </div><div class="sk" id="sk-w_charm">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_charm.png" alt=""><b>환각</b><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_charm.png" alt=""><b>환각</b><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">범위</span><span class="ef">마법</span><span class="ef">홀림</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>대상</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">주변 적을 홀려 서로 때리게 한다</td><td>12초</td><td>2</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 홀린다</td><td>11.5초</td><td>2.5</td></tr><tr><th class="lv">3단계</th><td class="eff">홀릴 수 있는 적이 늘어난다</td><td>11초</td><td>3</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>10.5초</td><td>3</td></tr><tr><th class="lv">5단계</th><td class="eff">홀린 적끼리 주는 피해가 커진다</td><td>10초</td><td>3</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">대상</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">12초</td><td class="nm">2</td><td class="eff">주변 적을 홀려 서로 때리게 한다</td></tr><tr><th class="lv">2</th><td class="nm">11.5초</td><td class="nm">2.5</td><td class="eff">더 오래 홀린다</td></tr><tr><th class="lv">3</th><td class="nm">11초</td><td class="nm">3</td><td class="eff">홀릴 수 있는 적이 늘어난다</td></tr><tr><th class="lv">4</th><td class="nm">10.5초</td><td class="nm">3</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">10초</td><td class="nm">3</td><td class="eff">홀린 적끼리 주는 피해가 커진다</td></tr></tbody></table></div>
   
-  <p class="fx">고정: 사거리 8칸 · 범위 1칸 · 홀림 4초</p>
+  <p class="fx">고정 수치 · 사거리 8칸 · 범위 1칸 · 홀림 4초</p>
   <ul class="tips"><li>홀린 적끼리 서로 때리거나 허공을 공격, 보스는 짧게, 머리 위 보라 소용돌이</li><li>대상: 안 홀린 적이 가장 많이 모인 곳</li><li>홀린 적은 2.5칸 안 다른 몬스터를 공격 ×0.8로 침 (Lv5 ×1.6배)</li></ul>
-</div></div></details><details class="note job" open data-job="relic"><summary><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>사제</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="relic"><summary><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b class="ct">사제</b><span class="kv"><span class="k">피해 스탯</span><span class="st st-int">지능</span></span><span class="kv"><span class="k">스킬</span>4개</span></summary>
 <div class="sks"><div class="sk" id="sk-relic:basic">
-  <div class="sk-h"><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>치유의 빛</b><span class="op">습득 조건: 직업 Lv 1</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>치유의 빛</b><span class="op">직업 Lv 1에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">회복</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>회복</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">가장 다친 동료를 고친다</td><td class="dm"><b>10</b></td></tr><tr><th class="lv">2단계</th><td class="eff">더 많이 고친다</td><td class="dm"><b>12</b></td></tr><tr><th class="lv">3단계</th><td class="eff">고친 동료의 상태 이상 하나를 푼다</td><td class="dm"><b>15</b></td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 고친다</td><td class="dm"><b>18</b></td></tr><tr><th class="lv">5단계</th><td class="eff">가장 다친 둘을 함께 고친다</td><td class="dm"><b>20</b></td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 회복이 커짐 — 지능 1점마다 +3%, 체력 1점마다 +1%. 예) 지능 30·체력 30인 사제의 5단계 회복 20 → <b>44</b></p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">회복</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>10</b></td><td class="eff">가장 다친 동료를 고친다</td></tr><tr><th class="lv">2</th><td class="dm"><b>12</b></td><td class="eff">더 많이 고친다</td></tr><tr><th class="lv">3</th><td class="dm"><b>15</b></td><td class="eff">고친 동료의 상태 이상 하나를 푼다</td></tr><tr><th class="lv">4</th><td class="dm"><b>18</b></td><td class="eff">더 자주 고친다</td></tr><tr><th class="lv">5</th><td class="dm"><b>20</b></td><td class="eff">가장 다친 둘을 함께 고친다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 회복이 커짐 — 지능 1점마다 +3%, 체력 1점마다 +1%. 예) 지능 30·체력 30인 사제의 5단계 회복 20 → <b>44</b></p>
   
   <ul class="tips"><li>회복 전용: 다친 아군이 없으면 안 씀</li></ul>
 </div><div class="sk" id="sk-w_holylight">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_holylight.png" alt=""><b>성광</b><span class="op">습득 조건: 직업 Lv 4</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_holylight.png" alt=""><b>성광</b><span class="op">직업 Lv 4에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>피해</th><th>쿨</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">적 하나에 빛을 쏜다</td><td class="dm"><b>8</b></td><td>2.2초</td></tr><tr><th class="lv">2단계</th><td class="eff">피해가 강해진다</td><td class="dm"><b>8</b></td><td>2.1초</td></tr><tr><th class="lv">3단계</th><td class="eff">영체에게 더 아프다</td><td class="dm"><b>9</b></td><td>2초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 빨리 쏜다</td><td class="dm"><b>10</b></td><td>1.9초</td></tr><tr><th class="lv">5단계</th><td class="eff">맞은 적 옆의 적에게도 빛이 튄다</td><td class="dm"><b>10</b></td><td>1.8초</td></tr></tbody></table></div>
-  <p class="fx">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%, 체력 1점마다 +1%. 예) 지능 30·체력 30인 사제의 5단계 피해 10 → <b>22</b></p>
-  <p class="fx">고정: 사거리 6칸</p>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">피해</th><th class="nm">쿨</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="dm"><b>8</b></td><td class="nm">2.2초</td><td class="eff">적 하나에 빛을 쏜다</td></tr><tr><th class="lv">2</th><td class="dm"><b>8</b></td><td class="nm">2.1초</td><td class="eff">피해가 강해진다</td></tr><tr><th class="lv">3</th><td class="dm"><b>9</b></td><td class="nm">2초</td><td class="eff">영체에게 더 아프다</td></tr><tr><th class="lv">4</th><td class="dm"><b>10</b></td><td class="nm">1.9초</td><td class="eff">더 빨리 쏜다</td></tr><tr><th class="lv">5</th><td class="dm"><b>10</b></td><td class="nm">1.8초</td><td class="eff">맞은 적 옆의 적에게도 빛이 튄다</td></tr></tbody></table></div>
+  <p class="fx sub">스탯이 높을수록 피해가 커짐 — 지능 1점마다 +3%, 체력 1점마다 +1%. 예) 지능 30·체력 30인 사제의 5단계 피해 10 → <b>22</b></p>
+  <p class="fx">고정 수치 · 사거리 6칸</p>
   <ul class="tips"><li>Lv3: 영체(망령·고스트)에게 더 아픔</li><li>대상: 가장 가까운 앞 적</li></ul>
 </div><div class="sk" id="sk-w_cleanse">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleanse.png" alt=""><b>정화</b><span class="op">습득 조건: 직업 Lv 8</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleanse.png" alt=""><b>정화</b><span class="op">직업 Lv 8에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">회복</span></div>
   <div class="gd"><span class="gl ok">막음</span><span class="gc ok">행동 정지</span><span class="gc ok">묶음</span><span class="gc ok">둔화</span><span class="gc ok">지속 피해</span><span class="gc ok">홀림</span></div>
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>면역</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">동료의 상태 이상을 풀고 잠깐 막는다</td><td>8초</td><td>1.5초</td></tr><tr><th class="lv">2단계</th><td class="eff">더 오래 막는다</td><td>7.5초</td><td>1.75초</td></tr><tr><th class="lv">3단계</th><td class="eff">주변 동료까지 함께 푼다</td><td>7초</td><td>2초</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>6.5초</td><td>2초</td></tr><tr><th class="lv">5단계</th><td class="eff">푼 만큼 체력도 조금 찬다</td><td>6초</td><td>2초</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">면역</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">8초</td><td class="nm">1.5초</td><td class="eff">동료의 상태 이상을 풀고 잠깐 막는다</td></tr><tr><th class="lv">2</th><td class="nm">7.5초</td><td class="nm">1.75초</td><td class="eff">더 오래 막는다</td></tr><tr><th class="lv">3</th><td class="nm">7초</td><td class="nm">2초</td><td class="eff">주변 동료까지 함께 푼다</td></tr><tr><th class="lv">4</th><td class="nm">6.5초</td><td class="nm">2초</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">6초</td><td class="nm">2초</td><td class="eff">푼 만큼 체력도 조금 찬다</td></tr></tbody></table></div>
   
   
   <ul class="tips"><li>아군 하나의 상태 이상을 풀고 잠깐 다시 안 걸리게 막음</li><li>급한 순서: 기절 &gt; 지속 피해 &gt; 둔화</li></ul>
 </div><div class="sk" id="sk-w_revive">
-  <div class="sk-h"><img class="ic" src="dev_icons/s_w_revive.png" alt=""><b>소생</b><span class="op">습득 조건: 직업 Lv 12</span></div>
+  <div class="sk-h"><img class="ic" src="dev_icons/s_w_revive.png" alt=""><b>소생</b><span class="op">직업 Lv 12에 열림</span></div>
   <div class="tg"><span class="ef">광선</span><span class="ef">마법</span><span class="ef">회복</span></div>
   
-  <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>체력</th></tr></thead><tbody><tr><th class="lv">1단계</th><td class="eff">쓰러진 동료를 일으킨다</td><td>40초</td><td>30%</td></tr><tr><th class="lv">2단계</th><td class="eff">더 많은 체력으로 일으킨다</td><td>37.5초</td><td>32%</td></tr><tr><th class="lv">3단계</th><td class="eff">일으킨 동료가 잠깐 무적이 된다</td><td>35초</td><td>35%</td></tr><tr><th class="lv">4단계</th><td class="eff">더 자주 쓴다</td><td>32.5초</td><td>38%</td></tr><tr><th class="lv">5단계</th><td class="eff">전투당 한 번, 쓰러지는 순간 자동으로 일으킨다</td><td>30초</td><td>40%</td></tr></tbody></table></div>
+  <div class="tw"><table><thead><tr><th class="lv">단계</th><th class="nm">쿨</th><th class="nm">체력</th><th class="eff">좋아지는 것</th></tr></thead><tbody><tr><th class="lv">1</th><td class="nm">40초</td><td class="nm">30%</td><td class="eff">쓰러진 동료를 일으킨다</td></tr><tr><th class="lv">2</th><td class="nm">37.5초</td><td class="nm">32%</td><td class="eff">더 많은 체력으로 일으킨다</td></tr><tr><th class="lv">3</th><td class="nm">35초</td><td class="nm">35%</td><td class="eff">일으킨 동료가 잠깐 무적이 된다</td></tr><tr><th class="lv">4</th><td class="nm">32.5초</td><td class="nm">38%</td><td class="eff">더 자주 쓴다</td></tr><tr><th class="lv">5</th><td class="nm">30초</td><td class="nm">40%</td><td class="eff">전투당 한 번, 쓰러지는 순간 자동으로 일으킨다</td></tr></tbody></table></div>
   
   
   <ul class="tips"><li>Lv5 자동 소생: 지금은 몬스터 공격으로 쓰러질 때만 (지속 피해로 쓰러질 때는 아직)</li></ul>
@@ -1256,6 +1318,11 @@ body:not(.show-pending) .pending { display: none; }
 })();
 </script>
 </section>
+<section class="group" id="t-외형" aria-labelledby="h-외형">
+  <h2 id="h-외형">외형 <small>게임 그림을 그대로 뽑음 · tools/export_looks.gd · export_motions.gd · export_scenes.gd</small></h2>
+  <div class="jtabs" role="tablist"><button type="button" role="tab" class="ltab" data-lk="hair" aria-selected="false">머리 스타일</button><button type="button" role="tab" class="ltab" data-lk="outfit" aria-selected="false">복장</button><button type="button" role="tab" class="ltab" data-lk="weapon" aria-selected="false">무기</button><button type="button" role="tab" class="ltab" data-lk="scenes" aria-selected="false">배경·탈것</button></div>
+  <div id="looks-body" class="looks"></div>
+</section>
 </div>
 <script>
 document.querySelectorAll('.tools button').forEach(b => b.addEventListener('click', () => {
@@ -1385,14 +1452,20 @@ window.addEventListener('hashchange', openHash); openHash();
   const dedupe = (items, key) => items.filter(o => !(o.rank === 'A' || o.rank === 'S') || o.race === 'human' || !o.same);
   const openJob = c => {
     const j = D.jobs[c]; if (!j) return;
-    const lab = o => o.rank + (o.rank === 'A' || o.rank === 'S' ? ' · ' + o.race_name : '');
-    const of = dedupe(j.outfits).map(o => tile(o, lab(o), o.name)).join('');
-    const wj = (L.weapons || {})[c];
-    const wp = wj ? dedupe(wj.items).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(lab(o))}<small>${e(wj.weapon)} · tier ${'FEDCBAS'.indexOf(o.rank)}</small></div></div>`).join('') : '';
     show(j.name, `<h4>모션 <small>S랭크 인간 · 스킬을 누르면 실제 전투 장면</small></h4><div class="mo-grid">${j.motions.map(x => `<div class="mo-pick" data-sk="${e(x.sid || '')}">${tile(x, x.name, x.motion || '')}</div>`).join('')}</div>
-      <h4>복장 F~S <small>A·S는 종족마다 (인간과 같으면 생략)</small></h4><div class="mo-grid of">${of}</div>
-      ${wp ? `<h4>무기 F~S <small>${e(wj.weapon_name)} (${e(wj.weapon)}) · 랭크마다 재질 색, A·S는 종족마다 (인간과 같으면 생략)</small></h4><div class="mo-grid of">${wp}</div>` : ''}${note}`);
+      ${note}<p><a class="mo-hint" href="#t-외형" data-goto="outfit">${e(j.name)} 복장·무기는 외형 탭 ▶</a></p>`);
   };
+  const lab = o => o.rank + (o.rank === 'A' || o.rank === 'S' ? ' · ' + o.race_name : '');
+  const JOBS = ['shield', 'blade', 'blunt', 'dagger', 'bow', 'staff', 'rod', 'relic'];  // 스킬 목록 탭 순서
+  const outfitHtml = () => JOBS.filter(c => D.jobs[c]).map(c => {
+    const j = D.jobs[c];
+    return `<h4 id="lk-o-${e(c)}">${e(j.name)} <small>F~S · A·S는 종족마다 (인간과 같으면 생략)</small></h4><div class="mo-grid of">${dedupe(j.outfits).map(o => tile(o, lab(o), o.name)).join('')}</div>`;
+  }).join('');
+  const weaponHtml = () => JOBS.filter(c => (L.weapons || {})[c]).map(c => {
+    const wj = L.weapons[c];
+    return `<h4 id="lk-w-${e(c)}">${e(wj.name)} <small>${e(wj.weapon_name)} · <code>${e(wj.weapon)}</code> · 랭크마다 재질 색, A·S는 종족마다 (인간과 같으면 생략)</small></h4><div class="mo-grid of">`
+      + dedupe(wj.items).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(lab(o))}<small>tier ${'FEDCBAS'.indexOf(o.rank)}</small></div></div>`).join('') + '</div>';
+  }).join('');
   const openSkill = sid => {
     for (const c in D.jobs) {
       const x = D.jobs[c].motions.find(m => m.sid === sid);
@@ -1404,7 +1477,7 @@ window.addEventListener('hashchange', openHash); openHash();
       return;
     }
   };
-  const openHair = () => {
+  const hairHtml = () => {
     const H = L.hair || {}, V = {'': '기본', female: '여성', bangs: '앞머리'};
     let h = '<p class="muted">투구·후드를 벗긴 얼굴 · 아래 작은 글씨는 코드 이름 (hair_style). 머리색은 종족마다 기본 한 가지로 그렸어요.</p>';
     for (const r of ['human', 'beast', 'elf', 'dwarf', 'demon'].filter(x => H[x])) {
@@ -1415,12 +1488,10 @@ window.addEventListener('hashchange', openHash); openHash();
       + (L.hair_colors || []).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(o.name)}${o.rare ? ' · 희귀' : ''}<small>#${e(o.hex)}</small></div></div>`).join('') + '</div>';
     h += '<h4>장신구 <small>ACCESSORIES</small></h4><div class="mo-grid hd">'
       + (L.accessories || []).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(o.name)}<small>${e(o.id)}</small></div></div>`).join('') + '</div>';
-    show('머리 스타일', h);
+    return h;
   };
-  const openScenes = () => {
-    show('배경·탈것', '<p class="muted">실제 게임 화면 그대로 (UI는 숨김) · 누르면 재생</p><div class="mo-btns">'
-      + SC.map((x, i) => `<button type="button" class="mo-btn" data-sc="${i}">${e(x.name)} ▶</button>`).join('') + '</div><div class="bt-slot"></div>');
-  };
+  const scenesHtml = () => '<p class="muted">실제 게임 화면 그대로 (UI는 숨김) · 누르면 재생</p><div class="mo-btns">'
+      + SC.map((x, i) => `<button type="button" class="mo-btn" data-sc="${i}">${e(x.name)} ▶</button>`).join('') + '</div><div class="bt-slot"></div>';
   body.addEventListener('click', ev => {
     const b = ev.target.closest('[data-bt],[data-sc],[data-sk]'); if (!b) return;
     const slot = body.querySelector('.bt-slot');
@@ -1430,14 +1501,29 @@ window.addEventListener('hashchange', openHash); openHash();
     const [, id, i] = b.dataset.bt.split(':');
     slot.innerHTML = stage(B.monsters[id][i], b.textContent.replace(' ▶', ''));
   });
-  // 모습 모음: 스킬 목록 위에 '머리 스타일' · '배경·탈것' (누르면 열림)
-  const skSec = document.getElementById('t-스킬 목록');
-  if (skSec) {
-    const bar = document.createElement('div'); bar.className = 'mo-more';
-    bar.innerHTML = (L.hair ? '<button type="button" class="mo-hint" data-open="hair">머리 스타일 ▶</button>' : '') + (SC.length ? '<button type="button" class="mo-hint" data-open="scenes">배경·탈것 ▶</button>' : '');
-    skSec.querySelector('h2').after(bar);
-    bar.addEventListener('click', ev => { const b = ev.target.closest('[data-open]'); if (!b) return; b.dataset.open === 'hair' ? openHair() : openScenes(); });
+  // 외형 탭: 묶음 버튼을 누르면 그 묶음만 그린다 (그림은 그때 불러옴)
+  const lk = document.getElementById('looks-body');
+  const lkMake = {hair: hairHtml, outfit: outfitHtml, weapon: weaponHtml, scenes: scenesHtml};
+  const lkPick = k => {
+    if (!lk || !lkMake[k]) return;
+    document.querySelectorAll('.ltab').forEach(t => t.setAttribute('aria-selected', String(t.dataset.lk === k)));
+    lk.innerHTML = lkMake[k]();
+    try { localStorage.setItem('lkTab', k); } catch (er) {}
+  };
+  document.querySelectorAll('.ltab').forEach(t => t.addEventListener('click', () => lkPick(t.dataset.lk)));
+  if (lk) {
+    lk.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-sc]'); if (!b) return;
+      lk.querySelectorAll('.mo-btn').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      const x = SC[+b.dataset.sc]; lk.querySelector('.bt-slot').innerHTML = stage(x, x.name);
+    });
+    let k0 = 'hair'; try { k0 = localStorage.getItem('lkTab') || k0; } catch (er) {}
+    lkPick(k0);
   }
+  body.addEventListener('click', ev => {  // 직업 상세의 '복장·무기는 외형 탭'
+    const a = ev.target.closest('[data-goto]'); if (!a) return;
+    dlg.close(); lkPick(a.dataset.goto);
+  });
   // 카드 표시: 누를 수 있는 곳에 '모션' 표
   document.querySelectorAll('.mon[id^="mon-"]').forEach(card => {
     if (!D.monsters[card.id.slice(4)]) return;
@@ -1448,7 +1534,7 @@ window.addEventListener('hashchange', openHash); openHash();
   document.querySelectorAll('details.job').forEach(d => {
     const c = d.dataset.job; if (!D.jobs[c]) return;
     const sm = d.querySelector('summary');
-    sm.insertAdjacentHTML('beforeend', '<span class="mo-hint">모션·복장·무기 ▶</span>');
+    sm.insertAdjacentHTML('beforeend', '<span class="mo-hint">스킬 모션 ▶</span>');
     sm.addEventListener('click', ev => { ev.preventDefault(); openJob(c); });
     d.querySelectorAll('.sk[id^="sk-"]').forEach(card => {
       const sid = card.id.slice(3);
