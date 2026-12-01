@@ -31,6 +31,10 @@
 .muted { color: var(--muted); font-size: 13px; }
 .sks { display: grid; gap: 12px; padding: 12px; }
 .sk { border: 1px solid var(--line); border-radius: 4px; padding: 10px; background: var(--bg); }
+.jtabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 12px; }
+.jtab { display: inline-flex; align-items: center; gap: 4px; font: inherit; font-size: 14px; padding: 3px 10px 3px 4px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+.jtab .ic { width: 24px; height: 24px; image-rendering: pixelated; }
+.jtab[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
 .sk-h { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .sk-h b { font-size: 17px; }
 .st { font-size: 12px; font-weight: 700; padding: 0 7px; border-radius: 999px; color: #fff; }
@@ -354,7 +358,8 @@ body:not(.show-pending) .pending { display: none; }
 </section>
 <section class="group" id="t-스킬 목록" aria-labelledby="h-스킬 목록">
   <h2 id="h-스킬 목록">스킬 목록 <small>게임 데이터에서 자동 · 기믹은 data/skill_notes.json</small></h2>
-  <details class="note job" open><summary><img class="ic" src="dev_icons/w_big_shield.png" alt=""><b>방패전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
+  <div class="jtabs" role="tablist"><button type="button" role="tab" class="jtab" data-job="shield" aria-selected="true"><img class="ic" src="dev_icons/w_big_shield.png" alt="">방패전사</button><button type="button" role="tab" class="jtab" data-job="blade" aria-selected="false"><img class="ic" src="dev_icons/w_greatsword.png" alt="">검사</button><button type="button" role="tab" class="jtab" data-job="blunt" aria-selected="false"><img class="ic" src="dev_icons/w_rune_hammer.png" alt="">망치전사</button><button type="button" role="tab" class="jtab" data-job="dagger" aria-selected="false"><img class="ic" src="dev_icons/w_dual_blades.png" alt="">암살자</button><button type="button" role="tab" class="jtab" data-job="bow" aria-selected="false"><img class="ic" src="dev_icons/w_bow.png" alt="">궁수</button><button type="button" role="tab" class="jtab" data-job="staff" aria-selected="false"><img class="ic" src="dev_icons/w_mage_staff.png" alt="">마법사</button><button type="button" role="tab" class="jtab" data-job="rod" aria-selected="false"><img class="ic" src="dev_icons/w_alchemy_rod.png" alt="">환술사</button><button type="button" role="tab" class="jtab" data-job="relic" aria-selected="false"><img class="ic" src="dev_icons/w_holy_book.png" alt="">사제</button></div>
+  <details class="note job" open data-job="shield"><summary><img class="ic" src="dev_icons/w_big_shield.png" alt=""><b>방패전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_block">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_block.png" alt=""><b>막기</b><span class="st st-vit">체력</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>막는 양</th><th>체력</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">다음 공격 하나를 막는다</td><td>3.5초</td><td>50%</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">더 많이 막는다</td><td>3.25초</td><td>55%</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">막은 적을 밀쳐낸다</td><td>3초</td><td>60%</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">더 자주 막는다</td><td>2.75초</td><td>65%</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">막는 순간 옆 아군도 잠깐 보호한다</td><td>2.5초</td><td>70%</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -379,7 +384,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 사거리 10칸</p>
   <p class="fx">Lv이 오를 때마다 체력 +1 — 최대 체력 +4%, 받는 피해 감소 +0.4%p</p>
   <ul class="tips"><li>동료를 노린 원거리 공격·광선·투사체를 대신 맞음 — 후열 지키기</li><li>막을 때마다 그 길목으로 폴짝 점프해 공중에서 막음</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_greatsword.png" alt=""><b>검사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="blade"><summary><img class="ic" src="dev_icons/w_greatsword.png" alt=""><b>검사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_cleave">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_cleave.png" alt=""><b>베기</b><span class="st st-str">힘</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>위력</th><th>힘</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">앞의 적을 벤다</td><td>3초</td><td>×1.6</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">피해가 강해진다</td><td>2.75초</td><td>×1.9</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">맞은 적이 살짝 밀려난다</td><td>2.5초</td><td>×2.2</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">피해가 더 강해진다</td><td>2.25초</td><td>×2.6</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">한 번 더 베어 낸다</td><td>2초</td><td>×3</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -404,7 +409,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 사거리 2칸</p>
   <p class="fx">Lv이 오를 때마다 힘 +1 — 검사·망치전사·방패전사 피해 +3%, 밀쳐내기 +3%</p>
   <ul class="tips"><li>보스 기술이 들어오기 직전 약 0.5초에 써야 쳐냄, 어긋나면 쿨만 돎</li><li>자동이면 그 기술이 나를 노리고 쳐낼 가치(넉백·기절·큰 피해)가 있을 때만</li><li>땅에서 솟는 기술(엔트 뿌리 묶기 등)은 받아칠 수 없음</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_rune_hammer.png" alt=""><b>망치전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 3개</span></summary>
+</div></div></details><details class="note job" open data-job="blunt"><summary><img class="ic" src="dev_icons/w_rune_hammer.png" alt=""><b>망치전사</b> <span class="muted">피해 스탯</span><span class="st st-str">힘</span><span class="count">스킬 3개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_smash">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_smash.png" alt=""><b>내려찍기</b><span class="st st-str">힘</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>위력</th><th>범위</th><th>기절</th><th>힘</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">뛰어올라 내려찍어 기절시킨다</td><td>5.5초</td><td>×2.2</td><td>1칸</td><td>1초</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">피해가 강해진다</td><td>4.75초</td><td>×2.6</td><td>1.5칸</td><td>1.2초</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">범위가 넓어진다</td><td>4초</td><td>×3</td><td>2칸</td><td>1.4초</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">기절이 길어진다</td><td>3.5초</td><td>×3.5</td><td>2.5칸</td><td>1.6초</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">착지한 자리에 충격파가 한 번 더 퍼진다</td><td>3초</td><td>×4</td><td>3칸</td><td>1.8초</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -423,7 +428,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 사거리 2칸</p>
   <p class="fx">Lv이 오를 때마다 힘 +1 — 검사·망치전사·방패전사 피해 +3%, 밀쳐내기 +3%</p>
   
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>암살자</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 5개</span></summary>
+</div></div></details><details class="note job" open data-job="dagger"><summary><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>암살자</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 5개</span></summary>
 <div class="sks"><div class="sk" id="sk-dagger:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_dual_blades.png" alt=""><b>고속베기</b><span class="st st-agi">민첩</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>민첩</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">양손 칼로 X자를 그어 두 번 벤다</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">더 빨리 벤다</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">치명타가 잘 난다</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">더 빨리 벤다</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">세 번째 칼질이 붙는다</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -454,7 +459,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 사거리 8칸</p>
   <p class="fx">Lv이 오를 때마다 민첩 +1 — 암살자·궁수 피해 +3%, 모든 스킬 쿨 −1.5%(최대 −45%), 치명 +0.5%p</p>
   <ul class="tips"><li>숨은 동안 적이 노리지 못하고 시야에 들어가도 못 알아챔</li><li>은신 중 첫 공격은 치명 확정 + 큰 피해, 공격하면 풀림</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_bow.png" alt=""><b>궁수</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="bow"><summary><img class="ic" src="dev_icons/w_bow.png" alt=""><b>궁수</b> <span class="muted">피해 스탯</span><span class="st st-agi">민첩</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-bow:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_bow.png" alt=""><b>샷</b><span class="st st-agi">민첩</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>민첩</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">적 하나에 화살 한 발을 쏜다</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">더 빨리 쏜다</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">치명타가 잘 난다</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">피해가 강해진다</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">화살이 적 하나를 꿰뚫고 지나간다</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -479,7 +484,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 캐스팅 1.5초 · 사거리 15칸 · 기절 0.6초 · 치명 +20%</p>
   <p class="fx">Lv이 오를 때마다 민첩 +1 — 암살자·궁수 피해 +3%, 모든 스킬 쿨 −1.5%(최대 −45%), 치명 +0.5%p</p>
   <ul class="tips"><li>사이클롭스: 눈에 꽂히면 눈을 감싸 쥐고 비틀 → 약 8초 동안 외눈 노려보기(광선) 못 씀</li><li>사이클롭스 수배지 약점 &#x27;??&#x27; → 한 번 맞히면 &#x27;약점: 눈&#x27; 밝혀짐</li><li>당기는 동안 제자리 — 몰래 접근 첫 발로 좋음</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_mage_staff.png" alt=""><b>마법사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 3개</span></summary>
+</div></div></details><details class="note job" open data-job="staff"><summary><img class="ic" src="dev_icons/w_mage_staff.png" alt=""><b>마법사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 3개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_fireball">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_fireball.png" alt=""><b>파이어볼</b><span class="st st-int">지능</span><span class="kd">캐스팅</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>위력</th><th>지속 피해</th><th>지능</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">화염구를 모아 적 하나를 태운다</td><td>2.8초</td><td>×2.2</td><td>×0.4</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">캐스팅이 빨라진다</td><td>2.6초</td><td>×2.4</td><td>×0.45</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">화상이 더 오래간다</td><td>2.4초</td><td>×2.6</td><td>×0.5</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">피해가 강해진다</td><td>2.2초</td><td>×2.8</td><td>×0.55</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">맞은 곳 주변까지 불이 튄다</td><td>2초</td><td>×3</td><td>×0.6</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -498,7 +503,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 캐스팅 3초 · 사거리 8칸 · 지속 3초</p>
   <p class="fx">Lv이 오를 때마다 지능 +1 — 마법사·환술사·사제 위력·회복 +3%, 상태 이상 시간 +2%</p>
   <ul class="tips"><li>캐스팅 3초: 몰래 접근 중엔 맞기 전까지 안 들킴 → 다른 스킬과 손으로 연계</li><li>화상: 고대 엔트에게 ×4</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_alchemy_rod.png" alt=""><b>환술사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="rod"><summary><img class="ic" src="dev_icons/w_alchemy_rod.png" alt=""><b>환술사</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-w_sleep">
   <div class="sk-h"><img class="ic" src="dev_icons/s_w_sleep.png" alt=""><b>슬립</b><span class="st st-int">지능</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>쿨</th><th>대상</th><th>지능</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">주변 적을 재운다</td><td>9초</td><td>2</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">더 오래 재운다</td><td>8.5초</td><td>2.5</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">재울 수 있는 적이 늘어난다</td><td>8초</td><td>3</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">더 자주 쓴다</td><td>7.5초</td><td>3</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">잠든 적을 깨우는 첫 공격 피해가 커진다</td><td>7초</td><td>3</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -523,7 +528,7 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">고정: 사거리 8칸 · 범위 1칸 · 홀림 4초</p>
   <p class="fx">Lv이 오를 때마다 지능 +1 — 마법사·환술사·사제 위력·회복 +3%, 상태 이상 시간 +2%</p>
   <ul class="tips"><li>홀린 적끼리 서로 때리거나 허공을 공격, 보스는 짧게, 머리 위 보라 소용돌이</li></ul>
-</div></div></details><details class="note job" open><summary><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>사제</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
+</div></div></details><details class="note job" open data-job="relic"><summary><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>사제</b> <span class="muted">피해 스탯</span><span class="st st-int">지능</span><span class="count">스킬 4개</span></summary>
 <div class="sks"><div class="sk" id="sk-relic:basic">
   <div class="sk-h"><img class="ic" src="dev_icons/w_holy_book.png" alt=""><b>치유의 빛</b><span class="st st-int">지능</span><span class="op">열림: 처음부터</span></div>
   <div class="tw"><table><thead><tr><th></th><th>좋아지는 것</th><th>지능</th></tr></thead><tbody><tr><th class="lv">Lv1</th><td class="eff">가장 다친 동료를 고친다</td><td class="sp">—</td></tr><tr><th class="lv">Lv2</th><td class="eff">더 많이 고친다</td><td class="sp">+1 <span class="muted">(총 +1)</span></td></tr><tr><th class="lv">Lv3</th><td class="eff">고친 동료의 상태 이상 하나를 푼다</td><td class="sp">+1 <span class="muted">(총 +2)</span></td></tr><tr><th class="lv">Lv4</th><td class="eff">더 자주 고친다</td><td class="sp">+1 <span class="muted">(총 +3)</span></td></tr><tr><th class="lv">Lv5</th><td class="eff">가장 다친 둘을 함께 고친다</td><td class="sp">+1 <span class="muted">(총 +4)</span></td></tr></tbody></table></div>
@@ -549,6 +554,23 @@ body:not(.show-pending) .pending { display: none; }
   <p class="fx">Lv이 오를 때마다 지능 +1 — 마법사·환술사·사제 위력·회복 +3%, 상태 이상 시간 +2%</p>
   <ul class="tips"><li>Lv5 자동 소생: 지금은 몬스터 공격으로 쓰러질 때만 (지속 피해로 쓰러질 때는 아직)</li></ul>
 </div></div></details>
+  <script>
+  (() => {
+    const tabs = document.querySelectorAll('.jtab'), jobs = document.querySelectorAll('details.job');
+    const pick = id => {
+      tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.job === id)));
+      jobs.forEach(j => { j.hidden = j.dataset.job !== id; j.open = true; });
+      try { localStorage.setItem('skjob', id); } catch (e) {}
+    };
+    tabs.forEach(t => t.addEventListener('click', () => pick(t.dataset.job)));
+    const h = decodeURIComponent(location.hash.slice(1));
+    const hit = h.startsWith('sk-') && document.getElementById(h);
+    let first = tabs[0] && tabs[0].dataset.job;
+    try { first = localStorage.getItem('skjob') || first; } catch (e) {}
+    pick(hit ? hit.closest('details.job').dataset.job : first);
+    if (hit) hit.scrollIntoView();
+  })();
+  </script>
 </section>
 </div>
 <script>
