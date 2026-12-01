@@ -1,0 +1,82 @@
+[
+ {
+  "id": "slime",
+  "name": "슬라임",
+  "before": "slime_before.png",
+  "after": "slime_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "mini_slime",
+  "name": "꼬마 슬라임",
+  "before": "mini_slime_before.png",
+  "after": "mini_slime_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "king_slime",
+  "name": "킹 슬라임",
+  "before": "king_slime_before.png",
+  "after": "king_slime_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "horn_rabbit",
+  "name": "뿔토끼",
+  "before": "horn_rabbit_before.png",
+  "after": "horn_rabbit_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "goblin",
+  "name": "고블린",
+  "before": "goblin_before.png",
+  "after": "goblin_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "goblin_slinger",
+  "name": "투석 고블린",
+  "before": "goblin_slinger_before.png",
+  "after": "goblin_slinger_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "gold_goblin",
+  "name": "황금 고블린",
+  "before": "gold_goblin_before.png",
+  "after": "gold_goblin_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "orc",
+  "name": "오크",
+  "before": "orc_before.png",
+  "after": "orc_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "orc_chief",
+  "name": "오크 족장",
+  "before": "orc_chief_before.png",
+  "after": "orc_chief_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ },
+ {
+  "id": "wolf_rider",
+  "name": "늑대 탄 고블린",
+  "before": "wolf_rider_before.png",
+  "after": "wolf_rider_after.png",
+  "before_note": "왼쪽 옛 그림(baf1893) · 오른쪽 지금 그림",
+  "motions": []
+ }
+]
