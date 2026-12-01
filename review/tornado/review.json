@@ -2,8 +2,6 @@
   "title": "회오리: 나가며 모으고 돌아오기",
   "status": "검수 대기",
   "by": "회오리 세션 (tornado-gather)",
-  "note": "왼쪽 지금(제자리에서 돌며 밀쳐냄) · 오른쪽 바뀐 것(돌며 2~3칸 나가 적을 모으고 천천히 제자리로, 적은 앞에 뭉쳐 어지러움) · 게임 1배 · 실제 속도",
-  "view_scale": 1,
   "scale": 1,
   "items": [
     {
@@ -11,18 +9,24 @@
       "before": "tornado_lv3_before.png",
       "after": "tornado_lv3_after.png",
       "desc": "숲 늑대 우두머리 + 늑대 3 · 망치전사 + 방패·궁수·사제 · 세로 전체 화면 게임 1배, 0.1초마다 한 장",
-      "before_motion": {"img": "tornado_lv3_before.png", "n": 24, "ms": 100},
-      "after_motion": {"img": "tornado_lv3_after.png", "n": 24, "ms": 100},
-      "status": "검수 대기"
+      "status": "검수 대기",
+      "frames": 24,
+      "fw": 360,
+      "fh": 640,
+      "step": 100
     },
     {
       "name": "회오리 Lv5 (3칸 나감 · 끌어오는 범위 1.5배 · 5바퀴)",
       "before": "tornado_lv5_before.png",
       "after": "tornado_lv5_after.png",
       "desc": "같은 장면 Lv5 — 더 멀리 나가 더 많이 모은다 · 게임 1배",
-      "before_motion": {"img": "tornado_lv5_before.png", "n": 28, "ms": 100},
-      "after_motion": {"img": "tornado_lv5_after.png", "n": 28, "ms": 100},
-      "status": "검수 대기"
+      "status": "검수 대기",
+      "frames": 28,
+      "fw": 360,
+      "fh": 640,
+      "step": 100
     }
-  ]
+  ],
+  "desc": "왼쪽 지금(제자리에서 돌며 밀쳐냄) · 오른쪽 바뀐 것(돌며 2~3칸 나가 적을 모으고 천천히 제자리로, 적은 앞에 뭉쳐 어지러움) · 게임 1배 · 실제 속도",
+  "view_scale": 1
 }
