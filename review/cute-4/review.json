@@ -1,0 +1,22 @@
+{
+ "title": "귀여운 그림체 1차 (와이번·그리폰·바실리스크)",
+ "status": "반려",
+ "note": "취소됨 — 옛 그림으로 되돌리기로 함 (review/revert)",
+ "items": [
+  {
+   "name": "바실리스크",
+   "before": "basilisk_before.png",
+   "after": "basilisk_after.png"
+  },
+  {
+   "name": "그리폰",
+   "before": "griffon_before.png",
+   "after": "griffon_after.png"
+  },
+  {
+   "name": "와이번",
+   "before": "wyvern_before.png",
+   "after": "wyvern_after.png"
+  }
+ ]
+}
