@@ -1,0 +1,52 @@
+{
+ "short": "방패·검 스킬",
+ "group": "용병 모션",
+ "status": "검수 대기",
+ "by": "night-merc-1",
+ "branch": "claude/night-merc-1-f0c7b3",
+ "desc": "왼쪽 지금(main) · 오른쪽 고친 것 · 용병 혼자 + 가만히 있는 숲 늑대 · 게임 1배 · 실제 속도 · 전투 칸만",
+ "capture_note": "tools/export_skill_motions.sh (혼자 모드, main 1bcf990의 도구를 브랜치 사본에도 넣어 찍음). 비포 = main 1bcf990, 애프터 = claude/night-merc-1-f0c7b3. 화면 360×640 중 x140~360·y150~290 (220×140)",
+ "view_scale": 1,
+ "scale": 1,
+ "title": "검사 · 찌르기 동작 고침",
+ "items": [
+  {
+   "id": "blade_w_stab",
+   "name": "검사 · 찌르기 (Lv5)",
+   "before": "blade_w_stab_before.png",
+   "after": "blade_w_stab_after.png",
+   "frames": 22,
+   "fw": 220,
+   "fh": 140,
+   "step": 67,
+   "real_ms": 67,
+   "labels": [
+    "대기",
+    "대기",
+    "대기",
+    "대기",
+    "동작",
+    "동작",
+    "동작",
+    "동작",
+    "동작",
+    "동작",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과",
+    "효과"
+   ],
+   "note": "칼을 수평으로 당겨 웅크림 → 팔을 쭉 뻗어 깊게 찌름(칼끝 빛) → 겨눔. 빛줄은 칼끝에서 적까지, 찔린 자리 작은 고리, Lv5 꿰뚫기는 뒤 적까지 굵은 줄",
+   "status": "검수 대기",
+   "updated": "2026-12-02T06:32:25+09:00"
+  }
+ ]
+}
