@@ -2,118 +2,265 @@
  "title": "용병 자세: 검사·방패전사",
  "status": "검수 대기",
  "branch": "claude/merc-1-260d65",
- "desc": "게임 2배, 숲 땅색 배경. 왼쪽부터 인간 F · 엘프 C · 드워프 S. before = 지금 게임(자세 없음, 모든 상황이 같은 그림), after = 자세 적용. 몸·무기 도트는 그대로 쓰고 위치·각도(90° 단위)·웅크림(다리 한 줄)만 바꿈. 스킬 모션은 그대로.",
+ "desc": "인간 C랭크 한 명, 게임 3배, 숲 땅색 배경. before = 지금 게임(자세 없음, 어느 상황이든 같은 그림 한 장). after = 가로로 이은 장면 시트(칸 96×90). 자세 모션은 반복, 전환은 앞 자세 1장 + 사이 그림 + 뒤 자세 1장. 몸·무기 도트는 그대로, 위치·각도·웅크림(다리 한 줄)만 바꿈. 스킬 모션은 그대로.",
  "items": [
   {
-   "name": "검사 · 이동 (서기)",
+   "id": "blade_move",
+   "name": "검사 · 이동",
    "before": "blade_move_before.png",
    "after": "blade_move_after.png",
-   "note": "칼을 어깨에 비스듬히 걸침 — 칼날은 머리 뒤로(몸 뒤에 그림). 무기 그림은 그대로, 90° 돌리고 위치만 옮김"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 167,
+   "step": 90,
+   "labels": [
+    "걷기 1",
+    "걷기 2"
+   ],
+   "note": "칼을 어깨에 비스듬히 걸침(칼날은 머리 뒤). 걷기 두 장은 다리·1px 들썩임만 지금 그대로",
+   "status": "검수 대기"
   },
   {
-   "name": "검사 · 이동 (걷기)",
-   "before": "blade_walk_before.png",
-   "after": "blade_walk_after.png",
-   "note": "걷는 동안도 어깨에 걸친 채 (다리·1px 들썩임은 지금 그대로)"
-  },
-  {
+   "id": "blade_battle",
    "name": "검사 · 전투 대기",
    "before": "blade_battle_before.png",
    "after": "blade_battle_after.png",
-   "note": "몸을 한 줄 낮추고(웅크림) 칼을 앞으로 내밀어 중단 겨눔, 0.5초마다 1px 들썩"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "전투 대기 1",
+    "전투 대기 2"
+   ],
+   "note": "한 줄 웅크리고 칼을 앞으로 내민 중단 겨눔, 0.5초마다 1px 들썩",
+   "status": "검수 대기"
   },
   {
+   "id": "blade_victory",
    "name": "검사 · 승리",
    "before": "blade_victory_before.png",
    "after": "blade_victory_after.png",
-   "note": "칼을 땅에 비스듬히 꽂고 손잡이에 손 — 땅 아래는 그리지 않음, 종족 키와 상관없이 같은 깊이"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "승리 1",
+    "승리 2"
+   ],
+   "note": "칼을 땅에 비스듬히 꽂고 손잡이에 손 (땅 아래는 안 그림, 종족 키와 상관없이 같은 깊이)",
+   "status": "검수 대기"
   },
   {
-   "name": "검사 · 이어지는 동작",
-   "before": "blade_move_before.png",
-   "after": "blade_transition_after.png",
-   "note": "지금은 자세가 없어 한 그림. 이후: 이동 → 전투 대기 → 승리 → 이동, 사이 그림 2장을 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸, 비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림)",
-   "sheet": {
-    "cells": 1,
-    "frame_axis": "x",
-    "frames": 13,
-    "ms": 90,
-    "only": "after",
-    "hold_ms": 600,
-    "frame_labels": [
-     "이동",
-     "→",
-     "→",
-     "→",
-     "→",
-     "전투 대기",
-     "전투 대기",
-     "전투 대기",
-     "승리",
-     "→",
-     "→",
-     "이동",
-     "이동"
-    ]
-   }
+   "id": "blade_move_battle",
+   "name": "검사 · 이동→전투 대기",
+   "before": "blade_move_battle_before.png",
+   "after": "blade_move_battle_after.png",
+   "frames": 4,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "전투 대기"
+   ],
+   "note": "사이 그림 2장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림)",
+   "status": "검수 대기"
   },
   {
-   "name": "방패전사 · 이동 (서기)",
+   "id": "blade_battle_move",
+   "name": "검사 · 전투 대기→이동",
+   "before": "blade_battle_move_before.png",
+   "after": "blade_battle_move_after.png",
+   "frames": 4,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "이동"
+   ],
+   "note": "사이 그림 2장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림)",
+   "status": "검수 대기"
+  },
+  {
+   "id": "blade_move_victory",
+   "name": "검사 · 이동→승리",
+   "before": "blade_move_victory_before.png",
+   "after": "blade_move_victory_after.png",
+   "frames": 4,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "사이 그림 2장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림)",
+   "status": "검수 대기"
+  },
+  {
+   "id": "blade_battle_victory",
+   "name": "검사 · 전투 대기→승리",
+   "before": "blade_battle_victory_before.png",
+   "after": "blade_battle_victory_after.png",
+   "frames": 4,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "사이 그림 2장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림)",
+   "status": "검수 대기"
+  },
+  {
+   "id": "shield_move",
+   "name": "방패전사 · 이동",
    "before": "shield_move_before.png",
    "after": "shield_move_after.png",
-   "note": "방패를 옆구리(허리 높이, 조금 뒤)에 낌"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 167,
+   "step": 90,
+   "labels": [
+    "걷기 1",
+    "걷기 2"
+   ],
+   "note": "방패를 옆구리(허리 높이, 조금 뒤)에 낌",
+   "status": "검수 대기"
   },
   {
-   "name": "방패전사 · 이동 (걷기)",
-   "before": "shield_walk_before.png",
-   "after": "shield_walk_after.png",
-   "note": "걷는 동안도 옆구리에 낀 채"
-  },
-  {
+   "id": "shield_battle",
    "name": "방패전사 · 전투 대기",
    "before": "shield_battle_before.png",
    "after": "shield_battle_after.png",
-   "note": "몸을 한 줄 낮추고 방패를 앞에 세움"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "전투 대기 1",
+    "전투 대기 2"
+   ],
+   "note": "한 줄 웅크리고 방패를 앞에 세움",
+   "status": "검수 대기"
   },
   {
+   "id": "shield_victory",
    "name": "방패전사 · 승리",
    "before": "shield_victory_before.png",
    "after": "shield_victory_after.png",
-   "note": "방패를 머리 높이로 들어 올림, 0.5초마다 한 칸 들썩 (2장)"
+   "frames": 2,
+   "fw": 96,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "승리 1",
+    "승리 2"
+   ],
+   "note": "방패를 머리 높이로 들어 올림, 0.5초마다 한 칸 들썩",
+   "status": "검수 대기"
   },
   {
-   "name": "방패전사 · 이어지는 동작",
-   "before": "shield_move_before.png",
-   "after": "shield_transition_after.png",
-   "note": "지금은 자세가 없어 한 그림. 이후: 이동 → 전투 대기 → 승리 → 이동, 사이 그림 3장을 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸, 비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림) — 무거운 방패라 한 장 더",
-   "sheet": {
-    "cells": 1,
-    "frame_axis": "x",
-    "frames": 13,
-    "ms": 90,
-    "only": "after",
-    "hold_ms": 600,
-    "frame_labels": [
-     "이동",
-     "→",
-     "→",
-     "→",
-     "전투 대기",
-     "→",
-     "→",
-     "→",
-     "승리",
-     "승리",
-     "승리",
-     "→",
-     "이동"
-    ]
-   }
+   "id": "shield_move_battle",
+   "name": "방패전사 · 이동→전투 대기",
+   "before": "shield_move_battle_before.png",
+   "after": "shield_move_battle_after.png",
+   "frames": 5,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "전투 대기"
+   ],
+   "note": "사이 그림 3장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림) — 무거운 방패라 한 장 더",
+   "status": "검수 대기"
+  },
+  {
+   "id": "shield_battle_move",
+   "name": "방패전사 · 전투 대기→이동",
+   "before": "shield_battle_move_before.png",
+   "after": "shield_battle_move_after.png",
+   "frames": 5,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "이동"
+   ],
+   "note": "사이 그림 3장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림) — 무거운 방패라 한 장 더",
+   "status": "검수 대기"
+  },
+  {
+   "id": "shield_move_victory",
+   "name": "방패전사 · 이동→승리",
+   "before": "shield_move_victory_before.png",
+   "after": "shield_move_victory_after.png",
+   "frames": 5,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "승리"
+   ],
+   "note": "사이 그림 3장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림) — 무거운 방패라 한 장 더",
+   "status": "검수 대기"
+  },
+  {
+   "id": "shield_battle_victory",
+   "name": "방패전사 · 전투 대기→승리",
+   "before": "shield_battle_victory_before.png",
+   "after": "shield_battle_victory_after.png",
+   "frames": 5,
+   "fw": 96,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "사이 3",
+    "승리"
+   ],
+   "note": "사이 그림 3장, 0.09초마다 뚝뚝 (부드러운 보간 없음, 무기는 45° 칸·비스듬한 장은 도트를 픽셀 칸에 맞춰 돌림) — 무거운 방패라 한 장 더",
+   "status": "검수 대기"
   }
- ],
- "sheet": {
-  "cells": 3,
-  "frames": 1,
-  "ms": 500
- }
+ ]
 }

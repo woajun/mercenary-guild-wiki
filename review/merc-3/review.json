@@ -2,55 +2,261 @@
  "title": "용병 자세: 궁수·마법사",
  "status": "검수 대기",
  "branch": "claude/merc-3-6c8ed5",
- "desc": "before = 지금 게임(자세 구분 없음: 이동은 걷기, 대기·승리는 서 있는 그림), after = 새 자세(용병 1의 자세 틀로 그림, 이어지는 동작이 끝난 모습). 게임 2배, 땅색 배경, 한 그림에 두 장(왼쪽 1장·오른쪽 2장). 몸·무기 도트는 그대로, 위치·각도(90° 칸, 비스듬한 각도는 픽셀이 톱니라 안 씀)만 + 걸린 화살·끝 빛·올린 팔만 덧그림. 스킬 모션은 그대로. 궁수 대기의 곧은 시위는 자세 틀의 hide 키로 숨김.",
+ "desc": "인간 C랭크 한 명, 게임 3배, 숲 땅색 배경. before = 지금 게임(자세 없음, 어느 상황이든 같은 그림 한 장). after = 가로로 이은 장면 시트(칸 120×90 — 마법사가 앞으로 겨눈 지팡이가 들어가게 merc-1보다 넓게). 자세 모션은 반복, 전환은 앞 자세 1장 + 사이 그림 + 뒤 자세 1장. 몸·무기 도트는 그대로, 위치·각도만 + 걸린 화살·끝 빛·올린 팔만 덧그림. 스킬 모션은 그대로.",
  "items": [
   {
-   "name": "궁수 · 이동",
    "id": "bow_move",
+   "name": "궁수 · 이동",
    "before": "bow_move_before.png",
    "after": "bow_move_after.png",
-   "note": "활을 뒤집어 등에 멘다 (몸 뒤, 휜 활 등이 등 뒤로 보임 — 몸 앞을 세로로 가리지 않게). 2장: 걸음마다 1px 출렁"
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 167,
+   "step": 90,
+   "labels": [
+    "걷기 1",
+    "걷기 2"
+   ],
+   "note": "활을 뒤집어 등에 멤 (몸 앞을 가리지 않게). 걷기 두 장, 걸음마다 1px 출렁",
+   "status": "검수 대기"
   },
   {
+   "id": "bow_battle",
    "name": "궁수 · 전투 대기",
-   "id": "bow_ready",
-   "before": "bow_ready_before.png",
-   "after": "bow_ready_after.png",
-   "note": "화살을 건 채 반쯤 당김: 당긴 시위(V)·걸린 화살·당기는 손. 2장: 3px ↔ 4px 팽팽하게 버팀"
+   "before": "bow_battle_before.png",
+   "after": "bow_battle_after.png",
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "전투 대기 1",
+    "전투 대기 2"
+   ],
+   "note": "화살을 건 채 반쯤 당김 (곧은 시위는 숨기고 V 시위·당기는 손). 0.5초마다 3px ↔ 4px",
+   "status": "검수 대기"
   },
   {
+   "id": "bow_victory",
    "name": "궁수 · 승리",
-   "id": "bow_win",
-   "before": "bow_win_before.png",
-   "after": "bow_win_after.png",
-   "note": "활을 머리 위로 (위로 휜 활 + 얼굴 앞으로 올린 팔). 2장: 1px 들썩"
+   "before": "bow_victory_before.png",
+   "after": "bow_victory_after.png",
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "승리 1",
+    "승리 2"
+   ],
+   "note": "활을 머리 위로, 얼굴 앞으로 올린 팔. 0.5초마다 1px 들썩",
+   "status": "검수 대기"
   },
   {
-   "name": "마법사 · 이동",
+   "id": "bow_move_battle",
+   "name": "궁수 · 이동→전투 대기",
+   "before": "bow_move_battle_before.png",
+   "after": "bow_move_battle_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "전투 대기"
+   ],
+   "note": "등의 활이 몸 뒤로 숨었다가 비스듬히 앞으로 나와 화살을 건다",
+   "status": "검수 대기"
+  },
+  {
+   "id": "bow_battle_move",
+   "name": "궁수 · 전투 대기→이동",
+   "before": "bow_battle_move_before.png",
+   "after": "bow_battle_move_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "이동"
+   ],
+   "note": "당긴 활을 비스듬히 내렸다가 몸 뒤로 숨겨 등에 멘다",
+   "status": "검수 대기"
+  },
+  {
+   "id": "bow_move_victory",
+   "name": "궁수 · 이동→승리",
+   "before": "bow_move_victory_before.png",
+   "after": "bow_move_victory_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "등의 활을 세웠다가 머리 위로 든다",
+   "status": "검수 대기"
+  },
+  {
+   "id": "bow_battle_victory",
+   "name": "궁수 · 전투 대기→승리",
+   "before": "bow_battle_victory_before.png",
+   "after": "bow_battle_victory_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "겨누던 활을 세웠다가 머리 위로 든다",
+   "status": "검수 대기"
+  },
+  {
    "id": "staff_move",
+   "name": "마법사 · 이동",
    "before": "staff_move_before.png",
    "after": "staff_move_after.png",
-   "note": "지팡이 밑동을 땅에 짚고(땅 아래는 안 그림) 손은 지팡이 위쪽을 쥠 — 보석이 머리 높이라 머리 위로 솟은 가로등 모양이 아님. 2장: 걸음마다 1px 듦"
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 167,
+   "step": 90,
+   "labels": [
+    "걷기 1",
+    "걷기 2"
+   ],
+   "note": "밑동을 땅에 짚고 지팡이 위쪽을 쥠 (보석이 머리 높이, 머리 위로 솟은 가로등 아님). 걸음마다 1px 듦",
+   "status": "검수 대기"
   },
   {
+   "id": "staff_battle",
    "name": "마법사 · 전투 대기",
-   "id": "staff_ready",
-   "before": "staff_ready_before.png",
-   "after": "staff_ready_after.png",
-   "note": "지팡이를 가로로 눕혀 끝을 앞(적)으로 겨눔, 끝에 빛. 2장: 작은 빛 ↔ 십자 빛"
+   "before": "staff_battle_before.png",
+   "after": "staff_battle_after.png",
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "전투 대기 1",
+    "전투 대기 2"
+   ],
+   "note": "지팡이를 가로로 눕혀 끝을 앞으로 겨눔, 끝에 빛 (작은 빛 ↔ 십자 빛)",
+   "status": "검수 대기"
   },
   {
+   "id": "staff_victory",
    "name": "마법사 · 승리",
-   "id": "staff_win",
-   "before": "staff_win_before.png",
-   "after": "staff_win_after.png",
-   "note": "지팡이를 높이 들고 끝에 큰 빛. 2장: 빛 깜빡"
+   "before": "staff_victory_before.png",
+   "after": "staff_victory_after.png",
+   "frames": 2,
+   "fw": 120,
+   "fh": 90,
+   "hold": 500,
+   "step": 90,
+   "labels": [
+    "승리 1",
+    "승리 2"
+   ],
+   "note": "지팡이를 높이 들고 끝에 큰 빛 (빛 깜빡)",
+   "status": "검수 대기"
+  },
+  {
+   "id": "staff_move_battle",
+   "name": "마법사 · 이동→전투 대기",
+   "before": "staff_move_battle_before.png",
+   "after": "staff_move_battle_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "전투 대기"
+   ],
+   "note": "짚던 지팡이를 비스듬히 기울여 앞으로 눕혀 겨눔",
+   "status": "검수 대기"
+  },
+  {
+   "id": "staff_battle_move",
+   "name": "마법사 · 전투 대기→이동",
+   "before": "staff_battle_move_before.png",
+   "after": "staff_battle_move_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "이동"
+   ],
+   "note": "겨누던 지팡이를 비스듬히 세워 땅에 짚음",
+   "status": "검수 대기"
+  },
+  {
+   "id": "staff_move_victory",
+   "name": "마법사 · 이동→승리",
+   "before": "staff_move_victory_before.png",
+   "after": "staff_move_victory_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "이동",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "짚던 지팡이를 그대로 높이 들어 올림, 끝에 빛",
+   "status": "검수 대기"
+  },
+  {
+   "id": "staff_battle_victory",
+   "name": "마법사 · 전투 대기→승리",
+   "before": "staff_battle_victory_before.png",
+   "after": "staff_battle_victory_after.png",
+   "frames": 4,
+   "fw": 120,
+   "fh": 90,
+   "hold": 600,
+   "step": 90,
+   "labels": [
+    "전투 대기",
+    "사이 1",
+    "사이 2",
+    "승리"
+   ],
+   "note": "겨누던 지팡이를 비스듬히 세우며 높이 들어 올림, 끝에 빛",
+   "status": "검수 대기"
   }
- ],
- "sheet": {
-  "cells": 1,
-  "frame_axis": "x",
-  "frames": 2,
-  "ms": 250
- }
+ ]
 }
