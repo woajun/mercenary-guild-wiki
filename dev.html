@@ -1534,6 +1534,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 .rv-none { font-size: 12px; color: var(--muted); padding: 20px 0; }
 .rv-name { margin: 4px 0 0; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .rv-name .aux { font-weight: 400; }
+.rv-item p.aux { white-space: pre-line; line-height: 1.6; }
 .rv-item.big { border-top: 1px solid var(--line); padding-top: 8px; }
 .rv-item.big:first-child { border-top: 0; padding-top: 0; }
 .rv-anims { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 4px; align-items: flex-start; }  /* 비포·애프터 나란히 (화면보다 넓으면 아래로) */
@@ -1663,7 +1664,27 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
   <div class="sk-h"><b>스킬 카드: 레벨업마다 3장 중 하나 고르기</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 6</span><span class="op"><time class="rv-when">12/02 07:31</time> · review/skill_cards/ · 6개</span></div>
   <p class="aux">직업 Lv업마다 결과 화면에서 카드 3장(새 스킬 / +1단계) 중 하나 · Lv 4·8·12·16·20은 한 번 더(스킬 5개 직업) · 희귀 카드는 보라 테두리, 확률 1/4 + 숨은 보장 · 직업 Lv 20 = 모든 스킬 5단계</p>
   <div class="rv-grid"><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/skill_cards/" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">좋은 점 · 우려점</p><p class="aux">좋은 점 — 1) 직접 고른 단계라 체감됨, 다음 판에 바로 써 봄 · 2) 같은 직업도 가는 길이 갈라짐 (Lv10에 메테오 먼저 / 아이시클 먼저), 만렙엔 다시 같음 — &#x27;처음엔 같다가 갈라짐&#x27; · 3) 희귀 스킬이 일찍 뜨면 그 용병이 특별해짐, 운은 속도 차이일 뿐 · 4) 레벨업마다 결정할 거리 — 전략 게임 감각  ／  우려점 — 1) 용병이 많으면 결과 화면에 고를 게 쌓임 (4명 동시 레벨업 = 4~5번, Lv4 암살자는 혼자 2번) · 2) 랜덤이라 원하는 스킬을 계획대로 키우기 어려움 — 문명식 직접 고르기와 비교해 볼 만함 · 3) 1/4 확률·보장 속도(안 나올 때마다 +0.1)는 해 봐야 앎 · 4) 초반 스킬 칸이 오래 빔: 직업 Lv4까지 열린 스킬 1~4개 · 5) [만들며 앎] 직업마다 스킬 수가 달라 고르기 수가 다름: 5개(암살자)만 24번, 4개는 Lv업마다 1번(두 번 고르는 Lv 없음), 3개(망치·마법사)는 14번이라 빈 레벨업 5번 · 6) [만들며 앎] 숨은 보장의 &#x27;남은 고르기 = 희귀 남은 칸&#x27;은 다른 스킬이 다 찬 뒤에야 걸림 — 실제로 끌어올리는 건 확률 오름(+0.1) · 7) [만들며 앎] 게임에 없는 희귀 후보는 대신: 검사 일섬→받아치기, 망치 광전사→회오리, 환술사 시간 왜곡→환각 · 8) [만들며 앎] 재능 시작 Lv(골드 2·무지개 4)만큼도 다음 결과 화면에서 카드로 고름 · 9) 예전 저장 옮기기: 예전 규칙(직업 Lv 1·4·8·12·16에 열리고 Lv마다 +1) 단계에서 시작해, 새 규칙 칸 수(1 + 고른 수)에 맞게 넘치면 뒤 스킬부터 빼고 모자라면 앞 스킬부터 채움 → 남은 카드 0 (예: 암살자 Lv8 = 고속베기 5·단검비 5, 그림자 난무는 0)</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/skill_cards/before_result.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/skill_cards/after_1_cards.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">좋은 점 · 우려점</p><p class="aux">좋은 점
+• 직접 고른 단계라 체감돼요 — 다음 판에 바로 써 봐요
+• 같은 직업도 가는 길이 갈라지고(Lv10에 메테오 먼저 / 아이시클 먼저), 만렙엔 다시 같아요
+• 희귀 스킬이 일찍 뜨면 그 용병이 특별해져요 — 운은 속도 차이일 뿐
+• 레벨업마다 결정할 거리가 생겨요 — 전략 게임 감각
+
+우려점
+• 고를 게 쌓여요 — 4명이 동시에 레벨업하면 결과 화면에서 4~5번
+• 랜덤이라 계획대로 키우기 어려워요 — 문명식 직접 고르기와 비교해 볼 만함
+• 희귀 확률 1/4, 보장 속도(안 나올 때마다 +0.1)는 해 봐야 알아요
+• 초반 스킬 칸이 오래 비어요 — 직업 Lv4까지 열린 스킬 1~4개
+
+만들며 알게 된 것
+• 직업마다 스킬 수가 달라요: 5개(암살자)는 24번 고름 · 4개는 Lv업마다 1번 · 3개(망치·마법사)는 14번이라 빈 레벨업 5번
+• 숨은 보장 &#x27;남은 고르기 = 희귀 남은 칸&#x27;은 다른 스킬이 다 찬 뒤에야 걸려요 — 실제로는 확률 오름(+0.1)이 끌어올림
+• 게임에 아직 없는 희귀 후보는 대신 씀: 검사 일섬→받아치기 · 망치 광전사→회오리 · 환술사 시간 왜곡→환각
+• 재능 시작 Lv(골드 2·무지개 4)만큼도 다음 결과 화면에서 카드로 골라요
+
+예전 저장 옮기기
+• 예전 규칙 단계에서 시작해 새 칸 수(1 + 고른 수)에 맞춰요 — 넘치면 뒤 스킬부터 빼고, 모자라면 앞 스킬부터 채움
+• 예: 암살자 Lv8 = 고속베기 5 · 단검비 5 · 그림자 난무 0</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/skill_cards/before_result.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/skill_cards/after_1_cards.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
 <p class="rv-name">레벨업한 용병: 카드 3장 (Lv4 ×2 = 두 번 고름)</p><p class="aux">지금: 결과 화면에 &#x27;▲ 직업 Lv4&#x27; 한 줄뿐, 스킬은 Lv을 따라 저절로 열림 · 고친 것: 결과 화면 위에 그 용병 얼굴·직업 Lv(×2 = 남은 고르기)·카드 3장 (아이콘 · 이름 · &#x27;새 스킬!&#x27; 또는 &#x27;+1 → Lv n&#x27; · 그 단계 효과 한 줄)</p></div><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/skill_cards/after_2_flash.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
 <p class="rv-name">고르면 반짝</p><p class="aux">누른 카드가 흰 빛으로 반짝이며 살짝 커지고, 나머지는 어두워짐 (약 0.6초) → 다음 고르기</p></div><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/skill_cards/after_3_second.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
 <p class="rv-name">두 번째 고르기 (희귀 카드 나옴)</p><p class="aux">같은 Lv4의 두 번째 장. 그림자 난무 = 암살자 희귀 스킬 → 보라 테두리 · 보라 바탕</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/skill_cards/before_result.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/skill_cards/after_5_result.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
