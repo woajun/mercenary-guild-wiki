@@ -1,6 +1,6 @@
 {
   "title": "늑대 탄 고블린 모션 고침",
-  "status": "적용 중",
+  "status": "검수 완료",
   "by": "보스 모션 고치기 세션 (boss-fix)",
   "note": "비포 | 애프터: 쓰러짐 — 늑대와 기수가 따로 떨어짐, 계단식",
   "desc": "실제 사냥 전투 칸만 (용병 4명), 게임 1배·실제 속도",
@@ -19,7 +19,7 @@
       "after": "death_after.png",
       "fw": 360,
       "step": 67,
-      "status": "적용 중",
+      "status": "검수 완료",
       "branch": "claude/boss-fix-0e50d5",
       "name": "쓰러짐 (늑대·기수 따로)",
       "frames": 30,

@@ -1,6 +1,6 @@
 {
   "title": "거미 여왕 모션 고침",
-  "status": "적용 중",
+  "status": "검수 완료",
   "by": "보스 모션 고치기 세션 (boss-fix)",
   "note": "비포 | 애프터: 거미줄 고치 — 배 끝만 치켜듦, 실을 끌며 날아가 고치로 감쌈",
   "desc": "실제 사냥 전투 칸만 (용병 4명), 게임 1배·실제 속도",
@@ -19,7 +19,7 @@
       "after": "web_after.png",
       "fw": 360,
       "step": 67,
-      "status": "적용 중",
+      "status": "검수 완료",
       "branch": "claude/boss-fix-0e50d5",
       "name": "거미줄 고치 (배 끝 · 실 · 고치)",
       "frames": 56,
