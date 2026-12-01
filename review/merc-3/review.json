@@ -46,5 +46,11 @@
    "after": "staff_win_after.png",
    "note": "지팡이를 높이 들고 끝에 큰 빛. 2장: 빛 깜빡"
   }
- ]
+ ],
+ "sheet": {
+  "cells": 1,
+  "frame_axis": "x",
+  "frames": 2,
+  "ms": 250
+ }
 }

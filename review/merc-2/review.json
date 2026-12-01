@@ -23,7 +23,14 @@
    "id": "blunt_victory",
    "before": "blunt_victory_before.png",
    "after": "blunt_victory_after.png",
-   "note": "위에서 아래로 시간 순(0.09초씩 끊어 넘김, 3장): 사선 → 세우며 내려놓음 → 머리를 땅에 쿵 + 발밑 흙먼지 → 손잡이 짚고 멈춤. 종족 키와 상관없이 머리가 땅에 딱 닿음. 사이 그림 한두 장은 손잡이가 얼굴 앞을 지나감. 손 자리는 몸 그림 그대로라 손잡이 아랫부분을 짚음. before = 승리 자세 없음"
+   "note": "위에서 아래로 시간 순(0.09초씩 끊어 넘김, 3장): 사선 → 세우며 내려놓음 → 머리를 땅에 쿵 + 발밑 흙먼지 → 손잡이 짚고 멈춤. 종족 키와 상관없이 머리가 땅에 딱 닿음. 사이 그림 한두 장은 손잡이가 얼굴 앞을 지나감. 손 자리는 몸 그림 그대로라 손잡이 아랫부분을 짚음. before = 승리 자세 없음",
+   "sheet": {
+    "cells": 4,
+    "frame_axis": "y",
+    "frame_h": 84,
+    "gap": 4,
+    "ms": 90
+   }
   },
   {
    "name": "암살자 · 이동",
@@ -44,7 +51,21 @@
    "id": "dagger_victory",
    "before": "dagger_victory_before.png",
    "after": "dagger_victory_after.png",
-   "note": "위에서 아래로 시간 순(3장): X자 → 칼을 손안에서 돌림(칼끝이 아래로 넘어감) → 허리 뒤에 집어넣음(몸 뒤, 칼끝 아래). before = 승리 자세 없음"
+   "note": "위에서 아래로 시간 순(3장): X자 → 칼을 손안에서 돌림(칼끝이 아래로 넘어감) → 허리 뒤에 집어넣음(몸 뒤, 칼끝 아래). before = 승리 자세 없음",
+   "sheet": {
+    "cells": 4,
+    "frame_axis": "y",
+    "frame_h": 84,
+    "gap": 4,
+    "ms": 90
+   }
   }
- ]
+ ],
+ "sheet": {
+  "cells": 4,
+  "frame_axis": "y",
+  "frame_h": 84,
+  "gap": 4,
+  "ms": 250
+ }
 }
