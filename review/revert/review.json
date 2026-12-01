@@ -1,6 +1,6 @@
 {
  "title": "몬스터 그림·모션 옛것으로 되돌리기",
- "status": "검수 대기",
+ "status": "확정",
  "branch": "claude/monster-revert-e3f21f",
  "desc": "before = 지금 main(오늘 새 그림), after = 되돌린 결과, ref = baf1893 옛 그림. 창 없이(headless) 유닛 도트를 뽑아 찍은 그림이라 화면 효과 선(낫 자국·채찍 줄기·불빛)은 없고, 사람형 적의 무기는 손에 쥔 자리 대신 그림 기준 자리에 찍힘. before의 새 그림 모션은 한 순간만 찍힘.",
  "items": [
