@@ -1587,21 +1587,22 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
   <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 형식은 tools/dev_review.py 맨 위</small></h2>
-  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on" data-rv="검수 대기">검수 대기<b>2</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>4</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>98</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면</span><button type="button" role="tab" class="rvb" data-b="route_waves" aria-selected="false" title="가는 길 무리 (웨이브) · 걷는 동안 회복">가는 길 무리<time>12/02 19:16</time></button><button type="button" role="tab" class="rvb" data-b="sortie_pick" aria-selected="false" title="출전 고르기 (게시판에서 골라 출발)">출전 고르기<time>12/02 00:00</time></button></div></div><div class="sks"><div class="sk rv" id="rv-route_waves" data-b="route_waves">
-  <div class="sk-h"><b>가는 길 무리 (웨이브) · 걷는 동안 회복</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 3</span><span class="op"><time class="rv-when">12/02 19:16</time> · review/route_waves/ · 3개</span></div>
-  <p class="rv-ask">이번에 답할 것 · 가는 길 중간 무리(짧음 1 · 보통 2 · 긺·가장 긺 3번)와 걷는 동안 회복(초당 1%, 멈춤 중에도, 사제는 걸으며 치유)이 괜찮은지 → 적용 / 고칠 점 (무리 크기 2·3·4마리, 무리 사이 최소 4초 걷기도 함께)</p>
+  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on" data-rv="검수 대기">검수 대기<b>2</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>4</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>98</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면</span><button type="button" role="tab" class="rvb" data-b="route_waves" aria-selected="false" title="가는 길 무리 (웨이브) · 무리 뒤 휴식">가는 길 무리<time>12/02 19:27</time></button><button type="button" role="tab" class="rvb" data-b="sortie_pick" aria-selected="false" title="출전 고르기 (게시판에서 골라 출발)">출전 고르기<time>12/02 00:00</time></button></div></div><div class="sks"><div class="sk rv" id="rv-route_waves" data-b="route_waves">
+  <div class="sk-h"><b>가는 길 무리 (웨이브) · 무리 뒤 휴식</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 4</span><span class="op"><time class="rv-when">12/02 19:27</time> · review/route_waves/ · 4개</span></div>
+  <p class="rv-ask">이번에 답할 것 · 무리를 잡은 뒤 그 자리 휴식(시간 제한 없음, 초당 4% 회복, [출발 ▶]을 눌러야 출발, 다 차면 버튼 반짝, 설정 자동 출발이면 10초 뒤 저절로, 휴식 중 정비 가능)이 괜찮은지 → 적용 / 고칠 점</p>
   
-  <p class="aux">사용자: &#x27;맵 웨이브처럼 가는 길에 일반 몬스터&#x27; + &#x27;웨이브 사이 걷는 동안 천천히 체력 차게, 멈춤으로 다 채우고 갈 수 있게, 힐러는 계속 힐&#x27;</p>
+  <p class="aux">사용자: &#x27;싸움 끝나면 그 자리에서 휴식&#x27; → &#x27;3초가 아니라 원하는 만큼, 유저가 출발을 눌러야 출발&#x27;</p>
   <div class="rv-grid"><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/route_waves/" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">규칙 요약</p><p class="aux">· 무리 수 = 길 길이(bounty_routes.json len): 짧음 1 · 보통 2 · 긺·가장 긺 3. 길을 (n+1)등분한 자리에서 만남
-· 무리 = 그 수배지 escort 몬스터(없으면 pack), 세기 = 수배지 pack 숫자. 1·2·3번째 무리 2·3·4마리
-· 무리를 다 잡으면 다시 걷기 → 길 끝에서 대상. 몰래 접근·시야 그대로. 처치 경험치·골드·레벨업 카드 지금 규칙
-· 싸우러 다가가며 걸은 거리는 길 진행에서 뺌(배경은 그대로 흐르고 마지막 지형이 이어짐). 무리 사이 적어도 4초, 마지막 무리와 대상 사이 2초 걷기
-· 걷는 중·멈춤(II) 중 초당 최대 체력 1% 회복, 싸우는 중엔 없음. 치유의 빛을 든 사제는 걷는 중에도 치유(멈춤 중엔 동작 없이 바로). 쓰러진 용병은 걷는 동안 안 일어남
-· headless 확인: 레드 드래곤(가장 긺) 무리 3번 → 대상 → 클리어, 멈춤 5초 체력 40→52%(사제 치유 포함)
-· 참고: 높은 수배지 무리는 pack 숫자 그대로라 꽤 아픔(레드 드래곤 길에서 무리 3번에 파티 체력 3%까지) — 숫자는 기획 값</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/route_waves/1_wave_fight.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/route_waves/2_walk_regen.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">1 · 가는 길 무리와 싸움 (트롤 새끼 둘)</p><p class="aux">8ea797d · 왼쪽 첫 무리 · 오른쪽 무리를 잡고 다시 걷는 중 (체력이 차오름, 오른쪽 아래 멈춤 버튼은 지금 main의 것)</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/route_waves/2_walk_regen.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/route_waves/3_boss.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">2 · 길 끝에서 대상 (숲 트롤)</p><p class="aux">8ea797d · 무리 둘을 지나 길 끝에서 숲 트롤과 그 무리가 나옴</p></div></div>
+<p class="rv-name">규칙 요약</p><p class="aux">· 무리 수 = 길 길이: 짧음 1 · 보통 2 · 긺·가장 긺 3. 무리 = 수배지 escort(없으면 pack), 세기 = pack 숫자, 1·2·3번째 2·3·4마리
+· 무리를 다 잡으면 그 자리에서 휴식: 땅 멈춤, 전투 대기 자세로 숨 고르기, 초당 최대 체력 4%, 사제는 계속 치유. 시간 제한 없음
+· [출발 ▶]: 멈춤 버튼 줄 엄지 자리(… 휴식 중 [출발 ▶] [후퇴] [II]). 모두 다 차면 0.5초 계단식으로 은은히 반짝. 설정 &#x27;자동 출발&#x27;이면 홈과 같은 10초 뒤 저절로
+· 휴식 중에도 가는 길 정비(카드 테두리·자리 끌어 놓기·스킬 칸 바꾸기·후퇴 한 번 묻기)
+· 출발 뒤 다음 무리까지 적어도 3초 걷기(걷는 중·멈춤 중 초당 1%), 마지막 무리 뒤 대상. 대상 처치 뒤엔 휴식 없음(클리어 그대로)
+· 싸우는 중엔 이 회복 없음. 쓰러진 용병은 가는 길에서 안 일어남
+· headless: 숲 트롤 무리 1 → 휴식 75→100% → [출발] → 무리 2 → 휴식(자동 출발 켬) 저절로 출발 → 대상</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/route_waves/1_wave_fight.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/route_waves/2_rest.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">1 · 무리 처치 → 그 자리 휴식</p><p class="aux">c678235 · 왼쪽 첫 무리(트롤 새끼 둘) · 오른쪽 잡은 뒤 휴식: 카드 노란 테두리(정비 가능), 아래 줄 &#x27;휴식 중 [출발 ▶] [후퇴] [II]&#x27;</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/route_waves/3_rest_full.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/route_waves/4_walk.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">2 · 다 참 → 출발 → 걷기</p><p class="aux">c678235 · 왼쪽 모두 다 참([출발 ▶]이 반짝 — 정지 그림이라 밝은 쪽이 찍혔을 수 있음) · 오른쪽 출발을 누른 뒤 다음 무리로 걸어감</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/route_waves/4_walk.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/route_waves/5_wave2.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">3 · 다음 무리</p><p class="aux">c678235 · 두 번째 무리(트롤 새끼 셋)와 싸움. 이 뒤 다시 휴식 → 대상</p></div></div>
 </div><div class="sk rv" id="rv-sortie_pick" data-b="sortie_pick">
   <div class="sk-h"><b>출전 고르기 (게시판에서 골라 출발)</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 1</span><span class="op"><time class="rv-when">12/02 00:00</time> · review/sortie_pick/ · 1개</span></div>
   <p class="rv-ask">이번에 답할 것 · 출전 → 게시판에 골라 둔 수배지가 금테로 열리고 아래 [출발 ▶]으로 출발하는 흐름·맨 위 두 줄(우리 파티 평균·최고 랭크 / 고른 수배지 랭크)이 괜찮은지 → 적용 / 고칠 점</p>
