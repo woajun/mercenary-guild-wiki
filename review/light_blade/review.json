@@ -12,13 +12,13 @@
  "items": [
   {
    "name": "레벨별 효과 · 빛의 검",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "검사 여섯 번째 스킬(일섬 다음), 유니크 — SkillData rarity \"unique\" (터치 실행·카드 규칙은 다른 세션이 main에서). 지금은 자동 사용으로 시험: 싸우는 중이고 꺼져 있으면 씀. 열리는 Lv는 카드 규칙 전까지 표에 20. 수치 임시.\n• Lv1 검이 빛으로 바뀌어 모든 검사 스킬이 빨라지고 화려해진다 — 8초 · 쿨 40초 · 검사 스킬 쿨 ×0.7\n• Lv2 더 오래 간다 — 10초\n• Lv3 더 자주 쓴다 — 쿨 35초\n• Lv4 더 빨라진다 — 쿨 ×0.6\n• Lv5 더 오래, 더 자주 — 12초 · 쿨 30초\n공통 덧입힘(스킬마다 새 모션 없음): 칼날이 흰빛·옅은 금, 외곽선 금빛(0.2초마다 두 장 반짝) · 검기(반달·칼끝 번쩍·조각·원형 칼바람·일섬 줄)가 청색 대신 금빛으로 1.35배 · 휘두를 때 칼날 바로 뒤 짧은 금빛 꼬리(두 장에 흐려짐) · 몸 잔상은 몸이 한 장에 4px 넘게 옮겨질 때만 한 장(찌르기 내디딤·일섬 미끄러짐·패링 Lv5 파고들기·돌아오기) · 패링 부딪힘에 금빛 번쩍 하나 더. 쿨 줄임은 이 용병의 검사 스킬만(빛의 검 자신·연계로 쓰는 다른 직업 스킬은 그대로)"
   },
   {
    "id": "on",
    "name": "켜는 순간",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "lb_on.png",
    "frames": 20,
    "fw": 160,
@@ -52,7 +52,7 @@
   {
    "id": "cleave5_on",
    "name": "베기 Lv5 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "before": "lb_cleave5_off.png",
    "after": "lb_cleave5_on.png",
    "frames": 34,
@@ -101,7 +101,7 @@
   {
    "id": "whirl5_on",
    "name": "회전베기 Lv5 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "before": "lb_whirl5_off.png",
    "after": "lb_whirl5_on.png",
    "frames": 32,
@@ -148,7 +148,7 @@
   {
    "id": "parry5_on",
    "name": "패링 Lv5 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "before": "lb_parry5_off.png",
    "after": "lb_parry5_on.png",
    "frames": 24,
@@ -187,7 +187,7 @@
   {
    "id": "cleave_on",
    "name": "(Lv1) 베기 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "lb_cleave_on.png",
    "frames": 22,
    "fw": 160,
@@ -224,7 +224,7 @@
   {
    "id": "whirl_on",
    "name": "(Lv1) 회전베기 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "lb_whirl_on.png",
    "frames": 24,
    "fw": 160,
@@ -263,7 +263,7 @@
   {
    "id": "parry_on",
    "name": "(Lv1) 패링 · 켜기 전 / 켠 뒤",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "lb_parry_on.png",
    "frames": 20,
    "fw": 160,
@@ -295,5 +295,6 @@
    "desc": "켠 뒤: 빛나는 칼로 받고, 부딪힌 곳에 금빛 번쩍이 하나 더, 튕겨 낼 때 잔상",
    "before": "lb_parry_off.png"
   }
- ]
+ ],
+ "decision": "빛의 검 확정 → main 합침 f80b5b4 (12/02, main 스킬 모습에 덧입힘)"
 }
