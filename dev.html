@@ -1587,7 +1587,47 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
   <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 형식은 tools/dev_review.py 맨 위</small></h2>
-  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on zero" data-rv="검수 대기">검수 대기<b>0</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>4</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>103</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="sks"><p class="aux">없어요.</p></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">용병 모션</span><button type="button" role="tab" class="rvb" data-b="back_weapon" aria-selected="false" title="두 번째 직업 무기를 몸에 메기 (보조 무기)">등 무기<time>12/02 14:43</time></button><button type="button" role="tab" class="rvb" data-b="blunt_45" aria-selected="false" title="(보관) 망치전사 광전사">망치 광전사<time>12/02 08:13</time></button></div><div class="rvg"><span class="rvg-l">기능·화면<time>12/02 15:52</time></span><button type="button" role="tab" class="rvb" data-b="card_screen_old" aria-selected="false" title="스킬 카드 화면: 앞 판 (반려)">카드 화면 앞 판</button></div><div class="rvg"><span class="rvg-l">용병 스킬<time>12/02 14:55</time></span><button type="button" role="tab" class="rvb" data-b="upper_slash" aria-selected="false" title="검사 · 찌르기 → 올려베기 (새 스킬)">올려베기</button></div></div><div class="sks"><div class="sk rv" id="rv-card_screen_old" data-b="card_screen_old">
+  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on" data-rv="검수 대기">검수 대기<b>1</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>4</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>103</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/02 21:24</time></span><button type="button" role="tab" class="rvb" data-b="ambush" aria-selected="false" title="기습: 낌새 → 살금살금 → 기습 스킬">기습</button></div></div><div class="sks"><div class="sk rv" id="rv-ambush" data-b="ambush">
+  <div class="sk-h"><b>기습: 낌새 → 살금살금 → 기습 스킬</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 5</span><span class="op"><time class="rv-when">12/02 21:24</time> · review/ambush/ · 5개</span></div>
+  <p class="rv-ask">이번에 답할 것 · 빠른 걸음이 끝나는 순간 맨 앞 &#x27;!&#x27; → 살금살금 → 들키지 않고 닿으면 기습 스킬로 첫 공격, 들킴은 시야+두리번, 기습 스킬 자동(특효 → 한 방)·직접 고르기([기습] 칸)가 괜찮은지 → 적용 / 고칠 점 (특효 목록·두리번 주기도)</p>
+  
+  <p class="aux">사용자와 정한 기습 흐름 (노트 &#x27;기습 흐름·기습 스킬 고르기&#x27;)</p>
+  <div class="rv-grid"><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/ambush/" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">규칙 요약 · 자동 고름 표</p><p class="aux">· 걷기 ×2가 1배로 돌아오는 순간(다음 무리·대상 1초 앞) = 낌새: 맨 앞 용병 머리 위 &#x27;!&#x27; → 전투 대기 자세로 걸으며 자동 공격·스킬을 쉼(기습이 첫 공격). 살금살금 동안 왼쪽 아래 기습 스킬 아이콘
+· 들키지 않고 고른 스킬이 닿으면 쿨과 상관없이 씀(맨 앞이 닿았는데 안 닿으면 닿는 것 중 가장 센 것). 기습 피해 보너스는 따로 없음 — 알아채기 전 한 방은 공짜 + 잠든 대상은 지금 잠 보너스 ×3
+· 들킴 = 시야 규칙 + 두리번: 알아채기 전 몬스터는 4초마다 1.5초만 시야 전부, 나머지는 절반(MonsterData.LOOK). 늑대인간·레드 드래곤은 2초대 주기(glance). 잠든 대상(사이클롭스·고대 골렘)은 시야 0 → 거의 늘 기습
+· 자동 고르기: ① 몬스터 데이터 ambush 특효 ② 한 방 피해(스킬 위력 × 무기 위력 × 공격 배수)가 가장 큰 것. 후보 = 출전 용병 모두의 들고 간 스킬(기본기·연계 포함)
+· 직접 고르기: [기습] 칸(가는 길 정비 왼쪽 아래 · 파티 편집 줄 [완료] 옆) → 파티 용병 스킬 아이콘 또는 &#x27;자동&#x27; (저장)
+· &#x27;■ 멈춤 / ▶ 전진&#x27;은 그대로 (멈춰서 시야가 돌아갈 때를 기다림)
+
+자동 고름 표 (여덟 직업 Lv5 후보, --ambushtable):
+뿔토끼 → 마법사 메테오 (한 방)
+킹 슬라임 → 마법사 메테오 (한 방)
+고블린 → 마법사 메테오 (한 방)
+늑대 탄 고블린 → 마법사 메테오 (한 방)
+숲 늑대 → 마법사 메테오 (한 방)
+오크 → 마법사 메테오 (한 방)
+오크 족장 → 마법사 메테오 (한 방)
+황금 고블린 → 마법사 메테오 (한 방)
+오우거 → 마법사 메테오 (한 방)
+거대 거미 → 마법사 메테오 (한 방)
+트윈헤드 오우거 → 마법사 메테오 (한 방)
+거미 여왕 → 마법사 메테오 (한 방)
+숲 트롤 → 마법사 파이어볼 (특효)
+고대 엔트 → 마법사 파이어볼 (특효)
+동굴의 사이클롭스 → 궁수 정조준 (특효)
+와이번 → 망치전사 회오리 (특효)
+바실리스크 → 환술사 봉인 (특효)
+레드 드래곤 → 마법사 아이시클샷 (특효)
+늑대인간 우두머리 → 환술사 봉인 (특효)
+늪 히드라 → 마법사 메테오 (한 방)
+고대 골렘 → 궁수 정조준 (특효)
+그리폰 → 망치전사 회오리 (특효)</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/ambush/1_fast.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/ambush/2_alert.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">1 · 빠른 걸음 → 낌새 &#x27;!&#x27;</p><p class="aux">3f2bdf3 · 왼쪽 ×2 걷기(»), 오른쪽 1배로 돌아오는 순간 맨 앞 용병 머리 위 &#x27;!&#x27;(작게), 왼쪽 아래 기습 스킬 아이콘(메테오)</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/ambush/3_sneak.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/ambush/4_ambush.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">2 · 살금살금 → 기습!</p><p class="aux">3f2bdf3 · 왼쪽 전투 대기 자세로 다가감 · 오른쪽 닿자마자 메테오로 첫 공격, 무리 위 &#x27;기습!&#x27;</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/ambush/5_prep_slot.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/ambush/6_pick_menu.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">3 · 정비 중 [기습] 칸 → 고르기</p><p class="aux">3f2bdf3 · 왼쪽 휴식(정비) 중 왼쪽 아래 &#x27;기습: 자동&#x27; · 오른쪽 누르면 파티 용병마다 들고 간 스킬 아이콘 + &#x27;자동&#x27;. 파티 편집 줄에도 같은 칸(캡처 없음)</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/ambush/7_boss_spotted.png" alt="비포" width="360" height="640" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/ambush/7_boss_ambush.png" alt="애프터" width="360" height="640" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">4 · 대상 앞: 들킴 / 기습</p><p class="aux">왼쪽 (같은 길 다른 실행) 숲 트롤이 두리번하다 시야에 들어와 들킴(&#x27;!&#x27; 돌아보고 다가옴) — 기습 없이 보통 싸움 · 오른쪽 들키지 않고 파이어볼(트롤 특효)로 기습</p></div></div>
+</div></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">용병 모션</span><button type="button" role="tab" class="rvb" data-b="back_weapon" aria-selected="false" title="두 번째 직업 무기를 몸에 메기 (보조 무기)">등 무기<time>12/02 14:43</time></button><button type="button" role="tab" class="rvb" data-b="blunt_45" aria-selected="false" title="(보관) 망치전사 광전사">망치 광전사<time>12/02 08:13</time></button></div><div class="rvg"><span class="rvg-l">기능·화면<time>12/02 15:52</time></span><button type="button" role="tab" class="rvb" data-b="card_screen_old" aria-selected="false" title="스킬 카드 화면: 앞 판 (반려)">카드 화면 앞 판</button></div><div class="rvg"><span class="rvg-l">용병 스킬<time>12/02 14:55</time></span><button type="button" role="tab" class="rvb" data-b="upper_slash" aria-selected="false" title="검사 · 찌르기 → 올려베기 (새 스킬)">올려베기</button></div></div><div class="sks"><div class="sk rv" id="rv-card_screen_old" data-b="card_screen_old">
   <div class="sk-h"><b>스킬 카드 화면: 앞 판 (반려)</b><span class="chip c-bad">반려</span><span class="aux">반려 6</span><span class="aux">카드 화면 세션</span><span class="op"><time class="rv-when">12/02 15:52</time> · review/card_screen_old/ · 6개</span></div>
   
   
