@@ -112,6 +112,20 @@
    "after": "hid_ancient_golem.png",
    "status": "검수 대기",
    "desc": "2d14fac · 히드라는 머리 셋의 눈, 골렘은 눈 틈 두 줄이 빛남"
+  },
+  {
+   "name": "선배 헌터 한마디 · 그리폰 A (숨김 → 처음 잡은 뒤)",
+   "before": "hint_hid_griffon.png",
+   "after": "hint_rev_griffon.png",
+   "status": "검수 대기",
+   "desc": "c9f3cb6 · 왼쪽 아직 못 잡음: 기술·약점 ??? 자리에 작은 얼굴 + '선배 헌터' + 한 줄 · 오른쪽 처음 잡은 뒤: 기술·약점이 드러나고 한마디는 약점 아래 작게. 문장은 BountyData hint (B 이상 7종). 길드 공략 한 줄(실패 뒤)은 그대로 — 지금 안 A 수배지에는 보이지 않음"
+  },
+  {
+   "name": "선배 헌터 한마디 · 레드 드래곤 S (숨김 → 처음 잡은 뒤)",
+   "before": "hint_hid_green_dragon.png",
+   "after": "hint_rev_green_dragon.png",
+   "status": "검수 대기",
+   "desc": "c9f3cb6 · '불 뿜는다. 뜨겁다. 얼음 챙겨라.'"
   }
  ],
  "decision": "(가) 실루엣 + 눈 확정 · 거리는 글자로 확정(발자국 X) · 숨긴 수배지는 약점·기술 목록도 숨김 (12/02, 수정 중)"
