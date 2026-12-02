@@ -60,7 +60,7 @@
     50
    ],
    "scale": 1,
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "id": "arrowrain_lv1",
@@ -109,7 +109,8 @@
     50
    ],
    "scale": 1,
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "에로우레인 노란 궤적 확정 → main 합침 4abb80e (12/02)"
 }
