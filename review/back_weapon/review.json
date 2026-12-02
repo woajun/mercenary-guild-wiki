@@ -13,7 +13,7 @@
   {
    "id": "bw_shield_staff",
    "name": "방패전사 + 마법사 (등에 지팡이) · 지면 강타",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "shield_staff_before.png",
    "after": "shield_staff_after.png",
    "frames": 85,
@@ -112,7 +112,7 @@
   {
    "id": "bw_staff_shield",
    "name": "마법사 + 방패전사 (등에 방패) · 메테오",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "staff_shield_before.png",
    "after": "staff_shield_after.png",
    "frames": 78,
@@ -204,7 +204,7 @@
   {
    "id": "bw_dagger_bow",
    "name": "암살자 + 궁수 (등에 활) · 단검비 뒤공중제비",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "dagger_bow_before.png",
    "after": "dagger_bow_after.png",
    "frames": 79,
@@ -297,7 +297,7 @@
   {
    "id": "bw_bow_dagger",
    "name": "궁수 + 암살자 (허리 양옆 쌍단검) · 에로우레인",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "bow_dagger_before.png",
    "after": "bow_dagger_after.png",
    "frames": 78,
@@ -389,7 +389,7 @@
   {
    "id": "bw_blade_rod",
    "name": "검사 + 환술사 (등에 로드) · 회전베기",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "blade_rod_before.png",
    "after": "blade_rod_after.png",
    "frames": 85,
@@ -488,7 +488,7 @@
   {
    "id": "bw_blunt_blade",
    "name": "망치전사 + 검사 (등에 대검) · 회오리",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "blunt_blade_before.png",
    "after": "blunt_blade_after.png",
    "frames": 79,
@@ -581,7 +581,7 @@
   {
    "id": "bw_relic_blunt",
    "name": "사제 + 망치전사 (등에 망치) · 성광",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "relic_blunt_before.png",
    "after": "relic_blunt_after.png",
    "frames": 78,
@@ -673,7 +673,7 @@
   {
    "id": "bw_rod_staff",
    "name": "환술사 + 마법사 (등에 지팡이) · 봉인",
-   "status": "검수 대기",
+   "status": "반려",
    "before": "rod_staff_before.png",
    "after": "rod_staff_after.png",
    "frames": 78,
@@ -762,5 +762,6 @@
     "효과"
    ]
   }
- ]
+ ],
+ "decision": "폐기 — 알아보기 힘들고 멋이 없음 (12/02)"
 }
