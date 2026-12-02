@@ -1,0 +1,62 @@
+{
+ "short": "유니크 터치",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "unique-touch",
+ "branch": "claude/unique-touch-55db1a",
+ "updated": "2026-12-02T12:00:00+09:00",
+ "title": "유니크 스킬 터치 쓰기 · 설정 '유니크 자동'",
+ "desc": "커밋 18c60a4 (claude/unique-touch-55db1a) · 실제 사냥(숲 트롤 수배지) 화면 360×640 · 게임 1배 · 유니크(메테오·소생·그림자 난무·에로우레인, SkillData rarity \"unique\")는 쿨이 돌아도 저절로 쓰지 않고 카드 버튼을 눌러 씀. 희귀(거대화·정조준)는 rarity \"rare\" 표시만, 동작은 그대로",
+ "capture_note": "side-session-notes/unique_touch_cap.gd: open -g -n -W -a Godot --position 4000,4000 (창 unfocusable) -- --portrait --bounty=troll --skiproute --mercgod --uniquetouch --joblv=20 --weapons=mage_staff,bow,dual_blades,holy_book. 누름은 main.unique_touch.tap (버튼 탭과 같은 함수). 용병 모습은 실행마다 무작위",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "규칙",
+   "status": "검수 대기",
+   "desc": "• 유니크: 쿨 끝 + 대상 있음 → 버튼 보라 테두리(#a970e0)가 0.5초마다 2장(옅은 테두리 ↔ 진한 테두리·안쪽 줄·옅은 보라 막) 숨 쉬듯 · 왼쪽 위 글자 '터치'\n• 누르면 짧게 번쩍(흰 막 2장, 0.16초) 후 앞 동작이 끝나는 대로 씀 (2초 안에 못 쓰면 요청 사라짐) · 쿨 중 누름은 무시\n• 대상 없음(같은 자동 대상 규칙, 소생은 쓰러진 동료)이면 누르면 머리 위 '대상 없음', 쿨 안 씀 · 버튼은 흐리게\n• 소생 Lv5 자동 소생(쓰러지는 순간)은 그대로 자동\n• 일반·희귀 버튼은 그대로 (탭 = 켬 ↔ 멈춤)\n• 연계 칸에 유니크가 들어 있으면 그 연계 버튼도 같은 규칙 (빛남 → 탭으로 시작, 멈춤 없음)\n• 설정 > 게임 '유니크 자동' ○/× (저장, 새 게임 기본 ×). 켜면 예전처럼 자동. 테스트 실행(--bounty·--flowtest 등)은 기본 자동, --uniquetouch로 끔 · --uniqueauto로 켬"
+  },
+  {
+   "name": "메테오 준비: 빛남 1장째",
+   "after": "u1_ready_a.png",
+   "status": "검수 대기",
+   "desc": "오른쪽 카드 메테오·에로우레인이 준비 (보라 테두리 옅은 장). 그림자 난무는 닿는 적이 없어 흐림"
+  },
+  {
+   "name": "메테오 준비: 빛남 2장째",
+   "after": "u1_ready_b.png",
+   "status": "검수 대기",
+   "desc": "0.5초 뒤 진한 장 (테두리 + 안쪽 줄 + 옅은 보라 막)"
+  },
+  {
+   "name": "누르는 순간 번쩍",
+   "after": "u2_tap_flash.png",
+   "status": "검수 대기",
+   "desc": "메테오 버튼 누름 → 흰 번쩍 (앞의 아이시클샷 동작이 끝나면 바로 시전)"
+  },
+  {
+   "name": "메테오 시전",
+   "after": "u3_casting.png",
+   "status": "검수 대기",
+   "desc": "하늘에 운석이 모이는 캐스팅 · 버튼은 쿨 그림자"
+  },
+  {
+   "name": "대상 없음",
+   "after": "u4_shadow_notarget.png",
+   "status": "검수 대기",
+   "desc": "닿는 적이 없는 그림자 난무를 누름 → 암살자 머리 위 '대상 없음', 쿨 안 씀"
+  },
+  {
+   "name": "메테오 떨어진 뒤",
+   "after": "u5_meteor_after.png",
+   "status": "검수 대기",
+   "desc": "메테오 쿨이 돌고, 에로우레인은 여전히 빛나며 누르기를 기다림"
+  },
+  {
+   "name": "설정 '유니크 자동'",
+   "after": "u6_settings.png",
+   "status": "검수 대기",
+   "desc": "설정 > 게임 줄 맨 끝 '유니크 자동 ×' (보라 글자). 누르면 ○ ↔ ×, 저장"
+  }
+ ]
+}
