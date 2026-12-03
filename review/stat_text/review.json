@@ -1,0 +1,18 @@
+{
+ "title": "스탯: 아이콘 없이 색 글자",
+ "short": "스탯 색 글자",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "스탯을 아이콘 없이 색 글자로",
+ "desc": "브랜치 claude/skill-title · 360×640 1배 · Lv업 '+n' 알림도 '힘 +n' 색 글자로 (캡처 없음)",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "용병 정보 위",
+   "before": "b_info.png",
+   "after": "a_info.png"
+  }
+ ]
+}
