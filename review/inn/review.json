@@ -2,7 +2,7 @@
  "title": "여관: 기다리는 동료들 · 외출 다녀오기",
  "short": "여관",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "by": "출발 고르기 세션",
  "branch": "claude/inn",
  "ask": "용병단 탭이 '동료가 쉬는 여관'으로 읽히는지 — 아래 출전 고르기는 그대로",
@@ -14,20 +14,20 @@
   {
    "name": "여관 장면: 자기('z')·무기 손질·탁자 술/웃기·종족 동작(드워프 망치·엘프 책·마족 손불꽃·수인 콩·사람 휘파람) — 열 때마다 자리·동작이 바뀜",
    "after": "1_scene.gif",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/inn"
   },
   {
    "name": "출전 고르기 그대로: 카드를 넣으면 그 용병이 여관에서 빠짐 (빼면 빈 자리로 돌아옴)",
    "before": "2_before_pick.png",
    "after": "2_after_pick.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/inn"
   },
   {
    "name": "외출 다녀옴: 말풍선 + 장면 아래 종이 [확인] · 탭 빨간 점 — 그림은 소문(수배지 한 칸 열림), 이야기는 2줄 그림 종이, 골드는 '잔일을 도와 25G 벌어 왔어요'",
    "after": "3_rumor.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/inn"
   }
  ],
