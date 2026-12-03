@@ -2,7 +2,7 @@
  "title": "출전 줄 얼굴 눈 줄 맞춤",
  "short": "눈 줄 맞춤",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "출발 고르기 세션",
  "branch": "claude/eye-align",
  "ask": "게시판 '이번 출전' 줄 얼굴이 종족 상관없이 눈 높이로 한 줄인지",
@@ -11,7 +11,20 @@
  "scale": 1,
  "capture_note": "캡처 side-session-notes/eye_cap.gd (용병 5명, 생김새를 종족 첫 색으로 고정, 비포 = 같은 워크트리에서 고치기 전 파일)",
  "items": [
-  {"name": "수인족 · 인간 · 엘프 · 드워프", "before": "before_1.png", "after": "after_1.png", "status": "검수 대기", "branch": "claude/eye-align"},
-  {"name": "마족 · 수인족 · 드워프 · 인간", "before": "before_2.png", "after": "after_2.png", "status": "검수 대기", "branch": "claude/eye-align"}
- ]
+  {
+   "name": "수인족 · 인간 · 엘프 · 드워프",
+   "before": "before_1.png",
+   "after": "after_1.png",
+   "status": "검수 완료",
+   "branch": "claude/eye-align"
+  },
+  {
+   "name": "마족 · 수인족 · 드워프 · 인간",
+   "before": "before_2.png",
+   "after": "after_2.png",
+   "status": "검수 완료",
+   "branch": "claude/eye-align"
+  }
+ ],
+ "decision": "적용 결정 (12/04) — 지금 설치 끝나면 합침, 설치 기다림"
 }
