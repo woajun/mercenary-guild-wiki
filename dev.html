@@ -1708,6 +1708,9 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 @media (prefers-color-scheme: dark) { .rv-pic { background: #4a5848; } }
 .rv-pic img { image-rendering: pixelated; max-width: none; display: block; }
 .rv-aud audio { width: 240px; display: block; }
+.rv-soon { margin-top: 18px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.rv-wip { margin: 4px 0; color: var(--muted); }
+.chip.c-wip { background: #3a3a3a; color: #bdbdbd; border-color: #555; }
 .rv-pic .spr { width: min(100%, var(--w)); }
 .rv-pic figcaption { font-size: 12px; color: #10140f; opacity: .75; }
 @media (prefers-color-scheme: dark) { .rv-pic figcaption { color: #eef2ea; } }
@@ -1739,7 +1742,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
   <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 형식은 tools/dev_review.py 맨 위</small></h2>
-  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on zero" data-rv="검수 대기">검수 대기<b>0</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>2</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>134</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="sks"><div class="rv-soon"><p class="rv-name">곧 올라올 것</p><p class="aux">· 기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로 — 만드는 중 · 기습은 그 스킬 주인이 앞으로 나가 쏘고 제자리로 · 들켜도 강행 · 멈춘 스킬은 기습에도 안 씀</p><p class="aux">· 원거리 몬스터 대상: 사거리 안 무작위 — 만드는 중 · 원거리 몬스터가 사거리 안 용병을 골고루 노리는지 (급강하만 맨 뒤)</p></div></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/03 21:56</time></span><button type="button" role="tab" class="rvb" data-b="ambush_lead" aria-selected="false" title="기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로">기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</button><button type="button" role="tab" class="rvb" data-b="random_target" aria-selected="false" title="원거리 몬스터 대상: 사거리 안 무작위">원거리 몬스터 대상: 사거리 안 무작위</button></div></div><div class="sks"><div class="sk rv" id="rv-ambush_lead" data-b="ambush_lead">
+  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on zero" data-rv="검수 대기">검수 대기<b>0</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>2</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>134</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="sks"><p class="aux">지금 볼 묶음은 없어요.</p><div class="rv-soon"><p class="rv-name">작업 중 <span class="aux">— 아직 안 봐도 돼요, 다 되면 위로 올라와요</span></p><p class="rv-wip"><span class="chip c-wip">작업 중</span> 기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</p><p class="rv-wip"><span class="chip c-wip">작업 중</span> 원거리 몬스터 대상: 사거리 안 무작위</p></div></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/03 21:56</time></span><button type="button" role="tab" class="rvb" data-b="ambush_lead" aria-selected="false" title="기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로">기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</button><button type="button" role="tab" class="rvb" data-b="random_target" aria-selected="false" title="원거리 몬스터 대상: 사거리 안 무작위">원거리 몬스터 대상: 사거리 안 무작위</button></div></div><div class="sks"><div class="sk rv" id="rv-ambush_lead" data-b="ambush_lead">
   <div class="sk-h"><b>기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</b><span class="chip c-work">수정 중</span><span class="aux">세션</span><span class="op"><time class="rv-when">12/03 21:56</time> · review/ambush_lead/</span></div>
   <p class="rv-ask">이번에 답할 것 · 기습은 그 스킬 주인이 앞으로 나가 쏘고 제자리로 · 들켜도 강행 · 멈춘 스킬은 기습에도 안 씀</p>
   
