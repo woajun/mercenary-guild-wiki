@@ -5,5 +5,6 @@
  "status": "수정 중",
  "by": "세션",
  "ask": "원거리 몬스터가 사거리 안 용병을 골고루 노리는지 (급강하만 맨 뒤)",
- "items": []
+ "items": [],
+ "branch": "claude/random-target"
 }

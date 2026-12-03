@@ -5,5 +5,6 @@
  "status": "수정 중",
  "by": "세션",
  "ask": "기습은 그 스킬 주인이 앞으로 나가 쏘고 제자리로 · 들켜도 강행 · 멈춘 스킬은 기습에도 안 씀",
- "items": []
+ "items": [],
+ "branch": "claude/ambush-lead"
 }
