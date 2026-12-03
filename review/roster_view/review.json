@@ -1,0 +1,15 @@
+{
+ "title": "홈 '용병단 보기' (보기만)",
+ "short": "용병단 보기",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "출발 고르기 세션",
+ "ask": "홈 '용병단 보기'(보기만)",
+ "desc": "브랜치 claude/sortie-pick2 · 옛 파티 줄 자리 버튼 → 기존 용병단 화면(아래 탭 [용병단]과 같음)에 Lv·체력·'출전 n' 표시, 누르면 용병 정보",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "홈 (왼쪽 [용병단 보기])", "after": "r1_home.png", "status": "검수 대기"},
+  {"name": "용병단 보기", "after": "r2_roster_view.png", "status": "검수 대기"}
+ ]
+}
