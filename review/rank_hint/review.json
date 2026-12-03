@@ -1,8 +1,8 @@
 {
- "title": "랭크 승급 기준 보이기 · 승급 기준 통일",
+ "title": "승급 도장 3칸 · 승급 기준 통일",
  "short": "승급 기준",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "by": "출발 고르기 세션",
  "branch": "claude/rank-hint",
  "ask": "승급 표시가 한눈에 읽히는지 — 용병 정보 'D까지 Lv 6/8 · 수배지 ●●○' 한 줄 · 게시판 카드 ↑ (금색 = 잡으면 바로 승급)",
@@ -15,21 +15,21 @@
    "name": "용병 정보: 승급 대기 (Lv 6/8, 수배지 ●●●, 대기 칩)",
    "before": "before_1_pending.png",
    "after": "after_1_pending.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   },
   {
    "name": "용병 정보: F랭크 (수배지 ●○○)",
    "before": "before_2_kills.png",
    "after": "after_2_kills.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   },
   {
    "name": "게시판 숲길 줄 카드: ↑ 회색 = 승급 조건 하나 · 금색 = 바로 승급",
    "before": "before_3_board.png",
    "after": "after_3_board.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   }
  ],
