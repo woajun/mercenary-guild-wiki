@@ -2,7 +2,7 @@
  "title": "빌린 스킬: 단계 상관없이 연계 · 카드에 10%",
  "short": "빌린 스킬",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/rank-unlocks",
  "by": "랭크 세션",
  "ask": "다른 직업 스킬을 단계 상관없이 연계에 넣고, 가끔 카드로 오르는지 → 적용 / 고칠 점",
@@ -10,7 +10,16 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "연계 B 목록: 마법사 스킬도 (비포는 MAX인 궁수만)", "before": "combo_list_before.png", "after": "combo_list_after.png", "status": "검수 대기"},
-  {"name": "검사 레벨업 카드에 연계 칸의 파이어볼 (+1단계, '연계 · 마법사')", "after": "card_after.png", "status": "검수 대기"}
+  {
+   "name": "연계 B 목록: 마법사 스킬도 (비포는 MAX인 궁수만)",
+   "before": "combo_list_before.png",
+   "after": "combo_list_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "검사 레벨업 카드에 연계 칸의 파이어볼 (+1단계, '연계 · 마법사')",
+   "after": "card_after.png",
+   "status": "검수 대기"
+  }
  ]
 }
