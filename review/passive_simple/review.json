@@ -1,0 +1,31 @@
+{
+ "title": "패시브 단순하게",
+ "short": "패시브 단계 없앰",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "공용 패시브는 Lv 8에 한 번에 완성 (단계 없음) · 직업 특성에 Lv 표시",
+ "desc": "브랜치 claude/skill-title · 360×640 1배 · Lv 8에 '새 패시브 ○○' 알림 한 번 (캡처 없음)",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "검사 MAX",
+   "before": "b_sword.png",
+   "after": "a_sword.png",
+   "desc": "'검사 특성 MAX' · '출혈' 단계 없음"
+  },
+  {
+   "name": "사제 Lv9",
+   "before": "b_priest.png",
+   "after": "a_priest.png",
+   "desc": "'사제 특성 Lv9' · '재생'은 처음부터 완성"
+  },
+  {
+   "name": "검사 Lv2 (아직)",
+   "before": "b_lv2.png",
+   "after": "a_lv2.png",
+   "desc": "'직업 Lv 8'에 얻음"
+  }
+ ]
+}
