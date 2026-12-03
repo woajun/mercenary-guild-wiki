@@ -1,0 +1,98 @@
+{
+ "title": "용병 정보 화면 정리",
+ "short": "용병 정보 정리",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "용병 정보 화면 정리 — 더 고칠 점 (위 다섯 가지 + 그 밖에 바꾼 것)",
+ "desc": "브랜치 claude/detail-polish · 360×640 1배 · 이름·종족은 무작위라 비포와 다를 수 있음",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "Lv2 검사 · 위",
+   "before": "b_01_lv2_top.png",
+   "after": "a_01_lv2_top.png"
+  },
+  {
+   "name": "Lv2 검사 · 아래",
+   "before": "b_02_lv2_bottom.png",
+   "after": "a_02_lv2_bottom.png"
+  },
+  {
+   "name": "Lv10 암살자 · 위",
+   "before": "b_03_lv10_top.png",
+   "after": "a_03_lv10_top.png"
+  },
+  {
+   "name": "Lv10 암살자 · 가운데",
+   "before": "b_04_lv10_mid.png",
+   "after": "a_04_lv10_mid.png"
+  },
+  {
+   "name": "Lv10 암살자 · 아래",
+   "before": "b_04_lv10_bottom.png",
+   "after": "a_04_lv10_bottom.png"
+  },
+  {
+   "name": "Lv20 검사 · 위",
+   "before": "b_05_lv20_top.png",
+   "after": "a_05_lv20_top.png"
+  },
+  {
+   "name": "Lv20 검사 · 가운데 1",
+   "before": "b_06_lv20_mid.png",
+   "after": "a_06_lv20_mid.png"
+  },
+  {
+   "name": "Lv20 검사 · 가운데 2",
+   "before": "b_06_lv20_mid2.png",
+   "after": "a_06_lv20_mid2.png"
+  },
+  {
+   "name": "Lv20 검사 · 아래",
+   "before": "b_07_lv20_bottom.png",
+   "after": "a_07_lv20_bottom.png"
+  },
+  {
+   "name": "칸 고르기",
+   "before": "b_08_slot_picker.png",
+   "after": "a_08_slot_picker.png"
+  },
+  {
+   "name": "칸 고르기 → 'i'",
+   "after": "a_08b_picker_info.png",
+   "desc": "새로 찍음 (전엔 시트 뒤에 깔림)"
+  },
+  {
+   "name": "'i' 상세",
+   "before": "b_09_skill_page.png",
+   "after": "a_09_skill_page.png"
+  },
+  {
+   "name": "Lv20 마법사 · 위",
+   "before": "b_10_mage_top.png",
+   "after": "a_10_mage_top.png"
+  },
+  {
+   "name": "Lv20 마법사 · 가운데",
+   "before": "b_11_mage_mid.png",
+   "after": "a_11_mage_mid.png"
+  },
+  {
+   "name": "Lv20 마법사 · 아래",
+   "before": "b_11_mage_bottom.png",
+   "after": "a_11_mage_bottom.png"
+  },
+  {
+   "name": "Lv9 사제 · 위",
+   "before": "b_12_priest_top.png",
+   "after": "a_12_priest_top.png"
+  },
+  {
+   "name": "Lv9 사제 · 아래",
+   "before": "b_13_priest_bottom.png",
+   "after": "a_13_priest_bottom.png"
+  }
+ ]
+}
