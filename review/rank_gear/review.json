@@ -1,1 +1,16 @@
-{"title": "승급 장비: 길드 무기고 랭크 지급품으로", "status": "수정 중", "branch": "claude/rank-gear", "ask": "승급 때 장비를 받는 까닭이 납득되는지", "items": []}
+{
+ "title": "승급 창: 길드 무기고가 랭크 장비를 내줌",
+ "short": "승급 장비",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "branch": "claude/rank-gear",
+ "by": "랭크 세션",
+ "ask": "무기·복장을 왜 받는지 납득되는지 ('길드 무기고에서 C랭크 장비를 내줬어요' + 무기·복장 그림) → 적용 / 고칠 점",
+ "note": "비포 = claude/rank-unlocks (새로 열림 줄 있음) · 360×640 (2배로 찍음) · 이름은 재질 없이 'C급 대형검 · C급 복장' (재질은 랭크로 고정 안 함)",
+ "view_scale": 1,
+ "scale": 2,
+ "items": [
+  {"name": "용병단 첫 승급(D): 설명 한 줄 + 새로 열림", "before": "promoD_before.png", "after": "promoD_after.png", "status": "검수 대기"},
+  {"name": "그다음 승급(C): 설명 줄 없음", "before": "promoC_before.png", "after": "promoC_after.png", "status": "검수 대기"}
+ ]
+}
