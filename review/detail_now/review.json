@@ -1,0 +1,29 @@
+{
+ "title": "용병 정보 화면 (지금 모습)",
+ "short": "용병 정보 지금",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 캡처 세션",
+ "ask": "용병 정보 화면에서 고칠 점 — 정보 순서·크기·빠진 것·필요 없는 것",
+ "desc": "main d3e3083 · 360×640 1배 · 홈에서 용병 카드 누른 화면 · 스킬 단계는 테스트로 채움",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "Lv2 검사 F · 위", "after": "01_lv2_top.png"},
+  {"name": "Lv2 검사 F · 아래", "after": "02_lv2_bottom.png"},
+  {"name": "Lv10 암살자 D · 위", "after": "03_lv10_top.png"},
+  {"name": "Lv10 암살자 D · 가운데", "after": "04_lv10_mid.png"},
+  {"name": "Lv10 암살자 D · 아래", "after": "04_lv10_bottom.png", "desc": "패시브 칸"},
+  {"name": "Lv20 검사 S · 위", "after": "05_lv20_top.png", "desc": "1번 칸 = 연계"},
+  {"name": "Lv20 검사 S · 가운데 1", "after": "06_lv20_mid.png"},
+  {"name": "Lv20 검사 S · 가운데 2", "after": "06_lv20_mid2.png"},
+  {"name": "Lv20 검사 S · 아래", "after": "07_lv20_bottom.png"},
+  {"name": "스킬 칸 고르기 (칸 누름)", "after": "08_slot_picker.png"},
+  {"name": "스킬 상세 ('i')", "after": "09_skill_page.png"},
+  {"name": "Lv20 마법사 A · 위", "after": "10_mage_top.png"},
+  {"name": "Lv20 마법사 A · 가운데", "after": "11_mage_mid.png", "desc": "슬립"},
+  {"name": "Lv20 마법사 A · 아래", "after": "11_mage_bottom.png"},
+  {"name": "Lv9 사제 C · 위", "after": "12_priest_top.png"},
+  {"name": "Lv9 사제 C · 아래", "after": "13_priest_bottom.png"}
+ ]
+}
