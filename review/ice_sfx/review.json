@@ -6,24 +6,19 @@
  "by": "용병 정보 정리 세션",
  "branch": "claude/sfx-ice",
  "ask": "아이시클샷 소리가 다른 소리처럼 둔탁하고 작아졌는지 (얼음 느낌은 살짝만)",
- "desc": "게임에서 들리는 크기 그대로 (소리마다 dB 반영) · 소리 무게중심 발사 4934 → 1408Hz, 맞음 2229 → 1528Hz (파이어볼 맞음 1600Hz쯤)",
+ "desc": "게임에서 들리는 크기 그대로 · 쏘기 → 맞음을 실제 게임 간격대로 이음 (아이시클 0.4초, 파이어볼 0.75초) · 재생을 누르면 장면 GIF가 처음부터 · 소리 무게중심 쏘기 4934 → 1408Hz, 맞음 2229 → 1528Hz",
  "items": [
   {
-   "name": "아이시클샷 쏘기",
-   "before": "ice_shot_before.wav",
-   "after": "ice_shot_after.wav",
-   "status": "수정 중"
+   "name": "아이시클샷 쏘기 → 맞음",
+   "before": "ice_before.wav",
+   "after": "ice_after.wav",
+   "clip_before": "ice.gif",
+   "clip_after": "ice.gif"
   },
   {
-   "name": "아이시클샷 맞음",
-   "before": "ice_hit_before.wav",
-   "after": "ice_hit_after.wav",
-   "status": "수정 중"
-  },
-  {
-   "name": "비교: 파이어볼 맞음 (그대로)",
-   "audio": "fire_hit.wav",
-   "status": "수정 중"
+   "name": "비교: 파이어볼 쏘기 → 맞음 (그대로)",
+   "audio": "fire.wav",
+   "clip": "fire.gif"
   }
  ],
  "no": 7
