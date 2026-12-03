@@ -1,6 +1,6 @@
 {
  "title": "빌린 스킬 카드: 지금 직업 카드를 밀어내지 않게",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/borrow-card",
  "ask": "빌린 스킬 카드가 지금 직업 카드가 넉넉할 땐 안 나오고, 모자랄 때(단련 카드 포함) 빈자리만 채우는지 → 적용 / 고칠 점",
  "items": [
@@ -8,13 +8,13 @@
    "name": "검사 Lv10 (지금 직업 카드 넉넉): 비포는 10%로 파이어볼이 한 자리를 차지한 경우 · 애프터는 안 나옴",
    "before": "plenty_before.png",
    "after": "plenty_after.png",
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "name": "검사 Lv20 단련 카드 (지금 직업 카드 일섬 1장): 비포 1장뿐 · 애프터 빈자리에 빌린 파이어볼",
    "before": "short_before.png",
    "after": "short_after.png",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "no": 12,
@@ -23,5 +23,6 @@
  "by": "빌린 카드 세션",
  "note": "검사 + 연계 [찌르기 → 파이어볼](마법사 Lv5) · 비포 main(카드 자리마다 10%) · 360×640 (2배로 찍음)",
  "view_scale": 1,
- "scale": 2
+ "scale": 2,
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
