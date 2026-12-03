@@ -2,7 +2,7 @@
  "title": "빌린 스킬: 단계 상관없이 연계 · 카드에 10%",
  "short": "빌린 스킬",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/rank-gear",
  "by": "랭크 세션",
  "ask": "지금 직업 스킬과 빌린 스킬이 한눈에 갈리는지 (직업 띠·단계 칸·카드 모서리 띠) → 적용 / 고칠 점",
@@ -10,8 +10,24 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "연계 B 목록 위: 직업마다 띠(아이콘·Lv·지금 직업/빌린 스킬), 단계는 칸 다섯 개", "before": "list_top_before.png", "after": "list_top_after.png", "status": "검수 대기"},
-  {"name": "연계 B 목록 아래: 빌린 스킬 (마법사는 단계 상관없이)", "before": "list_borrow_before.png", "after": "list_borrow_after.png", "status": "검수 대기"},
-  {"name": "검사 레벨업 카드의 빌린 파이어볼: 모서리 띠로 따로", "before": "card_before.png", "after": "card_after.png", "status": "검수 대기"}
- ]
+  {
+   "name": "연계 B 목록 위: 직업마다 띠(아이콘·Lv·지금 직업/빌린 스킬), 단계는 칸 다섯 개",
+   "before": "list_top_before.png",
+   "after": "list_top_after.png",
+   "status": "검수 완료"
+  },
+  {
+   "name": "연계 B 목록 아래: 빌린 스킬 (마법사는 단계 상관없이)",
+   "before": "list_borrow_before.png",
+   "after": "list_borrow_after.png",
+   "status": "검수 완료"
+  },
+  {
+   "name": "검사 레벨업 카드의 빌린 파이어볼: 모서리 띠로 따로",
+   "before": "card_before.png",
+   "after": "card_after.png",
+   "status": "검수 완료"
+  }
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림 / 카드 자리는 답할 질문"
 }

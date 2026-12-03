@@ -2,7 +2,7 @@
  "title": "승급 창: 길드 무기고가 랭크 장비를 내줌",
  "short": "승급 장비",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/rank-gear",
  "by": "랭크 세션",
  "ask": "무기·복장을 왜 받는지 납득되는지 ('길드 무기고에서 C랭크 장비를 내줬어요' + 무기·복장 그림) → 적용 / 고칠 점",
@@ -14,13 +14,14 @@
    "name": "용병단 첫 승급(D): 설명 한 줄 + 새로 열림 + 열린 희귀 스킬",
    "before": "promoD_before.png",
    "after": "promoD_after.png",
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "name": "그다음 승급(C): 설명 줄 없음",
    "before": "promoC_before.png",
    "after": "promoC_after.png",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
