@@ -4,12 +4,15 @@
  "group": "기능·화면",
  "status": "검수 대기",
  "by": "멈춤 통일 세션",
- "ask": "멈춤은 가운데 ❚❚, 후퇴는 ▶ 옆 작은 버튼",
+ "ask": "멈춤은 가운데 ❚❚, 후퇴는 ▶ 옆 작은 버튼 · 후퇴는 모달로 한 번 묻기",
  "desc": "브랜치 claude/pause-calm · 실제 사냥(오우거)",
+ "note": "휴식 자동 출발은 창·고르기가 열려 있거나 자리를 끄는 동안 멈춤(끌어 놓은 뒤 2초 더)",
  "view_scale": 1,
  "scale": 1,
  "items": [
   {"name": "싸움 중 II", "before": "fight_before.png", "after": "fight_after.png", "status": "검수 대기"},
-  {"name": "휴식 (▶만)", "before": "rest_before.png", "after": "rest_after.png", "status": "검수 대기"}
+  {"name": "휴식 (▶만)", "before": "rest_before.png", "after": "rest_after.png", "status": "검수 대기"},
+  {"name": "[후퇴] → 한 번 묻기", "after": "retreat_ask.png", "status": "검수 대기"},
+  {"name": "걷는 중 II: 왼쪽 아래 [기습] 칸", "after": "walk_ambush.png", "status": "검수 대기"}
  ]
 }
