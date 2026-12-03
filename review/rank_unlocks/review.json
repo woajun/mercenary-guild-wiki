@@ -6,12 +6,32 @@
  "branch": "claude/rank-unlocks",
  "by": "랭크 세션",
  "ask": "승급하면 새로 열리는 게 보이고, 그 전엔 안 나오는지 → 적용 / 고칠 점",
- "note": "비포 main · 360×640 (2배로 찍음) · C 둘째 직업은 다른 작업 · 연계 칸 첫 칸은 그대로(액티브 4개 뒤 레벨업)",
+ "note": "비포 main · 360×640 (2배로 찍음) · C 둘째 직업은 다른 작업 · 연계 칸 첫 칸은 그대로(액티브 4개 뒤 레벨업) · 12/04 열린 카드 스킬 표시 추가(승급 창 그림은 claude/rank-gear 브랜치에서 찍음)",
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "D 승급 창: '새로 열림: 희귀 카드'", "before": "promoD_before.png", "after": "promoD_after.png", "status": "검수 대기"},
-  {"name": "A 승급 창: '새로 열림: 연계 칸 2' (전엔 마스터 조건)", "before": "promoA_before.png", "after": "promoA_after.png", "status": "검수 대기"},
-  {"name": "E랭크 검사 레벨업 카드: 희귀(일섬)가 안 나옴 (비포는 나옴)", "before": "cardsE_before.png", "after": "cardsE_after.png", "status": "검수 대기"}
+  {
+   "name": "D 승급 창: '새로 열림: 희귀 카드' + 그 직업 희귀 스킬(일섬)",
+   "before": "promoD_before.png",
+   "after": "promoD_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "B 승급 창: '새로 열림: 유니크 카드' + 그 직업 유니크 스킬(빛의 검)",
+   "after": "promoB_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "A 승급 창: '새로 열림: 연계 칸 2' (전엔 마스터 조건)",
+   "before": "promoA_before.png",
+   "after": "promoA_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "E랭크 검사 레벨업 카드: 희귀(일섬)가 안 나옴 (비포는 나옴)",
+   "before": "cardsE_before.png",
+   "after": "cardsE_after.png",
+   "status": "검수 대기"
+  }
  ]
 }

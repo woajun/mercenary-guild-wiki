@@ -10,7 +10,17 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "용병단 첫 승급(D): 설명 한 줄 + 새로 열림", "before": "promoD_before.png", "after": "promoD_after.png", "status": "검수 대기"},
-  {"name": "그다음 승급(C): 설명 줄 없음", "before": "promoC_before.png", "after": "promoC_after.png", "status": "검수 대기"}
+  {
+   "name": "용병단 첫 승급(D): 설명 한 줄 + 새로 열림 + 열린 희귀 스킬",
+   "before": "promoD_before.png",
+   "after": "promoD_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "그다음 승급(C): 설명 줄 없음",
+   "before": "promoC_before.png",
+   "after": "promoC_after.png",
+   "status": "검수 대기"
+  }
  ]
 }
