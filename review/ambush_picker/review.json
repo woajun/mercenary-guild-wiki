@@ -6,11 +6,21 @@
  "branch": "claude/ambush-picker",
  "by": "멈춤 통일 세션",
  "ask": "기습 스킬 고르기 화면이 한눈에 들어오는지 (비포·애프터)",
- "desc": "동굴의 사이클롭스 앞 · 찌르기는 멈춰 둠",
+ "desc": "동굴의 사이클롭스 앞 · 마법사 둘 · 찌르기 대신 한 스킬 멈춰 둠",
  "view_scale": 1,
  "scale": 1,
  "items": [
-  {"name": "창을 연 화면", "before": "before.png", "after": "after.png", "status": "검수 대기", "desc": "다음 상대 · 자동이 고를 스킬 · 특효 먼저 · 한 방 막대"},
-  {"name": "목록 끝: 멈춘 스킬", "after": "after_end.png", "status": "검수 대기"}
+  {
+   "name": "창을 연 화면",
+   "before": "before.png",
+   "after": "after.png",
+   "status": "검수 대기",
+   "desc": "다음 상대 · 쓰는 용병 얼굴 · 특효 먼저 · 한 방 막대"
+  },
+  {
+   "name": "목록 끝: 멈춘 스킬",
+   "after": "after_end.png",
+   "status": "검수 대기"
+  }
  ]
 }
