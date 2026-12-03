@@ -10,6 +10,12 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "비포: 방패전사가 비수 강하 떨어진 자리(적 뒤)에 서서 맞기만 · 애프터: 적 앞에서 싸움", "before": "fight_before.gif", "after": "fight_after.gif", "status": "검수 대기"}
- ]
+  {
+   "name": "비포: 방패전사가 비수 강하 떨어진 자리(적 뒤)에 서서 맞기만 · 애프터: 적 앞에서 싸움",
+   "before": "fight_before.gif",
+   "after": "fight_after.gif",
+   "status": "검수 대기"
+  }
+ ],
+ "no": 3
 }

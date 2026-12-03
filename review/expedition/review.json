@@ -3,5 +3,6 @@
  "status": "수정 중",
  "branch": "claude/expedition",
  "ask": "목표를 고르고 숲 지도에서 길을 고르면, 길 위 수배지를 차례로 깨는 게 자연스러운지",
- "items": []
+ "items": [],
+ "no": 2
 }

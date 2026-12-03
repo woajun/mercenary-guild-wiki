@@ -10,7 +10,18 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "메테오 기습 1초 뒤 마법사 칸: 비포 연계 칸 쿨 없음(곧 또 메테오) · 애프터 연계 칸도 쿨", "before": "cd_before.png", "after": "cd_after.png", "status": "검수 대기"},
-  {"name": "메테오를 연계 칸으로만 옮긴 뒤 기습 고르기: 연계가 반반 아이콘 한 줄 + 고른 것이 그 연계로", "before": "menu_before.png", "after": "menu_after.png", "status": "검수 대기"}
- ]
+  {
+   "name": "메테오 기습 1초 뒤 마법사 칸: 비포 연계 칸 쿨 없음(곧 또 메테오) · 애프터 연계 칸도 쿨",
+   "before": "cd_before.png",
+   "after": "cd_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "메테오를 연계 칸으로만 옮긴 뒤 기습 고르기: 연계가 반반 아이콘 한 줄 + 고른 것이 그 연계로",
+   "before": "menu_before.png",
+   "after": "menu_after.png",
+   "status": "검수 대기"
+  }
+ ],
+ "no": 5
 }
