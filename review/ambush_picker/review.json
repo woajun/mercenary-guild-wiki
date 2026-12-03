@@ -2,7 +2,7 @@
  "title": "기습 스킬 고르기 화면 개선",
  "short": "기습 고르기",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/ambush-picker",
  "by": "멈춤 통일 세션",
  "ask": "기습 스킬 고르기 화면이 한눈에 들어오는지 (비포·애프터)",
@@ -14,8 +14,9 @@
    "name": "창을 연 화면",
    "before": "before.png",
    "after": "after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "멈춘 스킬도 목록에 (흑백·멈춤) · 고르면 기습 땐 [자동] '대신'"
   }
- ]
+ ],
+ "decision": "적용 (12/03) — main 합침, 설치 기다림"
 }
