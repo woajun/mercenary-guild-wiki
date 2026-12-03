@@ -1,35 +1,40 @@
 {
- "title": "승급 도장 3칸 · 승급 기준 통일",
- "short": "승급 기준",
+ "title": "승급 도장",
+ "short": "승급 도장",
  "group": "기능·화면",
- "status": "수정 중",
+ "status": "검수 대기",
  "by": "출발 고르기 세션",
  "branch": "claude/rank-hint",
- "ask": "승급 표시가 한눈에 읽히는지 — 용병 정보 'D까지 Lv 6/8 · 수배지 ●●○' 한 줄 · 게시판 카드 ↑ (금색 = 잡으면 바로 승급)",
- "desc": "브랜치 claude/rank-hint · 360px 1배 · 승급 기준: 모든 랭크 = 직업 Lv + 내 랭크 이상 수배지 서로 다른 3개 · 글은 최소, 색은 회색·초록(용병 정보)·회색·금색(게시판 ↑), 설명은 툴팁",
+ "ask": "승급 도장 3칸 — 깨면 그 몬스터 도장 '쾅', 다 차면 길드에서 심사 — 한눈에 읽히는지",
+ "desc": "브랜치 claude/rank-hint (main 받음) · 360px 1배 · 조건 그대로(직업 Lv + 내 랭크 이상 서로 다른 수배지 3개) · 도장이 다 차도 바로·귀환 때 오르지 않고 길드 [승급 심사]에서만 · 원정 길 표시는 아직 원정 기능이 브랜치에 없어 못 넣음",
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/rank_cap.gd (용병 셋: F Lv5 F 이상 1/3 · E Lv9 E 이상 2/3 · E Lv6 3/3 승급 대기, 숲길 묶음만 펼침). 비포 = main 파일로 같은 워크트리에서. 규칙 확인 rank_rule_probe.gd",
  "items": [
   {
-   "name": "용병 정보: 승급 대기 (Lv 6/8, 수배지 ●●●, 대기 칩)",
+   "name": "용병 정보: 도장 3칸 + D Lv 6/8",
    "before": "before_1_pending.png",
    "after": "after_1_pending.png",
-   "status": "수정 중",
+   "status": "검수 대기",
    "branch": "claude/rank-hint"
   },
   {
-   "name": "용병 정보: F랭크 (수배지 ●○○)",
-   "before": "before_2_kills.png",
-   "after": "after_2_kills.png",
-   "status": "수정 중",
+   "name": "결과 화면: 새 도장 '쾅' · 다 차면 '승급 심사 가능! 길드로'",
+   "after": "after_4_result.png",
+   "status": "검수 대기",
    "branch": "claude/rank-hint"
   },
   {
-   "name": "게시판 숲길 줄 카드: ↑ 회색 = 승급 조건 하나 · 금색 = 바로 승급",
+   "name": "게시판: 깨면 도장이 찍히는 카드에 빈 도장",
    "before": "before_3_board.png",
    "after": "after_3_board.png",
-   "status": "수정 중",
+   "status": "검수 대기",
+   "branch": "claude/rank-hint"
+  },
+  {
+   "name": "길드 승급 심사: 도장 카드를 내밂",
+   "after": "after_5_guild.png",
+   "status": "검수 대기",
    "branch": "claude/rank-hint"
   }
  ],
