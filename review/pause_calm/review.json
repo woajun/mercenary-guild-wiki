@@ -4,15 +4,38 @@
  "group": "기능·화면",
  "status": "검수 대기",
  "by": "멈춤 통일 세션",
- "ask": "멈춤은 가운데 ❚❚, 후퇴는 ▶ 옆 작은 버튼 · 후퇴는 모달로 한 번 묻기",
+ "ask": "멈춤은 가운데 ❚❚, 후퇴는 ▶ 옆 작은 버튼 · 후퇴는 모달로 한 번 묻기 · 왼쪽 아래 » 대신 기습 아이콘 (걸을 땐 흐리게 · 몰래 갈 땐 반짝 · 싸움 중엔 숨김 · 누르면 고르기)",
  "desc": "브랜치 claude/pause-calm · 실제 사냥(오우거)",
- "note": "휴식 자동 출발은 창·고르기가 열려 있거나 자리를 끄는 동안 멈춤(끌어 놓은 뒤 2초 더)",
+ "note": "싸움 중 II면 기습 아이콘에 '다음'(다음 무리·대상부터). 휴식 자동 출발은 창·고르기가 열려 있거나 자리를 끄는 동안 멈춤",
  "view_scale": 1,
  "scale": 1,
  "items": [
-  {"name": "싸움 중 II", "before": "fight_before.png", "after": "fight_after.png", "status": "검수 대기"},
-  {"name": "휴식 (▶만)", "before": "rest_before.png", "after": "rest_after.png", "status": "검수 대기"},
-  {"name": "[후퇴] → 한 번 묻기", "after": "retreat_ask.png", "status": "검수 대기"},
-  {"name": "걷는 중 II: 왼쪽 아래 [기습] 칸", "after": "walk_ambush.png", "status": "검수 대기"}
+  {
+   "name": "싸움 중 II",
+   "before": "fight_before.png",
+   "after": "fight_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "휴식 (▶만)",
+   "before": "rest_before.png",
+   "after": "rest_after.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "[후퇴] → 한 번 묻기",
+   "after": "retreat_ask.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "기습 아이콘: 걷기 흐림 → 몰래 반짝 → 싸움 숨김 → 다시 걷기",
+   "after": "ambush_icon.gif",
+   "status": "검수 대기"
+  },
+  {
+   "name": "아이콘을 누르면 고르기",
+   "after": "ambush_pick.png",
+   "status": "검수 대기"
+  }
  ]
 }
