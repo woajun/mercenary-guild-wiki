@@ -2,39 +2,34 @@
  "title": "승급 도장",
  "short": "승급 도장",
  "group": "기능·화면",
- "status": "수정 중",
+ "status": "검수 대기",
  "by": "출발 고르기 세션",
  "branch": "claude/rank-hint",
- "ask": "승급 도장 3칸 — 깨면 그 몬스터 도장 '쾅', 다 차면 길드에서 심사 — 한눈에 읽히는지",
- "desc": "브랜치 claude/rank-hint (main 받음) · 360px 1배 · 조건 그대로(직업 Lv + 내 랭크 이상 서로 다른 수배지 3개) · 도장이 다 차도 바로·귀환 때 오르지 않고 길드 [승급 심사]에서만 · 원정 길 표시는 아직 원정 기능이 브랜치에 없어 못 넣음",
+ "ask": "클리어 때 도장 '쾅' — 내려와 찍히는 순간(쿵·흔들림·잉크)이 분명한지",
+ "desc": "브랜치 claude/rank-hint (fe9f48e, main 받음) · 용병 정보 도장 3칸·길드 심사는 그대로 · 게시판 빈 도장은 보류해 main 모습으로 되돌림 · 쾅: 빈 칸 위로 도장이 크게 내려옴(계단식 2장, 0.08초씩) → 꽉 찍히며 '쿵'(새 효과음 stamp, 짧고 둔탁)·용병 그림 옆 흔들림·잉크 번짐 한 장 → 얼굴 도장, 여럿이면 0.45초씩 차례로, 3칸이 다 차면 끝난 뒤 '승급 심사 가능! 길드로'",
  "view_scale": 1,
  "scale": 1,
- "capture_note": "캡처 side-session-notes/rank_cap.gd (용병 셋: F Lv5 F 이상 1/3 · E Lv9 E 이상 2/3 · E Lv6 3/3 승급 대기, 숲길 묶음만 펼침). 비포 = main 파일로 같은 워크트리에서. 규칙 확인 rank_rule_probe.gd",
+ "capture_note": "캡처 side-session-notes/rank_stamp_cap.gd (숲 우두머리 고블린 클리어, 용병 넷: 도장 2/3 둘 → 3/3, 1/3 둘 → 2/3) · 소리는 게임 소리를 찍힌 시각에 맞춰 이음",
  "items": [
   {
    "name": "용병 정보: 도장 3칸 + D Lv 6/8",
    "before": "before_1_pending.png",
    "after": "after_1_pending.png",
-   "status": "수정 중",
-   "branch": "claude/rank-hint"
+   "status": "검수 완료",
+   "branch": "claude/rank-hint",
+   "decision": "적용 (용병 정보 도장 3칸 + Lv 확정)"
   },
   {
-   "name": "결과 화면: 새 도장 '쾅' · 다 차면 '승급 심사 가능! 길드로'",
-   "after": "after_4_result.png",
-   "status": "수정 중",
-   "branch": "claude/rank-hint"
-  },
-  {
-   "name": "게시판: 깨면 도장이 찍히는 카드에 빈 도장",
-   "before": "before_3_board.png",
-   "after": "after_3_board.png",
-   "status": "수정 중",
+   "name": "클리어 결과 화면: 도장 '쾅' 넷 차례로 · 다 찬 둘은 '승급 심사 가능! 길드로'",
+   "after": "clear_stamp.wav",
+   "clip_after": "clear_stamp.gif",
+   "status": "검수 대기",
    "branch": "claude/rank-hint"
   },
   {
    "name": "길드 승급 심사: 도장 카드를 내밂",
    "after": "after_5_guild.png",
-   "status": "수정 중",
+   "status": "검수 대기",
    "branch": "claude/rank-hint"
   }
  ],
