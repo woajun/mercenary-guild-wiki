@@ -2,14 +2,32 @@
  "title": "번호 = 서는 자리",
  "short": "번호 = 서는 자리",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "번호 자리 세션",
  "ask": "번호 = 서는 자리 (빈 번호도 칸 차지) · 후방은 닿을 만큼만 나왔다가 제자리로",
  "desc": "브랜치 claude/slot-spacing · 오우거 · 세로 360×640",
  "note": "모든 직업 같은 규칙: 제 번호 칸에 서고, 닿지 않으면 닿을 만큼만 나왔다가 제 칸에서 닿으면 걸어서 돌아감. 뒤 번호는 앞 번호 한 칸 뒤까지만",
  "items": [
-  {"name": "방패 1번 · 마법사 4번 (GIF, 실제 속도)", "after": "ogre_slot.gif", "desc": "마법사는 4번 자리, 닿을 만큼만 나왔다가 돌아감"},
-  {"name": "방패 1번 · 마법사 4번", "before": "still_before.png", "after": "still_after.png", "desc": "지금: 방패 바로 뒤 → 고친 것: 두 칸 비우고 4번"},
-  {"name": "방패 1번 · 검사 2번 · 마법사 4번", "before": "two_before.png", "after": "two_after.png", "desc": "검사는 방패 한 칸 뒤에서 침, 마법사는 4번"}
- ]
+  {
+   "name": "방패 1번 · 마법사 4번 (GIF, 실제 속도)",
+   "after": "ogre_slot.gif",
+   "desc": "마법사는 4번 자리, 닿을 만큼만 나왔다가 돌아감",
+   "status": "검수 완료"
+  },
+  {
+   "name": "방패 1번 · 마법사 4번",
+   "before": "still_before.png",
+   "after": "still_after.png",
+   "desc": "지금: 방패 바로 뒤 → 고친 것: 두 칸 비우고 4번",
+   "status": "검수 완료"
+  },
+  {
+   "name": "방패 1번 · 검사 2번 · 마법사 4번",
+   "before": "two_before.png",
+   "after": "two_after.png",
+   "desc": "검사는 방패 한 칸 뒤에서 침, 마법사는 4번",
+   "status": "검수 완료"
+  }
+ ],
+ "decision": "12/03 적용 (main ef3e4b5)"
 }
