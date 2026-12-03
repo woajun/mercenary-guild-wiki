@@ -1,6 +1,6 @@
 {
  "title": "주점 영입: 시점이 오른쪽 탁자로 넘어감",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/tavern-pan",
  "ask": "[용병 영입]을 누르면 시점이 오른쪽 탁자로 넘어가 찾아온 용병들이 보이는지",
  "items": [
@@ -8,7 +8,7 @@
    "name": "누름 → 넘어감 → 고르기 → 돌아가기",
    "before": "before.gif",
    "after": "after.gif",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/tavern-pan"
   }
  ],
@@ -19,5 +19,6 @@
  "desc": "브랜치 claude/tavern-pan (b188c89) · 360px 1배 · 주점 = 옆으로 이어진 두 칸(왼쪽 카운터·오른쪽 영입 탁자, 창 크기 하나씩) · 넘기기 계단식 3장 0.07초씩(보간 없음) · 오른쪽 칸은 주점 부품 그대로(판자벽·창문 둘(여관 창문)·등불·술통·긴 탁자) · 아래 버튼 칸·영입 기능은 그대로 · 노란 원 = 누른 자리",
  "view_scale": 1,
  "scale": 1,
- "capture_note": "캡처 side-session-notes/tavern_cap.gd (--demo=guild: 1초 [용병 영입] → 2.6초 둘째 후보 → 4.2초 [← 돌아가기]) · 비포 = 그때 main(dc2be8e)"
+ "capture_note": "캡처 side-session-notes/tavern_cap.gd (--demo=guild: 1초 [용병 영입] → 2.6초 둘째 후보 → 4.2초 [← 돌아가기]) · 비포 = 그때 main(dc2be8e)",
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
