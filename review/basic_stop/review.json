@@ -1,1 +1,14 @@
-{"title": "기본기 칸 눌러서 멈추기", "status": "수정 중", "branch": "claude/basic-stop", "ask": "기본기 칸을 누르면 멈추고, 멈춘 동안 기본기를 안 쓰는지", "items": []}
+{
+ "title": "기본기 칸 눌러서 멈추기",
+ "short": "기본기 멈춤",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "branch": "claude/basic-stop",
+ "by": "기본기 멈춤 세션",
+ "ask": "기본기 칸을 누르면 멈추고, 멈춘 동안 기본기를 안 쓰는지",
+ "note": "오우거 싸움 · 맨 앞 대검 용병(Lv1, 기본기 베기만)의 칸을 모두 멈춤 · 비포 main(기본기 칸은 눌러도 그대로) · 실제 속도",
+ "items": [
+  {"name": "맨 앞 카드: 기본기 칸을 누른 뒤 (애프터 = 흑백 + '멈춤')", "before": "card_before.png", "after": "card_after.png", "status": "검수 대기"},
+  {"name": "누른 뒤 6초: 비포 맨 앞이 베기 1번 · 애프터 0번 (다른 용병은 그대로 싸움)", "before": "fight_before.gif", "after": "fight_after.gif", "status": "검수 대기"}
+ ]
+}
