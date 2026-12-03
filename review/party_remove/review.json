@@ -1,0 +1,60 @@
+{
+ "title": "파티 편집 화면",
+ "short": "파티 편집",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "홈 → 파티 편집 흐름이 자연스러운지 · 파티 편집 화면에서 고칠 점 · ✕로 빼기",
+ "desc": "브랜치 claude/skill-title · 360×640 1배 · 용병 정보엔 출전 버튼 없음",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "흐름 (실제 속도)",
+   "after": "flow.gif",
+   "desc": "홈 → 파티 줄 → ✎ 편집 → ✕ 빼기 → '+' 넣기 → 용병단에서 바꾸기 → [완료] · 노란 원 = 누른 곳"
+  },
+  {
+   "name": "홈 (들어가기 전)",
+   "after": "1_home.png"
+  },
+  {
+   "name": "파티 고르기 (파티 줄 누름)",
+   "after": "2_party_select.png",
+   "desc": "✎ = 편집"
+  },
+  {
+   "name": "편집 중 (✕)",
+   "after": "3_edit.png"
+  },
+  {
+   "name": "✕ 누른 뒤",
+   "after": "4_after_out.png"
+  },
+  {
+   "name": "'+' → 대기 용병",
+   "after": "5_reserve_picker.png"
+  },
+  {
+   "name": "넣은 뒤",
+   "after": "6_after_in.png"
+  },
+  {
+   "name": "용병단 목록",
+   "after": "7_roster.png",
+   "desc": "바꾸기는 여기 '출전'에서"
+  },
+  {
+   "name": "바꾸기 (꽉 찼을 때)",
+   "after": "8_swap_picker.png"
+  },
+  {
+   "name": "바꾼 뒤",
+   "after": "9_after_swap.png"
+  },
+  {
+   "name": "[완료] → 홈",
+   "after": "10_home_done.png"
+  }
+ ]
+}
