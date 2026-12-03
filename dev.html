@@ -1742,15 +1742,16 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 </style>
 <section class="group" id="t-검수" aria-labelledby="h-검수">
   <h2 id="h-검수">검수 <small>그림체 변경은 여기서 비포·애프터를 보고 확정되면 게임에 적용 · 형식은 tools/dev_review.py 맨 위</small></h2>
-  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on zero" data-rv="검수 대기">검수 대기<b>0</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>2</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>134</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="sks"><p class="aux">지금 볼 묶음은 없어요.</p><div class="rv-soon"><p class="rv-name">작업 중 <span class="aux">— 아직 안 봐도 돼요, 다 되면 위로 올라와요</span></p><p class="rv-wip"><span class="chip c-wip">작업 중</span> 원거리 몬스터 대상: 사거리 안 무작위</p><p class="rv-wip"><span class="chip c-wip">작업 중</span> 기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</p></div></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/03 21:58</time></span><button type="button" role="tab" class="rvb" data-b="random_target" aria-selected="false" title="원거리 몬스터 대상: 사거리 안 무작위">원거리 몬스터 대상: 사거리 안 무작위</button><button type="button" role="tab" class="rvb" data-b="ambush_lead" aria-selected="false" title="기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로">기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</button></div></div><div class="sks"><div class="sk rv" id="rv-random_target" data-b="random_target">
-  <div class="sk-h"><b>원거리 몬스터 대상: 사거리 안 무작위</b><span class="chip c-work">수정 중</span><span class="aux">세션</span><span class="op"><time class="rv-when">12/03 21:58</time> · review/random_target/</span></div>
-  <p class="rv-ask">이번에 답할 것 · 원거리 몬스터가 사거리 안 용병을 골고루 노리는지 (급강하만 맨 뒤)</p>
+  <div class="rv-tabs" role="tablist"><button type="button" class="rv-tab on" data-rv="검수 대기">검수 대기<b>1</b></button><button type="button" class="rv-tab" data-rv="수정 중">수정 중<b>1</b></button><button type="button" class="rv-tab" data-rv="검수 완료">검수 완료<b>134</b></button></div><div class="rv-pane" data-rv="검수 대기"><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/03 22:02</time></span><button type="button" role="tab" class="rvb" data-b="ambush_lead" aria-selected="false" title="기습: 스킬 주인이 앞으로 나가 쏘고 제자리로">기습 주인 앞으로</button></div></div><div class="sks"><div class="sk rv" id="rv-ambush_lead" data-b="ambush_lead">
+  <div class="sk-h"><b>기습: 스킬 주인이 앞으로 나가 쏘고 제자리로</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 1</span><span class="op"><time class="rv-when">12/03 22:02</time> · review/ambush_lead/ · 1개</span></div>
+  <p class="rv-ask">이번에 답할 것 · 기습은 그 스킬 주인이 앞으로 나가 쏘고 제자리로</p>
   
 
-  <p class="aux">아직 그림이 없어요 — 다 찍으면 검수 대기로 바뀌어요.</p>
-</div><div class="sk rv" id="rv-ambush_lead" data-b="ambush_lead">
-  <div class="sk-h"><b>기습: 그 스킬 주인이 앞으로 나가 쏘고 제자리로</b><span class="chip c-work">수정 중</span><span class="aux">세션</span><span class="op"><time class="rv-when">12/03 21:58</time> · review/ambush_lead/</span></div>
-  <p class="rv-ask">이번에 답할 것 · 기습은 그 스킬 주인이 앞으로 나가 쏘고 제자리로 · 들켜도 강행 · 멈춘 스킬은 기습에도 안 씀</p>
+  <div class="rv-grid"><div class="rv-item"><div class="rv-pair one"><figure class="rv-pic"><img src="review/ambush_lead/ambush_lead.gif" alt="애프터" width="360" height="300" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">마법사 앞으로 → 시전 → 발사 → 제자리 → 싸움</p></div></div>
+</div><div class="rv-soon"><p class="rv-name">작업 중 <span class="aux">— 아직 안 봐도 돼요, 다 되면 위로 올라와요</span></p><p class="rv-wip"><span class="chip c-wip">작업 중</span> 원거리 몬스터 대상: 사거리 안 무작위</p></div></div></div><div class="rv-pane" data-rv="수정 중" hidden><div class="rvbs" role="tablist"><div class="rvg"><span class="rvg-l">기능·화면<time>12/03 21:58</time></span><button type="button" role="tab" class="rvb" data-b="random_target" aria-selected="false" title="원거리 몬스터 대상: 사거리 안 무작위">원거리 몬스터 대상: 사거리 안 무작위</button></div></div><div class="sks"><div class="sk rv" id="rv-random_target" data-b="random_target">
+  <div class="sk-h"><b>원거리 몬스터 대상: 사거리 안 무작위</b><span class="chip c-work">수정 중</span><span class="aux">세션</span><span class="op"><time class="rv-when">12/03 21:58</time> · review/random_target/</span></div>
+  <p class="rv-ask">이번에 답할 것 · 원거리 몬스터가 사거리 안 용병을 골고루 노리는지 (급강하만 맨 뒤)</p>
   
 
   <p class="aux">아직 그림이 없어요 — 다 찍으면 검수 대기로 바뀌어요.</p>
