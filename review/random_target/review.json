@@ -9,6 +9,11 @@
  "view_scale": 1,
  "scale": 1,
  "items": [
-  {"name": "그리폰 (45초)", "after": "griffon.gif", "desc": "깃털 15발: 1번 2 · 2번 3 · 3번 6 · 4번 4 · 급강하는 그대로 맨 뒤"}
- ]
+  {
+   "name": "그리폰 (45초)",
+   "after": "griffon.gif",
+   "desc": "깃털 15발: 1번 2 · 2번 3 · 3번 6 · 4번 4 · 급강하는 그대로 맨 뒤"
+  }
+ ],
+ "branch": "claude/random-target"
 }
