@@ -1,9 +1,17 @@
 {
  "title": "멈춤 버튼 하나로 (II ↔ ▶)",
- "short": "멈춤 버튼 하나로 (II ↔ ▶)",
+ "short": "멈춤 하나로",
  "group": "기능·화면",
- "status": "수정 중",
- "by": "세션",
+ "status": "검수 대기",
+ "by": "멈춤 통일 세션",
  "ask": "어느 상황이든 오른쪽 아래 II ↔ ▶ 하나 · 휴식 숫자 · 들키기 전 자동 멈칫",
- "items": []
+ "desc": "브랜치 claude/pause-unify · 실제 사냥(오우거)",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "걷는 중 II", "after": "1_walk_pause.png", "status": "검수 대기"},
+  {"name": "휴식 (출발 숫자)", "after": "2_rest_count.png", "status": "검수 대기"},
+  {"name": "들키기 전 멈칫", "after": "3_sneak_flinch.png", "status": "검수 대기"},
+  {"name": "싸움 중 II", "after": "4_fight_pause.png", "status": "검수 대기"}
+ ]
 }
