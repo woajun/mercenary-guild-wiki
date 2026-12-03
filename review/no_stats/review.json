@@ -2,7 +2,7 @@
  "title": "스탯 없앰",
  "short": "스탯 없앰",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "용병 정보 정리 세션",
  "ask": "스탯 없앰 — Lv이 기본 세기 · 직업 특성이 개성 · 화면에서 스탯 줄 없음 · 직업 특성은 패시브 칸 맨 위(이름 붙임) · 위 줄엔 체력만",
  "desc": "브랜치 claude/skill-title · 360×640 1배 · 비포 = main",
@@ -13,19 +13,23 @@
    "name": "검사 S 용병 정보",
    "before": "b_info.png",
    "after": "a_info.png",
-   "desc": "위 줄 ♥ 체력만 · 패시브 칸 맨 위 '검사 특성'"
+   "desc": "위 줄 ♥ 체력만 · 패시브 칸 맨 위 '검사 특성'",
+   "status": "검수 완료"
   },
   {
    "name": "방패전사 C 용병 정보",
    "before": "b_shield.png",
    "after": "a_shield.png",
-   "desc": "'방패전사 특성'에 받는 피해 −0.5%/Lv"
+   "desc": "'방패전사 특성'에 받는 피해 −0.5%/Lv",
+   "status": "검수 완료"
   },
   {
    "name": "Lv업 알림 (전투 중)",
    "before": "b_lvup.png",
    "after": "a_lvup.png",
-   "desc": "머리 위 'Lv5' 뒤 스탯 +1 없음"
+   "desc": "머리 위 'Lv5' 뒤 스탯 +1 없음",
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "12/03 적용 (main 4a4e66e)"
 }

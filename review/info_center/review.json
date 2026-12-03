@@ -1,6 +1,6 @@
 {
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "용병 정보 정리 세션",
  "desc": "브랜치 claude/skill-title · 360×640 1배",
  "view_scale": 1,
@@ -12,12 +12,15 @@
   {
    "name": "레벨업 카드",
    "before": "b_card.png",
-   "after": "a_card.png"
+   "after": "a_card.png",
+   "status": "검수 완료"
   },
   {
    "name": "용병 정보 스킬 줄",
    "before": "b_rows.png",
-   "after": "a_rows.png"
+   "after": "a_rows.png",
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "12/03 적용 (main 4a4e66e)"
 }
