@@ -1,25 +1,25 @@
 {
  "title": "원정: 목표까지 길 고르기 (최대 5단계)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/expedition",
  "ask": "목표를 고르고 숲 지도에서 길을 고르면, 길 위 수배지를 차례로 깨는 게 자연스러운지",
  "items": [
   {
    "name": "숲 사다리 전체 (아래 출발 ~ 위 불탄 땅)",
    "after": "1_ladder.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/expedition"
   },
   {
    "name": "오우거 누름: 바로 가기 1판(마차 점선) · 갈래 카드에 4판 원정도",
    "after": "2_ogre.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/expedition"
   },
   {
    "name": "레드 드래곤 누름: 긴 길 · 갈래 카드 (1판 마차 / 4판 +40% / 5판 +50%)",
    "after": "3_dragon.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/expedition"
   }
  ],
@@ -30,5 +30,6 @@
  "desc": "브랜치 claude/expedition (6d73f8d) · 360px 1배 · 의뢰 고르기 = 숲 사다리: 맨 아래 출발(지금 여기) ~ 맨 위 불탄 땅, 지역 띠마다 수배지 칸(얼굴·랭크·현상금·권장 Lv·새 점, 못 가면 자물쇠 + 필요 랭크). 아무 칸이나 누르면 목표 → 가장 쉬운 갈래가 금색 길 + 칸 번호(다른 전초기지 한 판 = 바로 가기, 마차 점선) → 갈래 카드(얼굴 줄 · n판 · 쉬움/셈 · 보상 +n%)로 바꾸기 → 출발. 길드 접수 창구·게시판이 이 화면을 엶. 원정 흐름(차례 잇기·휴식·보상·후퇴·결과)은 그대로",
  "view_scale": 1,
  "scale": 1,
- "capture_note": "캡처 side-session-notes/ladder_cap.gd (파티 S랭크·직업 Lv 20으로 모든 칸이 열리게, 숲길 먼저 깰 수배지 깸. 1번은 창을 잠깐 360×1440으로 늘려 사다리 전체)"
+ "capture_note": "캡처 side-session-notes/ladder_cap.gd (파티 S랭크·직업 Lv 20으로 모든 칸이 열리게, 숲길 먼저 깰 수배지 깸. 1번은 창을 잠깐 360×1440으로 늘려 사다리 전체)",
+ "decision": "적용 결정 (12/04) — 길 고르기 규칙(기본 길 하나 + 지나갈 칸 누르기) 넣고 합침, 해 보면서 고침"
 }
