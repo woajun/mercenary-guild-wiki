@@ -1706,6 +1706,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 .rv-pic { margin: 0; flex: none; background: #8fa08a; border-radius: 4px; padding: 6px 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
 @media (prefers-color-scheme: dark) { .rv-pic { background: #4a5848; } }
 .rv-pic img { image-rendering: pixelated; max-width: none; display: block; }
+.rv-aud audio { width: 240px; display: block; }
 .rv-pic .spr { width: min(100%, var(--w)); }
 .rv-pic figcaption { font-size: 12px; color: #10140f; opacity: .75; }
 @media (prefers-color-scheme: dark) { .rv-pic figcaption { color: #eef2ea; } }
@@ -1773,9 +1774,9 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
   <p class="rv-ask">이번에 답할 것 · 파이어볼·아이시클샷·메테오 소리가 각각 속성답고 서로 구별되는지</p>
   
 
-  <div class="rv-grid"><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/mage_sfx/fireball_before.wav" alt="비포" width="0" height="0" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/mage_sfx/fireball_after.wav" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">파이어볼: 모임 휙 → 화르륵 → 펑+타닥</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/mage_sfx/icicle_before.wav" alt="비포" width="0" height="0" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/mage_sfx/icicle_after.wav" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
-<p class="rv-name">아이시클샷: 차가운 쨍 → 얼음 깨지는 챙그랑</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic"><img src="review/mage_sfx/meteor_before.wav" alt="비포" width="0" height="0" loading="lazy"><figcaption>비포</figcaption></figure><figure class="rv-pic"><img src="review/mage_sfx/meteor_after.wav" alt="애프터" width="0" height="0" loading="lazy"><figcaption>애프터</figcaption></figure></div>
+  <div class="rv-grid"><div class="rv-item"><div class="rv-pair"><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/fireball_before.wav"></audio><figcaption>비포</figcaption></figure><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/fireball_after.wav"></audio><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">파이어볼: 모임 휙 → 화르륵 → 펑+타닥</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/icicle_before.wav"></audio><figcaption>비포</figcaption></figure><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/icicle_after.wav"></audio><figcaption>애프터</figcaption></figure></div>
+<p class="rv-name">아이시클샷: 차가운 쨍 → 얼음 깨지는 챙그랑</p></div><div class="rv-item"><div class="rv-pair"><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/meteor_before.wav"></audio><figcaption>비포</figcaption></figure><figure class="rv-pic rv-aud"><audio controls preload="none" src="review/mage_sfx/meteor_after.wav"></audio><figcaption>애프터</figcaption></figure></div>
 <p class="rv-name">메테오: 3초 우르릉 차오름 → 깊은 쾅 + 여운</p></div></div>
 </div><div class="sk rv" id="rv-pause_calm" data-b="pause_calm">
   <div class="sk-h"><b>멈춤 화면 차분하게</b><span class="chip c-wait">검수 대기</span><span class="aux">대기 2</span><span class="op"><time class="rv-when">12/03 21:12</time> · review/pause_calm/ · 2개</span></div>
