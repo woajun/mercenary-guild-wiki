@@ -1,0 +1,15 @@
+{
+ "title": "멈춤 화면 차분하게",
+ "short": "멈춤 차분히",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "멈춤 통일 세션",
+ "ask": "멈춤은 가운데 ❚❚, 후퇴는 ▶ 옆 작은 버튼",
+ "desc": "브랜치 claude/pause-calm · 실제 사냥(오우거)",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "싸움 중 II", "before": "fight_before.png", "after": "fight_after.png", "status": "검수 대기"},
+  {"name": "휴식 (▶만)", "before": "rest_before.png", "after": "rest_after.png", "status": "검수 대기"}
+ ]
+}
