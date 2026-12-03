@@ -1,0 +1,37 @@
+{
+ "title": "용병 정보 작은 손질",
+ "short": "용병 정보 손질",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "스킬 제목 · 출전 버튼 없음 · 힘(아령)·민첩(날개) · 'i' 오른쪽 가운데",
+ "desc": "브랜치 claude/skill-title · 360×640 1배",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "용병 정보 위",
+   "before": "b_top.png",
+   "after": "a_top.png",
+   "desc": "제목 '스킬' · 스탯 아이콘 · 'i'"
+  },
+  {
+   "name": "용병 정보 아래",
+   "before": "b_bottom.png",
+   "after": "a_bottom.png",
+   "desc": "출전 버튼 없음"
+  },
+  {
+   "name": "스탯 아이콘",
+   "before": "b_stat_icons.png",
+   "after": "a_stat_icons.png",
+   "desc": "힘 · 민첩 · 지능 · 체력 · (체력 수치 하트) · 위 4배, 아래 게임 크기"
+  },
+  {
+   "name": "레벨업 카드",
+   "before": "b_card.png",
+   "after": "a_card.png",
+   "desc": "'i' 오른쪽 가운데"
+  }
+ ]
+}
