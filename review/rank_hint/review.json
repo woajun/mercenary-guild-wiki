@@ -2,7 +2,7 @@
  "title": "승급 도장",
  "short": "승급 도장",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "by": "출발 고르기 세션",
  "branch": "claude/rank-hint",
  "ask": "승급 도장 3칸 — 깨면 그 몬스터 도장 '쾅', 다 차면 길드에서 심사 — 한눈에 읽히는지",
@@ -15,28 +15,29 @@
    "name": "용병 정보: 도장 3칸 + D Lv 6/8",
    "before": "before_1_pending.png",
    "after": "after_1_pending.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   },
   {
    "name": "결과 화면: 새 도장 '쾅' · 다 차면 '승급 심사 가능! 길드로'",
    "after": "after_4_result.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   },
   {
    "name": "게시판: 깨면 도장이 찍히는 카드에 빈 도장",
    "before": "before_3_board.png",
    "after": "after_3_board.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   },
   {
    "name": "길드 승급 심사: 도장 카드를 내밂",
    "after": "after_5_guild.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/rank-hint"
   }
  ],
- "no": 1
+ "no": 1,
+ "decision": "12/04 용병 정보(도장 3칸)는 적용 — 클리어 때 도장 쾅 장면 더하는 중, 다 되면 한 번에 합침"
 }
