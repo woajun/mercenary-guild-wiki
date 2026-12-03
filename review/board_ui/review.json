@@ -2,7 +2,7 @@
  "title": "출전 화면(게시판): 한 줄 카드로 한눈에",
  "short": "출전 화면",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/board-ui",
  "by": "출전 화면 세션",
  "ask": "큰 종이 → 한 줄 카드(랭크·보상·알맞음/권장 Lv·자물쇠 까닭), 출발 버튼에 고른 수배지 이름 → 적용 / 고칠 점",
@@ -10,7 +10,18 @@
  "view_scale": 1,
  "scale": 2,
  "items": [
-  {"name": "처음 열었을 때: 전초기지 묶음까지 한 화면에", "before": "before_board.png", "after": "after_board.png", "status": "검수 대기"},
-  {"name": "다른 전초기지 펼쳐 고르기 (마차)", "before": "before_pick.png", "after": "after_pick.png", "status": "검수 대기"}
- ]
+  {
+   "name": "처음 열었을 때: 전초기지 묶음까지 한 화면에",
+   "before": "before_board.png",
+   "after": "after_board.png",
+   "status": "검수 완료"
+  },
+  {
+   "name": "다른 전초기지 펼쳐 고르기 (마차)",
+   "before": "before_pick.png",
+   "after": "after_pick.png",
+   "status": "검수 완료"
+  }
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림 / 길드에서 수배지를 받아 떠나는 느낌은 길드 홀에서"
 }
