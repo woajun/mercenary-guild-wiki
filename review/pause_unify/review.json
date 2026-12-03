@@ -2,16 +2,33 @@
  "title": "멈춤 버튼 하나로 (II ↔ ▶)",
  "short": "멈춤 하나로",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "멈춤 통일 세션",
  "ask": "어느 상황이든 오른쪽 아래 II ↔ ▶ 하나 · 휴식 숫자 · 들키기 전 자동 멈칫 · 휴식 중 ▶ 한 번에 출발 · 쉬는 동안만 초록 회복이 보이는지",
  "desc": "브랜치 claude/pause-unify · 실제 사냥(오우거)",
  "view_scale": 1,
  "scale": 1,
  "items": [
-  {"name": "걷는 중 II", "after": "1_walk_pause.png", "status": "검수 대기"},
-  {"name": "휴식 (처음부터 ▶ · 출발 숫자 · 초록 회복)", "after": "2_rest_count.gif", "status": "검수 대기"},
-  {"name": "들키기 전 멈칫", "after": "3_sneak_flinch.png", "status": "검수 대기"},
-  {"name": "싸움 중 II", "after": "4_fight_pause.png", "status": "검수 대기"}
- ]
+  {
+   "name": "걷는 중 II",
+   "after": "1_walk_pause.png",
+   "status": "검수 완료"
+  },
+  {
+   "name": "휴식 (처음부터 ▶ · 출발 숫자 · 초록 회복)",
+   "after": "2_rest_count.gif",
+   "status": "검수 완료"
+  },
+  {
+   "name": "들키기 전 멈칫",
+   "after": "3_sneak_flinch.png",
+   "status": "검수 완료"
+  },
+  {
+   "name": "싸움 중 II",
+   "after": "4_fight_pause.png",
+   "status": "검수 완료"
+  }
+ ],
+ "decision": "12/03 적용 (main f9905c5) · 상태 글자 없음"
 }
