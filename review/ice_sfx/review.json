@@ -2,7 +2,7 @@
  "title": "아이시클샷 소리 둔탁하게",
  "short": "아이시클 소리",
  "group": "기능·화면",
- "status": "수정 중",
+ "status": "검수 대기",
  "by": "용병 정보 정리 세션",
  "branch": "claude/sfx-ice",
  "ask": "아이시클샷 소리 — 작고 둔탁한 채로 얼음답게(쏘기 '츳', 맞음 '쩍·와작') 들리는지",
@@ -13,12 +13,14 @@
    "before": "ice_before.wav",
    "after": "ice_after.wav",
    "clip_before": "ice.gif",
-   "clip_after": "ice.gif"
+   "clip_after": "ice.gif",
+   "status": "검수 대기"
   },
   {
    "name": "비교: 파이어볼 쏘기 → 맞음 (그대로)",
    "audio": "fire.wav",
-   "clip": "fire.gif"
+   "clip": "fire.gif",
+   "status": "검수 대기"
   }
  ],
  "no": 7
