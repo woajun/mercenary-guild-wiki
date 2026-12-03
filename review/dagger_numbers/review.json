@@ -1,0 +1,13 @@
+{
+ "title": "암살자 수치: 고속베기 단계마다 피해 · 비수 강하 낮춤",
+ "short": "암살자 수치",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "암살자 수치 세션",
+ "ask": "고속베기 Lv마다 피해 +10% (5.9→8.2) · 비수 강하 24→32 (전 35→47)",
+ "note": "스킬 상세 'i' 화면 (2배) · 비포 main · 애프터 브랜치 claude/dagger-numbers · 수치는 임시",
+ "items": [
+  {"name": "고속베기: 빨라지는 것은 그대로 + Lv마다 공격력 5.9 → 8.2", "before": "xslash_before.png", "after": "xslash_after.png", "status": "검수 대기"},
+  {"name": "비수 강하: 공격력 35 → 47 에서 24 → 32로", "before": "daggerfall_before.png", "after": "daggerfall_after.png", "status": "검수 대기"}
+ ]
+}
