@@ -1,0 +1,8 @@
+{
+ "title": "옛 모션 스위치 지우기 (보이는 건 그대로)",
+ "status": "수정 중",
+ "branch": "claude/no-motion-switch",
+ "ask": "보이는 건 그대로인지",
+ "items": [],
+ "no": 20
+}

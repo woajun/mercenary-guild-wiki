@@ -1,0 +1,8 @@
+{
+ "title": "밤사이 자동 점검: 이상한 장면 목록",
+ "status": "수정 중",
+ "branch": "claude/night-audit",
+ "ask": "고칠 것 고르기 (번호로)",
+ "items": [],
+ "no": 19
+}
