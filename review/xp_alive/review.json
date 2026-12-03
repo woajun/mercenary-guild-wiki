@@ -1,1 +1,15 @@
-{"title": "쓰러진 용병은 처치 경험치 없음", "status": "수정 중", "branch": "claude/xp-alive", "ask": "처치 경험치를 살아 있는 용병끼리만 나누는지", "items": []}
+{
+ "title": "쓰러진 용병은 처치 경험치 없음",
+ "short": "경험치 살아 있는 용병만",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "경험치 세션",
+ "branch": "claude/xp-alive",
+ "ask": "처치 경험치를 살아 있는 용병끼리만 나누는지",
+ "desc": "같은 장면에서 비포(예전 규칙)·애프터 · --trace",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "한 명 쓰러진 뒤 처치", "after": "xp_alive.png", "desc": "쓰러진 4번 몫(2.8)이 살아 있는 용병에게"}
+ ]
+}
