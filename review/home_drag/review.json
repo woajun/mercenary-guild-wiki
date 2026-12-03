@@ -2,7 +2,7 @@
  "title": "홈에서 끌어 놓기로 출전 순서 바꾸기",
  "short": "홈 끌어 놓기",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "출발 고르기 세션",
  "branch": "claude/home-drag",
  "ask": "홈 아래 카드를 끌어 다른 카드 위에 놓으면 자리 맞바꿈 (필드 용병도 폴짝)",
@@ -11,8 +11,24 @@
  "scale": 1,
  "capture_note": "캡처 side-session-notes/sortie_cap.gd --homedrag (1번 방패 카드를 3번 마법사 위로). 화면 밖 창은 놓을 자리를 못 찾아, 끌기는 실제로 하고 놓는 순간 같은 move_merc_to를 부름",
  "items": [
-  {"name": "끌기 → 놓기 → 바뀐 자리 (20fps)", "after": "flow.gif", "status": "검수 대기", "branch": "claude/home-drag"},
-  {"name": "끄는 중 (1번 방패)", "after": "1_drag.png", "status": "검수 대기", "branch": "claude/home-drag"},
-  {"name": "놓은 뒤: 1·3번 맞바꿈, 필드도 새 자리", "after": "2_after.png", "status": "검수 대기", "branch": "claude/home-drag"}
- ]
+  {
+   "name": "끌기 → 놓기 → 바뀐 자리 (20fps)",
+   "after": "flow.gif",
+   "status": "검수 완료",
+   "branch": "claude/home-drag"
+  },
+  {
+   "name": "끄는 중 (1번 방패)",
+   "after": "1_drag.png",
+   "status": "검수 완료",
+   "branch": "claude/home-drag"
+  },
+  {
+   "name": "놓은 뒤: 1·3번 맞바꿈, 필드도 새 자리",
+   "after": "2_after.png",
+   "status": "검수 완료",
+   "branch": "claude/home-drag"
+  }
+ ],
+ "decision": "적용 (12/03) — main 합침, 설치 기다림"
 }
