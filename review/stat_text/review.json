@@ -1,18 +1,24 @@
 {
- "title": "스탯: 아이콘 없이 색 글자",
- "short": "스탯 색 글자",
+ "title": "스탯: 하나 = 한 가지 일, 색 글자",
+ "short": "스탯 정리",
  "group": "기능·화면",
  "status": "검수 대기",
  "by": "용병 정보 정리 세션",
- "ask": "스탯을 아이콘 없이 색 글자로",
- "desc": "브랜치 claude/skill-title · 360×640 1배 · Lv업 '+n' 알림도 '힘 +n' 색 글자로 (캡처 없음)",
+ "ask": "스탯 하나 = 한 가지 일 · 아이콘 없이 색 글자 · 공격·치명·쿨 줄 없음",
+ "desc": "브랜치 claude/skill-title · 360×640 1배 · Lv업 알림 '+n'도 '힘 +n' 색 글자 (캡처 없음)",
  "view_scale": 1,
  "scale": 1,
  "items": [
   {
-   "name": "용병 정보 위",
+   "name": "검사 S",
    "before": "b_info.png",
    "after": "a_info.png"
+  },
+  {
+   "name": "사제 C",
+   "before": "b_priest.png",
+   "after": "a_priest.png",
+   "desc": "회복·받는 피해 줄도 없음"
   }
  ]
 }
