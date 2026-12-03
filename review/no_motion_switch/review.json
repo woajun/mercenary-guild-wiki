@@ -1,8 +1,9 @@
 {
  "title": "옛 모션 스위치 지우기 (보이는 건 그대로)",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/no-motion-switch",
  "ask": "보이는 건 그대로인지",
  "items": [],
- "no": 20
+ "no": 20,
+ "decision": "12/04 — 이미 12/02에 지워져 있었음, CLAUDE.md 설명 줄만 빼고 main 합침 (게임 변화 없음)"
 }
