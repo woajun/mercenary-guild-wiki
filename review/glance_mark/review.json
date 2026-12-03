@@ -1,1 +1,16 @@
-{"title": "두리번 멈칫: 몬스터 쪽 '?' 표시", "status": "수정 중", "branch": "claude/glance-mark", "ask": "두리번할 때 우리 '!' 대신 몬스터 머리 위 '?'가 뜨는지", "items": []}
+{
+ "title": "두리번 표시: 몬스터 머리 위 '?'",
+ "short": "두리번 ?",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "branch": "claude/glance-mark",
+ "by": "멈춤 통일 세션",
+ "ask": "둘러보는 몬스터 머리 위 '?'가 '저놈이 살피는 중'으로 읽히는지",
+ "desc": "황금 고블린 살금살금 · 두리번 순간",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {"name": "두리번 순간", "before": "before.png", "after": "after.png", "status": "검수 대기", "desc": "용병 '!' 없앰 (몸 1px 웅크림만)"},
+  {"name": "크게", "before": "before_zoom.png", "after": "after_zoom.png", "status": "검수 대기"}
+ ]
+}
