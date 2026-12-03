@@ -2,7 +2,7 @@
  "title": "여관: 기다리는 동료들 · 외출 다녀오기",
  "short": "여관",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "출발 고르기 세션",
  "branch": "claude/inn",
  "ask": "머리 위 잡담(글자만, 가끔)과 외출 한 줄이 짧고 자연스러운지",
@@ -14,22 +14,23 @@
   {
    "name": "여관 장면 8초: 동작 계단식 + 가끔 머리 위 짧은 잡담('다녀왔어요!' → '다음엔 나도 데려가' …)",
    "after": "1_scene.gif",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/inn"
   },
   {
    "name": "출전 고르기 그대로: 카드를 넣으면 그 용병이 여관에서 빠짐 (빼면 빈 자리로 돌아옴)",
    "before": "2_before_pick.png",
    "after": "2_after_pick.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/inn"
   },
   {
    "name": "외출 다녀옴: 첫마디 '다녀왔어요!' + 장면 아래 한 줄 '이름 외출 · 무엇' [확인] (예: 와이번 소문 · 기술 한 칸 / 잔일 품삯 +28G / 그림은 잠꼬대가 심하대)",
    "after": "3_rumor.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/inn"
   }
  ],
- "no": 18
+ "no": 18,
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
