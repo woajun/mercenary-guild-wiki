@@ -1,6 +1,6 @@
 {
  "title": "버그: 킹 슬라임 싸움이 화면 오른쪽 끝에서 벌어짐",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/fight-edge",
  "ask": "싸움이 화면 안에서 보이는지",
  "items": [
