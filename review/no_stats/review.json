@@ -1,0 +1,31 @@
+{
+ "title": "스탯 없앰",
+ "short": "스탯 없앰",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "용병 정보 정리 세션",
+ "ask": "스탯 없앰 — Lv이 기본 세기 · 직업 특성이 개성 · 화면에서 스탯 줄 없음",
+ "desc": "브랜치 claude/skill-title · 360×640 1배 · 비포 = main",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "검사 S 용병 정보",
+   "before": "b_info.png",
+   "after": "a_info.png",
+   "desc": "♥ 체력 · 직업 특성 한 줄"
+  },
+  {
+   "name": "방패전사 C 용병 정보",
+   "before": "b_shield.png",
+   "after": "a_shield.png",
+   "desc": "직업 특성에 받는 피해 −0.5%/Lv"
+  },
+  {
+   "name": "Lv업 알림 (전투 중)",
+   "before": "b_lvup.png",
+   "after": "a_lvup.png",
+   "desc": "머리 위 'Lv5' 뒤 스탯 +1 없음"
+  }
+ ]
+}
