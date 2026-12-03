@@ -1,0 +1,14 @@
+{
+ "title": "마법사 주문 소리 (파이어볼·아이시클샷·메테오)",
+ "short": "주문 소리",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "by": "주문 소리 세션",
+ "ask": "파이어볼·아이시클샷·메테오 소리가 각각 속성답고 서로 구별되는지",
+ "note": "캐스팅 시작부터 맞을 때까지 실제 순서대로 · 비포는 맞을 때 공용 마법음만 · 브랜치 claude/mage-sfx",
+ "items": [
+  {"name": "파이어볼: 모임 휙 → 화르륵 → 펑+타닥", "before": "fireball_before.wav", "after": "fireball_after.wav", "status": "검수 대기"},
+  {"name": "아이시클샷: 차가운 쨍 → 얼음 깨지는 챙그랑", "before": "icicle_before.wav", "after": "icicle_after.wav", "status": "검수 대기"},
+  {"name": "메테오: 3초 우르릉 차오름 → 깊은 쾅 + 여운", "before": "meteor_before.wav", "after": "meteor_after.wav", "status": "검수 대기"}
+ ]
+}
