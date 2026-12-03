@@ -2,7 +2,7 @@
  "title": "종족 아이콘 = 얼굴",
  "short": "종족 얼굴 아이콘",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "용병 정보 정리 세션",
  "ask": "종족 특성 줄도 얼굴(C) 아이콘",
  "desc": "브랜치 claude/race-face · 360×640 1배 · 이름 옆·종족 특성 줄·시장 카드 모두 같은 얼굴",
@@ -11,7 +11,9 @@
  "items": [
   {
    "name": "엘프 마법사",
-   "after": "a_elf.png"
+   "after": "a_elf.png",
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "12/03 C(얼굴) 적용 (main 75e2e6e)"
 }
