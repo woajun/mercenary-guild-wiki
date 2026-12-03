@@ -2,7 +2,7 @@
  "title": "랭크 승급 기준 보이기",
  "short": "승급 기준",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "by": "출발 고르기 세션",
  "branch": "claude/rank-hint",
  "ask": "용병 정보 '다음 랭크' 체크 줄과 게시판 종이 승급 띠로 승급 기준이 보이는지",
@@ -11,8 +11,8 @@
  "scale": 1,
  "capture_note": "캡처 side-session-notes/rank_cap.gd (용병 셋: F Lv5 F 수배지 1/3 · E Lv9 · E Lv6 승급 대기, 숲길 열림·숲길 묶음만 펼침). 비포 = 같은 워크트리에서 고치기 전 파일",
  "items": [
-  {"name": "용병 정보: 승급 대기 (E랭크, 직업 Lv 6)", "before": "before_1_pending.png", "after": "after_1_pending.png", "status": "검수 대기", "branch": "claude/rank-hint"},
-  {"name": "용병 정보: E 승급 처치 진행 (F랭크, F 수배지 1/3)", "before": "before_2_kills.png", "after": "after_2_kills.png", "status": "검수 대기", "branch": "claude/rank-hint"},
-  {"name": "게시판 숲길: F 종이 = 승급 조건(F랭크 용병) · E 종이 = 승급(E랭크 Lv9 용병)", "before": "before_3_board.png", "after": "after_3_board.png", "status": "검수 대기", "branch": "claude/rank-hint"}
+  {"name": "용병 정보: 승급 대기 (E랭크, 직업 Lv 6)", "before": "before_1_pending.png", "after": "after_1_pending.png", "status": "수정 중", "branch": "claude/rank-hint"},
+  {"name": "용병 정보: E 승급 처치 진행 (F랭크, F 수배지 1/3)", "before": "before_2_kills.png", "after": "after_2_kills.png", "status": "수정 중", "branch": "claude/rank-hint"},
+  {"name": "게시판 숲길: F 종이 = 승급 조건(F랭크 용병) · E 종이 = 승급(E랭크 Lv9 용병)", "before": "before_3_board.png", "after": "after_3_board.png", "status": "수정 중", "branch": "claude/rank-hint"}
  ]
 }
