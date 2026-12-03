@@ -1,32 +1,32 @@
 {
  "title": "원정: 목표까지 길 고르기 (최대 5단계)",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/expedition",
  "ask": "목표를 고르고 숲 지도에서 길을 고르면, 길 위 수배지를 차례로 깨는 게 자연스러운지",
  "items": [
   {
    "name": "게시판: 목표(동굴의 사이클롭스) 고르고 [원정 길]",
    "after": "1_board.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/expedition"
   },
   {
    "name": "숲 지도: 갈래 길 3개 (역과 선, 고른 갈래 굵게 + 단계 번호) · 단계 미리보기 · 출발",
    "after": "2_map.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/expedition",
    "before": "2_map_before.png"
   },
   {
    "name": "단계 사이 그 자리 휴식 · 맨 위 '원정 2/3'",
    "after": "3_rest.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/expedition"
   },
   {
    "name": "귀환 결과: 단계 줄 + 원정 보너스",
    "after": "4_result.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/expedition"
   }
  ],
