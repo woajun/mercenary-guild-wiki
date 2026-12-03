@@ -1,0 +1,161 @@
+끝난 방식 {'결과': 281, '한도': 41}
+
+== 오류 ==
+3929 ERROR: The object does not have any 'meta' values with the key 'aim_target'. | ['ancient_ent__근접만__낮음', 'ancient_ent__근접만__낮음', 'ancient_ent__근접만__낮음']
+5 SCRIPT ERROR: Invalid access to property or key 'u' on a base object of type 'Dictionary'. | ['spider_queen__근접만__알맞음', 'spider_queen__방패앞__알맞음', 'spider_queen__사제·환술__알맞음']
+2 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@550): started with no Tweeners. | ['wolf_rider__근접만__알맞음', 'wolf_rider__혼자검사__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1215): started with no Tweeners. | ['ancient_ent__사제·환술__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1067): started with no Tweeners. | ['ancient_ent__사제·환술__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1147): started with no Tweeners. | ['ancient_ent__원거리만__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1132): started with no Tweeners. | ['ancient_ent__원거리만__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1255): started with no Tweeners. | ['basilisk__방패앞__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1134): started with no Tweeners. | ['basilisk__방패앞__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@1501): started with no Tweeners. | ['basilisk__사제·환술__알맞음']
+1 SCRIPT ERROR: Invalid type in function '<anonymous lambda>(self lambda) (Callable)'. The Object-derived class of argument 1 (previously free | ['twin_ogre__사제·환술__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@552): started with no Tweeners. | ['wolf_rider__근접만__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@541): started with no Tweeners. | ['wolf_rider__방패앞__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@564): started with no Tweeners. | ['wolf_rider__사제·환술__낮음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@575): started with no Tweeners. | ['wolf_rider__사제·환술__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@559): started with no Tweeners. | ['wolf_rider__원거리만__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@563): started with no Tweeners. | ['wolf_rider__원거리앞__알맞음']
+1 ERROR: Tween (bound to /root/Main/@Node2D@2/@Node2D@554): started with no Tweeners. | ['wolf_rider__혼자검사__알맞음']
+
+== 이상한 장면 종류 ==
+  80회  41판 | 용병(shield)가 화면 밖 화면x=#에 #초 넘게 (싸움 #번째)
+         ancient_ent__방패앞__낮음 11.0 용병 누리(shield)가 화면 밖 화면x=365에 2초 넘게 (싸움 1번째)
+         ancient_ent__방패앞__낮음 35.5 용병 누리(shield)가 화면 밖 화면x=365에 2초 넘게 (싸움 2번째)
+  47회  47판 | 싸움이 #초 넘게 안 끝남
+         ancient_ent__방패앞__낮음 224.2 싸움이 150초 넘게 안 끝남 — 남은 몬스터 ["ancient_ent(57% x=290)"]
+         ancient_ent__원거리만__낮음 190.8 싸움이 150초 넘게 안 끝남 — 남은 몬스터 ["ancient_ent(40% x=290)"]
+  41회  41판 | 시간 한도 #초
+         ancient_ent__방패앞__낮음 400.0 시간 한도 400초 — 상태 fight (326초째) · 몬스터 1 · 살아 있는 용병 2 · 결과 화면 false
+         ancient_golem__혼자마법사__낮음 400.0 시간 한도 400초 — 상태 fight (369초째) · 몬스터 3 · 살아 있는 용병 1 · 결과 화면 false
+  41회  41판 | 끝이 결과가 아님: 한도
+         ancient_ent__방패앞__낮음  [AU] END 한도 t=400 상태 fight 싸움 3번 · 쓰러진 용병 2
+         ancient_golem__혼자마법사__낮음  [AU] END 한도 t=400 상태 fight 싸움 1번 · 쓰러진 용병 0
+  13회  13판 | 몬스터 king_slime가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         king_slime__근접만__낮음 18.8 몬스터 king_slime가 싸움 중 화면 오른쪽 밖 화면x=489에 6초 넘게
+         king_slime__근접만__알맞음 17.7 몬스터 king_slime가 싸움 중 화면 오른쪽 밖 화면x=441에 6초 넘게
+  10회  10판 | 몬스터 goblin가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         chief_0_2__원거리만__낮음 18.8 몬스터 goblin가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         chief_0_2__원거리만__알맞음 18.2 몬스터 goblin가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   9회   9판 | 몬스터 ancient_ent가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         ancient_ent__근접만__낮음 104.6 몬스터 ancient_ent가 싸움 중 화면 오른쪽 밖 화면x=415에 6초 넘게
+         ancient_ent__근접만__알맞음 74.3 몬스터 ancient_ent가 싸움 중 화면 오른쪽 밖 화면x=415에 6초 넘게
+   9회   9판 | 몬스터 slime가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         king_slime__근접만__낮음 18.8 몬스터 slime가 싸움 중 화면 오른쪽 밖 화면x=415에 6초 넘게
+         king_slime__근접만__알맞음 17.7 몬스터 slime가 싸움 중 화면 오른쪽 밖 화면x=400에 6초 넘게
+   4회   4판 | 몬스터 ancient_ent가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         ancient_ent__방패앞__낮음 90.7 몬스터 ancient_ent가 12초 넘게 안 움직이고 안 때림 (x=427 · 가장 가까운 용병까지 142)
+         ancient_ent__원거리만__낮음 71.2 몬스터 ancient_ent가 12초 넘게 안 움직이고 안 때림 (x=290 · 가장 가까운 용병까지 166)
+   4회   4판 | 몬스터 horn_rabbit가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         chief_0_0__원거리만__낮음 11.0 몬스터 horn_rabbit가 싸움 중 화면 오른쪽 밖 화면x=422에 6초 넘게
+         chief_0_0__원거리만__알맞음 10.6 몬스터 horn_rabbit가 싸움 중 화면 오른쪽 밖 화면x=422에 6초 넘게
+   4회   4판 | 몬스터 horn_rabbit가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         chief_0_0__원거리만__낮음 16.9 몬스터 horn_rabbit가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         chief_0_0__원거리만__알맞음 16.6 몬스터 horn_rabbit가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   4회   4판 | 몬스터 mini_slime가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         chief_0_1__원거리만__낮음 13.9 몬스터 mini_slime가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         chief_0_1__원거리만__알맞음 13.8 몬스터 mini_slime가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   4회   4판 | 몬스터 goblin가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         chief_0_2__원거리만__낮음 12.8 몬스터 goblin가 싸움 중 화면 오른쪽 밖 화면x=422에 6초 넘게
+         chief_0_2__원거리만__알맞음 12.2 몬스터 goblin가 싸움 중 화면 오른쪽 밖 화면x=422에 6초 넘게
+   4회   4판 | 몬스터 forest_wolf가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         chief_0_3__원거리만__낮음 13.8 몬스터 forest_wolf가 싸움 중 화면 오른쪽 밖 화면x=404에 6초 넘게
+         chief_0_3__원거리만__알맞음 13.8 몬스터 forest_wolf가 싸움 중 화면 오른쪽 밖 화면x=404에 6초 넘게
+   4회   4판 | 몬스터 forest_wolf가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         chief_0_3__원거리만__낮음 19.8 몬스터 forest_wolf가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         chief_0_3__원거리만__알맞음 19.8 몬스터 forest_wolf가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   4회   4판 | 몬스터 orc가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         chief_0_4__원거리만__낮음 19.8 몬스터 orc가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         chief_0_4__원거리앞__낮음 20.5 몬스터 orc가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   4회   4판 | 몬스터 poison_slime가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         king_slime__방패앞__낮음 26.1 몬스터 poison_slime가 싸움 중 화면 오른쪽 밖 화면x=406에 6초 넘게
+         king_slime__방패앞__알맞음 19.4 몬스터 poison_slime가 싸움 중 화면 오른쪽 밖 화면x=401에 6초 넘게
+   3회   3판 | 몬스터 spiderling가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         giant_spider__원거리만__낮음 13.8 몬스터 spiderling가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         giant_spider__원거리앞__낮음 13.9 몬스터 spiderling가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   3회   3판 | 몬스터 griffon가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         griffon__원거리만__알맞음 61.0 몬스터 griffon가 싸움 중 화면 오른쪽 밖 화면x=411에 6초 넘게
+         griffon__원거리앞__낮음 57.9 몬스터 griffon가 싸움 중 화면 오른쪽 밖 화면x=411에 6초 넘게
+   3회   3판 | 몬스터 rock_eagle가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         griffon__원거리만__알맞음 67.0 몬스터 rock_eagle가 12초 넘게 안 움직이고 안 때림 (x=352 · 가장 가까운 용병까지 179)
+         griffon__원거리앞__낮음 63.9 몬스터 rock_eagle가 12초 넘게 안 움직이고 안 때림 (x=352 · 가장 가까운 용병까지 179)
+   3회   3판 | 몬스터 griffon가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         griffon__원거리만__알맞음 67.0 몬스터 griffon가 12초 넘게 안 움직이고 안 때림 (x=411 · 가장 가까운 용병까지 238)
+         griffon__원거리앞__낮음 63.9 몬스터 griffon가 12초 넘게 안 움직이고 안 때림 (x=411 · 가장 가까운 용병까지 238)
+   2회   2판 | 용병(blade)가 닿는 적(ancient_golem x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w
+         ancient_golem__방패앞__낮음 167.9 용병 돌쇠(blade)가 닿는 적(ancient_golem x=348)이 있는데 8초 넘게 가만히 (x=269 · 쿨 w_cleave -69.2, w_stab -69.6, whirl -67.3 · 멈춘 스킬 [])
+         ancient_golem__방패앞__알맞음 198.5 용병 하늘(blade)가 닿는 적(ancient_golem x=348)이 있는데 8초 넘게 가만히 (x=269 · 쿨 w_cleave -117.9, w_stab -100.4, whirl -122.8, w_parry -16.3 · 멈춘 스킬 [])
+   2회   2판 | 몬스터 stone_spirit가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         ancient_golem__혼자마법사__낮음 43.5 몬스터 stone_spirit가 12초 넘게 안 움직이고 안 때림 (x=374 · 가장 가까운 용병까지 150)
+         ancient_golem__혼자마법사__알맞음 42.4 몬스터 stone_spirit가 12초 넘게 안 움직이고 안 때림 (x=374 · 가장 가까운 용병까지 150)
+   2회   2판 | 몬스터 orc가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         chief_0_4__원거리만__낮음 13.8 몬스터 orc가 싸움 중 화면 오른쪽 밖 화면x=404에 6초 넘게
+         chief_0_4__원거리앞__낮음 14.6 몬스터 orc가 싸움 중 화면 오른쪽 밖 화면x=404에 6초 넘게
+   2회   2판 | 몬스터 cave_bat가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         cyclops__혼자마법사__낮음 34.0 몬스터 cave_bat가 12초 넘게 안 움직이고 안 때림 (x=374 · 가장 가까운 용병까지 150)
+         cyclops__혼자마법사__알맞음 38.0 몬스터 cave_bat가 12초 넘게 안 움직이고 안 때림 (x=374 · 가장 가까운 용병까지 150)
+   2회   2판 | 몬스터 venom_spider가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         giant_spider__원거리만__낮음 13.8 몬스터 venom_spider가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+         giant_spider__원거리앞__낮음 13.9 몬스터 venom_spider가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+   2회   2판 | 몬스터 goblin_pickpocket가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 
+         gold_goblin__원거리만__낮음 13.8 몬스터 goblin_pickpocket가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+         gold_goblin__원거리앞__낮음 13.9 몬스터 goblin_pickpocket가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+   2회   2판 | 몬스터 goblin_porter가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         ogre__원거리만__낮음 13.9 몬스터 goblin_porter가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+         ogre__원거리앞__낮음 13.8 몬스터 goblin_porter가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+   2회   2판 | 몬스터 orc_warrior가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         orc_chief__원거리만__낮음 13.9 몬스터 orc_warrior가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+         orc_chief__원거리앞__낮음 13.9 몬스터 orc_warrior가 12초 넘게 안 움직이고 안 때림 (x=384 · 가장 가까운 용병까지 183)
+   2회   2판 | 몬스터 swamp_hydra가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         swamp_hydra__원거리만__낮음 70.9 몬스터 swamp_hydra가 싸움 중 화면 오른쪽 밖 화면x=424에 6초 넘게
+         swamp_hydra__원거리앞__낮음 80.8 몬스터 swamp_hydra가 싸움 중 화면 오른쪽 밖 화면x=424에 6초 넘게
+   2회   2판 | 몬스터 swamp_leech가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         swamp_hydra__원거리만__낮음 76.9 몬스터 swamp_leech가 12초 넘게 안 움직이고 안 때림 (x=386 · 가장 가까운 용병까지 168)
+         swamp_hydra__원거리앞__낮음 86.8 몬스터 swamp_leech가 12초 넘게 안 움직이고 안 때림 (x=386 · 가장 가까운 용병까지 168)
+   2회   2판 | 몬스터 swamp_hydra가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         swamp_hydra__원거리만__낮음 76.9 몬스터 swamp_hydra가 12초 넘게 안 움직이고 안 때림 (x=424 · 가장 가까운 용병까지 206)
+         swamp_hydra__원거리앞__낮음 86.8 몬스터 swamp_hydra가 12초 넘게 안 움직이고 안 때림 (x=424 · 가장 가까운 용병까지 206)
+   2회   2판 | 몬스터 hunt_wolf가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         wolf_rider__원거리만__낮음 13.9 몬스터 hunt_wolf가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+         wolf_rider__원거리앞__낮음 13.9 몬스터 hunt_wolf가 12초 넘게 안 움직이고 안 때림 (x=364 · 가장 가까운 용병까지 163)
+   2회   2판 | 몬스터 wyvern가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         wyvern__원거리만__알맞음 31.3 몬스터 wyvern가 싸움 중 화면 오른쪽 밖 화면x=411에 6초 넘게
+         wyvern__원거리앞__알맞음 32.5 몬스터 wyvern가 싸움 중 화면 오른쪽 밖 화면x=410에 6초 넘게
+   2회   2판 | 몬스터 wyvern_hatchling가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #
+         wyvern__원거리만__알맞음 37.3 몬스터 wyvern_hatchling가 12초 넘게 안 움직이고 안 때림 (x=352 · 가장 가까운 용병까지 179)
+         wyvern__원거리앞__알맞음 38.5 몬스터 wyvern_hatchling가 12초 넘게 안 움직이고 안 때림 (x=352 · 가장 가까운 용병까지 179)
+   2회   2판 | 몬스터 wyvern가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         wyvern__원거리만__알맞음 37.3 몬스터 wyvern가 12초 넘게 안 움직이고 안 때림 (x=411 · 가장 가까운 용병까지 238)
+         wyvern__원거리앞__알맞음 38.5 몬스터 wyvern가 12초 넘게 안 움직이고 안 때림 (x=410 · 가장 가까운 용병까지 237)
+   1회   1판 | 용병(relic)가 닿는 적(ancient_golem x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w
+         ancient_golem__사제·환술__알맞음 93.5 용병 보리(relic)가 닿는 적(ancient_golem x=323)이 있는데 8초 넘게 가만히 (x=138 · 쿨 w_heal -11.7, w_pillar -28.9, w_revive -45.9, w_holylight -37.3 · 멈춘 스킬 [])
+   1회   1판 | 몬스터 basilisk가 싸움 중 화면 오른쪽 밖 화면x=#에 #초 넘게
+         basilisk__원거리앞__낮음 82.0 몬스터 basilisk가 싸움 중 화면 오른쪽 밖 화면x=424에 6초 넘게
+   1회   1판 | 몬스터 basilisk_hatchling가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지
+         basilisk__원거리앞__낮음 88.0 몬스터 basilisk_hatchling가 12초 넘게 안 움직이고 안 때림 (x=386 · 가장 가까운 용병까지 168)
+   1회   1판 | 몬스터 basilisk가 #초 넘게 안 움직이고 안 때림 (x=# · 가장 가까운 용병까지 #)
+         basilisk__원거리앞__낮음 88.0 몬스터 basilisk가 12초 넘게 안 움직이고 안 때림 (x=424 · 가장 가까운 용병까지 206)
+   1회   1판 | 용병(rod)가 닿는 적(orc x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_flask -# · 
+         chief_0_4__사제·환술__낮음 32.0 용병 바위(rod)가 닿는 적(orc x=104)이 있는데 8초 넘게 가만히 (x=144 · 쿨 w_flask -7.7 · 멈춘 스킬 [])
+   1회   1판 | 용병(relic)가 닿는 적(orc x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_holylight
+         chief_0_4__사제·환술__낮음 32.0 용병 누리(relic)가 닿는 적(orc x=104)이 있는데 8초 넘게 가만히 (x=120 · 쿨 w_holylight -7.0 · 멈춘 스킬 [])
+   1회   1판 | 용병(rod)가 닿는 적(giant_spider x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_fl
+         giant_spider__사제·환술__낮음 67.0 용병 누리(rod)가 닿는 적(giant_spider x=124)이 있는데 8초 넘게 가만히 (x=144 · 쿨 w_flask -5.0 · 멈춘 스킬 [])
+   1회   1판 | 용병(blade)가 닿는 적(green_dragon x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_
+         green_dragon__방패앞__낮음 171.0 용병 나비(blade)가 닿는 적(green_dragon x=248)이 있는데 8초 넘게 가만히 (x=187 · 쿨 w_cleave -13.9, w_stab -14.0, whirl -14.1, w_parry -55.3 · 멈춘 스킬 [])
+   1회   1판 | 용병(bow)가 닿는 적(king_slime x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_rapi
+         king_slime__원거리앞__낮음 46.0 용병 가루(bow)가 닿는 적(king_slime x=119)이 있는데 8초 넘게 가만히 (x=168 · 쿨 w_rapid -6.1, w_shot -7.3 · 멈춘 스킬 [])
+   1회   1판 | 용병(staff)가 닿는 적(king_slime x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_fi
+         king_slime__원거리앞__낮음 46.0 용병 샤렌(staff)가 닿는 적(king_slime x=119)이 있는데 8초 넘게 가만히 (x=144 · 쿨 w_fireball -7.4, w_bolt -7.5 · 멈춘 스킬 [])
+   1회   1판 | 용병(staff)가 닿는 적(ogre x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_fireball
+         ogre__원거리앞__알맞음 40.6 용병 두리(staff)가 닿는 적(ogre x=319)이 있는데 8초 넘게 가만히 (x=147 · 쿨 w_fireball -6.2, w_bolt -12.3 · 멈춘 스킬 [])
+   1회   1판 | 용병(rod)가 닿는 적(orc_warrior x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_fla
+         orc_chief__사제·환술__낮음 65.5 용병 보르(rod)가 닿는 적(orc_warrior x=108)이 있는데 8초 넘게 가만히 (x=144 · 쿨 w_flask -8.4 · 멈춘 스킬 [])
+   1회   1판 | 용병(relic)가 닿는 적(orc_warrior x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_h
+         orc_chief__사제·환술__낮음 65.5 용병 카이(relic)가 닿는 적(orc_warrior x=108)이 있는데 8초 넘게 가만히 (x=120 · 쿨 w_holylight -6.9 · 멈춘 스킬 [])
+   1회   1판 | 용병(staff)가 닿는 적(troll x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_firebal
+         troll__원거리앞__낮음 47.2 용병 돌쇠(staff)가 닿는 적(troll x=301)이 있는데 8초 넘게 가만히 (x=147 · 쿨 w_fireball -7.0, w_bolt -7.0 · 멈춘 스킬 [])
+   1회   1판 | 용병(dagger)가 닿는 적(twin_ogre x=#)이 있는데 #초 넘게 가만히 (x=# · 쿨 w_da
+         twin_ogre__원거리앞__알맞음 57.1 용병 두리(dagger)가 닿는 적(twin_ogre x=193)이 있는데 8초 넘게 가만히 (x=98 · 쿨 w_daggerrain -17.1, w_shadow -17.1, w_xslash -17.1 · 멈춘 스킬 [])

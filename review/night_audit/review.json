@@ -1,8 +1,54 @@
 {
  "title": "밤사이 자동 점검: 이상한 장면 목록",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/night-audit",
- "ask": "고칠 것 고르기 (번호로)",
- "items": [],
- "no": 19
+ "ask": "고칠 것 고르기 (8개 + 참고 1) — 숫자로 '1·2 고쳐' 처럼",
+ "items": [
+  {
+   "name": "1 [가장 큼] 세로 화면 기습 교착: 원거리 맨 앞 파티(36판)·혼자 마법사(골렘·사이클롭스 4판)에서 싸움이 안 끝남 — 대상·무리가 화면 오른쪽 끝 바로 밖(화면x 364~424)에 알아채지 못한 채 서 있고, 기습은 적이 화면 안(352 이하)에 들어와야 쏨 → 서로 기다림 (기습 끄거나 가로 화면이면 바로 끝남) · 원인 ambush._seen_x · 재현 --portrait --bounty=chief_0_0 --weapons=bow,mage_staff,alchemy_rod,holy_book --joblv=3",
+   "after": "1_stall.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "2 고대 엔트·녹룡: 'aim_target' 메타 없음 오류가 판마다 수백~2천 줄 (방패전사 있을 때) · 원인 shield_wall.should_raise 253 get_meta(\"aim_target\", null) — null 기본값은 기본값으로 안 쳐짐 · 재현 --portrait --bounty=ancient_ent --weapons=big_shield,greatsword,rune_hammer,dual_blades --joblv=16",
+   "status": "검수 대기"
+  },
+  {
+   "name": "3 거미 여왕 쓰러진 뒤 SCRIPT ERROR: perch.tick 43 'u' 키 없음 (5판, 알맞은 Lv 4명) — 쓰러진 몸 위 환호(perch) 상태에 'u'가 없음 · 재현 --portrait --bounty=spider_queen --weapons=big_shield,greatsword,rune_hammer,dual_blades --joblv=13",
+   "status": "검수 대기"
+  },
+  {
+   "name": "4 트윈헤드 오우거: 사라진 대상을 받는 지연 호출 SCRIPT ERROR (main.gd 413 delayed, 1판 사제·환술 알맞음) — 'Lambda capture freed'와 같은 계열 · 재현 --portrait --bounty=twin_ogre --weapons=rune_hammer,alchemy_rod,holy_book,dual_blades --joblv=13 (타이밍에 따라)",
+   "status": "검수 대기"
+  },
+  {
+   "name": "5 Tween 'started with no Tweeners' 엔진 오류: 늑대 탄 고블린 9판·고대 엔트 4판·바실리스크 3판, 처치 순간 근처 — 엔진이 스크립트 줄을 안 알려 줌 (빈 트윈을 만드는 곳) · 재현 --portrait --bounty=wolf_rider --weapons=big_shield,greatsword,rune_hammer,dual_blades --joblv=6",
+   "status": "검수 대기"
+  },
+  {
+   "name": "6 원거리 용병이 뒤(왼쪽)로 넘어온 적을 안 침: 킹 슬라임(활·마법사), 오크 족장·우두머리 오크·거대 거미(환술사·사제)에서 적이 뒷줄보다 왼쪽에 오면 8초 넘게 가만히 · 원인 스킬 대상이 앞쪽만(dx > -10) · 재현 --portrait --bounty=orc_chief --weapons=rune_hammer,alchemy_rod,holy_book,dual_blades --joblv=2",
+   "status": "검수 대기"
+  },
+  {
+   "name": "7 방패전사가 화면 오른쪽 끝을 넘어 서서 싸움 (41판, 대개 화면x 365~381 = 몸 반쯤 잘림) — 방패벽 밀며 나서기가 화면 끝에서 안 멈춤 · 재현 --portrait --bounty=king_slime --weapons=big_shield,greatsword,mage_staff,holy_book --joblv=6",
+   "after": "7_shield_off.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "8 싸움 중 몬스터가 화면 오른쪽 밖에서 6초 넘게 맞음: 킹 슬라임 싸움(근접 앞 파티 13판, 킹 슬라임·슬라임 화면x 400~490)·고대 엔트(9판, 415) · 재현 --portrait --bounty=king_slime --weapons=big_shield,greatsword,rune_hammer,dual_blades --joblv=6",
+   "after": "8_slime_off.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "9 (참고 — 번호 자리 규칙대로) 앞 번호가 원거리·방패일 때 뒤 마법사·암살자·검사가 사거리 밖에서 가만히 (오우거·트롤·트윈헤드·골렘·녹룡 몇 판) — 뒤 번호는 앞 번호를 넘지 않는 규칙 때문, 버그 아님",
+   "status": "검수 대기"
+  }
+ ],
+ "no": 19,
+ "short": "밤샘 점검",
+ "group": "기능·화면",
+ "by": "밤샘 점검 세션",
+ "note": "수배지 23개 × 파티 7(방패 앞·원거리 앞·근접만·원거리만·사제·환술·혼자 검사·혼자 마법사) × Lv 2(알맞음·낮음) = 322판, 세로 360 화면, 가는 길 포함 · 정상 끝 281판 · 한도 41판(1번 교착 40 + 고대 엔트 낮은 Lv 1은 그냥 약해서) · 카드·휴식·원정·클리어 흐름 멈춤은 없었음 · 밸런스는 재지 않음 · 그림은 세로 화면 위쪽 300줄 · 전체 표 summary.txt",
+ "view_scale": 1,
+ "scale": 1
 }
