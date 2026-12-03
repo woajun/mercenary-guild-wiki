@@ -2,7 +2,7 @@
  "title": "기습 비수 강하 뒤 방패전사가 적 뒤에 서던 것",
  "short": "기습 뒤 자리",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/block-fix",
  "by": "기습 자리 세션",
  "ask": "비수 강하 기습 뒤 근접이 적 앞에서 싸우는지 (적 뒤로 지나가지 않음) → 적용 / 고칠 점",
@@ -14,8 +14,9 @@
    "name": "같은 판: 비포 방패전사가 비수 강하 떨어진 자리(적 뒤)로 가서 맞기만 · 애프터 적 앞에서 막고 싸움",
    "before": "fight_before.gif",
    "after": "fight_after.gif",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
- "no": 3
+ "no": 3,
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
