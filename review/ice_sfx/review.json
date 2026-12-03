@@ -2,7 +2,7 @@
  "title": "아이시클샷 소리 둔탁하게",
  "short": "아이시클 소리",
  "group": "기능·화면",
- "status": "검수 대기",
+ "status": "수정 중",
  "by": "용병 정보 정리 세션",
  "branch": "claude/sfx-ice",
  "ask": "아이시클샷 소리가 다른 소리처럼 둔탁하고 작아졌는지 (얼음 느낌은 살짝만)",
@@ -11,16 +11,19 @@
   {
    "name": "아이시클샷 쏘기",
    "before": "ice_shot_before.wav",
-   "after": "ice_shot_after.wav"
+   "after": "ice_shot_after.wav",
+   "status": "수정 중"
   },
   {
    "name": "아이시클샷 맞음",
    "before": "ice_hit_before.wav",
-   "after": "ice_hit_after.wav"
+   "after": "ice_hit_after.wav",
+   "status": "수정 중"
   },
   {
    "name": "비교: 파이어볼 맞음 (그대로)",
-   "audio": "fire_hit.wav"
+   "audio": "fire_hit.wav",
+   "status": "수정 중"
   }
  ],
  "no": 7
