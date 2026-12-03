@@ -2,14 +2,23 @@
  "title": "비수 강하: 바로 앞 적엔 제자리 점프",
  "short": "비수 강하 바로 앞",
  "group": "용병 모션",
- "status": "검수 대기",
+ "status": "검수 완료",
  "by": "비수 강하 세션",
  "ask": "비수 강하: 바로 앞 적엔 제자리 점프로 찍기 (먼 적은 그대로 날아갔다 돌아옴)",
  "note": "오우거 혼자 상대 (--divetest, 비수 강하 Lv5) · 실제 속도 · 브랜치 claude/daggerfall-near",
  "view_scale": 1,
  "scale": 1,
  "items": [
-  {"name": "바로 앞 오우거: 제자리에서 높이 뛰어 내려찍고 폴짝 내려와 그 자리에서 계속", "after": "near_jump.gif", "status": "검수 대기"},
-  {"name": "먼 적 (그대로): 단검 던져 순간이동 → 내려찍기 → 제자리로", "after": "far_shot.png", "status": "검수 대기"}
- ]
+  {
+   "name": "바로 앞 오우거: 제자리에서 높이 뛰어 내려찍고 폴짝 내려와 그 자리에서 계속",
+   "after": "near_jump.gif",
+   "status": "검수 완료"
+  },
+  {
+   "name": "먼 적 (그대로): 단검 던져 순간이동 → 내려찍기 → 제자리로",
+   "after": "far_shot.png",
+   "status": "검수 완료"
+  }
+ ],
+ "decision": "12/03 적용 (main 8763712)"
 }
