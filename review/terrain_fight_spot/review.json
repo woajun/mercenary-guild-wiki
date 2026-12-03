@@ -1,9 +1,14 @@
 {
- "title": "싸움은 지형이 섞이지 않은 곳에서만",
- "short": "싸움은 지형이 섞이지 않은 곳에서만",
+ "title": "싸움 자리 지형: 섞인 곳에서 싸우지 않기",
+ "short": "싸움 자리 지형",
  "group": "기능·화면",
- "status": "수정 중",
- "by": "세션",
+ "status": "검수 대기",
+ "by": "싸움 자리 지형 세션",
  "ask": "싸움이 지형이 섞인 곳이 아니라 한 지형 안에서 벌어지는지",
- "items": []
+ "desc": "브랜치 claude/terrain-fight-spot · 실제 사냥 첫 무리와 맞붙은 순간 · 세로 360×640",
+ "note": "걷는 동안만 지형이 섞이고, 무리·대상과 싸우는 자리는 화면 전체가 한 지형",
+ "items": [
+  {"name": "숲 트롤 (숲 → 개울과 다리 밑)", "before": "troll_before.png", "after": "troll_after.png", "desc": "지금: 숲과 다리가 겹친 곳에서 싸움 → 고친 것: 다리 밑에서 싸움"},
+  {"name": "바실리스크 (숲 → 늪지 폐허)", "before": "basilisk_before.png", "after": "basilisk_after.png", "desc": "지금: 숲 오른쪽에 늪이 섞여 보임 → 고친 것: 늪지 폐허 안에서 싸움"}
+ ]
 }
