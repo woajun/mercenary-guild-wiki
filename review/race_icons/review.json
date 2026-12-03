@@ -1,23 +1,17 @@
 {
- "title": "종족 아이콘 A·B·C",
- "short": "종족 아이콘",
+ "title": "종족 아이콘 = 얼굴",
+ "short": "종족 얼굴 아이콘",
  "group": "기능·화면",
  "status": "검수 대기",
  "by": "용병 정보 정리 세션",
- "ask": "종족 아이콘 A(효과)·B(생김새)·C(얼굴) 중 고르기 — 종족마다 다르게 골라도 됨",
- "desc": "브랜치 claude/skill-title · 360×640 1배 · 지금 게임: 패시브 칸 = A, 이름 옆·시장 = C · B는 데이터만",
+ "ask": "종족 특성 줄도 얼굴(C) 아이콘",
+ "desc": "브랜치 claude/race-face · 360×640 1배 · 이름 옆·종족 특성 줄·시장 카드 모두 같은 얼굴",
  "view_scale": 1,
  "scale": 1,
  "items": [
   {
-   "name": "A·B·C 비교",
-   "after": "icons.png",
-   "desc": "세트마다 위 크게 · 아래 게임 크기"
-  },
-  {
    "name": "엘프 마법사",
-   "after": "a_elf.png",
-   "desc": "이름 옆 얼굴 · 패시브 칸 특성 아이콘"
+   "after": "a_elf.png"
   }
  ]
 }
