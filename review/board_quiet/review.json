@@ -1,6 +1,6 @@
 {
  "title": "홈 게시판: 반짝임 없애고 눌러도 반응 없게 (배경 소품)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "홈 마을 게시판이 조용한 배경 소품으로 보이는지 (출전은 [출전 ▶] 버튼만)",
  "date": "2026-12-04",
  "no": 86,
@@ -22,7 +22,7 @@
    "fh": 300,
    "step": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/board-quiet"
   },
   {
@@ -30,8 +30,9 @@
    "before": "2_before.png",
    "after": "2_after.png",
    "view_scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/board-quiet"
   }
- ]
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
