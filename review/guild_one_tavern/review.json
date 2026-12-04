@@ -1,8 +1,26 @@
 {
  "title": "모험가 길드 주점 어디서나 같게",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/guild-one-tavern",
- "ask": "",
- "items": [],
+ "ask": "다른 전초기지에서도 숲 가장자리 큰 주점이 그대로 나오는 게 괜찮은지",
+ "items": [
+  {
+   "name": "어두운 숲 횃불 야영지",
+   "before": "1_dark_before.png",
+   "after": "1_dark_after.png",
+   "desc": "옛 천막 주점(제목 '… 천막') → 큰 주점 그대로, 제목 '모험가 길드'"
+  },
+  {
+   "name": "불탄 땅 전초기지 (맨 안쪽)",
+   "before": "2_fort_before.png",
+   "after": "2_fort_after.png",
+   "desc": "어느 전초기지든 같은 그림·같은 손님 자리. 창문·창밖 풍경 바꾸기 없음"
+  },
+  {
+   "name": "숲 가장자리 (그대로)",
+   "after": "3_edge.png",
+   "desc": "원래 큰 주점 — 바뀐 것 없음"
+  }
+ ],
  "no": 48
 }
