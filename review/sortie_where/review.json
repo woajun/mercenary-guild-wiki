@@ -1,0 +1,8 @@
+{
+ "title": "출전 칸 자리: 홈(A) vs 목표 카드(B)",
+ "status": "수정 중",
+ "branch": "claude/ladder-game",
+ "ask": "누구를 데려갈지 어디서 정하는 게 편한지",
+ "items": [],
+ "no": 70
+}
