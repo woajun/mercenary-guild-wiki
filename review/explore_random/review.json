@@ -1,34 +1,35 @@
 {
- "title": "탐험 무작위: 길 무리 · 보스 후보 2~3 · 떠돌이 강적",
- "status": "검수 대기",
- "branch": "claude/route-chain",
- "ask": "매번 다른 길과 보스가 두근거리고, 짜증나지 않는지",
- "items": [
-  {
-   "name": "늑대 고개 고름: 보스 자리 '?' — 후보 중 출발할 때 하나 (눌러 보면 후보 이름)",
-   "after": "1_pick.png",
-   "status": "검수 대기",
-   "branch": "claude/route-chain"
-  },
-  {
-   "name": "가는 길 무리 + '떠돌이 강적! 끈끈이 슬라임' (더 깊은 지명의 센 무리, 그 세기 그대로)",
-   "after": "2_wander.png",
-   "status": "검수 대기",
-   "branch": "claude/route-chain"
-  },
-  {
-   "name": "둘째 지명: 이번엔 끝 보스가 늑대 탄 고블린 (지난번엔 우두머리 오크) · 무리는 그 지명 몬스터",
-   "after": "3_next.png",
-   "status": "검수 대기",
-   "branch": "claude/route-chain"
-  }
- ],
- "no": 31,
- "group": "기능·화면",
- "short": "탐험 무작위",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/route-chain (2572f07) · 360px 1배 · 가는 길 무리는 그 지명 후보들의 무리 몬스터에서 무작위(무리 없던 우두머리 길도 길이만큼 무리), 끝 보스는 지명 후보 2~3 중 출발할 때 무작위, 떠돌이 강적은 무리마다 8%(한 판에 한 번, 수치 임시) — 다른 전초기지의 한~두 랭크 깊은 지명의 가장 센 무리 몬스터. 승급 도장은 기존 규칙(내 랭크 이상 보스 서로 다른 3마리)과 같아 그대로",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/random_cap.gd (--wander로 떠돌이 늘 나오게, 용병 1명 E랭크·숲 가장자리·숲길 다녀옴 · 늑대 고개 2판 원정)"
+  "title": "탐험 무작위: 길 무리 · 보스 후보 2~3 · 떠돌이 강적",
+  "status": "검수 완료",
+  "branch": "claude/route-chain",
+  "ask": "매번 다른 길과 보스가 두근거리고, 짜증나지 않는지",
+  "items": [
+    {
+      "name": "늑대 고개 고름: 보스 자리 '?' — 후보 중 출발할 때 하나 (눌러 보면 후보 이름)",
+      "after": "1_pick.png",
+      "status": "검수 완료",
+      "branch": "claude/route-chain"
+    },
+    {
+      "name": "가는 길 무리 + '떠돌이 강적! 끈끈이 슬라임' (더 깊은 지명의 센 무리, 그 세기 그대로)",
+      "after": "2_wander.png",
+      "status": "검수 완료",
+      "branch": "claude/route-chain"
+    },
+    {
+      "name": "둘째 지명: 이번엔 끝 보스가 늑대 탄 고블린 (지난번엔 우두머리 오크) · 무리는 그 지명 몬스터",
+      "after": "3_next.png",
+      "status": "검수 완료",
+      "branch": "claude/route-chain"
+    }
+  ],
+  "no": 31,
+  "group": "기능·화면",
+  "short": "탐험 무작위",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/route-chain (2572f07) · 360px 1배 · 가는 길 무리는 그 지명 후보들의 무리 몬스터에서 무작위(무리 없던 우두머리 길도 길이만큼 무리), 끝 보스는 지명 후보 2~3 중 출발할 때 무작위, 떠돌이 강적은 무리마다 8%(한 판에 한 번, 수치 임시) — 다른 전초기지의 한~두 랭크 깊은 지명의 가장 센 무리 몬스터. 승급 도장은 기존 규칙(내 랭크 이상 보스 서로 다른 3마리)과 같아 그대로",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/random_cap.gd (--wander로 떠돌이 늘 나오게, 용병 1명 E랭크·숲 가장자리·숲길 다녀옴 · 늑대 고개 2판 원정)",
+  "decision": "적용 결정 (12/04) — 합치기 기다림(main과 충돌 풀기 중)"
 }
