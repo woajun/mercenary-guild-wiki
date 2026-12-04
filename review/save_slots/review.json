@@ -1,35 +1,35 @@
 {
- "title": "설정 저장·불러오기: 칸 3개 · 언제든 저장",
- "status": "검수 대기",
- "branch": "claude/save-slots",
- "ask": "칸 3개로 원하는 순간을 저장·불러오기가 쉬운지",
- "items": [
-  {
-   "name": "설정 [저장·불러오기] 상자: 칸마다 시각 + 요약 · [저장] [불러오기] (칸 2 = 사냥 중 저장 '사냥: 우두머리 슬라임 출발 전')",
-   "before": "1_before.png",
-   "after": "1_after.png",
-   "status": "검수 대기",
-   "branch": "claude/save-slots"
-  },
-  {
-   "name": "불러오기 누름 → '지금 진행 대신 이 칸으로?' [취소] [불러오기] (덮어쓰기도 같은 한 줄)",
-   "after": "2_ask.png",
-   "status": "검수 대기",
-   "branch": "claude/save-slots"
-  },
-  {
-   "name": "칸 2 불러온 뒤: 우두머리 슬라임 길을 처음부터 다시 걷는 중 (톱니 = 속도 줄 왼쪽, 사냥 중에도 설정)",
-   "after": "3_loaded.png",
-   "status": "검수 대기",
-   "branch": "claude/save-slots"
-  }
- ],
- "no": 36,
- "short": "저장 칸",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/save-slots (c8cebf6) · 360px 1배 · 자동 저장은 그대로, 칸은 따로 파일(slot_1~3.json) · 사냥 중 저장 = 그 수배지 출발 직전 진행 + 진행 중 수배지(원정이면 길·목표), 불러오면 그 수배지를 처음부터 다시 출발 · 설정은 사냥 중에도 열림(톱니가 속도 줄 왼쪽, 여는 동안 멈춤) · 덮어쓰기·불러오기는 '정말?' 한 번 · 플레이어용 제한은 아직 없음 · 확인 --slottest(홈 저장 → 사냥 중 저장 → 칸 2 불러오기 = 같은 수배지 다시 출발·사냥 중 바뀐 골드는 안 들어감 → 칸 1 불러오기 = 홈)",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/slots_cap.gd (홈에서 칸 1 저장 → 우두머리 슬라임 출발 → 걷는 중 설정 열어 칸 2 저장 → 칸 2 불러오기) · 비포 = main(e5c08bb) 설정"
+  "title": "설정 저장·불러오기: 칸 3개 · 언제든 저장",
+  "status": "수정 중",
+  "branch": "claude/save-slots",
+  "ask": "칸 3개로 원하는 순간을 저장·불러오기가 쉬운지",
+  "items": [
+    {
+      "name": "설정 [저장·불러오기] 상자: 칸마다 시각 + 요약 · [저장] [불러오기] (칸 2 = 사냥 중 저장 '사냥: 우두머리 슬라임 출발 전')",
+      "before": "1_before.png",
+      "after": "1_after.png",
+      "status": "수정 중",
+      "branch": "claude/save-slots"
+    },
+    {
+      "name": "불러오기 누름 → '지금 진행 대신 이 칸으로?' [취소] [불러오기] (덮어쓰기도 같은 한 줄)",
+      "after": "2_ask.png",
+      "status": "수정 중",
+      "branch": "claude/save-slots"
+    },
+    {
+      "name": "칸 2 불러온 뒤: 우두머리 슬라임 길을 처음부터 다시 걷는 중 (톱니 = 속도 줄 왼쪽, 사냥 중에도 설정)",
+      "after": "3_loaded.png",
+      "status": "수정 중",
+      "branch": "claude/save-slots"
+    }
+  ],
+  "no": 36,
+  "short": "저장 칸",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/save-slots (c8cebf6) · 360px 1배 · 자동 저장은 그대로, 칸은 따로 파일(slot_1~3.json) · 사냥 중 저장 = 그 수배지 출발 직전 진행 + 진행 중 수배지(원정이면 길·목표), 불러오면 그 수배지를 처음부터 다시 출발 · 설정은 사냥 중에도 열림(톱니가 속도 줄 왼쪽, 여는 동안 멈춤) · 덮어쓰기·불러오기는 '정말?' 한 번 · 플레이어용 제한은 아직 없음 · 확인 --slottest(홈 저장 → 사냥 중 저장 → 칸 2 불러오기 = 같은 수배지 다시 출발·사냥 중 바뀐 골드는 안 들어감 → 칸 1 불러오기 = 홈)",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/slots_cap.gd (홈에서 칸 1 저장 → 우두머리 슬라임 출발 → 걷는 중 설정 열어 칸 2 저장 → 칸 2 불러오기) · 비포 = main(e5c08bb) 설정"
 }
