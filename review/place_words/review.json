@@ -44,5 +44,5 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/place_words_cap.gd --mode=tent --mercgod --speed=3 --origin=village --target=orc_camp (실제 사다리 흐름, 보스 띠를 찍은 뒤 그 보스 체력만 1로 — 캡처만)",
- "decision": "적용 (12/04) — main 합침, 설치 기다림"
+ "decision": "설치 v0.1.90"
 }
