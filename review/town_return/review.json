@@ -1,6 +1,6 @@
 {
  "title": "[마을로] 귀환: 마차에서 내려 성문 안으로",
- "status": "검수 대기",
+ "status": "수정 중",
  "ask": "마차가 성문 밖에 서고 차례로 뛰어내려 성문으로 걸어 들어가는 게 자연스러운지 · 길이(마차 약 2.8초, 걸어서 약 1.7초)가 괜찮은지",
  "date": "2026-12-04",
  "no": 97,
@@ -13,9 +13,49 @@
  "scale": 1,
  "capture_note": "캡처 scratchpad tret_cap.gd (360×640 세로, --fresh --mercgod, 클리어 판 1.5초 뒤 [마을로], 0.1초마다 한 장, 위 100~280px) · 마차 = --clearwagon(우두머리 뿔토끼), 밤 = 킹 슬라임(달빛 웅덩이) · 마지막 장 = 홈 결과 화면",
  "items": [
-  {"name": "① 마차 도착 → 차례로 뛰어내림", "after": "1_wagon.png", "frames": 15, "fw": 360, "fh": 180, "real_ms": 100, "scale": 1, "status": "검수 대기", "branch": "claude/town-return"},
-  {"name": "② 성문으로 걸어 들어감 → 마을 안 정산", "after": "2_gate.png", "frames": 18, "fw": 360, "fh": 180, "real_ms": 100, "scale": 1, "status": "검수 대기", "branch": "claude/town-return"},
-  {"name": "③ 걸어온 경우 (숲 가장자리, 낮)", "after": "3_walk.png", "frames": 19, "fw": 360, "fh": 180, "real_ms": 100, "scale": 1, "status": "검수 대기", "branch": "claude/town-return"},
-  {"name": "④ 걸어온 경우 (달빛 웅덩이, 밤)", "after": "4_night.png", "frames": 18, "fw": 360, "fh": 180, "real_ms": 100, "scale": 1, "status": "검수 대기", "branch": "claude/town-return"}
+  {
+   "name": "① 마차 도착 → 차례로 뛰어내림",
+   "after": "1_wagon.png",
+   "frames": 15,
+   "fw": 360,
+   "fh": 180,
+   "real_ms": 100,
+   "scale": 1,
+   "status": "수정 중",
+   "branch": "claude/town-return"
+  },
+  {
+   "name": "② 성문으로 걸어 들어감 → 마을 안 정산",
+   "after": "2_gate.png",
+   "frames": 18,
+   "fw": 360,
+   "fh": 180,
+   "real_ms": 100,
+   "scale": 1,
+   "status": "수정 중",
+   "branch": "claude/town-return"
+  },
+  {
+   "name": "③ 걸어온 경우 (숲 가장자리, 낮)",
+   "after": "3_walk.png",
+   "frames": 19,
+   "fw": 360,
+   "fh": 180,
+   "real_ms": 100,
+   "scale": 1,
+   "status": "수정 중",
+   "branch": "claude/town-return"
+  },
+  {
+   "name": "④ 걸어온 경우 (달빛 웅덩이, 밤)",
+   "after": "4_night.png",
+   "frames": 18,
+   "fw": 360,
+   "fh": 180,
+   "real_ms": 100,
+   "scale": 1,
+   "status": "수정 중",
+   "branch": "claude/town-return"
+  }
  ]
 }
