@@ -1,6 +1,6 @@
 {
  "title": "사다리로 안 쓰게 된 코드 정리 목록",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "지워도 되는지 — 항목마다 '지움'이 맞는지, '남김'으로 둔 것(마차 장면·전초기지 그림·재출현 규칙)을 남길지",
  "branch": "claude/ladder-game (4714d9d) 기준 — 아직 지우지 않음, 목록만",
  "by": "코드 정리 세션",
@@ -10,59 +10,60 @@
  "items": [
   {
    "name": "수배 게시판 목록 화면 — board.gd 대부분 (692줄)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: 옛 목록 화면 전부 — _build_board·open_board의 옛 목록 쪽·_fill_posters·_group_head·_make_poster·_pick_poster·_row_style·_paper_col·_wagon_icon·_refresh_sel·picks_changed·fit_tag·party_kills_progress·deployed_max_rank·deployed_avg_rank·fresh_bounties·next_bounty·board_bounties·can_go·go_reason·is_away·_req_text·_rank_text·_req_range·depart_sel·go_bounty·_scroll_board·open_poster·_fit_poster_detail·sel·_open·_go·_info, main.board_screen·board_title·poster_detail, route_pick.LADDER_ON 스위치 · 사다리가 아직 씀(다른 파일로 옮겨 남김): bounty(id)·bounty_req·party_avg_lv·EASY_LV·_poster_portrait·_sketch_material (사다리 칸·카드·결과·전투 위 막대가 씀) · close_board는 화면이 없어지면 부르는 곳(battle_flow·explore·outpost_travel)과 같이 지움"
   },
   {
    "name": "전초기지에 머물기 · 마차 이동 — outpost_travel.gd (196줄)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: here()·main.outpost(늘 edge)·저장 키 \"outpost\"(불러올 때 이미 버림) · bounties_of·is_new·new_count·next_outpost·outpost_of·lock_reason(늘 \"\")·open_ids·opened_text(랭크 자물쇠가 없어 결과 화면 '새로 열림: …'은 늘 빈 줄) + battle_flow run.open_before · NAMES · 남김(이유): 마차 장면 travel·_start_ride·_ride_tick·_draw_ride·_arrive·RIDE_*·TERRAIN·Wagon 그림 — 지금은 옛 게시판에서만 부르지만 노트 '전초기지 그림은 출발 장면(마차 내리기)에서만'에 다시 쓸 수 있음, 출발 장면을 안 만들기로 하면 지움 · ORDER는 저장 visited 거르기(save_load)가 씀 → RegionData.BANDS로 옮기고 지움"
   },
   {
    "name": "랭크 자물쇠 · '못 감' 도장 · 이동 버튼",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: board.bounty_eligible(늘 참)·town.home_bounty의 자격 검사·Outposts.PAPER_LOCKED · GameData.RANK_REWARDS 글 '트윈헤드 오우거에게 지원할 자격'·'B/A/S급 현상금에 지원할 자격'(이제 관문이 아님 → 글만 빼거나 바꿈) · 사다리가 아직 씀: bounty_req(위험 수당·권장 랭크 기준)"
   },
   {
    "name": "의뢰받기 · 새 종이 점 · 골라 둔 종이",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: main.bounty_seen + 저장 키 \"bounty_seen\"(새 종이 빨간 점은 게시판에만 있었음 — 불러올 때 버림으로) · main.chosen_bounty(explore.depart가 적고 battle_flow가 지우지만 읽는 곳은 옛 town.home_bounty뿐) · town.home_bounty · 길드 [의뢰 받기]는 사다리 브랜치에서 이미 없앰"
   },
   {
    "name": "홈 배경 게시판 · 전초기지별 홈 배경 — town.gd·scenery.gd·outposts.gd",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: town.board_papers·fresh_elsewhere·build_board_tap(배경 게시판 누르기 → 사다리, 큰 [출전 ▶]과 겹침) · Outposts 배경 게시판 _bounty_board·board_rect·PAPER_*·papers 인자 · Outposts.BOUNTIES(전초기지마다 수배지 — 사다리는 RegionData) · scenery.home_outpost(늘 edge) · save_slots 요약의 전초기지 이름 · 남김(이유): _o_path·_o_dark·_o_rock·_o_cave·_o_tower·_o_fort와 소품 그림(망루·횃불 등) — 홈에선 안 보이지만 노트 '출발 장면(마차 내리기)'에 쓸 그림, 안 만들면 지움 · 사다리가 아직 씀: Outposts.paint 바탕(_o_edge = 지금 마을 자리, 길드 주점·여관 그림의 부모)·TITLES(홈 맨 위 이름 — 마을 이름으로 바꿀 자리)"
   },
   {
    "name": "가방 탭 — bag.gd (328줄)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: 가방 화면 _build_bag_screen·open_bag·close_bag·_refresh_bag_screen·_refresh_bag_tabs·_bag_order·_bag_merc_chip·_bag_slot·_refresh_bag_detail·equip_weapon·open_weapon_picker·_picker_equip(아래 탭에서 빠져 테스트로만 열림) + main.bag_screen·bag_sel_merc·bag_sel_index·bag_opened_at, 부르는 곳(hud·detail·party_setup·battle_flow·ui_kit·main._input·party_cards) · 첫 랭크 보상 \"unlock\": \"bag\"·'가방·장비 열림' 글·features[\"bag\"] · 메뉴 아이콘 'bag' · 사다리가 아직 씀(옮겨 남김): _big_weapon_tex(용병 정보 스킬 고르기 skill_pick이 씀)"
   },
   {
    "name": "옛 원정 여러 장 (갈래·5단계) — expedition.gd (106줄)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: 여러 장 원정 — advance·_next_leg·record의 여러 장 쪽·at_list·idx·BONUS_PER_SHEET·progress_text '원정 2/3'·battle_flow.stage_cleared의 다음 단계 휴식 · result._expedition_lines · save_slots resume의 길 list·at·target · 사다리가 아직 씀: prepare([])·payout(한 판 현상금 정산 — 파일을 줄여 battle_flow나 explore로 옮길 수 있음) · 옛 갈래 길 고르기(route_pick의 옛 사다리·all_routes·best_route·data/forest_paths.json)는 사다리 브랜치에서 이미 새 사다리로 바뀜"
   },
   {
    "name": "수배지 정보 화면의 옛 출발 · 수배지 글",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: wanted_screen 전투 밖 [출발 ▶]·[돌아가기] 줄(옛 게시판 [정보]에서만 열림, 전투 중 보기는 그대로) · '선배 헌터 한마디' 보이기(_hint, #65) · 남김(이유): BountyData issuer·damage·reason·hint 데이터와 tools/dev_bounties.py·data/bounty_guides.json — #65 결정 '데이터는 남겨 둠' · 사다리가 아직 씀: 길드 공략 한 줄 GUILD_TIPS"
   },
   {
    "name": "재출현 수배지 — bounty_return.gd",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "사다리가 아직 씀: explore.caught가 '잡은 칸 = 금화 반'을 셀 때 bounty_return.up을 봄 · 다만 '두 판 뒤 또 나타남 · ×1.15 세짐 · 현상금 전액'은 사다리 노트에 없는 규칙 — 남길지 결정 필요 (안 쓰면 파일·저장 키 \"bounty_return\"·--bountyback 같이 지움)"
   },
   {
    "name": "테스트 인자 · CLAUDE.md 줄",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움: --demo=board·--demo=poster·--poster=·--boardmix·--boardlow·--demo=bag·--bagfilter=·--bagcheck·--picker·--outpost=·--expedition=·--expretreat·--intelid(전투 밖 정보) · CLAUDE.md 표의 board·outpost_travel·bag 줄과 `--demo=map`·`--outpost` 설명 · 남김: --explore·--origin·--ladderto·--wander(사다리 테스트)"
   },
   {
    "name": "저장 키 정리 (불러오기 호환)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지움(쓰기만): \"outpost\"·\"bounty_seen\" — 다음 저장부터 안 씀 · 남김(이유): 불러올 때 버리는 줄(save_load의 outpost·posted·sighted 무시) — 옛 저장을 열 때 필요 · 사다리가 아직 씀: \"visited\"(열린 띠)·\"bounty_done\"(연 칸·잡은 칸)"
   }
  ],
- "no": 72
+ "no": 72,
+ "decision": "적용 결정 (12/04) — claude/code-cleanup에서 지우는 중, 사다리(#67) 합칠 때 같이"
 }
