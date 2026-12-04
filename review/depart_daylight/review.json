@@ -1,14 +1,14 @@
 {
  "title": "출발·귀환 마을의 낮밤 = 가는 길 첫 지형",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "출발 마을의 낮밤이 가는 길과 이어져 보이는지",
  "date": "2026-12-04",
  "no": 83,
  "short": "출발 마을 낮밤",
  "group": "흐름",
  "by": "출발 고르기 세션",
- "branch": "claude/depart-daylight",
- "desc": "브랜치 claude/depart-daylight (claude/clear-flow #81 위에서) · import·--flowtest·클리어 귀환 headless 오류 0 · 출발 장면(마을 → 성문 → 다리)의 마을은 하늘·먼 숲을 따로 그리지 않고 가는 길 첫 지형 그대로 — 숲 가장자리(낮)면 낮 마을, 밤 지형이면 밤 마을 · 먼 지붕은 반투명으로 하늘에 섞임 · 문 밖 밤→낮 계단 그러데이션 지움 · #81 [마을로] 걸어 들어오기도 같은 그림이라 온 지형의 낮밤을 따름(낮 확인) · 홈 마을 화면은 그대로 밤",
+ "branch": "claude/depart-daylight-main",
+ "desc": "main f0941ab에 합침 (#81 없이 main 위로 옮긴 claude/depart-daylight-main, 원래 claude/depart-daylight는 #81 위) · import·--flowtest·클리어 귀환 headless 오류 0 · 출발 장면(마을 → 성문 → 다리)의 마을은 하늘·먼 숲을 따로 그리지 않고 가는 길 첫 지형 그대로 — 숲 가장자리(낮)면 낮 마을, 밤 지형이면 밤 마을 · 먼 지붕은 반투명으로 하늘에 섞임 · 문 밖 밤→낮 계단 그러데이션 지움 · #81 [마을로] 귀환의 같은 규칙은 #81 브랜치에 남김 · 홈 마을 화면은 그대로 밤",
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 scratchpad bridge_cap.gd (360×640 세로, --fresh, 숲 가장자리 출발, 앞 용병이 다리 가운데) · 비포 = #76 때 찍은 같은 순간 · 위쪽 240px만 잘라 2배",
@@ -17,8 +17,9 @@
    "name": "① 다리 건너는 순간: 비포 = 밤 마을 → 계단식으로 낮 / 애프터 = 마을부터 낮 하늘 그대로",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
-   "branch": "claude/depart-daylight"
+   "status": "검수 완료",
+   "branch": "claude/depart-daylight-main"
   }
- ]
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
