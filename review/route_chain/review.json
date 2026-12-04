@@ -1,25 +1,25 @@
 {
  "title": "원정 사다리: 전초기지마다 한 줄 사슬로",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/route-chain",
  "ask": "전초기지에서 출발해 사슬을 따라 목표까지 — 가는 길이 바로 읽히는지",
  "items": [
   {
    "name": "사다리 전체: 지역마다 전초기지 천막 + 위로 사슬",
    "after": "1_ladder.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-chain"
   },
   {
    "name": "킹 슬라임 누름: 숲 가장자리 전초기지 → 뿔토끼 → 슬라임 → 킹 슬라임 (3판 · +30%)",
    "after": "2_king_slime.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-chain"
   },
   {
    "name": "고대 엔트 누름: 마차(점선)로 어두운 숲 전초기지 → 거대 거미 → 거미 여왕 → 고대 엔트",
    "after": "3_ancient_ent.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-chain"
   }
  ],
@@ -30,5 +30,6 @@
  "desc": "브랜치 claude/route-chain (2675175) · 360px 1배 · 숲 사다리에 지역마다 전초기지 천막 칸, 그 위로 그 지역 수배지가 약한 것 → 센 것 한 줄 사슬(3칸씩 지그재그, 가는 갈색 줄). 칸을 누르면 목표 → 그 지역 사슬 처음 ~ 목표가 금색 + 번호, 다른 지역이면 먼저 마차(금색 점선, 싸움 없음). 갈래 고르기·지나갈 칸 누르기는 없앰. 사슬 = Outposts.BOUNTIES를 지원 랭크 낮은 것부터, 랭크로만 막힘",
  "view_scale": 1,
  "scale": 1,
- "capture_note": "캡처 side-session-notes/chain_cap.gd (파티 B랭크, 1번은 창을 360×1400으로 늘려 사다리 전체)"
+ "capture_note": "캡처 side-session-notes/chain_cap.gd (파티 B랭크, 1번은 창을 360×1400으로 늘려 사다리 전체)",
+ "decision": "12/04 — 사슬 구조는 좋음, 칸을 지명으로 바꿔 탐험 지도(#새 묶음 explore_map)로 이어 만듦"
 }
