@@ -1,6 +1,6 @@
 {
  "title": "[마을로] 귀환: 마차에서 내려 성문 안으로",
- "status": "검수 대기",
+ "status": "수정 중",
  "ask": "마차가 성문 밖에 서고 차례로 뛰어내려 성문으로 걸어 들어가는 게 자연스러운지 · 길이(마차 약 2.8초, 걸어서 약 1.7초)가 괜찮은지",
  "date": "2026-12-04",
  "no": 97,
@@ -21,7 +21,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/town-return"
   },
   {
@@ -32,7 +32,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/town-return"
   },
   {
@@ -43,7 +43,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/town-return"
   },
   {
@@ -54,7 +54,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/town-return"
   }
  ]
