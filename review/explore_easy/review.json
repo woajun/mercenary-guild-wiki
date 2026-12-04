@@ -1,37 +1,38 @@
 {
- "title": "가볍게: [탐험 ▶] 하나 · 'D 승급 → 어두운 숲' 한 줄",
- "status": "검수 대기",
- "branch": "claude/explore-easy",
- "ask": "버튼 하나와 한 줄 안내만으로 어디 갈지 바로 아는지",
- "items": [
-  {
-   "name": "용병 정보: 도장 3칸 아래 'E 승급 → 숲속 야영지' (다 차면 '승급 심사 → 길드')",
-   "before": "1_before.png",
-   "after": "1_after.png",
-   "status": "검수 대기",
-   "branch": "claude/explore-easy"
-  },
-  {
-   "name": "용병단 카드: 작은 도장 3칸 + 한 줄 (가운데 = 다 찬 용병 '승급 심사 → 길드')",
-   "before": "2_before.png",
-   "after": "2_after.png",
-   "status": "검수 대기",
-   "branch": "claude/explore-easy"
-  },
-  {
-   "name": "홈 [탐험 ▶] 누름 → 목표(우두머리 슬라임)를 골라 길드 접수 → 바로 길 (비포: [출전 ▶] → 숲 사다리에서 고르기)",
-   "before": "3_before.gif",
-   "after": "3_after.gif",
-   "status": "검수 대기",
-   "branch": "claude/explore-easy"
-  }
- ],
- "no": 33,
- "short": "탐험 버튼·한 줄",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/explore-easy (2610303) · 360px 1배 · 목표 고르기는 한 곳(main/explore_pick.gd): 지금은 수배지·전초기지 기준 — 도장이 되는 것(내 랭크 이상·아직 안 찍힌 것) 중 지원 랭크 낮고 앞 지역, 지명 탐험(route-chain)이 들어오면 이 파일만 바꿈 · [탐험 ▶] = 출전 용병 중 도장이 많은 용병(심사만 남은 용병 빼고) 기준 → 원정 흐름(가장 쉬운 길, 한 판이면 길드 접수 장면) 바로 출발, 고르고 싶으면 길드 [의뢰 받기]·배경 게시판 · 용병 정보의 '길드로' 칩은 새 한 줄과 겹쳐 뺌 · 홈 파티 카드는 폭이 좁아 한 줄을 안 넣고 용병단(여관) 카드에만",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/explore_cap.gd (용병 셋 출전: 첫 용병 도장 1/3, 둘째 3/3 + Lv 됨) · 비포 = main(bd04616)"
+  "title": "가볍게: [탐험 ▶] 하나 · 'D 승급 → 어두운 숲' 한 줄",
+  "status": "검수 완료",
+  "branch": "claude/explore-easy",
+  "ask": "버튼 하나와 한 줄 안내만으로 어디 갈지 바로 아는지",
+  "items": [
+    {
+      "name": "용병 정보: 도장 3칸 아래 'E 승급 → 숲속 야영지' (다 차면 '승급 심사 → 길드')",
+      "before": "1_before.png",
+      "after": "1_after.png",
+      "status": "검수 완료",
+      "branch": "claude/explore-easy"
+    },
+    {
+      "name": "용병단 카드: 작은 도장 3칸 + 한 줄 (가운데 = 다 찬 용병 '승급 심사 → 길드')",
+      "before": "2_before.png",
+      "after": "2_after.png",
+      "status": "검수 완료",
+      "branch": "claude/explore-easy"
+    },
+    {
+      "name": "홈 [탐험 ▶] 누름 → 목표(우두머리 슬라임)를 골라 길드 접수 → 바로 길 (비포: [출전 ▶] → 숲 사다리에서 고르기)",
+      "before": "3_before.gif",
+      "after": "3_after.gif",
+      "status": "검수 완료",
+      "branch": "claude/explore-easy"
+    }
+  ],
+  "no": 33,
+  "short": "탐험 버튼·한 줄",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/explore-easy (2610303) · 360px 1배 · 목표 고르기는 한 곳(main/explore_pick.gd): 지금은 수배지·전초기지 기준 — 도장이 되는 것(내 랭크 이상·아직 안 찍힌 것) 중 지원 랭크 낮고 앞 지역, 지명 탐험(route-chain)이 들어오면 이 파일만 바꿈 · [탐험 ▶] = 출전 용병 중 도장이 많은 용병(심사만 남은 용병 빼고) 기준 → 원정 흐름(가장 쉬운 길, 한 판이면 길드 접수 장면) 바로 출발, 고르고 싶으면 길드 [의뢰 받기]·배경 게시판 · 용병 정보의 '길드로' 칩은 새 한 줄과 겹쳐 뺌 · 홈 파티 카드는 폭이 좁아 한 줄을 안 넣고 용병단(여관) 카드에만",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/explore_cap.gd (용병 셋 출전: 첫 용병 도장 1/3, 둘째 3/3 + Lv 됨) · 비포 = main(bd04616)",
+  "decision": "안 함 (12/04) — 사용자: 안 해도 될 것 같음"
 }

@@ -1,37 +1,38 @@
 {
- "title": "설정 화면 개선",
- "status": "검수 대기",
- "branch": "claude/settings-polish",
- "ask": "설정이 묶음별로 한눈에 읽히고 손가락으로 누르기 편한지",
- "items": [
-  {
-   "name": "처음 연 모습: 묶음·줄·큰 버튼",
-   "before": "1_top_before.png",
-   "after": "1_top_after.png",
-   "status": "검수 대기",
-   "branch": "claude/settings-polish"
-  },
-  {
-   "name": "아래까지: 테스트(개발용)·버전 (애프터는 스크롤)",
-   "before": "2_bottom_before.png",
-   "after": "2_bottom_after.png",
-   "status": "검수 대기",
-   "branch": "claude/settings-polish"
-  },
-  {
-   "name": "게임 초기화 '정말?': 같은 폭 [취소] [모두 지우고 처음부터]",
-   "before": "3_reset_ask_before.png",
-   "after": "3_reset_ask_after.png",
-   "status": "검수 대기",
-   "branch": "claude/settings-polish"
-  }
- ],
- "no": 40,
- "short": "설정 화면",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/settings-polish (54ad50a) · 아이폰 13 Pro 세로(390×844pt) 비율 = 게임 화면 360×779 그대로 찍음 · 묶음 차례: 소리·진동 → 게임 → 저장 → 게임 초기화(빨간 테) → 테스트(개발용, 맨 아래 흐린 제목) → 버전 · 줄마다 왼쪽 이름(13)·설명(10 흐리게) + 오른쪽 조작 · 누르는 칸 높이 38px(아이폰에서 약 41pt), [닫기]도 같은 높이 · 소리·진동은 켬/끔(켬 = 초록 테), 전투 속도는 x1·x4·x8 나란히(고른 것만 밝게) · 저장 칸 3개(#36)는 아직 main에 없어 '저장 칸 (준비 중)' 빈 칸 셋으로 자리만 · 초기화 '정말?'은 같은 폭 두 버튼 · 넘치면 손가락 스크롤 · 새 그림 없음",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/settings_cap.gd (360×779 화면 밖 창, 홈에서 설정 열기 → 아래로 끝까지 → 초기화 '정말?') · 비포 = main(29f05ad)"
+  "title": "설정 화면 개선",
+  "status": "검수 완료",
+  "branch": "claude/settings-polish",
+  "ask": "설정이 묶음별로 한눈에 읽히고 손가락으로 누르기 편한지",
+  "items": [
+    {
+      "name": "처음 연 모습: 묶음·줄·큰 버튼",
+      "before": "1_top_before.png",
+      "after": "1_top_after.png",
+      "status": "검수 완료",
+      "branch": "claude/settings-polish"
+    },
+    {
+      "name": "아래까지: 테스트(개발용)·버전 (애프터는 스크롤)",
+      "before": "2_bottom_before.png",
+      "after": "2_bottom_after.png",
+      "status": "검수 완료",
+      "branch": "claude/settings-polish"
+    },
+    {
+      "name": "게임 초기화 '정말?': 같은 폭 [취소] [모두 지우고 처음부터]",
+      "before": "3_reset_ask_before.png",
+      "after": "3_reset_ask_after.png",
+      "status": "검수 완료",
+      "branch": "claude/settings-polish"
+    }
+  ],
+  "no": 40,
+  "short": "설정 화면",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/settings-polish (54ad50a) · 아이폰 13 Pro 세로(390×844pt) 비율 = 게임 화면 360×779 그대로 찍음 · 묶음 차례: 소리·진동 → 게임 → 저장 → 게임 초기화(빨간 테) → 테스트(개발용, 맨 아래 흐린 제목) → 버전 · 줄마다 왼쪽 이름(13)·설명(10 흐리게) + 오른쪽 조작 · 누르는 칸 높이 38px(아이폰에서 약 41pt), [닫기]도 같은 높이 · 소리·진동은 켬/끔(켬 = 초록 테), 전투 속도는 x1·x4·x8 나란히(고른 것만 밝게) · 저장 칸 3개(#36)는 아직 main에 없어 '저장 칸 (준비 중)' 빈 칸 셋으로 자리만 · 초기화 '정말?'은 같은 폭 두 버튼 · 넘치면 손가락 스크롤 · 새 그림 없음",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/settings_cap.gd (360×779 화면 밖 창, 홈에서 설정 열기 → 아래로 끝까지 → 초기화 '정말?') · 비포 = main(29f05ad)",
+  "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
