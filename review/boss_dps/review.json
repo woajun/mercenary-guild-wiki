@@ -1,6 +1,6 @@
 {
  "title": "보스별 DPS → 탐험 종료로 (클리어 판에선 뺌)",
- "status": "검수 대기",
+ "status": "수정 중",
  "ask": "탐험 종료 아래쪽에 보스마다 '이름 · 처치까지 n초' + 용병별 피해·DPS·막대로 보는 게 원하던 모양인지",
  "date": "2026-12-04",
  "no": 99,
@@ -16,19 +16,19 @@
   {
    "name": "① 클리어 판 (DPS 없음)",
    "after": "1_clear.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   },
   {
    "name": "② 탐험 종료, 보스 하나 (아래까지 스크롤)",
    "after": "2_one.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   },
   {
    "name": "③ 탐험 종료, 세 판 이어 간 보스 셋 (위 · 아래로 스크롤)",
    "after": "3_chain.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   }
  ]
