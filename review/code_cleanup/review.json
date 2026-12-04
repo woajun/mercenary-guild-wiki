@@ -2,7 +2,7 @@
  "title": "사다리로 안 쓰게 된 코드 정리 목록",
  "status": "검수 완료",
  "ask": "지워도 되는지 — 항목마다 '지움'이 맞는지, '남김'으로 둔 것(마차 장면·전초기지 그림·재출현 규칙)을 남길지",
- "branch": "claude/ladder-game (4714d9d) 기준 — 아직 지우지 않음, 목록만",
+ "branch": "claude/code-cleanup (c5b412c, claude/ladder-game 26729b6 위) — 지움 끝, main에는 사다리(#67) 합칠 때 ladder-game → depart-scene → code-cleanup 순서로",
  "by": "코드 정리 세션",
  "group": "기능·화면",
  "short": "코드 정리 목록",
@@ -65,5 +65,5 @@
   }
  ],
  "no": 72,
- "decision": "적용 결정 (12/04) — claude/code-cleanup에서 지우는 중, 사다리(#67) 합칠 때 같이"
+ "decision": "적용 결정 (12/04) — claude/code-cleanup에 지움, 사다리(#67) 합칠 때 같이"
 }
