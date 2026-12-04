@@ -1,6 +1,6 @@
 {
  "title": "탐험 종료 보스별 기여 (예전 기여 칸 그대로, 그 보스 싸움 몫만)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "예전 기여 칸(스킬 아이콘별 준 피해·막음·맞아 줌·회복)이 보스마다 그대로 나오는 게 원하던 것인지",
  "date": "2026-12-04",
  "no": 99,
@@ -16,26 +16,27 @@
   {
    "name": "① 클리어 판 (DPS 없음 — 그대로)",
    "after": "1_clear.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/boss-dps"
   },
   {
    "name": "② 탐험 종료, 보스 하나 (위 → 아래로 스크롤)",
    "after": "2_one.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/boss-dps"
   },
   {
    "name": "③ 세 판 이어 간 보스 셋 — 첫 보스만 펼침, 나머지 접힘",
    "after": "3_chain.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/boss-dps"
   },
   {
    "name": "④ 같은 탐험, 모두 펼침 (아래까지 스크롤)",
    "after": "4_open.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/boss-dps"
   }
- ]
+ ],
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
