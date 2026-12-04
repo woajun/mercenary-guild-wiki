@@ -1,34 +1,34 @@
 {
- "title": "전투 왼쪽 위 목표 표시 빼기 → 띠 점 줄 끝에 목표",
- "status": "검수 대기",
+ "title": "전투 왼쪽 위 목표 표시 빼기 → 지금 지명 + 진행 점만",
+ "status": "수정 중",
  "branch": "claude/hud-goal",
  "ask": "왼쪽 위 '● ○ → 오크 언덕'이 또렷하게 잘 보이는지 · 지금 칸 점 깜빡임 · 멈춤 [수배지] 자리 → 적용 / 고칠 점",
  "items": [
   {
    "name": "⓪ 지명 띠 확대 (게임 3배): 칸에 들어설 때 가운데에 떴다 사라지는 띠 — 점 줄 끝에 작게 '→ 오크 언덕'(최종 목표)",
    "after": "0_zoom.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/hud-goal"
   },
   {
    "name": "① 가는 길 걷는 중: 비포 왼쪽 위 '우두머리 오크' 그림·이름·수배지 아이콘 / 애프터 그 자리에 '● ○ → 오크 언덕' 또렷하게 (지금 칸 점 깜빡임)",
    "before": "1_walk_before.png",
    "after": "1_walk_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/hud-goal"
   },
   {
    "name": "② 칸 보스(우두머리 숲 늑대)와 싸우는 중: 비포 왼쪽 위는 목표 '우두머리 오크'라 헷갈림 / 애프터 왼쪽 위는 점 줄 + 목표",
    "before": "2_boss_before.png",
    "after": "2_boss_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/hud-goal"
   },
   {
    "name": "③ II 멈춤: 애프터 [후퇴] 왼쪽 [수배지] — 누르면 옛 수배지 아이콘과 같은 정보 쪽지(목표 수배지)",
    "before": "3_pause_before.png",
    "after": "3_pause_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/hud-goal"
   },
   {
@@ -40,7 +40,7 @@
    "step": 100,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/hud-goal"
   }
  ],
