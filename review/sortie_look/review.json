@@ -3,7 +3,7 @@
  "short": "출전 화면 다듬기",
  "group": "기능·화면",
  "by": "사다리 세션",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/sortie-look",
  "date": "2026-12-04",
  "no": 89,
@@ -17,7 +17,7 @@
    "name": "① 사다리 가운데 (바위 언덕·어두운 숲)",
    "before": "before1.png",
    "after": "after1.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look",
    "desc": "랭크 = 띠 이름 줄 'C 바위 언덕'만 (사다리 큰 글자·칸 귀퉁이 글자 없앰) · 관문 주황 테두리 → 다른 칸과 같은 먹색 · 와이번 둥지·여왕의 둥지에 '다음' · 잡은 트롤 다리·오우거 숲 살짝 흐림 · 천막 끝 '▸'"
   },
@@ -25,7 +25,7 @@
    "name": "② 칸을 고른 아래 카드",
    "before": "before2.png",
    "after": "after2.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look",
    "desc": "출발지 칩 '○○ 전초기지 · 마차 420G' → '○○ · 마차 420G' (첫 줄에 셋) · 머리 안내 '칸 = 의뢰 · 천막 = 지역 탐험' · 카드·[출발 ▶] 자리는 그대로"
   },
@@ -33,9 +33,10 @@
    "name": "③ 맨 아래 (숲 가장자리·마을)",
    "before": "before3.png",
    "after": "after3.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look",
    "desc": "'F 숲 가장자리' 한 줄 · 다 잡은 띠는 칸이 고르게 흐려 위쪽 '다음'이 먼저 보임 · '숲길 전초기지 ▸' (누르면 지역 탐험)"
   }
- ]
+ ],
+ "decision": "폐기 (12/04) — 합치지 않음"
 }
