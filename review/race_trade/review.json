@@ -1,37 +1,37 @@
 {
-  "title": "종족 특성: 효과 바로 보이기",
-  "status": "수정 중",
-  "branch": "claude/race-trade",
-  "ask": "'드워프 · 최대 체력 +5%'처럼 효과가 바로 읽히는지, 어느 종족도 너무 세지 않은지",
-  "items": [
-    {
-      "name": "용병 정보 패시브 칸: '드워프 특성' + 아래 '최대 체력 +5%'",
-      "before": "1_before.png",
-      "after": "1_after.png",
-      "status": "수정 중",
-      "branch": "claude/race-trade"
-    },
-    {
-      "name": "주점 영입 후보 카드: '드워프 · 최대 체력 +5%'",
-      "before": "2_before.png",
-      "after": "2_after.png",
-      "status": "수정 중",
-      "branch": "claude/race-trade"
-    },
-    {
-      "name": "홈에서 1번 드워프·2번 인간에게 같은 밀침 두 번 — 비포 드워프는 그대로('밀려나지 않음'), 애프터는 같이 밀림",
-      "before": "3_before.gif",
-      "after": "3_after.gif",
-      "status": "수정 중",
-      "branch": "claude/race-trade"
-    }
-  ],
-  "no": 38,
-  "short": "종족 특성",
-  "group": "기능·화면",
-  "by": "출발 고르기 세션",
-  "desc": "브랜치 claude/race-trade (161c9af) · 단점 없음, 한 단어 이름(튼튼함 등)은 뺌 — 화면엔 효과를 바로: 인간 경험치 +5% · 수인족 공격 속도 +2%(스킬 쿨 빨라짐) · 드워프 최대 체력 +5% · 엘프 치명 +4%p · 마족 공격력 +2% (수치 임시) · 시장 후보 카드 '드워프 · 최대 체력 +5%', 용병 정보 패시브 칸 '드워프 특성 / 최대 체력 +5%' · 지움: 단점·마법 위력 감소·받는 상태 이상 시간·엘프 시야·드워프 '밀려나지 않음' · 확인: --races=로 종족마다 체력·쿨·피해·치명·경험치 배율, 숲 우두머리 고블린 4종족 파티 클리어",
-  "view_scale": 1,
-  "scale": 1,
-  "capture_note": "캡처 side-session-notes/race_cap.gd (용병 넷 = 드워프·인간·수인족·마족, 영입 후보 드워프·수인족·엘프) · 비포 = main(cb12ad0)"
+ "title": "종족 특성: 효과 바로 보이기",
+ "status": "검수 대기",
+ "branch": "claude/race-trade",
+ "ask": "'드워프 · 최대 체력 +5%'처럼 효과가 바로 읽히는지, 어느 종족도 너무 세지 않은지",
+ "items": [
+  {
+   "name": "용병 정보 패시브 칸: '드워프 특성' + 아래 '최대 체력 +5%'",
+   "before": "1_before.png",
+   "after": "1_after.png",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  },
+  {
+   "name": "주점 영입 후보 카드: '드워프 특성 · 최대 체력 +5%'",
+   "before": "2_before.png",
+   "after": "2_after.png",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  },
+  {
+   "name": "홈에서 1번 드워프·2번 인간에게 같은 밀침 두 번 — 비포 드워프는 그대로('밀려나지 않음'), 애프터는 같이 밀림",
+   "before": "3_before.gif",
+   "after": "3_after.gif",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  }
+ ],
+ "no": 38,
+ "short": "종족 특성",
+ "group": "기능·화면",
+ "by": "출발 고르기 세션",
+ "desc": "브랜치 claude/race-trade (b8f36a0) · 단점 없음, 한 단어 이름(튼튼함 등)은 뺌 — 화면엔 효과를 바로: 인간 경험치 +5% · 수인족 공격 속도 +2%(스킬 쿨 빨라짐) · 드워프 최대 체력 +5% · 엘프 치명 +4%p · 마족 공격력 +2% (수치 임시) · 시장 후보 카드 '드워프 특성 · 최대 체력 +5%'(이 용병만이 아니라 종족 특성임이 보이게, 패시브 칸과 같은 말), 용병 정보 패시브 칸 '드워프 특성 / 최대 체력 +5%' · 지움: 단점·마법 위력 감소·받는 상태 이상 시간·엘프 시야·드워프 '밀려나지 않음' · 확인: --races=로 종족마다 체력·쿨·피해·치명·경험치 배율, 숲 우두머리 고블린 4종족 파티 클리어",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 side-session-notes/race_cap.gd (용병 넷 = 드워프·인간·수인족·마족, 영입 후보 드워프·수인족·엘프) · 비포 = main(cb12ad0)"
 }
