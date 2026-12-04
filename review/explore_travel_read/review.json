@@ -1,7 +1,19 @@
 {
-  "title": "탐험 화면 개선안 비교 (전초기지별 보기 등)",
-  "status": "수정 중",
+  "title": "탐험 화면 개선안 비교: 전초기지 이동 읽히기",
+  "status": "검수 대기",
   "branch": "claude/explore-travel-read",
-  "ask": "",
-  "items": []
+  "ask": "세 안 중 어느 안이 '다른 전초기지로 마차 타고 가서 탐험'이 한눈에 읽히는지 (A·B·C 중 하나)",
+  "items": [
+    {"name": "안 A — 지금 세로 한 장 그대로: 천막 칸을 지역 띠 머리로(천막·이름·'지금 여기'/'마차로 이동'), 마차 구간 = 왼쪽 가장자리 굵은 금색 점선. 왼쪽: 어두운 숲 목표 · 오른쪽: 숲길 목표", "after": "1_plan_a.png", "status": "검수 대기", "branch": "claude/explore-travel-read"},
+    {"name": "안 B — 전초기지 탭: 위 탭(여기 ●·마차·안개 ???·자물쇠), 한 화면엔 그 전초기지 사슬만 지형 위에 크게. 다른 탭이면 '숲 가장자리 → 어두운 숲 · 마차로 이동한 뒤 바로 탐험' 띠. 왼쪽: 여기(숲 가장자리) · 오른쪽: 어두운 숲 탭", "after": "2_plan_b.png", "status": "검수 대기", "branch": "claude/explore-travel-read"},
+    {"name": "안 C — 2단계: 숲 지도(ForestMap)에서 전초기지 고르기 [들어가기 ▶] → 그 전초기지 지명 목록(← 숲 지도). 왼쪽: 지도에서 어두운 숲 · 오른쪽: 들어간 목록", "after": "3_plan_c.png", "status": "검수 대기", "branch": "claude/explore-travel-read"}
+  ],
+  "no": 54,
+  "group": "기능·화면",
+  "short": "탐험 화면 3안",
+  "by": "출발 고르기 세션",
+  "desc": "그림만(목업) — 코드는 아직 없음, 고른 안을 claude/explore-travel-read(main 최신)에 만듦. 실제 화면을 띄워 캡처 스크립트에서만 모양을 바꿔 찍음 · 360×640 1배 두 장씩 · 세 안 공통: 칸엔 끝 보스만(#53) · 이번 출전 줄 · 아래 n판·쉬움·마차·보상 +n% 글을 빼고 큰 [○○ 출발 ▶] 하나(원정 보너스는 결과 화면 한 줄). C랭크 · 숲 가장자리에 머묾 · 숲길·어두운 숲 다녀옴",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/travel_mock_cap.gd (explore-boss-only 위에서, 안마다 두 장을 옆으로 붙임)"
 }
