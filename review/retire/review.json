@@ -41,5 +41,5 @@
  "capture_note": "캡처 side-session-notes/retire_cap.gd --demo=detail (저장 안 씀, 쉬는 엘프 궁수 Lv12·드워프 방패전사 Lv4를 만들어 은퇴) · hire_cap.gd --demo=market --recruitpick=0 --hire (비포는 main 0b1020c)",
  "view_scale": 1,
  "scale": 1,
- "decision": "적용 (12/05) — main 합침, 설치 기다림"
+ "decision": "설치 v0.1.93"
 }

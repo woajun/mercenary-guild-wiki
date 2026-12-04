@@ -33,5 +33,5 @@
  "capture_note": "캡처 side-session-notes/route_groups_cap.gd --ladderto=orc_hill --explore=orc_hill --origin= --fresh --routegroup=0 / --routegroup=2 --chest=forked_path (저장 안 씀)",
  "view_scale": 1,
  "scale": 1,
- "decision": "적용 (12/05) — main 합침, 설치 기다림"
+ "decision": "설치 v0.1.93"
 }
