@@ -1,8 +1,37 @@
 {
  "title": "종족 특성 = 장단점 (±3% 주고받기)",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/race-trade",
  "ask": "종족마다 장점·단점이 한눈에 읽히는지, 어느 종족도 너무 세지 않은지",
- "items": [],
- "no": 38
+ "items": [
+  {
+   "name": "용병 정보 패시브 칸: '드워프 특성 · 최대 체력 +3% · 마법·회복 위력 −3%'",
+   "before": "1_before.png",
+   "after": "1_after.png",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  },
+  {
+   "name": "주점 영입 후보 카드: 종족 특성 한 줄 '장점 · 단점'",
+   "before": "2_before.png",
+   "after": "2_after.png",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  },
+  {
+   "name": "홈에서 1번 드워프·2번 인간에게 같은 밀침 두 번 — 비포 드워프는 그대로, 애프터는 같이 밀림",
+   "before": "3_before.gif",
+   "after": "3_after.gif",
+   "status": "검수 대기",
+   "branch": "claude/race-trade"
+  }
+ ],
+ "no": 38,
+ "short": "종족 장단점",
+ "group": "기능·화면",
+ "by": "출발 고르기 세션",
+ "desc": "브랜치 claude/race-trade (b627cb3) · 360px 1배(밀침 GIF만 2배) · 인간 경험치 +5%(단점 없음) · 수인족 공격력 +3% / 스킬 쿨 +3% · 드워프 최대 체력 +3% / 마법·회복 위력 −3%(마법사·환술사·사제의 주는 피해, 주는 회복) · 엘프 시야 +1칸 / 최대 체력 −3% · 마족 받는 기절·묶임 −20% / 받는 회복 −10% · 드워프 '밀려나지 않음'·수인족 '걷기 +10%'는 지움 · 단점은 흐린 빨강 · 확인: --races=로 종족마다 체력·쿨·피해 배율 줄, 숲 우두머리 고블린 4종족 파티 클리어, 같은 밀침에 드워프가 비포 0px → 애프터 15px 밀림",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 side-session-notes/race_cap.gd (용병 넷 = 드워프·인간·수인족·마족, 영입 후보 드워프·수인족·엘프) · 비포 = main(cb12ad0)"
 }
