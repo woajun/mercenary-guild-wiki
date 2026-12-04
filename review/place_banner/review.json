@@ -1,25 +1,25 @@
 {
  "title": "오크 주둔지 앞 칸 '건너뜀' 고침 + 칸마다 지명 띠",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/place-banner",
  "ask": "칸을 차례로 지나는 게 보이는지 (띠 자리·크기·머무는 1.6초) → 적용 / 고칠 점",
  "items": [
   {
    "name": "① 마차에서 다 내림 → 위에 '갈래길 1/4' (첫 무리는 전초기지 화면을 벗어난 뒤)",
    "after": "1_wagon.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/place-banner"
   },
   {
    "name": "② 무리를 잡고 다음 칸으로 넘어감 → '오크 언덕 2/4' (같은 숲길 그림이라 띠로 알림)",
    "after": "2_next.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/place-banner"
   },
   {
    "name": "③ 늑대 고개 3/4를 지나 관문 도착 → '오크 주둔지' (목표는 번호 없이 이름만)",
    "after": "3_gate.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/place-banner"
   }
  ],
@@ -31,5 +31,6 @@
  "desc": "브랜치 claude/place-banner c1ce65f (main ae77a0a 위). 버그: 깨끗한 저장에선 길 무리가 빠지진 않았어요(숲길에서 3번, 마을에서 4번 — --trace로 확인). 진짜 문제는 첫 무리 자리가 출발 장면 안(마차 바로 옆·마을·다리 위)이라 내리자마자 싸움이 붙고, 세 칸이 같은 숲길 그림·지명 없음이라 지나온 게 안 보였던 것. 고침: 첫 무리를 출발 장면이 끝난 뒤(+2초 걸음)로 미룸 · 지나는 칸·목표 칸에 들어설 때 위에 지명 띠 '갈래길 1/4' → '오크 언덕 2/4' → '늑대 고개 3/4' → '오크 주둔지'(1.6초, 계단식으로 나타났다 사라짐; 마차에서 다 내린 뒤·마을은 다리를 건넌 뒤 첫 띠) · 전투 기록 '가는 길: 숲길' 대신 '지나는 곳: 갈래길 1/4'. 확인(--trace 차례): 오크 주둔지(숲길 출발 4곳 · 마을 출발 이븐숲부터 5곳), 늑대 고개, 오우거 숲, 달빛 웅덩이(킹 슬라임) 모두 순서대로. [다음 탐험 ▶] '이 자리에서'는 남은 칸만 셈. 배포 세션 --flowtest의 '출발 버튼 눌림 false'는 그 저장의 골드 부족(고목 성소·마차삯) 때문 — --fresh는 true.",
  "view_scale": 1,
  "scale": 1,
- "capture_note": "캡처 side-session-notes/place_banner_cap.gd --mode=tent --mercgod --speed=1 (실제 게임 4명, 숲길 전초기지 → 오크 주둔지)"
+ "capture_note": "캡처 side-session-notes/place_banner_cap.gd --mode=tent --mercgod --speed=1 (실제 게임 4명, 숲길 전초기지 → 오크 주둔지)",
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
