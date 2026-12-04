@@ -1,6 +1,6 @@
 {
  "title": "홈 광장 석상 이름표 '???' → 빈칸",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "글자 없는 빈 이름표가 자연스러운지",
  "date": "2026-12-04",
  "no": 100,
@@ -13,6 +13,13 @@
  "scale": 1,
  "capture_note": "캡처 scratchpad plate_cap.gd (360×640 세로, --fresh 홈) · 받침대 둘레만 잘라 3배 · 비포 = main",
  "items": [
-  {"name": "① 동상 받침대 이름표 (확대)", "before": "1_before.png", "after": "1_after.png", "status": "검수 대기", "branch": "claude/statue-plate"}
- ]
+  {
+   "name": "① 동상 받침대 이름표 (확대)",
+   "before": "1_before.png",
+   "after": "1_after.png",
+   "status": "검수 완료",
+   "branch": "claude/statue-plate"
+  }
+ ],
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
