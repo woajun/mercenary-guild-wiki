@@ -1,8 +1,38 @@
 {
- "title": "버그: 지나가는 칸 '깊은 곳'에서 왼쪽 위 지명 글이 안 뜸",
- "status": "수정 중",
+ "title": "버그: 지나가는 칸 '깊은 곳'에서 왼쪽 위 지명 글이 안 바뀜 → 고침",
+ "status": "검수 대기",
  "branch": "claude/place-via-fix",
- "ask": "엘더숲 가는 길에 '고블린 덤불 깊은 곳'이 왼쪽 위에 뜨는지",
- "items": [],
- "no": 111
+ "ask": "엘더숲 가는 길에 칸 보스가 나오면 왼쪽 위가 '고블린 덤불 깊은 곳'·'엘더숲 깊은 곳'으로 바뀌는지 → 적용 / 고칠 점",
+ "items": [
+  {
+   "name": "① 고블린 덤불 초입 (걷는 중): 비포·애프터 같음 — 왼쪽 위 '고블린 덤불 초입 ● ● ● ○'",
+   "before": "s1_bush_before.png",
+   "after": "s1_bush_after.png",
+   "status": "검수 대기",
+   "branch": "claude/place-via-fix"
+  },
+  {
+   "name": "② 고블린 덤불 깊은 곳 (칸 보스 우두머리 고블린 싸움): 비포는 가운데 띠만 '깊은 곳'이고 왼쪽 위는 '초입'에 머묾 / 애프터는 왼쪽 위도 '고블린 덤불 깊은 곳'",
+   "before": "s2_deep_before.png",
+   "after": "s2_deep_after.png",
+   "status": "검수 대기",
+   "branch": "claude/place-via-fix"
+  },
+  {
+   "name": "③ 엘더숲 (목표 칸, 보스 등장 뒤): 비포 '엘더숲' / 애프터 '엘더숲 깊은 곳'",
+   "before": "s3_elder_before.png",
+   "after": "s3_elder_after.png",
+   "status": "검수 대기",
+   "branch": "claude/place-via-fix"
+  }
+ ],
+ "no": 111,
+ "short": "깊은 곳 지명",
+ "group": "버그",
+ "by": "사다리 세션",
+ "date": "2026-12-04",
+ "desc": "브랜치 claude/place-via-fix 58ab232 (main f805612 위). 원인: 왼쪽 위 줄(#98)은 칸에 들어설 때 글('○○ 초입')만 쓰고, 칸 보스가 나올 때(deep) 가운데 띠만 '깊은 곳'으로 띄워 왼쪽 위는 '초입'에 그대로 남았어요 — 지나는 칸·목표 칸 모두. 사라지지는 않았고 안 바뀐 것. 고침: place_banner가 보스가 나온 칸을 기억해 왼쪽 위 줄도 '○○ 깊은 곳'으로 다시 만듦(다음 칸에 들어서면 '초입'). 헤드리스 이븐숲 → 슬라임 웅덩이 → 고블린 덤불 → 엘더숲 모든 칸에서 초입 → 깊은 곳 확인. 그림은 화면 전체(720×1280).",
+ "capture_note": "캡처 side-session-notes/place_via_fix_cap.gd --explore=elder_wood --ladderto=elder_wood --mercgod --portrait --fresh --fast (비포 main f805612, 애프터 claude/place-via-fix)",
+ "view_scale": 1,
+ "scale": 1
 }
