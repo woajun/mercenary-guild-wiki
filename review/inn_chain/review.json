@@ -3,10 +3,10 @@
  "short": "여관 사슬",
  "group": "기능·화면",
  "by": "출발 고르기 세션",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/inn-chain",
  "ask": "여관 간판을 매단 줄이 '+' 두 개가 아니라 사슬로 보이는지",
- "desc": "브랜치 claude/inn-chain (f2f9910, main 730487b 위) · scripts/menu_icons.gd INN_ART만: 3줄째 'cCc' 가로 팔을 없애고 고리를 1px 세로줄로 — 막대 아래 테 밝은 쇠(C) → 그늘(c) → 밝은 쇠(C) → 간판 위 테에 그늘(c)로 걸림 · 사슬을 한 칸 길게 하려고 간판 안 맨 위 빈 황토 줄 하나를 뺌(침대 그림은 그대로) · 나머지 그대로",
+ "desc": "브랜치 claude/inn-chain (f2f9910, main 730487b 위) · scripts/menu_icons.gd INN_ART만: 3줄째 'cCc' 가로 팔을 없애고 고리를 1px 세로줄로 — 막대 아래 테 밝은 쇠(C) → 그늘(c) → 밝은 쇠(C) → 간판 위 테에 그늘(c)로 걸림 · 사슬을 한 칸 길게 하려고 간판 안 맨 위 빈 황토 줄 하나를 뺌(침대 그림은 그대로) · 나머지 그대로 · main 합침 ccef639 (import·--flowtest 오류 0)",
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/innicon_cap.gd (길드 휘장·여관 6배 + 실제 크기, 어두운 탭 줄 실제 크기) · 비포 = main 730487b",
@@ -15,16 +15,17 @@
    "name": "아이콘 확대: 길드 휘장 · 여관 (위 6배, 아래 실제 크기)",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/inn-chain"
   },
   {
    "name": "어두운 아래 탭 줄 실제 크기 (셋째 칸)",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/inn-chain"
   }
  ],
- "no": 68
+ "no": 68,
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
