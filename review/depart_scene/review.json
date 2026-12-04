@@ -8,19 +8,22 @@
    "name": "① 전초기지(바위 언덕)에서 출발 — 사다리 [출발 ▶] 뒤 첫 화면: 그 전초기지 소품(바위 처마 천막·말뚝·모닥불)이 가는 길 지형 위에 그대로, 천막 앞에 마차가 서 있고 용병이 뒤 칸부터 차례로 짐칸에서 뛰어내리는 중(맨 앞 방패전사는 이미 내려 섬, 둘은 아직 짐칸). 한 명씩 0.22초 간격, 모두 약 1.3초 — 그동안 땅은 멈춤, 화면을 탭하면 바로 다 내림",
    "after": "1_wagon.png",
    "status": "검수 완료",
-   "branch": "claude/depart-scene"
+   "branch": "claude/depart-scene",
+   "decision": "적용 (12/04) — main 합침, 설치 기다림"
   },
   {
    "name": "② 다 내리자 끊김 없이 오른쪽으로 걸어 나감 — 마차·천막·바위 처마가 왼쪽으로 빠지고 숲 지형이 이어짐(배경은 처음부터 가는 길 지형이라 이음매 없음). 이어서 첫 길 무리",
    "after": "2_walkout.png",
    "status": "검수 완료",
-   "branch": "claude/depart-scene"
+   "branch": "claude/depart-scene",
+   "decision": "적용 (12/04) — main 합침, 설치 기다림"
   },
   {
    "name": "③ 마을에서 걸어 출발(대비): 마차 없이 바로 걸음, 마을 야영지 천막·모닥불을 지나 오른쪽 마을 문(망대) 앞을 지나가는 순간. 마을 문은 새로 그리지 않고 잿빛 둥지 요새 문 망대 그림을 씀",
    "after": "3_village.png",
    "status": "검수 완료",
-   "branch": "claude/depart-scene"
+   "branch": "claude/depart-scene",
+   "decision": "적용 (12/04) — main 합침, 설치 기다림"
   }
  ],
  "no": 69,
@@ -31,5 +34,5 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/depart_scene_cap.gd (claude/depart-scene 99ed58f, 실제 main.tscn — explore.depart 그대로, --mode=wagon|village)",
- "decision": "적용 결정 (12/04) — 합치기 기다림: 사다리(#67, claude/ladder-game) 위에 만든 브랜치라 #67을 합칠 때 같이"
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
