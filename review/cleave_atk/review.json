@@ -1,13 +1,13 @@
 {
  "title": "베기 숫자 줄: '피해 %' 대신 공격력 숫자",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "공격력 숫자가 레벨마다 오르는 게 보이는지",
  "date": "2026-12-04",
  "items": [
   {
    "name": "① 스킬 자세히 보기 'i' — 왼쪽 지금 '피해 100% / 125% / 150%' · 오른쪽 '공격력 18 / 23 / 27'",
    "after": "1_card.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/cleave-atk"
   }
  ],
@@ -17,5 +17,6 @@
  "short": "베기 공격력 숫자",
  "by": "코드 정리 세션",
  "desc": "실제 게임 화면 (claude/cleave-atk, main 91dc656 위). 베기 숫자 줄을 Lv1 대비 '피해 n%'에서 다른 스킬처럼 칼질 하나 공격력 숫자로 — '공격력 18 · 1번 베기' → '23 · 1번' → '23 · 2번' → '27 · 2번' → '27 · 3번'. 레벨업 카드 아래 회색 줄도 같은 줄(SkillWords)이라 함께 바뀜. 새 십자베기(#78, claude/slash-cross)는 처음부터 '공격력 17 · 한 번 베기' → 21 → 21 → 25 → 25로 되어 있어 따로 고칠 것 없음",
- "capture_note": "--demo=detail --detailweapon=greatsword --alllv=3 --skillpage=w_cleave (390×844 창, 잘라 냄) · 왼쪽 = 지금 main과 같은 베기, 오른쪽 = claude/cleave-atk"
+ "capture_note": "--demo=detail --detailweapon=greatsword --alllv=3 --skillpage=w_cleave (390×844 창, 잘라 냄) · 왼쪽 = 지금 main과 같은 베기, 오른쪽 = claude/cleave-atk",
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
