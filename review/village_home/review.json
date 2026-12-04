@@ -1,8 +1,37 @@
 {
  "title": "마을 홈 배경: 길드·여관·빈 동상 받침대·마을 문",
- "status": "수정 중",
+ "short": "마을 홈",
+ "group": "그림",
+ "by": "출발 고르기 세션",
+ "status": "검수 대기",
  "branch": "claude/village-home",
  "ask": "마을로 보이는지, 길드·여관·동상 자리가 한눈에 읽히는지",
- "items": [],
+ "desc": "브랜치 claude/village-home (db31346, main d15a9d1 위) · 새 그림 파일 scripts/draw/village_art.gd (VillageArt) — 옛 야영지와 같은 밤 팔레트·해상도, 움직임은 창 불빛 3장만 · 왼쪽부터 모험가 길드(돌 아래층·나무 위층·붉은 지붕, 문 위 휘장 = 아래 탭 [모험가 길드] 아이콘 2배) → 여관(나무 집·굴뚝, 처마 밖 매단 침대 간판 = 탭 [여관] 아이콘 2배, #68 사슬) → 배경 게시판 → 빈 동상 받침대(이름판 '???') → 오른쪽 끝 마을 문(출발 장면 #69 '마을 문 출발'과 같은 문·같은 자리, 출발 장면도 이제 이 마을 그림 위로 걸어 나감) · 용병 홈 자리(x≈98~170)는 건물 앞으로 비워 둠 · 받침대는 '광장 한가운데' 대신 용병 자리 오른쪽(화면 오른쪽 76px 안)에 둠 — 가운데는 용병이 서는 자리라서 · 동상 예시는 캡처에서만 그린 것(출전 용병 그림을 돌빛으로 + 이름판 글자), 레드 드래곤 처치 뒤 동상 기능은 아직 없음 · import·--flowtest 오류 0 · main 안 합침, 설치 안 함",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 scratchpad village_cap.gd (360×779 아이폰 13 Pro 세로, --fresh --fullparty) · 비포 = main d15a9d1 야영지 (창 배율 차이로 조금 흐림) · 받침대 확대 4배",
+ "items": [
+  {
+   "name": "홈 전체 (아래 탭·[출전 ▶]과 함께): 지금 야영지 → 마을",
+   "before": "1_before.png",
+   "after": "1_after.png",
+   "status": "검수 대기",
+   "branch": "claude/village-home"
+  },
+  {
+   "name": "받침대 확대 4배: 빈 받침대 '???' → 레드 드래곤 첫 처치 뒤 돌 동상 예시",
+   "before": "2_before.png",
+   "after": "2_after.png",
+   "status": "검수 대기",
+   "branch": "claude/village-home"
+  },
+  {
+   "name": "홈 전체: 동상이 선 뒤 모습 (예시)",
+   "before": "3_before.png",
+   "after": "3_after.png",
+   "status": "검수 대기",
+   "branch": "claude/village-home"
+  }
+ ],
  "no": 74
 }
