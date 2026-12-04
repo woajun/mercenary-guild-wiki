@@ -28,5 +28,5 @@
  "view_scale": 0.5,
  "scale": 1,
  "capture_note": "캡처 scratchpad ci_cap.gd (360×640 세로 2배 화면, --fresh) · 빨간 칸 = 'i'를 누르는 판정 영역(검수용으로만 그림, 게임엔 안 보임) · ① --demo=cards --cardlv=4 (검사 레벨업 카드) ② --demo=detail --detailweapon=greatsword 스킬 줄 · 비포 = main 2e499a8 (카드 내용은 비포·애프터가 랜덤이라 다름)",
- "decision": "적용 결정 (12/05) — 합치기 기다림"
+ "decision": "적용 (12/05) — main 합침, 설치 기다림"
 }
