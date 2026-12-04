@@ -1,37 +1,37 @@
 {
- "title": "지명 띠 글: '1/4' → '갈래길 초입' / '깊은 곳 · 보스' + 점 진행",
- "status": "검수 대기",
+ "title": "지명 띠 글: '1/4' → '갈래길 초입' + 진행 점 (보스 이름 없음)",
+ "status": "수정 중",
  "branch": "claude/place-words",
  "ask": "'초입'·'깊은 곳 · 보스'·'지나는 길' 말과 아래 진행 점(● ○ ○)이 잘 읽히는지 → 적용 / 고칠 점",
  "items": [
   {
    "name": "⓪ 띠 확대 (게임 3배): 위부터 '숲 가장자리 지나는 길'(마을에서 걸어갈 때 아래 띠, 보스 없음) · '갈래길 초입' · '갈래길 깊은 곳 · 우두머리 숲 늑대' · '오크 주둔지'(목표, 글자 크게) — 점: 지난 칸 금색 ●, 지금 칸 밝은 ●, 남은 칸 ○",
    "after": "0_zoom.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/place-words"
   },
   {
    "name": "① 칸에 들어섬 → '갈래길 초입' (점 ● ● ○ ○ ○, 둘째가 지금 칸)",
    "after": "1_entry.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/place-words"
   },
   {
    "name": "② 그 칸 무리를 잡고 쉰 뒤 보스가 나옴 → '갈래길 깊은 곳 · 우두머리 숲 늑대' (같은 칸이라 점은 그대로)",
    "after": "2_deep.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/place-words"
   },
   {
    "name": "③ 목표 도착 → '오크 주둔지' (이름만 크게, 점 마지막이 밝게)",
    "after": "3_goal.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/place-words"
   },
   {
    "name": "④ 목표 보스가 나옴 → '오크 주둔지 깊은 곳 · 오크 족장' (목표와 같은 큰 글자)",
    "after": "4_goal_boss.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/place-words"
   }
  ],
