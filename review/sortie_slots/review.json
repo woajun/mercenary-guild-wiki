@@ -1,34 +1,20 @@
 {
- "title": "출전 칸: 빈 칸으로 끌기 · '+ 영입' · 끌기 안내",
- "status": "검수 대기",
- "branch": "claude/sortie-slots",
- "ask": "혼자여도 자리를 옮길 수 있다는 게 보이고, 둘째가 들어올 때 안내가 거슬리지 않는지",
- "items": [
-  {
-   "name": "혼자(1번 칸) — 빈 칸마다 흐린 '+ 영입' (누르면 길드 용병 영입)",
-   "after": "1_alone.png",
-   "status": "검수 대기",
-   "branch": "claude/sortie-slots"
-  },
-  {
-   "name": "혼자인 용병을 빈 3번 칸으로 끌어 옮김 — 카드·머리 위 번호도 3 (번호 = 서는 자리)",
-   "after": "2_moved.png",
-   "status": "검수 대기",
-   "branch": "claude/sortie-slots"
-  },
-  {
-   "name": "둘째 용병이 처음 들어옴 → 한 번만 끌기 안내: 손가락이 카드를 옆 칸으로 끌고 '끌어서 자리 바꾸기' (두 번 오가고 사라짐, 누르면 닫힘)",
-   "after": "3_tip.png",
-   "status": "검수 대기",
-   "branch": "claude/sortie-slots"
-  }
- ],
- "no": 51,
- "group": "기능·화면",
- "short": "출전 칸",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/sortie-slots (1054b33, main 326dae8에서) · 360px 1배 · 홈에서도 빈 칸으로 끌어 옮김(1명이어도), 빈 칸 흐린 '+ 영입' → 길드 영입, 출전이 처음 둘이 될 때 한 번 끌기 안내(저장, 예전 저장은 이미 둘 이상이면 안 뜸). 채우는 순서는 앞(오른쪽)부터 그대로 — 새로 넣으면 앞부터 첫 빈 칸, 빈 칸은 줄이지 않음. 번호는 카드·머리 위 모두 서는 자리",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/slots_cap.gd (처음 시작 용병 1명 → 3번 칸으로 옮김 → 궁수 하나 더 출전)"
+  "title": "출전 칸: 빈 칸 '+ 넣기'/'+ 영입' · 빈 칸으로 끌기 · 끌기 안내",
+  "status": "검수 대기",
+  "branch": "claude/sortie-slots",
+  "ask": "빈 칸 글이 상황에 맞게 바뀌는 게(쉬는 용병 있으면 '+ 넣기', 없으면 '+ 영입') 자연스러운지",
+  "items": [
+    {"name": "여관에 쉬는 용병이 없음 → 빈 칸마다 흐린 '+ 영입' (누르면 길드 용병 영입)", "after": "1_recruit.png", "status": "검수 대기", "branch": "claude/sortie-slots"},
+    {"name": "여관에 쉬는 용병이 생김 → 빈 칸이 흐린 '+ 넣기'로", "after": "2_rest.png", "status": "검수 대기", "branch": "claude/sortie-slots"},
+    {"name": "3번 빈 칸 '+ 넣기'를 누름 → '여관에서 쉬는 용병' 고르기 (누르면 그 칸에 출전)", "after": "3_pick.png", "status": "검수 대기", "branch": "claude/sortie-slots"},
+    {"name": "골라서 3번 칸에 출전(번호 = 서는 자리) → 출전 둘이 처음이라 한 번만 끌기 안내 · 쉬는 용병이 다 나가서 남은 빈 칸은 다시 '+ 영입'", "after": "4_tip.png", "status": "검수 대기", "branch": "claude/sortie-slots"}
+  ],
+  "no": 51,
+  "group": "기능·화면",
+  "short": "출전 칸",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/sortie-slots (f91b600, 1054b33 위 · main 326dae8에서) · 360px 1배 · 빈 칸 글: 여관에 쉬는(출전 안 한) 용병이 있으면 '+ 넣기' → 쉬는 용병 고르기 창(테스트 모드 고르기 창을 홈에도 엶, 누른 칸에 바로 출전) · 하나도 없을 때만 '+ 영입' → 길드 용병 영입. 그 밖은 1차 그대로: 홈에서도 빈 칸으로 끌어 옮김(1명이어도), 출전이 처음 둘이 될 때 한 번 끌기 안내(저장), 번호는 카드·머리 위 모두 서는 자리",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/slots_rest_cap.gd (처음 용병 1명 → 쉬는 궁수 하나 추가 → 3번 빈 칸 '+ 넣기' → 골라 출전) · 1차 캡처는 slots_cap.gd"
 }
