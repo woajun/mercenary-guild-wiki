@@ -1,8 +1,18 @@
 {
  "title": "홈 광장 석상 이름표 '???' → 빈칸",
- "status": "수정 중",
- "branch": "",
- "ask": "빈 이름표가 자연스러운지",
- "items": [],
- "no": 100
+ "status": "검수 대기",
+ "ask": "글자 없는 빈 이름표가 자연스러운지",
+ "date": "2026-12-04",
+ "no": 100,
+ "short": "석상 이름표 빈칸",
+ "group": "마을",
+ "by": "출발 고르기 세션",
+ "branch": "claude/statue-plate",
+ "desc": "커밋 fd44a0c (main 5282246 위, town_return·boss_dps와 따로) · 홈 마을 광장 빈 동상 받침대 이름판의 '???' 글자(3×5 픽셀 물음표 셋)만 지움 — 이름판 판(어두운 돌판)은 그대로 · 레드 드래곤 용사 동상(기믹 3번)이 서면 그때 이름이 들어감 · --flowtest 오류 0",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 scratchpad plate_cap.gd (360×640 세로, --fresh 홈) · 받침대 둘레만 잘라 3배 · 비포 = main",
+ "items": [
+  {"name": "① 동상 받침대 이름표 (확대)", "before": "1_before.png", "after": "1_after.png", "status": "검수 대기", "branch": "claude/statue-plate"}
+ ]
 }
