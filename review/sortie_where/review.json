@@ -1,8 +1,34 @@
 {
- "title": "출전 칸 자리: 홈(A) vs 목표 카드(B)",
- "status": "수정 중",
+ "title": "출전 칸을 어디에 둘지 (A 홈 · B 목표 카드)",
+ "no": 73,
+ "status": "검수 대기",
  "branch": "claude/ladder-game",
- "ask": "누구를 데려갈지 어디서 정하는 게 편한지",
- "items": [],
- "no": 70
+ "group": "기능·화면",
+ "short": "출전 칸 자리",
+ "by": "출발 고르기 세션",
+ "ask": "누구를 데려갈지 어디서 정하는 게 편한지: A 홈(지금) · B 목표 카드 안",
+ "desc": "질문 #60을 화면으로. 같은 상황: 용병 6명 · 출전 3명(C·D·E) · 와이번 둥지(C) 목표 · 어두운 숲 전초기지에서 마차. 왼쪽 A = 지금 방식(실제 게임), 오른쪽 B = 목업(실제 카드에 출전 칸을 덧붙여 그림 — 아직 게임에 없음). 360×640 두 장 나란히",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 side-session-notes/sortie_where_cap.gd (claude/ladder-game 26729b6, B는 ladder_card에 빈 칸 '+'·덮개를 덧붙인 목업)",
+ "items": [
+  {
+   "name": "① 홈: A는 출전 칸 4개(3명 + 빈 칸 '+')가 홈에 있음 · B는 홈에 출전 칸이 없고 [출전 ▶]만 (누구를 데려갈지는 목표를 고른 뒤 정함)",
+   "after": "1_home.png",
+   "status": "검수 대기",
+   "branch": "claude/ladder-game"
+  },
+  {
+   "name": "② 목표 카드: A는 출전 얼굴과 위험 수당 '+n'만 보이고, 바꾸려면 [닫기] → 홈으로 · B는 카드 안 출전 칸 4개(빈 칸 '+' → 쉬는 용병, 찬 칸 탭 = 위 정보 / 아래 빼기, #51 방식)",
+   "after": "2_card.png",
+   "status": "검수 대기",
+   "branch": "claude/ladder-game"
+  },
+  {
+   "name": "③ B에서 넣고 빼기: 왼쪽 = 넣기 전, 오른쪽 = 빈 칸 '+'로 쉬는 E 용병을 넣은 뒤(+20) → '마차삯 420 + 위험 수당 30' → '… 50'으로 바로 바뀜. 1번 칸은 탭한 모습(위 정보 / 아래 빼기 덮개)",
+   "after": "3_change.png",
+   "status": "검수 대기",
+   "branch": "claude/ladder-game"
+  }
+ ]
 }
