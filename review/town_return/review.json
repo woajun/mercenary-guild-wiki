@@ -1,6 +1,6 @@
 {
  "title": "[마을로] 귀환: 마차에서 내려 성문 안으로",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "망루 대신 선 성문과 양쪽 성벽이 마을 소품(게시판·여관 간판)을 잘 가리는지 · 마차에서 내려 성문으로 들어가는 흐름(마차 약 2.8초, 걸어서 약 1.7초)이 괜찮은지",
  "date": "2026-12-04",
  "no": 97,
@@ -21,7 +21,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/town-return"
   },
   {
@@ -32,7 +32,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/town-return"
   },
   {
@@ -43,7 +43,7 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/town-return"
   },
   {
@@ -54,8 +54,9 @@
    "fh": 180,
    "real_ms": 100,
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/town-return"
   }
- ]
+ ],
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
