@@ -9,21 +9,21 @@
    "after": "1_wagon.png",
    "status": "검수 완료",
    "branch": "claude/depart-scene",
-   "decision": "적용 (12/04) — main 합침, 설치 기다림"
+   "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
   },
   {
    "name": "② 다 내리자 끊김 없이 오른쪽으로 걸어 나감 — 마차·천막·바위 처마가 왼쪽으로 빠지고 숲 지형이 이어짐(배경은 처음부터 가는 길 지형이라 이음매 없음). 이어서 첫 길 무리",
    "after": "2_walkout.png",
    "status": "검수 완료",
    "branch": "claude/depart-scene",
-   "decision": "적용 (12/04) — main 합침, 설치 기다림"
+   "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
   },
   {
    "name": "③ 마을에서 걸어 출발(대비): 마차 없이 바로 걸음, 마을 야영지 천막·모닥불을 지나 오른쪽 마을 문(망대) 앞을 지나가는 순간. 마을 문은 새로 그리지 않고 잿빛 둥지 요새 문 망대 그림을 씀",
    "after": "3_village.png",
    "status": "검수 완료",
    "branch": "claude/depart-scene",
-   "decision": "적용 (12/04) — main 합침, 설치 기다림"
+   "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
   }
  ],
  "no": 69,
@@ -34,5 +34,5 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/depart_scene_cap.gd (claude/depart-scene 99ed58f, 실제 main.tscn — explore.depart 그대로, --mode=wagon|village)",
- "decision": "적용 (12/04) — main 합침, 설치 기다림"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
 }
