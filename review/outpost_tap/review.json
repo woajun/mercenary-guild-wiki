@@ -3,7 +3,7 @@
  "short": "전초기지 누르기",
  "group": "기능·화면",
  "by": "사다리 세션",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/sortie-look",
  "date": "2026-12-04",
  "no": 88,
@@ -16,20 +16,21 @@
   {
    "name": "① 어두운 숲 천막을 누름: 천막 금테 + 금색 길(천막 → 거미줄 숲 → 오우거 숲) + 아래 지역 탐험 카드 [이 지역 탐험 ▶]",
    "after": "1_card.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look"
   },
   {
    "name": "② 누른 뒤: 어두운 숲 전초기지 천막 앞 마차에서 용병이 차례로 뛰어내림 → 거미줄 숲부터 걸어 나감 (마차삯 45 + 위험 수당 20 = 65골드)",
    "after": "2_hop.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look"
   },
   {
    "name": "③ 못 가는 천막('??? 천막')을 누름: 카드에 모자란 것 한 줄만 — '아직 못 가요 · 트롤 다리 관문 보스를 잡으면 열려요' (버튼 없음)",
    "after": "3_locked.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-look"
   }
- ]
+ ],
+ "decision": "적용 결정 (12/04) — 합치기 기다림 (#89와 같은 브랜치라 #88만 떼어 합침)"
 }
