@@ -1,6 +1,6 @@
 {
  "title": "레벨업 카드 'i' 터치 영역 넓힘 (i 옆을 눌러도 카드가 골라지지 않게)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/card-info-tap",
  "ask": "i 둘레를 눌러도 i가 열리는지 · 카드 고르기가 불편해지지 않았는지",
  "items": [
@@ -8,14 +8,14 @@
    "name": "① 레벨업 카드 'i' — 판정 칸 (비포 → 애프터)",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/card-info-tap"
   },
   {
    "name": "② 용병 정보 스킬 줄 'i' — 판정 칸 (비포 → 애프터)",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/card-info-tap"
   }
  ],
@@ -27,5 +27,6 @@
  "desc": "커밋 ef2a5ab (claude/card-info-tap, main 2e499a8에서) · 'i' 그림(20×20)·자리는 그대로, 둘레에 보이지 않는 판정 칸만 덧댐 → i 둘레(오른쪽·위·아래 포함)를 누르면 카드가 골라지지 않고 i 상세가 열림 · 레벨업 카드 'i' 44×44 (오른쪽은 카드 끝까지) · 용병 정보 스킬 줄 'i' 40×36 (오른쪽은 줄 끝까지, 위아래는 줄 높이만큼 — 줄 사이가 37px라 44로 키우면 옆 줄 i와 겹쳐서) · 누르는 동안 i는 눌린 모양 · 길게 누르기 같은 다른 장치는 넣지 않음 · 오류 0 · 판정 칸 그림 확인만 했고, 화면 밖 창에 가짜 터치를 넣는 검사는 입력이 닿지 않아 못 함 → 폰에서 i 옆을 눌러 확인 부탁",
  "view_scale": 0.5,
  "scale": 1,
- "capture_note": "캡처 scratchpad ci_cap.gd (360×640 세로 2배 화면, --fresh) · 빨간 칸 = 'i'를 누르는 판정 영역(검수용으로만 그림, 게임엔 안 보임) · ① --demo=cards --cardlv=4 (검사 레벨업 카드) ② --demo=detail --detailweapon=greatsword 스킬 줄 · 비포 = main 2e499a8 (카드 내용은 비포·애프터가 랜덤이라 다름)"
+ "capture_note": "캡처 scratchpad ci_cap.gd (360×640 세로 2배 화면, --fresh) · 빨간 칸 = 'i'를 누르는 판정 영역(검수용으로만 그림, 게임엔 안 보임) · ① --demo=cards --cardlv=4 (검사 레벨업 카드) ② --demo=detail --detailweapon=greatsword 스킬 줄 · 비포 = main 2e499a8 (카드 내용은 비포·애프터가 랜덤이라 다름)",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
