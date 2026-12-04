@@ -1,6 +1,6 @@
 {
  "title": "클리어 판 DPS → 보스별로 (보스에게 준 피해만)",
- "status": "검수 대기",
+ "status": "수정 중",
  "ask": "보스마다 '이름 · 처치까지 n초' + 용병별 피해·DPS·막대로 보는 게 원하던 모양인지",
  "date": "2026-12-04",
  "no": 99,
@@ -13,8 +13,23 @@
  "scale": 1,
  "capture_note": "캡처 scratchpad bdps_cap.gd (360×640 세로 2배 화면, --fresh --mercgod) · ① 우두머리 뿔토끼 Lv1 넷 ②③ 트롤 다리 어두운 숲 전초기지 출발(거미줄 숲 → 오우거 숲 → 트롤 다리), 4배속, 체력 손대지 않음 · 판 안을 '보스별' 줄까지 / 맨 아래까지 스크롤해 찍음 · 0인 줄은 사제(치유만)",
  "items": [
-  {"name": "① 보스 하나 (목표만 — 우두머리 뿔토끼)", "after": "1_one.png", "status": "검수 대기", "branch": "claude/boss-dps"},
-  {"name": "② 보스 셋 (트롤 다리: 거대 거미 → 오우거 → 숲 트롤)", "after": "2_three.png", "status": "검수 대기", "branch": "claude/boss-dps"},
-  {"name": "③ 판 아래까지 스크롤", "after": "3_scroll.png", "status": "검수 대기", "branch": "claude/boss-dps"}
+  {
+   "name": "① 보스 하나 (목표만 — 우두머리 뿔토끼)",
+   "after": "1_one.png",
+   "status": "수정 중",
+   "branch": "claude/boss-dps"
+  },
+  {
+   "name": "② 보스 셋 (트롤 다리: 거대 거미 → 오우거 → 숲 트롤)",
+   "after": "2_three.png",
+   "status": "수정 중",
+   "branch": "claude/boss-dps"
+  },
+  {
+   "name": "③ 판 아래까지 스크롤",
+   "after": "3_scroll.png",
+   "status": "수정 중",
+   "branch": "claude/boss-dps"
+  }
  ]
 }
