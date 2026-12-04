@@ -1,6 +1,6 @@
 {
  "title": "구현: 가는 길 무리 조합 + 보물상자 (#119)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/route-groups",
  "ask": "같은 칸에서 판마다 다른 무리로 보이는지 · 고블린이 상자를 지키는 모습과 여는 연출이 짧고 알아볼 만한지",
  "items": [
@@ -8,19 +8,19 @@
    "name": "① 같은 칸(갈래길 초입) 두 판 — 왼쪽 판은 늑대 무리 다섯(많고 약함), 오른쪽 판은 고블린 둘 + 투석 고블린 둘(뒤에서 돌팔매). 글 표시 없이 생김새로만 달라요",
    "before": "g0_wave.png",
    "after": "g2_wave.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-groups"
   },
   {
    "name": "② 보물상자 무리 — 고블린 넷이 작은 나무 상자를 사이에 두고 둘러섬(앞 둘 · 상자 · 뒤 둘). 무리 하나가 15%로 상자를 지켜요",
    "after": "g2_guard.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-groups"
   },
   {
    "name": "③ 다 잡으면 맨 앞 용병이 상자에 닿아 엶 — 뚜껑이 열리며 번쩍 + 금화가 튀고 머리 위 '+10 G' (잠깐 땅 멈춤, 연 뒤 휴식)",
    "after": "g2_open.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/route-groups"
   }
  ],
@@ -32,5 +32,6 @@
  "desc": "브랜치 claude/route-groups 78b65d0. 지금 사다리 그대로 위에 얹음(#117 띠 고르기는 아직 안 함). 무리 조합: 새 표 scripts/data/route_groups.gd — 24칸마다 3~4개, 있는 몬스터만, 모든 띠 같은 규칙. 판마다 그중 하나를 통째로 뽑음(한 마리씩 섞지 않음). '기습' 무리(늑대 탄 고블린·사냥 늑대·박쥐 떼 등)는 나타나자마자 알아채고 달려듦. 세기는 그 칸 수배지 pack(없으면 같은 띠). 보물상자: 무리 하나가 15%로 지킴 → 다 잡아야 열림 → 골드 = 그 칸 보스 현상금 × 0.25(임시, 랜덤 보스보다 작게) → 예 평평한 숲 +10G · 오우거 숲 +150G. 스킬북(#118)은 자리만(코드 주석). 상자 그림은 14×12 작은 나무 상자(새 캐릭터 없음). 떠돌이 강적(8%)은 그대로라 무리에 가끔 섞여 보일 수 있어요. 수치 검증 없음(껍데기 먼저). 확인: 헤드리스 사다리 출발·상자 엶·flowtest·troll 사냥 오류 0.",
  "capture_note": "캡처 side-session-notes/route_groups_cap.gd --ladderto=orc_hill --explore=orc_hill --origin= --fresh --routegroup=0 / --routegroup=2 --chest=forked_path (저장 안 씀)",
  "view_scale": 1,
- "scale": 1
+ "scale": 1,
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
