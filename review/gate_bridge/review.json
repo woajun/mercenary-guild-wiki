@@ -1,8 +1,40 @@
 {
  "title": "성문 앞 다리: 출발·귀환 때 해자 위 나무다리 건너기",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/gate-bridge",
  "ask": "마을을 떠나고 돌아오는 느낌이 나는지, 길어서 답답하지 않은지",
- "items": [],
- "no": 76
+ "items": [
+  {
+   "name": "성문을 나서며 나무다리 건너기 (출발 장면, 앞 둘이 다리 위)",
+   "after": "1_after.png",
+   "status": "검수 대기",
+   "branch": "claude/gate-bridge"
+  },
+  {
+   "name": "다리 끝에서 가는 길 지형으로 (맨 뒤 용병이 다리를 막 내려섬)",
+   "after": "2_after.png",
+   "status": "검수 대기",
+   "branch": "claude/gate-bridge"
+  },
+  {
+   "name": "귀환 컷 · 성공: 길드 마차가 다리를 건너 문으로",
+   "after": "3_after.png",
+   "status": "검수 대기",
+   "branch": "claude/gate-bridge"
+  },
+  {
+   "name": "귀환 컷 · 실패·후퇴: 다친 용병들이 절며 다리를 건너 문으로",
+   "after": "4_after.png",
+   "status": "검수 대기",
+   "branch": "claude/gate-bridge"
+  }
+ ],
+ "no": 76,
+ "short": "성문 다리",
+ "group": "그림",
+ "by": "출발 고르기 세션",
+ "desc": "브랜치 claude/gate-bridge (420a986, #74 들어간 main에서) · import·--flowtest 오류 0 · 홈 화면엔 다리 없음(홈은 오른쪽 끝 문까지) · 새 그림은 다리·해자 한 조각만(VillageArt.paint_bridge): 파인 흙 벽·물(반짝임 3장)·기둥 둘·받침 사선·뒤 난간·널빤지 상판, 옛 마을 문과 같은 나무색 · 출발 장면(#69 '마을 문 출발'): 문 오른쪽 끝에 바로 붙은 다리(폭 44px) → 다리 끝에서 가는 길 지형 그대로 이어짐, 걸음 ×2 빠르기라 한 사람이 다리를 건너는 건 약 0.5초(넷이 모두 지나가기까지는 줄 길이 때문에 약 1.7초 — 멈춤 없음) · 다리 위에 용병이 있는 동안 '통통'(새 효과음 plank: 속 빈 널빤지 울림 0.1초, 0.13초마다 높낮이 번갈아) · 귀환 컷(#71, 1초 그대로): 같은 다리를 마차에 맞춰 넓게(72px) — 성공은 길드 깃발 마차가, 실패·후퇴는 절며 걷는 용병들이 다리를 건너 문으로(문에 닿으면 사라짐), 다리 위에서 '통통'(마차는 낮게) · 걷는 용병 발 높이를 마차와 같은 줄로 고침",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 scratchpad bridge_cap.gd (360×640 세로, --fresh, 4명 사다리 마을 출발 — 앞 용병이 다리 60% 지점 / 맨 뒤 용병이 다리 끝) · 귀환 컷 --bounty=chief_0_0 --reportshots (성공 --fast --mercgod · 실패 --reportretreat), 컷 1초 중 0.6초 장면 · 모두 위아래만 잘라 2배"
 }
