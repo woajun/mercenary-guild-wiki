@@ -1,8 +1,34 @@
 {
  "title": "출발 장면: 전초기지 마차 내리기 · 마을 문 출발",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/depart-scene",
  "ask": "전초기지에 도착한 느낌이 나는지, 길어서 답답하지 않은지",
- "items": [],
- "no": 69
+ "items": [
+  {
+   "name": "① 전초기지(바위 언덕)에서 출발 — 사다리 [출발 ▶] 뒤 첫 화면: 그 전초기지 소품(바위 처마 천막·말뚝·모닥불)이 가는 길 지형 위에 그대로, 천막 앞에 마차가 서 있고 용병이 뒤 칸부터 차례로 짐칸에서 뛰어내리는 중(맨 앞 방패전사는 이미 내려 섬, 둘은 아직 짐칸). 한 명씩 0.22초 간격, 모두 약 1.3초 — 그동안 땅은 멈춤, 화면을 탭하면 바로 다 내림",
+   "after": "1_wagon.png",
+   "status": "검수 대기",
+   "branch": "claude/depart-scene"
+  },
+  {
+   "name": "② 다 내리자 끊김 없이 오른쪽으로 걸어 나감 — 마차·천막·바위 처마가 왼쪽으로 빠지고 숲 지형이 이어짐(배경은 처음부터 가는 길 지형이라 이음매 없음). 이어서 첫 길 무리",
+   "after": "2_walkout.png",
+   "status": "검수 대기",
+   "branch": "claude/depart-scene"
+  },
+  {
+   "name": "③ 마을에서 걸어 출발(대비): 마차 없이 바로 걸음, 마을 야영지 천막·모닥불을 지나 오른쪽 마을 문(망대) 앞을 지나가는 순간. 마을 문은 새로 그리지 않고 잿빛 둥지 요새 문 망대 그림을 씀",
+   "after": "3_village.png",
+   "status": "검수 대기",
+   "branch": "claude/depart-scene"
+  }
+ ],
+ "no": 69,
+ "group": "기능·화면",
+ "short": "출발 장면",
+ "by": "출발 고르기 세션",
+ "desc": "실제 게임 화면 (claude/depart-scene = ladder-game 위). 출발만 다룸(실패·후퇴 귀환 컷과 따로). 새 그림 없음: 전초기지 7곳 홈 배경의 소품만 가는 길 위에 얹음(지형은 빼서 이음매 없이), 마차는 옛 마차 이동 장면 그림, 마을 문은 요새 문 망대. 홈 배경의 밤하늘은 출발 화면에선 안 보임(가는 길 낮 지형으로 바로) — 홈이 밤인데 출발하면 낮인 건 전과 같음. 마차는 서 있는 채로(달려 들어오는 장면 없음). 사다리 밖 출발(테스트 --bounty)은 장면 없음. 360×640 1배",
+ "view_scale": 1,
+ "scale": 1,
+ "capture_note": "캡처 side-session-notes/depart_scene_cap.gd (claude/depart-scene 99ed58f, 실제 main.tscn — explore.depart 그대로, --mode=wagon|village)"
 }
