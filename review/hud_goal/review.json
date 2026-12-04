@@ -2,7 +2,7 @@
  "title": "전투 왼쪽 위 목표 표시 빼기 → 띠 점 줄 끝에 목표",
  "status": "검수 대기",
  "branch": "claude/hud-goal",
- "ask": "왼쪽 위가 비어도 목표('→ 오크 언덕')가 잘 보이는지 · 멈춤 [수배지] 자리가 괜찮은지 → 적용 / 고칠 점",
+ "ask": "왼쪽 위가 비어도 목표('→ 오크 언덕')가 잘 보이는지 · 지금 칸 점 깜빡임 빠르기 · 멈춤 [수배지] 자리 → 적용 / 고칠 점",
  "items": [
   {
    "name": "⓪ 띠 확대 (게임 3배): 띠 점 줄 끝에 작게 '→ 오크 언덕'(최종 목표) · 맨 아래 = 띠가 사라진 뒤 위쪽 가운데에 흐리게 남는 점 줄 + 목표",
@@ -30,6 +30,18 @@
    "after": "3_pause_after.png",
    "status": "검수 대기",
    "branch": "claude/hud-goal"
+  },
+  {
+   "name": "④ 지금 칸 점 깜빡임 (움직이는 그림, 화면 2배 확대): 위쪽에 흐리게 남은 '● ○ → 오크 언덕' — 첫 점(지금 칸)만 약 1초 주기로 천천히 밝아졌다 반쯤 어두워짐, 크기 그대로. 띠가 떠 있을 때·멈춤 중에도 같음",
+   "after": "4_pulse.png",
+   "frames": 20,
+   "fw": 360,
+   "fh": 64,
+   "step": 100,
+   "real_ms": 100,
+   "scale": 1,
+   "status": "검수 대기",
+   "branch": "claude/hud-goal"
   }
  ],
  "no": 98,
@@ -37,7 +49,7 @@
  "group": "기능·화면",
  "by": "사다리 세션",
  "date": "2026-12-04",
- "desc": "브랜치 claude/hud-goal 67c2967 + 노트 61a4d55 (#95 claude/place-words cfc22e1 위). 사용자 12/04 결정: 전투 화면 왼쪽 위 목표 줄(보스 작은 그림·이름·체력 막대·수배지 아이콘)을 뺌 — main.target_pic·target_bar·wanted_btn 지움, 맨 위 줄은 테스트 모드 '[무적]'만(홈·마을엔 아무것도). 골드·설정·배속·'증표 n · 약 nG'은 그대로. 목표는 지명 띠 점 줄 끝 '→ 오크 언덕'(목표 칸 띠엔 없음) + 띠가 사라진 동안 점 줄 + 목표만 위쪽 가운데에 흐리게(55%) 남김(둘 다 함 — 띠가 1.6초뿐이라). 수배지 정보는 II 멈춤 화면 [수배지](목표 수배지 쪽지, 테스트 --wantedopen도 이걸로). 확인: --explore=orc_camp·--flowtest·--bounty=troll·--wantedopen 오류 0.",
+ "desc": "브랜치 claude/hud-goal 67c2967 + 노트 61a4d55 (#95 claude/place-words cfc22e1 위). 사용자 12/04 결정: 전투 화면 왼쪽 위 목표 줄(보스 작은 그림·이름·체력 막대·수배지 아이콘)을 뺌 — main.target_pic·target_bar·wanted_btn 지움, 맨 위 줄은 테스트 모드 '[무적]'만(홈·마을엔 아무것도). 골드·설정·배속·'증표 n · 약 nG'은 그대로. 목표는 지명 띠 점 줄 끝 '→ 오크 언덕'(목표 칸 띠엔 없음) + 띠가 사라진 동안 점 줄 + 목표만 위쪽 가운데에 흐리게(55%) 남김(둘 다 함 — 띠가 1.6초뿐이라). 수배지 정보는 II 멈춤 화면 [수배지](목표 수배지 쪽지, 테스트 --wantedopen도 이걸로). 12/04 더함(3aaa603): 지금 칸 점(C_NOW)만 1초 주기로 C_NOW ↔ 반쯤 어두운 색을 sin으로 부드럽게 오감 — 실제 시간 기준이라 띠·흐린 점 줄·II 멈춤 중 모두 깜빡임, 크기는 그대로. 확인: --explore=orc_camp·--flowtest·--bounty=troll·--wantedopen 오류 0.",
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/hud_goal_cap.gd --mode=tent --mercgod --speed=0 --origin=path --target=orc_hill (비포 claude/place-words · 애프터 claude/hud-goal, 같은 흐름) · ⓪은 같은 흐름에서 띠가 떠 있을 때"
