@@ -1,36 +1,36 @@
 {
- "title": "아래 탭 여관 아이콘",
- "status": "검수 완료",
- "branch": "claude/inn-tab-icon",
- "ask": "참고 그림처럼 '매단 간판 속 침대'가 탭 크기에서도 여관으로 읽히는지 (막대 있는 것 / 변형 중)",
- "items": [
-  {
-   "name": "아이콘: 길드 휘장(무게 기준) · 여관 (쇠사슬 고리) — 위 6배, 아래 실제 크기",
-   "after": "1_icons.png",
-   "status": "검수 완료",
-   "branch": "claude/inn-tab-icon"
-  },
-  {
-   "name": "탭 줄에 길드 휘장과 나란히",
-   "after": "2_tabs.png",
-   "status": "검수 완료",
-   "branch": "claude/inn-tab-icon"
-  },
-  {
-   "name": "홈 화면 전체: 지금 / 여관",
-   "before": "3_before.png",
-   "after": "3_after.png",
-   "status": "검수 완료",
-   "branch": "claude/inn-tab-icon"
-  }
- ],
- "no": 45,
- "short": "여관 탭 아이콘",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/inn-tab-icon (33c03c8) → main 합침 6a78b05 · 매단 간판 속 침대(참고 그림), 매단 고리만 쇠사슬 색(밝은 쇠빛 C·그늘 c — 어두운 탭 바탕에서도 보이게)으로 바꿔 확정 · 변형(막대 없음)·옛 용병단 아이콘·--innicon 테스트 인자는 지움 · 합친 뒤 import·--flowtest 오류 0",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/innicon_cap.gd (360×779, 같은 홈에서 탭 아이콘만 바꿔 찍음)",
- "decision": "적용 (12/04) — main 합침, 설치 기다림"
+  "title": "아래 탭 여관 아이콘",
+  "status": "검수 완료",
+  "branch": "claude/inn-tab-icon",
+  "ask": "참고 그림처럼 '매단 간판 속 침대'가 탭 크기에서도 여관으로 읽히는지 (막대 있는 것 / 변형 중)",
+  "items": [
+    {
+      "name": "아이콘: 길드 휘장(무게 기준) · 여관 (쇠사슬 고리) — 위 6배, 아래 실제 크기",
+      "after": "1_icons.png",
+      "status": "검수 완료",
+      "branch": "claude/inn-tab-icon"
+    },
+    {
+      "name": "탭 줄에 길드 휘장과 나란히",
+      "after": "2_tabs.png",
+      "status": "검수 완료",
+      "branch": "claude/inn-tab-icon"
+    },
+    {
+      "name": "홈 화면 전체: 지금 / 여관",
+      "before": "3_before.png",
+      "after": "3_after.png",
+      "status": "검수 완료",
+      "branch": "claude/inn-tab-icon"
+    }
+  ],
+  "no": 45,
+  "short": "여관 탭 아이콘",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/inn-tab-icon (33c03c8) → main 합침 6a78b05 · 매단 간판 속 침대(참고 그림), 매단 고리만 쇠사슬 색(밝은 쇠빛 C·그늘 c — 어두운 탭 바탕에서도 보이게)으로 바꿔 확정 · 변형(막대 없음)·옛 용병단 아이콘·--innicon 테스트 인자는 지움 · 합친 뒤 import·--flowtest 오류 0",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/innicon_cap.gd (360×779, 같은 홈에서 탭 아이콘만 바꿔 찍음)",
+  "decision": "적용 (12/04) — main 합침, 설치 v0.1.81"
 }

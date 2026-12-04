@@ -1,44 +1,44 @@
 {
- "title": "희귀·유니크 자물쇠: 언제 풀리는지 보이기",
- "status": "검수 완료",
- "branch": "claude/tier-lock-info",
- "ask": "용병 정보에서 희귀·유니크 스킬이 언제 풀리는지 한눈에 읽히는지",
- "items": [
-  {
-   "name": "F랭크 검사: 일섬 'D랭크부터' · 빛의 검 'B랭크부터'",
-   "before": "1_rankF_before.png",
-   "after": "1_rankF_after.png",
-   "status": "검수 완료",
-   "branch": "claude/tier-lock-info"
-  },
-  {
-   "name": "D랭크가 되면: 일섬 '레벨업 카드에 가끔' · 빛의 검은 그대로 'B랭크부터'",
-   "before": "2_rankD_before.png",
-   "after": "2_rankD_after.png",
-   "status": "검수 완료",
-   "branch": "claude/tier-lock-info"
-  },
-  {
-   "name": "빛의 검(유니크) 'i', D랭크라 아직: 자물쇠 + 'B랭크부터 레벨업 카드 후보'",
-   "before": "3_info_before.png",
-   "after": "3_info_after.png",
-   "status": "검수 완료",
-   "branch": "claude/tier-lock-info"
-  },
-  {
-   "name": "일섬(희귀) 'i', D랭크라 풀림: 자물쇠 없이 'D랭크부터 레벨업 카드 후보'",
-   "after": "4_info_open_after.png",
-   "status": "검수 완료",
-   "branch": "claude/tier-lock-info"
-  }
- ],
- "no": 46,
- "short": "희귀·유니크 자물쇠",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/tier-lock-info (8659a33) → main 합침 5db6b3c (import·--flowtest·--demo=detail 오류 0) · 360×779 · 규칙은 그대로(CardRule): 희귀 = 용병 D랭크부터·유니크 = B랭크부터 카드 후보, 그 뒤엔 레벨업마다 확률(희귀 최대 1/4·유니크 최대 1/10 × 직업 Lv÷20)로만 · 용병 정보 스킬 목록의 안 연 희귀·유니크 자물쇠 옆 한 줄: 랭크 전 'D랭크부터'·'B랭크부터'(흐린 파랑), 풀린 뒤 '레벨업 카드에 가끔'(하늘색) · 스킬 상세 'i' 머리 아래엔 랭크 전이면 작은 자물쇠(스킬 목록과 같은 것) + 'B랭크부터 레벨업 카드 후보'(희귀는 D랭크부터), 랭크가 되면 자물쇠 없이 하늘색으로 — 확률 숫자는 안 보임 · 일반 스킬 자물쇠는 그대로",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/tier_cap.gd (검사 직업 Lv 8: 일섬 = 희귀, 빛의 검 = 유니크) · 비포 = main(0bc2a8b)",
- "decision": "적용 (12/04) — main 합침, 설치 기다림"
+  "title": "희귀·유니크 자물쇠: 언제 풀리는지 보이기",
+  "status": "검수 완료",
+  "branch": "claude/tier-lock-info",
+  "ask": "용병 정보에서 희귀·유니크 스킬이 언제 풀리는지 한눈에 읽히는지",
+  "items": [
+    {
+      "name": "F랭크 검사: 일섬 'D랭크부터' · 빛의 검 'B랭크부터'",
+      "before": "1_rankF_before.png",
+      "after": "1_rankF_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tier-lock-info"
+    },
+    {
+      "name": "D랭크가 되면: 일섬 '레벨업 카드에 가끔' · 빛의 검은 그대로 'B랭크부터'",
+      "before": "2_rankD_before.png",
+      "after": "2_rankD_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tier-lock-info"
+    },
+    {
+      "name": "빛의 검(유니크) 'i', D랭크라 아직: 자물쇠 + 'B랭크부터 레벨업 카드 후보'",
+      "before": "3_info_before.png",
+      "after": "3_info_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tier-lock-info"
+    },
+    {
+      "name": "일섬(희귀) 'i', D랭크라 풀림: 자물쇠 없이 'D랭크부터 레벨업 카드 후보'",
+      "after": "4_info_open_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tier-lock-info"
+    }
+  ],
+  "no": 46,
+  "short": "희귀·유니크 자물쇠",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/tier-lock-info (8659a33) → main 합침 5db6b3c (import·--flowtest·--demo=detail 오류 0) · 360×779 · 규칙은 그대로(CardRule): 희귀 = 용병 D랭크부터·유니크 = B랭크부터 카드 후보, 그 뒤엔 레벨업마다 확률(희귀 최대 1/4·유니크 최대 1/10 × 직업 Lv÷20)로만 · 용병 정보 스킬 목록의 안 연 희귀·유니크 자물쇠 옆 한 줄: 랭크 전 'D랭크부터'·'B랭크부터'(흐린 파랑), 풀린 뒤 '레벨업 카드에 가끔'(하늘색) · 스킬 상세 'i' 머리 아래엔 랭크 전이면 작은 자물쇠(스킬 목록과 같은 것) + 'B랭크부터 레벨업 카드 후보'(희귀는 D랭크부터), 랭크가 되면 자물쇠 없이 하늘색으로 — 확률 숫자는 안 보임 · 일반 스킬 자물쇠는 그대로",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/tier_cap.gd (검사 직업 Lv 8: 일섬 = 희귀, 빛의 검 = 유니크) · 비포 = main(0bc2a8b)",
+  "decision": "적용 (12/04) — main 합침, 설치 v0.1.81"
 }
