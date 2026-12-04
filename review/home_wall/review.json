@@ -1,6 +1,6 @@
 {
  "title": "홈 화면 망루 → 성문·성벽 (#97 귀환 장면과 같은 그림)",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/home-wall",
  "ask": "홈 망루 자리의 성문(귀환 장면과 같은 그림)이 자연스러운지 · 여관 간판·게시판이 가려지지 않는지",
  "items": [
@@ -8,20 +8,20 @@
    "name": "① 홈 전체",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/home-wall"
   },
   {
    "name": "② 성문 쪽 확대 (3배)",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/home-wall"
   },
   {
    "name": "③ 귀환 장면 성문(문 밖) ↔ 홈 성문(문 안), 3배",
    "after": "3_pair.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/home-wall"
   }
  ],
