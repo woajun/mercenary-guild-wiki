@@ -1,6 +1,6 @@
 {
  "title": "보스별·용병별·스킬별 DPS → 탐험 종료 (클리어 판에선 뺌)",
- "status": "검수 대기",
+ "status": "수정 중",
  "ask": "스킬 밸런스 보기에 이 줄(용병 피해·DPS·비율 → 스킬별 피해·비율·쓴 횟수)과 접기/펼치기가 쓸 만한지",
  "date": "2026-12-04",
  "no": 99,
@@ -16,25 +16,25 @@
   {
    "name": "① 클리어 판 (DPS 없음 — 그대로)",
    "after": "1_clear.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   },
   {
    "name": "② 탐험 종료, 보스 하나 (위 → 아래로 스크롤)",
    "after": "2_one.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   },
   {
    "name": "③ 세 판 이어 간 보스 셋 — 첫 보스만 펼침, 나머지 접힘",
    "after": "3_chain.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   },
   {
    "name": "④ 같은 탐험, 모두 펼침 (아래까지 스크롤)",
    "after": "4_open.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/boss-dps"
   }
  ]
