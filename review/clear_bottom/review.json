@@ -1,6 +1,6 @@
 {
  "title": "클리어 판을 아래 용병 카드 줄로 (위 전투 화면은 비움)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/clear-bottom",
  "ask": "위 전투 화면이 시원해졌는지 · 아래 판에서 클리어·보상·버튼이 한눈에 읽히는지",
  "items": [
@@ -8,14 +8,14 @@
    "name": "① 클리어 (비포 → 애프터)",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/clear-bottom"
   },
   {
    "name": "② 숨은 장소(달빛 웅덩이)를 찾았을 때 — 작은 버튼 하나 더",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/clear-bottom"
   }
  ],
@@ -27,5 +27,6 @@
  "desc": "커밋 3791fe2 (claude/clear-bottom — claude/boss-dps 1408298 위, boss-dps가 main에 합쳐지기 전이라) · 클리어 판이 위 전투 화면 대신 아래 용병 카드 줄 자리로: 위는 아무것도 덮지 않음(보스 쓰러짐·환호만, '클리어!' 글자도 아래로) · 판 첫 줄 '클리어! · (증표) +1 · 약 nG' · 가운데 카드 자리마다(왼쪽부터 4·3·2·1번, 카드 줄과 같은 자리) 1위 왕관 · 얼굴(크게) · 이름 · 기여도 %(크게) · 막대 · 아래 큰 버튼 둘 [마을로] [다음 탐험 ▶] · 숨은 장소를 찾았으면 그 위에 작은 [달빛 웅덩이로 ▶](반짝, 모자라면 빨간 '위험') · 처치 수(×n) 줄은 뺌(자세한 숫자는 탐험 종료 #99) · 판이 떠 있는 동안 카드 줄은 숨기고(판이 그 자리), 위 배속 버튼만 절반 밝기 · 레벨업 카드·'연계 칸 열림!'이 다 끝난 뒤 나옴(순서 그대로) · 판은 아래에서 계단식 3장으로 올라옴 · --flowtest·이어 가기(--clearchain)·숨은 길 오류 0",
  "view_scale": 0.5,
  "scale": 1,
- "capture_note": "캡처 scratchpad cb_cap.gd (360×640 세로 2배 화면, --fresh --mercgod --clearstay, 우두머리 뿔토끼, 클리어 판 뜬 1.5초 뒤) · 비포 = claude/boss-dps 1408298 · ② 숨은 장소 = --ladderto=slime_den + 달빛 웅덩이를 찾은 것으로 둠(--fakehidden)"
+ "capture_note": "캡처 scratchpad cb_cap.gd (360×640 세로 2배 화면, --fresh --mercgod --clearstay, 우두머리 뿔토끼, 클리어 판 뜬 1.5초 뒤) · 비포 = claude/boss-dps 1408298 · ② 숨은 장소 = --ladderto=slime_den + 달빛 웅덩이를 찾은 것으로 둠(--fakehidden)",
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
