@@ -1,7 +1,7 @@
 {
  "title": "엘더숲 관문 보스 = 큰 슬라임 (왕관 뺀 킹 슬라임)",
  "no": 80,
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/big-slime",
  "group": "몬스터·보스",
  "short": "큰 슬라임",
@@ -15,21 +15,22 @@
   {
    "name": "① 나란히: 왼쪽부터 슬라임 · 큰 슬라임 · 킹 슬라임 (실제 사냥 화면에서 셋만 세워 2배)",
    "after": "1_lineup.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/big-slime"
   },
   {
    "name": "② 엘더숲 싸움: 위 줄 보스 이름 '큰 슬라임' + 슬라임 무리, 다음 기술 '점프 짓누르기' (2배, 하늘 일부 잘라냄)",
    "after": "2_fight.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/big-slime"
   },
   {
    "name": "③ 목표 카드: 엘더숲 F · 현상금 80G · 길 무리 3번 (아직 안 만난 보스라 실루엣)",
    "after": "3_card.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/big-slime"
   }
  ],
- "date": "2026-12-04"
+ "date": "2026-12-04",
+ "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
