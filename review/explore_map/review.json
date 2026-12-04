@@ -1,25 +1,25 @@
 {
  "title": "탐험 지도: 지명 칸 · 깊이 · 실루엣 드러내기 · 안개",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/route-chain",
  "ask": "지명과 깊이로 '안쪽은 위험'이 읽히고, 가려진 곳이 궁금해지는지",
  "items": [
   {
    "name": "처음: 숲 가장자리만 · 다음 곳 '???' · 위는 안개 (F랭크)",
    "after": "1_first.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   },
   {
    "name": "더 간 뒤: 다녀온 곳 셋 · 만난 몬스터는 얼굴 · 이름 일부 '거미 ???' · 자물쇠 (C랭크)",
    "after": "2_later.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   },
   {
    "name": "새 전초기지에 닿음: '새 지역 발견!'",
    "after": "3_found.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   }
  ],
