@@ -1,6 +1,6 @@
 {
  "title": "[다음 탐험] 사다리에서 [마을로]",
- "status": "검수 대기",
+ "status": "검수 완료",
  "ask": "사다리 카드의 작은 [마을로] 자리·크기가 괜찮은지 · 닫기 ×도 마을로 가는 게 맞는지",
  "date": "2026-12-04",
  "no": 102,
@@ -13,8 +13,34 @@
  "scale": 1,
  "capture_note": "캡처 scratchpad lh_cap.gd (360×640 세로, --fresh --mercgod, 우두머리 뿔토끼 클리어 → [다음 탐험 ▶] → 1초 뒤 사다리 → [마을로] / [닫기 ×] 눌림 신호) · 0.2초마다 한 장, 위 440px · 첫 석 장 = 누르기 전 사다리, 마지막 석 장 = 탐험 종료",
  "items": [
-  {"name": "① [다음 탐험 ▶] → 사다리 카드에 [마을로]", "after": "1_ladder.png", "status": "검수 대기", "branch": "claude/ladder-home"},
-  {"name": "② [마을로] → 귀환 장면 → 탐험 종료", "after": "2_home.png", "frames": 21, "fw": 360, "fh": 440, "real_ms": 200, "scale": 1, "status": "검수 대기", "branch": "claude/ladder-home"},
-  {"name": "③ 닫기 ×도 같음", "after": "3_close.png", "frames": 21, "fw": 360, "fh": 440, "real_ms": 200, "scale": 1, "status": "검수 대기", "branch": "claude/ladder-home"}
- ]
+  {
+   "name": "① [다음 탐험 ▶] → 사다리 카드에 [마을로]",
+   "after": "1_ladder.png",
+   "status": "검수 완료",
+   "branch": "claude/ladder-home"
+  },
+  {
+   "name": "② [마을로] → 귀환 장면 → 탐험 종료",
+   "after": "2_home.png",
+   "frames": 21,
+   "fw": 360,
+   "fh": 440,
+   "real_ms": 200,
+   "scale": 1,
+   "status": "검수 완료",
+   "branch": "claude/ladder-home"
+  },
+  {
+   "name": "③ 닫기 ×도 같음",
+   "after": "3_close.png",
+   "frames": 21,
+   "fw": 360,
+   "fh": 440,
+   "real_ms": 200,
+   "scale": 1,
+   "status": "검수 완료",
+   "branch": "claude/ladder-home"
+  }
+ ],
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
