@@ -1,26 +1,26 @@
 {
  "title": "성역: 싸움 중 쿨마다 씀 · 체력 가장 낮은 동료 > 전열 자리에 깔림",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/sanctuary-use",
  "ask": "혼자 출전한 사제도 쓰는지 · 넷일 때 다친 동료(없으면 전열) 자리에 깔리는지 → 적용 / 고칠 점",
  "items": [
   {
    "name": "① 사제 혼자 출전 (오우거): 싸움이 붙자 성역 — 가운데 = 사제 자신, 원 안이라 피해 감소·회복·안 밀림을 받음",
    "after": "1_solo.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sanctuary-use"
   },
   {
    "name": "② 넷 출전, 앞줄이 퍼져 있어도 깜 (옛 조건 '앞 2칸 안 동료 2명'과 상관없이): 막 맞은 방패전사(70%)가 가운데 — 사제·궁수는 원 밖",
    "after": "2_four.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sanctuary-use"
   },
   {
    "name": "③ 왼쪽: 후열 궁수 40% → 궁수 자리에 깔림 (사제도 원 안) / 오른쪽: 모두 가득 → 전열(맨 앞 방패전사) 자리에 깔림, 사제는 제자리라 원 밖",
    "before": "3_hurt.png",
    "after": "3_full.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sanctuary-use"
   }
  ],
@@ -32,5 +32,6 @@
  "desc": "브랜치 claude/sanctuary-use c68d7ca (main f805612 위). 쓰는 때: 싸움이 붙었고(main.engaged) 살아 있는 적이 있으면 쿨(20초)이 돌 때마다 — 혼자여도. 밀치기 기술이 1.5초 안에 오면 붙기 전에도 먼저 씀(그대로), 자기 원이 깔려 있으면 다시 안 깜(그대로). 옛 조건 '앞 2칸 안 동료 2명'(front_crowd)은 지움. 까는 자리: 체력 비율이 가장 낮은 출전 용병(사제 포함)을 원 가운데로, 모두 가득이면 맨 앞 용병, 혼자면 사제. 원 폭은 그대로(area 2·2.5칸 + 사제 발밑 몫). 사제는 제자리에서 지팡이를 들고(동작 그대로) 원이 그 자리 가운데에서 부풂 — 원 밖이면 사제는 효과 없음. 스킬 설명 글도 '싸움 중 20초마다 가장 다친 동료(모두 가득이면 맨 앞)를 가운데로 …'로. 확인: 헤드리스 혼자·넷 오우거 — 원 안 사제 판정·가운데 이름 로그, --flowtest·--skilldetailall 오류 0. ③ 왼쪽 그림은 비포가 아니라 같은 코드의 다른 상황이에요. 그림은 화면 전체(720×1280).",
  "capture_note": "캡처 side-session-notes/sanctuary_use_cap.gd --bounty=ogre --skiproute --mercgod --portrait --fresh --loadout=w_sanctuary,w_heal,w_pillar --alllv=3 (① --solo=holy_book · ②③ --weapons=big_shield,greatsword,bow,holy_book, ③ --hurt=bow / --full) — 원이 처음 깔리고 0.45초 뒤",
  "view_scale": 1,
- "scale": 1
+ "scale": 1,
+ "decision": "적용 결정 (12/04) — 합치기 기다림"
 }
