@@ -1,37 +1,38 @@
 {
- "title": "주점: 나온 용병 카드 다 보이기",
- "status": "검수 대기",
- "branch": "claude/tavern-all-cards",
- "ask": "[용병 영입]에 들어가자마자 찾아온 용병을 하나하나 누르지 않고 다 비교해 고를 수 있는지",
- "items": [
-  {
-   "name": "[용병 영입] 들어간 모습: 비포 = 첫 후보 카드 하나 / 애프터 = 셋 모두",
-   "before": "1_enter_before.png",
-   "after": "1_enter_after.png",
-   "status": "검수 대기",
-   "branch": "claude/tavern-all-cards"
-  },
-  {
-   "name": "주점의 셋째 후보를 누름: 비포 = 그 카드로 바뀜 / 애프터 = ▼ + 그 카드 금테",
-   "before": "2_pick_before.png",
-   "after": "2_pick_after.png",
-   "status": "검수 대기",
-   "branch": "claude/tavern-all-cards"
-  },
-  {
-   "name": "첫 후보 [영입] 뒤 합류 창: 애프터는 남은 둘이 그대로 보임",
-   "before": "3_hired_before.png",
-   "after": "3_hired_after.png",
-   "status": "검수 대기",
-   "branch": "claude/tavern-all-cards"
-  }
- ],
- "no": 43,
- "short": "영입 카드 모두",
- "group": "기능·화면",
- "by": "출발 고르기 세션",
- "desc": "브랜치 claude/tavern-all-cards (52513d3, main d9d442c 위) · 360×779(아이폰 13 Pro 세로 비율) · 주점 장면·시점 넘기기·걸어 나가기는 그대로, 아래 칸만: 찾아온 후보 카드 셋을 모두(카드마다 값·[영입], 넘치면 손가락 스크롤) · 맨 위 한 줄 '찾아온 용병 n명 · 카드마다 [영입] · 용병단 a/b' · 주점 후보나 카드를 누르면 그 후보 위 ▼ + 카드 금테(그 카드로 스크롤) · [영입] 흐름(한마디 → 걸어 나감 → 합류 창)은 그대로 · 길드 첫 화면에서 [용병 영입]을 누르는 한 번은 남김(주점 장면·시점 넘기기가 그 화면)",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "캡처 side-session-notes/tavcards_cap.gd (후보 = 드워프·수인족·엘프, 1초 [용병 영입] → 셋째 후보 누름 → 첫 후보 [영입]) · 비포 = main(d6c6b3a)"
+  "title": "주점: 나온 용병 카드 다 보이기",
+  "status": "검수 완료",
+  "branch": "claude/tavern-all-cards",
+  "ask": "[용병 영입]에 들어가자마자 찾아온 용병을 하나하나 누르지 않고 다 비교해 고를 수 있는지",
+  "items": [
+    {
+      "name": "[용병 영입] 들어간 모습: 비포 = 첫 후보 카드 하나 / 애프터 = 셋 모두",
+      "before": "1_enter_before.png",
+      "after": "1_enter_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tavern-all-cards"
+    },
+    {
+      "name": "주점의 셋째 후보를 누름: 비포 = 그 카드로 바뀜 / 애프터 = ▼ + 그 카드 금테",
+      "before": "2_pick_before.png",
+      "after": "2_pick_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tavern-all-cards"
+    },
+    {
+      "name": "첫 후보 [영입] 뒤 합류 창: 애프터는 남은 둘이 그대로 보임",
+      "before": "3_hired_before.png",
+      "after": "3_hired_after.png",
+      "status": "검수 완료",
+      "branch": "claude/tavern-all-cards"
+    }
+  ],
+  "no": 43,
+  "short": "영입 카드 모두",
+  "group": "기능·화면",
+  "by": "출발 고르기 세션",
+  "desc": "브랜치 claude/tavern-all-cards (52513d3, main d9d442c 위) · 360×779(아이폰 13 Pro 세로 비율) · 주점 장면·시점 넘기기·걸어 나가기는 그대로, 아래 칸만: 찾아온 후보 카드 셋을 모두(카드마다 값·[영입], 넘치면 손가락 스크롤) · 맨 위 한 줄 '찾아온 용병 n명 · 카드마다 [영입] · 용병단 a/b' · 주점 후보나 카드를 누르면 그 후보 위 ▼ + 카드 금테(그 카드로 스크롤) · [영입] 흐름(한마디 → 걸어 나감 → 합류 창)은 그대로 · 길드 첫 화면에서 [용병 영입]을 누르는 한 번은 남김(주점 장면·시점 넘기기가 그 화면)",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "캡처 side-session-notes/tavcards_cap.gd (후보 = 드워프·수인족·엘프, 1초 [용병 영입] → 셋째 후보 누름 → 첫 후보 [영입]) · 비포 = main(d6c6b3a)",
+  "decision": "적용 (12/04) — main 합침, 설치 기다림"
 }
