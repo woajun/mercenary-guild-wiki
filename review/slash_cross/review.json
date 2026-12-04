@@ -1,7 +1,7 @@
 {
  "title": "회전베기 → 십자베기: Lv1 횡베기 한 줄 · Lv3 십자 두 번 · Lv5 날아가는 십자 + 밀치기",
  "status": "검수 대기",
- "ask": "회오리와 다르게 보이는지, 레벨마다 강해지는 게 보이는지",
+ "ask": "③ 날아가는 십자의 지나간 길(잔상 꼬리)·밀칠 때 번쩍임·끝 '팍'이 잘 보이는지",
  "date": "2026-12-04",
  "items": [
   {
@@ -29,16 +29,16 @@
    "branch": "claude/slash-cross"
   },
   {
-   "name": "③ Lv5 — 왼쪽 지금 회전베기 Lv5(두 바퀴, 둘레 적 끌어옴) · 오른쪽 십자 두 번 뒤 그은 십자가 오른쪽으로 날아가며 두 번 밀침(작은 숫자 10)",
-   "before": "lv5_before.png",
-   "after": "lv5_after.png",
+   "name": "③ Lv5 날아가는 십자 궤적 — 왼쪽 지금 십자베기(보완 전) · 오른쪽 보완: 십자 뒤 잔상 3개(뒤로 갈수록 작고 흐림, 가로 획은 바람처럼 늘어짐)·몸통 하얀 심·밀칠 때 맞은 자리 번쩍임 + 앞으로 속도선·흙먼지·다 날면 빛 조각 '팍'",
+   "before": "lv5_prev.png",
+   "after": "lv5_trail.png",
    "frames": 30,
    "fw": 120,
    "fh": 72,
    "step": 50,
    "scale": 1,
    "status": "검수 대기",
-   "branch": "claude/slash-cross"
+   "branch": "claude/slash-cross (a7e8364)"
   },
   {
    "name": "④ 카드 글·스킬 자세히 보기 'i' (작게) — 숫자 줄 '공격력 17 · 한 번 베기' → 21 → '21 · 십자 두 번' → 25 → '25 · 십자 + 밀침 2번', 범위 2.5칸",
@@ -49,7 +49,7 @@
   }
  ],
  "no": 78,
- "branch": "claude/slash-cross (c62a632)",
+ "branch": "claude/slash-cross (a7e8364)",
  "group": "스킬",
  "short": "십자베기",
  "by": "코드 정리 세션",
