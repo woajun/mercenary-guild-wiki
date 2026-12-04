@@ -1,25 +1,25 @@
 {
  "title": "탐험 무작위: 길 무리 · 보스 후보 2~3 · 떠돌이 강적",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/route-chain",
  "ask": "매번 다른 길과 보스가 두근거리고, 짜증나지 않는지",
  "items": [
   {
    "name": "늑대 고개 고름: 보스 자리 '?' — 후보 중 출발할 때 하나 (눌러 보면 후보 이름)",
    "after": "1_pick.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   },
   {
    "name": "가는 길 무리 + '떠돌이 강적! 끈끈이 슬라임' (더 깊은 지명의 센 무리, 그 세기 그대로)",
    "after": "2_wander.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   },
   {
    "name": "둘째 지명: 이번엔 끝 보스가 늑대 탄 고블린 (지난번엔 우두머리 오크) · 무리는 그 지명 몬스터",
    "after": "3_next.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/route-chain"
   }
  ],
