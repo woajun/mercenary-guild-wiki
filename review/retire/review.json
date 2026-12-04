@@ -1,8 +1,44 @@
 {
  "title": "은퇴: 키운 용병 내보내기 (작은 사례금 · 떠난 용병 기록) · 영입 직후 방출 없앰",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/retire",
  "ask": "은퇴 버튼이 실수로 눌리지 않는 자리인지 · 떠난 용병 기록이 정겨운지",
- "items": [],
- "no": 115
+ "items": [
+  {
+   "name": "① 마을 용병 정보 맨 아래 오른쪽 작은 [은퇴] → 누르면 확인 창 '○○을 은퇴시킬까요? 다시 데려올 수 없어요.' + 사례금 · [은퇴](빨강) [취소] (바깥 탭 = 취소)",
+   "before": "1_btn.png",
+   "after": "1_ask.png",
+   "status": "검수 대기",
+   "branch": "claude/retire"
+  },
+  {
+   "name": "①-2 출전 중인 용병은 [은퇴]가 흐리고 안 눌림 + 왼쪽 회색 한 줄 '출전 중엔 은퇴할 수 없어요' (한 명뿐이면 '마지막 한 명은 은퇴할 수 없어요')",
+   "after": "1_dim.png",
+   "status": "검수 대기",
+   "branch": "claude/retire"
+  },
+  {
+   "name": "② 용병단(여관) 목록 맨 아래 '▸ 떠난 용병 n명' 접힌 줄 → 누르면 펼쳐 한 줄씩(최근이 위): 랭크 · 이름 · 종족 직업 Lv · 잡은 보스 수 · 은퇴한 날",
+   "before": "2_closed.png",
+   "after": "2_open.png",
+   "status": "검수 대기",
+   "branch": "claude/retire"
+  },
+  {
+   "name": "③ 영입 직후 합류 창: 비포 [합류] [방출 +75] → 애프터 [합류]만",
+   "before": "3_before.png",
+   "after": "3_after.png",
+   "status": "검수 대기",
+   "branch": "claude/retire"
+  }
+ ],
+ "no": 115,
+ "short": "은퇴",
+ "group": "규칙·수치",
+ "by": "사다리 세션",
+ "date": "2026-12-04",
+ "desc": "브랜치 claude/retire 9dc4012 (main 0b1020c 위). 새 파일 scripts/main/retire.gd. 은퇴할 수 있는 때: 마을(홈)에서, 출전 중이 아니고, 용병이 둘 이상. 사례금 = 그 랭크 영입 값(지금 코드 표 F 100 · E 220 · D 400 · C 650 · B 1000 · A 1500 · S 2200) × 5%, 10G 단위로 반올림(최소 10) → F·E 10 · D 20 · C 30 · B 50 · A 80 · S 110G. 들고 있던 무기는 가방으로(release_merc 그대로, 로그 '○○이 은퇴했습니다. (사례금 +n G)'). 은퇴하면 용병 정보가 닫히고 목록이 다시 그려짐. 기록(저장 키 departed): 이름·종족·직업·랭크·직업 Lv·잡은 보스 수(그 용병이 잡은 서로 다른 수배지 = 승급 도장과 같은 셈)·은퇴한 날(기기 날짜). 영입 직후 [방출 +n](영입 값 절반)과 refund 코드는 지움. 확인: 헤드리스 은퇴 — 골드 0→20(D), 용병 3→2, 가방 0→1, 기록·저장 키, 정보 닫힘 / --demo=market --hire 합류 창 버튼 [합류]만 / 오류 0. 그림은 화면 전체(720×1280). 그림 위쪽에 탭 줄이 겹쳐 보이는 건 main 캡처에서도 같아 이번 변경과 상관없어요.",
+ "capture_note": "캡처 side-session-notes/retire_cap.gd --demo=detail (저장 안 씀, 쉬는 엘프 궁수 Lv12·드워프 방패전사 Lv4를 만들어 은퇴) · hire_cap.gd --demo=market --recruitpick=0 --hire (비포는 main 0b1020c)",
+ "view_scale": 1,
+ "scale": 1
 }
