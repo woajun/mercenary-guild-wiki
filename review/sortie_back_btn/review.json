@@ -1,6 +1,6 @@
 {
  "title": "출전 화면 — 작은 닫기 대신 아래 큰 [← 돌아가기]",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/sortie-back-btn",
  "ask": "아래 [← 돌아가기]가 누르기 쉬운지 · 띠 카드 [출발 ▶]과 헷갈리지 않는지",
  "items": [
@@ -8,14 +8,14 @@
    "name": "① 출전 화면 — 위 [닫기 ×] → 아래 [← 돌아가기]",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-back-btn"
   },
   {
    "name": "② 목록 끝까지 내림 — 마지막 띠 카드가 버튼 위에 다 보임",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-back-btn"
   }
  ],
@@ -25,5 +25,6 @@
  "group": "화면",
  "by": "출발 고르기 세션",
  "desc": "커밋 220f411 (claude/sortie-back-btn, main a4ea710에서) · 출전 화면(route_pick): 제목 줄 오른쪽 작은 [닫기 ×] 없앰 → 화면 맨 아래 폭 가득 [← 돌아가기](승급 방 [← 돌아가기]와 같은 모양·높이 40, 누르면 지금 닫기와 같은 곳 = 홈·길드로) · 띠 카드마다 [출발 ▶]/[이어 가기 ▶]은 그대로, 아래 줄엔 출발 없음 · 띠 목록 끝에 버튼 높이만큼 빈칸(마지막 카드가 버튼에 붙어 가리지 않게) · 출전 화면은 아래 탭 줄 위에 덮여 열리므로 탭과 겹치지 않음 · route_pick만 고침 · 오류 0",
- "capture_note": "캡처 scratchpad sb_cap.gd (360×640 세로 2배 화면, --portrait --fresh --ladderto=basilisk_pond → 가라앉은 유적까지 열림) · ① 출전 화면 연 모습(맨 위) · ② 목록 끝까지 내린 모습 · 비포 = main a4ea710"
+ "capture_note": "캡처 scratchpad sb_cap.gd (360×640 세로 2배 화면, --portrait --fresh --ladderto=basilisk_pond → 가라앉은 유적까지 열림) · ① 출전 화면 연 모습(맨 위) · ② 목록 끝까지 내린 모습 · 비포 = main a4ea710",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }

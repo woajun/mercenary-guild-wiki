@@ -1,6 +1,6 @@
 {
  "title": "띠 안에서 걸어서 이어 가기 — 길 지형을 띠 지형으로 · [다음 ▶] 매끄럽게",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/band-walk-on",
  "ask": "[다음 ▶] 뒤 끊김 없이 걸어 넘어가는지 · 밝은 '숲' 구간이 사라졌는지 · 구간마다 무리가 나오는지",
  "items": [
@@ -8,7 +8,7 @@
    "name": "① 거미줄 숲 가는 길 — 가운데 밝은 '숲' 구간(무리 없음) → 없음",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/band-walk-on"
   },
   {
@@ -19,14 +19,14 @@
    "fw": 360,
    "fh": 230,
    "step": 150,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/band-walk-on"
   },
   {
    "name": "③ 구간마다 무리 — 사이클롭스 길 '동굴 입구'에도 무리",
    "before": "3_before.png",
    "after": "3_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/band-walk-on"
   }
  ],
@@ -36,5 +36,6 @@
  "group": "전투",
  "by": "출발 고르기 세션",
  "desc": "커밋 96af5f2 (claude/band-walk-on, main e480fe4에서) · ① 길 지형: bounty_routes.json의 route 맨 앞 '숲'(옛 전초기지 출발용 밝은 낮 숲)을 그 띠 지형으로 — 오크 언덕·오크 주둔지·황금 고블린 숲길 / 거미·오우거·트롤 어두운 숲 / 사이클롭스 바위 언덕 / 와이번 밤의 숲 / 바실리스크·히드라·골렘 늪지 폐허(히드라의 '어두운 숲' 구간도 뺌) · 띠 출전에선 목표 길 중 앞 구간과 같은 지형은 빼서 이어 붙이고, 남은 중간 구간(예: 사이클롭스 '동굴 입구', 레드 드래곤 '불탄 숲')마다 무리 하나(그 구간 json 무리) — 몬스터 없는 구간 없음, 모든 띠 같은 규칙 · ② [다음 ▶]: 어두워짐 없이 그 자리에서 오른쪽으로 계속 걸음 — 지금 서 있던 지형이 새 길 맨 앞 짧은 구간(그림이 끊기지 않게 이어 그림)이고 곧 다음 칸 지형으로 섞이며 바뀜, 바뀌는 순간 위 지명 띠 '오우거 숲', 용병은 순간이동 없이 제 칸으로 걸어감 · 어둡게 넘기기는 마을 귀환만 · formation.gd 안 건드림 · 오류 0",
- "capture_note": "① ③ 띠 출전 길 한 장(scratchpad bw_strip.gd, RouteStrip flat + 무리·보스 자리 표시, 지나는 칸 무리 3마리 가정) · ② 실제 게임 360×640 세로(bw_film.gd: --ladderto=web_wood --explore=web_wood --mercgod --clearstay, 거미줄 숲 클리어 판에서 1배속으로 [다음 ▶], 0.15초 30장, 위 전투 화면 부분 절반 크기) · 비포 = main e480fe4 · 남은 것: 오우거 숲 칸 자체 지형 '바위 언덕'(밝은 바위)은 그대로 — 오우거 칸 지형이라 둠"
+ "capture_note": "① ③ 띠 출전 길 한 장(scratchpad bw_strip.gd, RouteStrip flat + 무리·보스 자리 표시, 지나는 칸 무리 3마리 가정) · ② 실제 게임 360×640 세로(bw_film.gd: --ladderto=web_wood --explore=web_wood --mercgod --clearstay, 거미줄 숲 클리어 판에서 1배속으로 [다음 ▶], 0.15초 30장, 위 전투 화면 부분 절반 크기) · 비포 = main e480fe4 · 남은 것: 오우거 숲 칸 자체 지형 '바위 언덕'(밝은 바위)은 그대로 — 오우거 칸 지형이라 둠",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
