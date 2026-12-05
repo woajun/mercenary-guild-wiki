@@ -1,0 +1,8 @@
+{
+ "title": "탐험 종료 DPS: 이름 앞에 얼굴·직업 아이콘",
+ "status": "수정 중",
+ "branch": "claude/dps-face",
+ "ask": "이름을 몰라도 누가 누군지 바로 맞춰지는지",
+ "items": [],
+ "no": 144
+}
