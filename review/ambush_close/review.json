@@ -1,12 +1,31 @@
 {
   "title": "일섬 기습: 화면에 다 들어오면 긋기",
-  "status": "수정 중",
+  "status": "검수 대기",
   "branch": "claude/ambush-close",
   "tags": [
     "전투",
     "스킬"
   ],
   "ask": "일섬 기습이 짧고 날카롭게 보이나?",
-  "items": [],
+  "items": [
+    {
+      "name": "① '!' 발견 뒤 — 검사가 방패전사 한 칸 앞으로만 나서고 대열과 함께 1배 걸음으로 다가감 (달려 나가지 않음)",
+      "after": "ac_1_walk.png",
+      "status": "검수 대기",
+      "desc": "--issendemo=troll --bounty=troll --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (실제 길, 첫 무리 새끼 트롤)"
+    },
+    {
+      "name": "② 맨 앞 적 약 3칸에서 칼을 거두고 숨 고르기 '기습!'",
+      "after": "ac_2_draw.png",
+      "status": "검수 대기",
+      "desc": "근접 기습만 (스킬 직업이 근접) — 궁수 샷 기습은 그대로 약 7칸에서 쏨"
+    },
+    {
+      "name": "③ 짧게 미끄러져 한 줄을 가름",
+      "after": "ac_3_cut.png",
+      "status": "검수 대기",
+      "desc": "땅이 멈춘 경우엔 맨 앞 적 3칸 앞까지 1배 걸음으로 걸어감"
+    }
+  ],
   "no": 183
 }
