@@ -18,5 +18,5 @@
  "desc": "rank_ok·lock_text와 잠김 검수 데모(MarketRankDemo, --marketrank)를 지움. 영입은 골드·용병단 자리만 봄. 구직자 랭크 뽑기(최고 랭크 +2까지)는 그대로. 커밋 c92fc50 (claude/no-rank-lock).",
  "capture_note": "360×780 세로 --portrait --safe=47,34, 용병 랭크 모두 F로·구직자 B·C·F를 넣고 길드 [용병 영입] 목록 (구직자 얼굴·이름은 실행마다 무작위)",
  "no": 156,
- "decision": "적용 (12/05) — main 합침, 설치 기다림"
+ "decision": "적용 (12/05) — main 합침, 설치 v0.1.102"
 }
