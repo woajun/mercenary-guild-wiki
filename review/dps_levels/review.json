@@ -1,6 +1,6 @@
 {
  "title": "기여 칸에 스킬 Lv · 직업 Lv 표시 (클리어·탐험 종료 보스별)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/dps-levels",
  "ask": "용병 머리줄 직업 Lv · 스킬 아이콘 옆 Lv이 읽기 쉬운지 · 화면이 넘치지 않는지",
  "items": [
@@ -8,21 +8,21 @@
    "name": "① 탐험 종료 보스별 기여 (펼친 칸)",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dps-levels"
   },
   {
    "name": "② 결과 화면 기여 칸 (후퇴했을 때)",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dps-levels"
   },
   {
    "name": "③ 가까이 — MAX(금색)와 Lv.1이 섞인 줄",
    "before": "3_before.png",
    "after": "3_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dps-levels"
   }
  ],
@@ -32,5 +32,6 @@
  "group": "화면",
  "by": "출발 고르기 세션",
  "desc": "커밋 3638d59 (claude/dps-levels, main c81f033에서) · 기여 칸(result._fill_contrib — 탐험 종료 보스별 기여와 결과 화면 기여 칸이 같이 씀): 용병 머리줄 이름 옆에 지금 직업 Lv('Lv 20', 하늘색) · 스킬 아이콘마다 오른쪽 아래 작은 단계 글자(스킬 칸 단계 글자와 같은 slot_fx.draw_lv: 'Lv.1'~'Lv.4' 밝은 회색, 5단계 금색 'MAX') · 연계 칸에 든 다른 직업 스킬도 그 단계, 융합 줄은 두 스킬 중 낮은 단계 · 스킬 아닌 줄(맞아 줌·막아 냄·출혈 등)은 글자 없음 · 클리어 판(카드 자리 기여도 %)은 그대로 · 360폭에서 넘치지 않음 · 오류 0",
- "capture_note": "캡처 scratchpad dlv_cap.gd (360×640 세로 2배 화면, --bounty=troll --fast --mercgod, 1번 검사를 직업 Lv 20(스킬 MAX)+연계 칸 찌르기→회전베기로) · ① 클리어 → [마을로] → 탐험 종료 보스별 기여(펼침) · ② 중간에 후퇴(--retreatafter) → 결과 화면 기여 칸 · ③ ①의 왼쪽 절반 2배 (MAX와 Lv.1이 섞인 용병들) · 비포 = main c81f033 (용병 이름·숫자는 판마다 달라짐)"
+ "capture_note": "캡처 scratchpad dlv_cap.gd (360×640 세로 2배 화면, --bounty=troll --fast --mercgod, 1번 검사를 직업 Lv 20(스킬 MAX)+연계 칸 찌르기→회전베기로) · ① 클리어 → [마을로] → 탐험 종료 보스별 기여(펼침) · ② 중간에 후퇴(--retreatafter) → 결과 화면 기여 칸 · ③ ①의 왼쪽 절반 2배 (MAX와 Lv.1이 섞인 용병들) · 비포 = main c81f033 (용병 이름·숫자는 판마다 달라짐)",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
