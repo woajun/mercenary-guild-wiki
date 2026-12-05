@@ -1,6 +1,6 @@
 {
  "title": "아래 탭 오른쪽 끝에 [출전] 탭",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/sortie-tab",
  "ask": "[출전] 탭이 바로 눈에 띄는지 · 홈 큰 [출전 ▶]과 겹쳐 헷갈리지 않는지",
  "items": [
@@ -8,21 +8,21 @@
    "name": "① 홈 — 아래 탭 셋 → 넷 ([출전] 칼 아이콘이 오른쪽 끝)",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-tab"
   },
   {
    "name": "② [출전] 탭을 누른 모습 — 탭 줄이 보이고 [출전] 금테, [← 돌아가기]는 탭 줄 바로 위",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-tab"
   },
   {
    "name": "③ 길드에서 [출전] 탭 한 번 → 바로 출전 화면 (비포 = 길드 화면, 애프터 = 누른 뒤)",
    "before": "3_before.png",
    "after": "3_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/sortie-tab"
   }
  ],
@@ -32,5 +32,6 @@
  "group": "화면",
  "by": "출발 고르기 세션",
  "desc": "커밋 d162ac9 (claude/sortie-tab, main 3efa80b에서) · 아래 탭 줄 오른쪽 끝에 넷째 [출전] 탭: 누르면 홈 큰 [출전 ▶]과 같은 출전 화면(route_pick, town.depart_now) · 열린 동안 [출전] 금테, 탭 줄은 출전 화면 위에도 보임 · 탭끼리 바로 오감([마을] = 출전 화면 닫고 홈, 길드·여관에서 [출전] = 그 화면 닫고 바로 출전) · 네 칸 고르게(360폭) · 아이콘 = 재능 아이콘의 칼 그림(8×8)을 2배로, 칼날 쇠빛·코등이 금빛·자루 나무 — 새 그림 없음(숲 지도는 [마을]이 쓰고 있어 겹치지 않게) · 출전 화면 [← 돌아가기](#129)는 그대로 두고 탭 줄 바로 위로 올림 — [마을] 탭과 같은 일이라 겹침, 빼도 됨 · 홈 큰 [출전 ▶]도 그대로(바로 아래 [출전] 탭과 같은 곳, 겹쳐 보이면 뺄 후보) · 오류 0",
- "capture_note": "캡처 scratchpad st_cap.gd (360×640 세로 2배, --portrait, open -g) · ① 홈 · ② [출전] 탭(비포는 홈 [출전 ▶]으로 연 main 출전 화면) · ③ 길드 → [출전] 탭 · 비포 = main 3efa80b"
+ "capture_note": "캡처 scratchpad st_cap.gd (360×640 세로 2배, --portrait, open -g) · ① 홈 · ② [출전] 탭(비포는 홈 [출전 ▶]으로 연 main 출전 화면) · ③ 길드 → [출전] 탭 · 비포 = main 3efa80b",
+ "decision": "적용 결정 (12/05) — 합치기 기다림 (홈 큰 [출전 ▶] 빼기·홈 아이콘은 #136 따로)"
 }
