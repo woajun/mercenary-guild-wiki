@@ -1,6 +1,6 @@
 {
   "title": "기습 일섬이 보스도 베고 · 발견 뒤 다가갈 때 걸음이 빨라지지 않게",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/walk-issen-fix",
   "no": 173,
   "tags": [
@@ -13,13 +13,13 @@
     {
       "name": "① 숲 트롤(보스 + 새끼 둘) 기습 일섬 뒤 — 트롤 뒤 한 칸에 선 검사 (실제 길)",
       "after": "issen_troll.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "--issendemo=troll, 벤 순간 화면 한 장"
     },
     {
       "name": "② 걸음 빠르기 기록 (고치기 전·뒤)",
       "after": "walk_log.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "--trace '걸음 배수' + 매 프레임 화면 땅 빠르기"
     }
   ]
