@@ -1,6 +1,6 @@
 {
  "title": "탐험 종료 DPS: 이름 앞에 얼굴·직업 아이콘",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/dps-face",
  "ask": "이름을 몰라도 누가 누군지 바로 맞춰지는지",
  "items": [
@@ -8,12 +8,13 @@
    "name": "보스별 기여 용병 머리줄: [작은 얼굴 ~19px] [직업 아이콘(지금 든 직업·랭크 색)] 이름 Lv · % · DPS — 스킬 줄은 그대로",
    "before": "dps_before.png",
    "after": "dps_after.png",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "no": 144,
  "short": "DPS 얼굴",
  "group": "기능·화면",
  "by": "전투 자리 세션",
- "note": "비포 main · 애프터 브랜치 claude/dps-face (536504c) · 숲 트롤 4명 후퇴 뒤 탐험 종료 '보스별 기여' 칸 · 아래 결과 '기여' 칸도 같은 머리줄"
+ "note": "비포 main · 애프터 브랜치 claude/dps-face (536504c) · 숲 트롤 4명 후퇴 뒤 탐험 종료 '보스별 기여' 칸 · 아래 결과 '기여' 칸도 같은 머리줄",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
