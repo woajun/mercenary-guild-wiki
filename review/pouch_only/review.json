@@ -1,6 +1,6 @@
 {
  "title": "돈은 마을 정산 때만 — 탐험 중 골드도 주머니에, 왼쪽 위 '증표 n · 약 nG' 대신 주머니 아이콘",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/pouch-only",
  "ask": "왼쪽 위 주머니가 주머니로 보이는지 · 클리어 판 나열 → [마을로]/[다음 ▶]에 주머니로 들어가는 흐름이 자연스러운지",
  "items": [
@@ -8,13 +8,13 @@
    "name": "① 왼쪽 위 확대 (2배) — 옛 '증표 1 · 약 450G' 자리에 끈 묶은 가죽 주머니",
    "before": "4_before.png",
    "after": "4_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/pouch-only"
   },
   {
    "name": "② 중간 클리어 판 (거미줄 숲 클리어, 다음 칸 있음) — 판 아래 이번 칸 몫: 증표 · 금화 더미 · 연 상자",
    "after": "5_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/pouch-only"
   },
   {
@@ -24,7 +24,7 @@
    "fw": 400,
    "fh": 120,
    "step": 100,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/pouch-only"
   },
   {
@@ -34,14 +34,14 @@
    "fw": 360,
    "fh": 1180,
    "step": 50,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/pouch-only"
   },
   {
    "name": "④ 마을 길드 카운터 정산 (지난번 그대로) — 증표 '탁' 뒤 금화 더미에 상자·무리 골드 몫도, 끝난 골드는 같음 1618",
    "before": "3_before.png",
    "after": "3_after.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/pouch-only"
   }
  ],
@@ -51,5 +51,6 @@
  "group": "규칙",
  "by": "출발 고르기 세션",
  "desc": "커밋 175cbef (claude/pouch-only, main 60aad8b 합침) · 사용자 의견 4가지 모두 반영(뺀 것 없음): 1) 주머니 자리 = 왼쪽 위 옛 '증표 n · 약 nG' 자리 2) 아이콘 다시: 끈으로 졸라맨 가죽 주머니(주름 입구·금빛 끈 꼬리·둥근 몸통), 16px 2배 3) 중간 클리어 판 아래 이번 칸 몫 나열 — 증표 → 금화 더미(현상금 + 이번 칸 무리·상자 골드, 많을수록 높이 쌓임, 숫자 없음 — 숫자는 길드 정산 때) → 상자(열었을 때만), 하나씩 톡 4) [마을로]·[다음 ▶]·숨은 길: 나열된 것이 하나씩 포물선으로 주머니에 들어가고 마지막에 주머니 통통 · '부산물'은 아직 게임에 없어 자리가 없음(생기면 같은 줄에 하나 더) · 클리어 판이 떠 있는 동안 주머니는 어두워지지 않음 · 오류 0",
- "capture_note": "캡처 노트 폴더 pouch_cap.gd (--fixed-fps 60, 360×640 2배, --portrait --explore=web_wood --ladderto=web_wood --gold=1000 --chest --mercgod --fast --fullparty --clearstay, open -g) · ① 비포 = 지난 1_before 위 왼쪽, 애프터 = [다음 ▶] 뒤 2.5초 · ②b 판 아래 400×120 · ③ 화면 왼쪽 360×1180"
+ "capture_note": "캡처 노트 폴더 pouch_cap.gd (--fixed-fps 60, 360×640 2배, --portrait --explore=web_wood --ladderto=web_wood --gold=1000 --chest --mercgod --fast --fullparty --clearstay, open -g) · ① 비포 = 지난 1_before 위 왼쪽, 애프터 = [다음 ▶] 뒤 2.5초 · ②b 판 아래 400×120 · ③ 화면 왼쪽 360×1180",
+ "decision": "적용 결정 (12/05) — 합치기 기다림"
 }
