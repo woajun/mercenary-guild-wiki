@@ -4409,7 +4409,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
       const key = 'rvSel:' + p.dataset.rv, btn = p.querySelectorAll('.rvb'), cs = p.querySelectorAll('.rv[data-b]');
       const sel = d => { btn.forEach(b => b.setAttribute('aria-selected', String(b.dataset.b === d))); cs.forEach(c => c.hidden = c.dataset.b !== d);
         const cb = p.querySelector(`.rvb[data-b="${CSS.escape(d)}"]`), cc = [...cs].find(c => c.dataset.b === d);  // 고른 묶음은 그 버튼 줄 바로 아래에 펼침 (사용자 12/05 '한참 내려야 함')
-        if (cb && cc && cb.closest('.rvg')) cb.closest('.rvg').after(cc);
+        if (p.dataset.rv === '검수 완료' && cb && cc && cb.closest('.rvg')) cb.closest('.rvg').after(cc);  // 검수 완료만 (쌓여서 김) — 검수 대기는 아래 제자리 (사용자 12/05: 사이에 끼면 다른 묶음을 못 봄)
         try { localStorage.setItem(key, d); } catch (e) {} dispatchEvent(new Event('resize')); };
       btn.forEach(b => b.addEventListener('click', () => sel(b.dataset.b)));
       let d = btn.length ? btn[0].dataset.b : '';
