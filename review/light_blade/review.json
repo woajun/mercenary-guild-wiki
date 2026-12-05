@@ -296,5 +296,8 @@
    "before": "lb_parry_off.png"
   }
  ],
- "decision": "빛의 검 확정 → main 합침 f80b5b4 (12/02, main 스킬 모습에 덧입힘)"
+ "decision": "빛의 검 확정 → main 합침 f80b5b4 (12/02, main 스킬 모습에 덧입힘)",
+ "tags": [
+  "스킬"
+ ]
 }

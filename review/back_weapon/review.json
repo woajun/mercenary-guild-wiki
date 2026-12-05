@@ -764,5 +764,8 @@
   }
  ],
  "decision": "보류 (12/03) — 이유: '알아보기 힘들고 멋이 없음' (12/02 폐기 → 보관)",
- "rejected": false
+ "rejected": false,
+ "tags": [
+  "용병 모션"
+ ]
 }

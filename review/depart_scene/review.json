@@ -34,5 +34,8 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/depart_scene_cap.gd (claude/depart-scene 99ed58f, 실제 main.tscn — explore.depart 그대로, --mode=wagon|village)",
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.83",
+ "tags": [
+  "출전·탐험"
+ ]
 }

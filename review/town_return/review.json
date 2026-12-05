@@ -58,5 +58,8 @@
    "branch": "claude/town-return"
   }
  ],
- "decision": "설치 v0.1.90"
+ "decision": "설치 v0.1.90",
+ "tags": [
+  "출전·탐험"
+ ]
 }

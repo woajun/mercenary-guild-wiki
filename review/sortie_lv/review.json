@@ -26,5 +26,8 @@
  "by": "홈 탭 세션",
  "date": "2026-12-05",
  "desc": "커밋 8b532d8 (claude/sortie-lv, main a473e80에서) · 출전 화면 '이번 출전' 얼굴마다 아래 따로 한 줄 'Lv n'(지금 직업 Lv, 얼굴을 가리지 않게) · 비교 기준 = 지금 이어 갈 띠(자동 출발과 같은 띠)의 적정 Lv — 그보다 낮으면 Lv 글자 붉게, 같거나 높으면 흰색 · 얼굴 줄 끝에 '어두운 숲 적정 Lv 10'처럼 무엇과 비교했는지 · 띠 카드는 그대로 · 오류 0",
- "capture_note": "캡처 노트 폴더 sortie_cap.gd (360×640 세로 2배, --fresh --portrait --fullparty --ladderto=web_wood --mixlv: 출전 용병 직업 Lv을 12·10·7·4로, open -g) · 비포 = main a473e80"
+ "capture_note": "캡처 노트 폴더 sortie_cap.gd (360×640 세로 2배, --fresh --portrait --fullparty --ladderto=web_wood --mixlv: 출전 용병 직업 Lv을 12·10·7·4로, open -g) · 비포 = main a473e80",
+ "tags": [
+  "출전·탐험"
+ ]
 }

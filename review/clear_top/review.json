@@ -21,5 +21,9 @@
    "branch": "claude/clear-top"
   }
  ],
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.88"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.88",
+ "tags": [
+  "보상·주머니"
+ ],
+ "replaced": 110
 }

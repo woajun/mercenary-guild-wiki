@@ -26,5 +26,9 @@
    "branch": "claude/eye-align"
   }
  ],
- "decision": "적용 (12/04) — 설치 v0.1.75"
+ "decision": "적용 (12/04) — 설치 v0.1.75",
+ "tags": [
+  "출전·탐험",
+  "화면"
+ ]
 }

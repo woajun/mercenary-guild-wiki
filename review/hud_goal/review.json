@@ -53,5 +53,9 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/hud_goal_cap.gd --mode=tent --mercgod --speed=0 --origin=path --target=orc_hill (비포 claude/place-words · 애프터 claude/hud-goal, 같은 흐름) · ⓪은 같은 흐름에서 띠가 떠 있을 때",
- "decision": "설치 v0.1.90"
+ "decision": "설치 v0.1.90",
+ "tags": [
+  "화면",
+  "출전·탐험"
+ ]
 }

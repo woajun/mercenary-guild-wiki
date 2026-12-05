@@ -31,5 +31,9 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/explore_cap.gd (1번 F랭크 처음, 2번 C랭크 숲길·어두운 숲 다녀옴) · 전 그림은 #30 explore_map 2_later",
- "decision": "안 함 (12/04) — #56 탐험 사다리로 바뀜 (보스 실루엣 방식만 사다리 안개 칸에 씀)"
+ "decision": "안 함 (12/04) — #56 탐험 사다리로 바뀜 (보스 실루엣 방식만 사다리 안개 칸에 씀)",
+ "tags": [
+  "현상금·지도"
+ ],
+ "replaced": 56
 }

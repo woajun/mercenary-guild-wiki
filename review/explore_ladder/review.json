@@ -32,5 +32,9 @@
  "scale": 1,
  "capture_note": "캡처 side-session-notes/ladder_mock_cap.gd (claude/explore-ladder = explore-boss-only + main 최신 위에서, SubViewport에 사다리를 따로 그려 찍음)",
  "updated": "2026-12-04T19:00:00+09:00",
- "decision": "적용 결정 (12/04) — 게임에 만드는 중"
+ "decision": "적용 결정 (12/04) — 게임에 만드는 중",
+ "tags": [
+  "현상금·지도",
+  "출전·탐험"
+ ]
 }

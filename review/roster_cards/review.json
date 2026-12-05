@@ -15,5 +15,8 @@
    "status": "검수 완료"
   }
  ],
- "decision": "12/03 적용 (main df8b05b)"
+ "decision": "12/03 적용 (main df8b05b)",
+ "tags": [
+  "화면"
+ ]
 }

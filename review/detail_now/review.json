@@ -93,5 +93,8 @@
    "status": "검수 완료"
   }
  ],
- "decision": "12/03 → 용병 정보 화면 정리(detail_polish)로 이어짐"
+ "decision": "12/03 → 용병 정보 화면 정리(detail_polish)로 이어짐",
+ "tags": [
+  "화면"
+ ]
 }

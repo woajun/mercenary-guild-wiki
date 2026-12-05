@@ -1,42 +1,45 @@
 {
-  "title": "회오리: 나가며 모으고 돌아오기",
-  "status": "검수 완료",
-  "by": "회오리 세션 (tornado-gather)",
-  "scale": 1,
-  "items": [
-    {
-      "name": "회오리 Lv3 (2칸 나감 · 4바퀴)",
-      "before": "tornado_lv3_before.png",
-      "after": "tornado_lv3_after.png",
-      "desc": "숲 늑대 우두머리 + 늑대 3 · 망치전사 + 방패·궁수·사제 · 세로 전체 화면 게임 1배, 67ms마다 한 장 (비포는 끝난 뒤 마지막 장 되풀이)",
-      "status": "검수 완료",
-      "frames": 40,
-      "fw": 360,
-      "fh": 640,
-      "step": 67,
-      "crop": [
-        0,
-        300
-      ]
-    },
-    {
-      "name": "회오리 Lv5 (3칸 나감 · 끌어오는 범위 1.5배 · 5바퀴)",
-      "before": "tornado_lv5_before.png",
-      "after": "tornado_lv5_after.png",
-      "desc": "같은 장면 Lv5 — 더 멀리 나가 더 많이 모은다 · 게임 1배",
-      "status": "검수 완료",
-      "frames": 47,
-      "fw": 360,
-      "fh": 640,
-      "step": 67,
-      "crop": [
-        0,
-        300
-      ]
-    }
-  ],
-  "desc": "왼쪽 지금(제자리에서 돌며 밀쳐냄) · 오른쪽 바뀐 것(돌며 2~3칸 나가며 바람이 안쪽으로 감겨 적을 모음 → 가장 먼 자리에서 우뚝 멈춰 어지러움 → 뒤로 폴짝 두 번) · 게임 1배 · 실제 속도",
-  "view_scale": 1,
-  "updated": "2026-12-01T22:41:26+09:00",
-  "group": "용병 모션"
+ "title": "회오리: 나가며 모으고 돌아오기",
+ "status": "검수 완료",
+ "by": "회오리 세션 (tornado-gather)",
+ "scale": 1,
+ "items": [
+  {
+   "name": "회오리 Lv3 (2칸 나감 · 4바퀴)",
+   "before": "tornado_lv3_before.png",
+   "after": "tornado_lv3_after.png",
+   "desc": "숲 늑대 우두머리 + 늑대 3 · 망치전사 + 방패·궁수·사제 · 세로 전체 화면 게임 1배, 67ms마다 한 장 (비포는 끝난 뒤 마지막 장 되풀이)",
+   "status": "검수 완료",
+   "frames": 40,
+   "fw": 360,
+   "fh": 640,
+   "step": 67,
+   "crop": [
+    0,
+    300
+   ]
+  },
+  {
+   "name": "회오리 Lv5 (3칸 나감 · 끌어오는 범위 1.5배 · 5바퀴)",
+   "before": "tornado_lv5_before.png",
+   "after": "tornado_lv5_after.png",
+   "desc": "같은 장면 Lv5 — 더 멀리 나가 더 많이 모은다 · 게임 1배",
+   "status": "검수 완료",
+   "frames": 47,
+   "fw": 360,
+   "fh": 640,
+   "step": 67,
+   "crop": [
+    0,
+    300
+   ]
+  }
+ ],
+ "desc": "왼쪽 지금(제자리에서 돌며 밀쳐냄) · 오른쪽 바뀐 것(돌며 2~3칸 나가며 바람이 안쪽으로 감겨 적을 모음 → 가장 먼 자리에서 우뚝 멈춰 어지러움 → 뒤로 폴짝 두 번) · 게임 1배 · 실제 속도",
+ "view_scale": 1,
+ "updated": "2026-12-01T22:41:26+09:00",
+ "group": "용병 모션",
+ "tags": [
+  "스킬"
+ ]
 }

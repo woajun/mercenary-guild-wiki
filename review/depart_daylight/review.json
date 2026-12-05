@@ -21,5 +21,8 @@
    "branch": "claude/depart-daylight-main"
   }
  ],
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.87"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.87",
+ "tags": [
+  "출전·탐험"
+ ]
 }

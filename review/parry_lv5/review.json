@@ -32,5 +32,8 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/parry_cap.gd (늪 히드라 수배지, 검사 혼자 · 모든 스킬 5단계 · 들고 가는 칸 패링, 세 머리 연속 공격 직전에 패링을 손으로 누름 — 자동과 같은 길, 그 순간 앞 0.7초~뒤 1.1초) · 비포 = main 2bc72cd ('i'만)",
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.83",
+ "tags": [
+  "스킬"
+ ]
 }

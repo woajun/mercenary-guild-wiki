@@ -15,5 +15,8 @@
    "status": "검수 완료"
   }
  ],
- "decision": "12/03 C(얼굴) 적용 (main 75e2e6e)"
+ "decision": "12/03 C(얼굴) 적용 (main 75e2e6e)",
+ "tags": [
+  "화면"
+ ]
 }

@@ -33,5 +33,8 @@
  "capture_note": "캡처 side-session-notes/sanctuary_use_cap.gd --bounty=ogre --skiproute --mercgod --portrait --fresh --loadout=w_sanctuary,w_heal,w_pillar --alllv=3 (① --solo=holy_book · ②③ --weapons=big_shield,greatsword,bow,holy_book, ③ --hurt=bow / --full) — 원이 처음 깔리고 0.45초 뒤",
  "view_scale": 1,
  "scale": 1,
- "decision": "설치 v0.1.92"
+ "decision": "설치 v0.1.92",
+ "tags": [
+  "스킬"
+ ]
 }

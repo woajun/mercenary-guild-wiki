@@ -72,5 +72,9 @@
  ],
  "no": 128,
  "branch": "claude/net-arrow",
- "decision": "설치 v0.1.97"
+ "decision": "설치 v0.1.97",
+ "tags": [
+  "스킬",
+  "용병 모션"
+ ]
 }

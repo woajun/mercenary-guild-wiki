@@ -379,5 +379,8 @@
    "status": "검수 완료",
    "branch": "claude/night-boss-2-362b2e"
   }
+ ],
+ "tags": [
+  "몬스터"
  ]
 }

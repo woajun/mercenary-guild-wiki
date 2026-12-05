@@ -31,5 +31,10 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/ladder_cap.gd (파티 S랭크·직업 Lv 20으로 모든 칸이 열리게, 숲길 먼저 깰 수배지 깸. 1번은 창을 잠깐 360×1440으로 늘려 사다리 전체)",
- "decision": "적용 (12/04) — 설치 v0.1.78 (해 보면서 고침)"
+ "decision": "적용 (12/04) — 설치 v0.1.78 (해 보면서 고침)",
+ "tags": [
+  "현상금·지도",
+  "출전·탐험"
+ ],
+ "replaced": 29
 }

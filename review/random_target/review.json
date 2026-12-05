@@ -23,5 +23,8 @@
   }
  ],
  "branch": "claude/random-target",
- "decision": "적용 (12/03) — 설치 v0.1.73"
+ "decision": "적용 (12/03) — 설치 v0.1.73",
+ "tags": [
+  "전투"
+ ]
 }

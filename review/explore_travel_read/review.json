@@ -32,5 +32,10 @@
  "scale": 1,
  "capture_note": "캡처 side-session-notes/travel_mock_cap.gd (explore-boss-only 위에서, 안마다 두 장을 옆으로 붙임)",
  "decision": "안 함 (12/04) — 탐험 사다리로 바뀜 (안 C 오른쪽 지그재그 칸을 바탕으로 #56 explore_ladder)",
- "updated": "2026-12-04T18:00:00+09:00"
+ "updated": "2026-12-04T18:00:00+09:00",
+ "tags": [
+  "현상금·지도",
+  "출전·탐험"
+ ],
+ "replaced": 56
 }

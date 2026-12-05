@@ -38,5 +38,9 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/place_banner_cap.gd --mode=tent --mercgod --speed=1 (실제 게임 4명, 숲길 전초기지 → 오크 주둔지)",
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.89 · 글은 #place_words로 바꾸는 중"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.89 · 글은 #place_words로 바꾸는 중",
+ "tags": [
+  "현상금·지도",
+  "출전·탐험"
+ ]
 }

@@ -48,5 +48,9 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/ladder_game_cap.gd (claude/ladder-game 4714d9d, 실제 main.tscn — 진행은 bounty_done만 채움, 파티 4명 C·D·E·E)",
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.83"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.83",
+ "tags": [
+  "현상금·지도",
+  "출전·탐험"
+ ]
 }

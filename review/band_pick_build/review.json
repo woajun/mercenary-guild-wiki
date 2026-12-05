@@ -41,5 +41,9 @@
  "capture_note": "캡처 side-session-notes/band_pick_cap.gd --go=<띠> --fresh (저장 안 씀), before는 route-groups 사다리 · ④ --ladderto=twin_pass --trialc (0번 용병 C 신청)",
  "view_scale": 1,
  "scale": 1,
- "decision": "설치 v0.1.93"
+ "decision": "설치 v0.1.93",
+ "tags": [
+  "출전·탐험",
+  "현상금·지도"
+ ]
 }

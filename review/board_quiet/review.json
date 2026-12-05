@@ -34,5 +34,8 @@
    "branch": "claude/board-quiet"
   }
  ],
- "decision": "적용 (12/04) — main 합침, 설치 v0.1.88"
+ "decision": "적용 (12/04) — main 합침, 설치 v0.1.88",
+ "tags": [
+  "화면"
+ ]
 }

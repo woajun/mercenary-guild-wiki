@@ -31,5 +31,9 @@
  "view_scale": 1,
  "scale": 1,
  "capture_note": "캡처 side-session-notes/chain_cap.gd (파티 B랭크, 1번은 창을 360×1400으로 늘려 사다리 전체)",
- "decision": "12/04 — 사슬 구조는 좋음, 칸을 지명으로 바꿔 탐험 지도(#새 묶음 explore_map)로 이어 만듦"
+ "decision": "12/04 — 사슬 구조는 좋음, 칸을 지명으로 바꿔 탐험 지도(#새 묶음 explore_map)로 이어 만듦",
+ "tags": [
+  "현상금·지도"
+ ],
+ "replaced": 30
 }

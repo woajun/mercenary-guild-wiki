@@ -1938,5 +1938,8 @@
    "branch": "claude/night-normals-fix-968e03",
    "commit": "5751ce4"
   }
+ ],
+ "tags": [
+  "몬스터"
  ]
 }

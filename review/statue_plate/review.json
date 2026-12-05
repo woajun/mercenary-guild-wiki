@@ -21,5 +21,8 @@
    "branch": "claude/statue-plate"
   }
  ],
- "decision": "설치 v0.1.90"
+ "decision": "설치 v0.1.90",
+ "tags": [
+  "화면"
+ ]
 }
