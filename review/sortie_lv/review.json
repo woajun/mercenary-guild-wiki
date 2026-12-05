@@ -1,18 +1,37 @@
 {
- "title": "출전 화면: 이번 출전 용병 얼굴에 Lv 표시",
+ "title": "출발 전 Lv 경고 — 평균 Lv이 낮을 때만 '위험해요' 창",
  "status": "검수 대기",
  "branch": "claude/sortie-lv",
- "ask": "Lv가 한눈에 읽히는지 · 띠 권장 Lv과 비교가 되는지",
+ "ask": "이 정도 경고면 충분한가요?",
  "items": [
   {
-   "name": "① 출전 화면 — 이번 출전 얼굴 아래 Lv (적정 Lv 10: 12·10 흰색 · 7·4 붉게)",
+   "name": "① 평균 낮을 때 — '위험해요' 창 (평균 8.2 < 적정 10)",
+   "after": "warn_low.png",
+   "status": "검수 대기",
+   "branch": "claude/sortie-lv",
+   "desc": "얼굴마다 Lv(낮으면 붉게) · '어두운 숲 적정 Lv 10' · [출발] [다시 고르기]\n[다시 고르기] = 창·출전 화면 닫고 홈 출전 칸으로"
+  },
+  {
+   "name": "①b 창 확대",
+   "after": "warn_zoom.png",
+   "status": "검수 대기",
+   "branch": "claude/sortie-lv"
+  },
+  {
+   "name": "② 평균 충분할 때 — 창 없이 바로 출발",
+   "status": "검수 대기",
+   "branch": "claude/sortie-lv",
+   "desc": "확인: 모두 Lv 12(평균 12 ≥ 적정 10) → 로그 '[lvwarn] 평균 Lv 12.0 · 적정 Lv 10 → 바로 출발', 창 없음, 바로 걸어 나감(상태 march)"
+  },
+  {
+   "name": "(앞 검수) ① 출전 화면 — 이번 출전 얼굴 아래 Lv (적정 Lv 10: 12·10 흰색 · 7·4 붉게)",
    "before": "sortie_before.png",
    "after": "sortie_after.png",
    "status": "검수 대기",
    "branch": "claude/sortie-lv"
   },
   {
-   "name": "② 위 확대 (2배)",
+   "name": "(앞 검수) ② 위 확대 (2배)",
    "before": "top_before.png",
    "after": "top_after.png",
    "status": "검수 대기",
@@ -25,7 +44,7 @@
  "group": "기능·화면",
  "by": "홈 탭 세션",
  "date": "2026-12-05",
- "desc": "커밋 8b532d8 (claude/sortie-lv, main a473e80에서) · 출전 화면 '이번 출전' 얼굴마다 아래 따로 한 줄 'Lv n'(지금 직업 Lv, 얼굴을 가리지 않게) · 비교 기준 = 지금 이어 갈 띠(자동 출발과 같은 띠)의 적정 Lv — 그보다 낮으면 Lv 글자 붉게, 같거나 높으면 흰색 · 얼굴 줄 끝에 '어두운 숲 적정 Lv 10'처럼 무엇과 비교했는지 · 띠 카드는 그대로 · 오류 0",
+ "desc": "[출발]은 그대로 바로 출발. 이번 출전 평균 직업 Lv이 띠 적정 Lv보다 낮을 때만 창 한 번. 출전 화면 얼굴 Lv 표시는 그대로.",
  "capture_note": "캡처 노트 폴더 sortie_cap.gd (360×640 세로 2배, --fresh --portrait --fullparty --ladderto=web_wood --mixlv: 출전 용병 직업 Lv을 12·10·7·4로, open -g) · 비포 = main a473e80",
  "tags": [
   "출전·탐험"
