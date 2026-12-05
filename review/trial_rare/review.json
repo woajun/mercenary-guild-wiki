@@ -1,6 +1,6 @@
 {
   "title": "승급전 보스 = 그 띠의 랜덤 보스 (관문 자리에 확정)",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/c-gate-cyclops",
   "no": 158,
   "ask": "승급전 = 랜덤 보스 — 이렇게 괜찮은가요?",
@@ -18,7 +18,7 @@
       "name": "① 띠 카드 E·C — 평소 (승급전 없음)",
       "before": "cards_before.png",
       "after": "cards_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/c-gate-cyclops",
       "desc": "카드는 같아 보임 — 카드엔 랜덤 보스와 확률만 나오고 어느 칸에 나오는지는 안 보임\n바뀐 건 나오는 칸: 중간 칸에서는 안 나오고, 띠 마지막(관문)에서 관문 대신 가끔"
     },
@@ -26,7 +26,7 @@
       "name": "② 승급전 신청자 출전 — D 카드",
       "before": "dcard_before.png",
       "after": "dcard_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/c-gate-cyclops",
       "desc": "비포: 확정 보스 숲 트롤에 금테(승급전)\n애프터: 랜덤 보스 칸에 '거미 여왕 · 승급전 확정'\nE 카드는 신청자가 여관에 있어(출전 안 함) 평소처럼 ???"
     },
@@ -34,10 +34,11 @@
       "name": "③ 관문 자리(트롤 다리)에 나온 승급전 보스",
       "before": "gate_before.png",
       "after": "gate_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/c-gate-cyclops",
       "desc": "비포: 발밑 '★승급전 · 숲 트롤'\n애프터: 관문 보스 대신 '★승급전 · 거미 여왕'\n세기는 지금 몬스터 수치로 대충 맞춤 — 밸런스 검증 안 함"
     }
   ],
-  "replaced": 170
+  "replaced": 170,
+  "decision": "#170 승급 증표로 바뀜 (12/06) — 이 브랜치는 합치지 않음"
 }

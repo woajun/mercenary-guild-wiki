@@ -1,6 +1,6 @@
 {
   "title": "승급전: 쓰러지거나 후퇴·전멸이면 실패 — [마을로]로 끝나야 통과",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/trial-alive",
   "no": 157,
   "ask": "쓰러지면 실패 — 표시가 분명한가요?",
@@ -17,30 +17,31 @@
       "name": "① 탐험 종료 — 신청자 둘(D 둘) 중 하나는 쓰러진 채 숲 트롤을 잡음",
       "before": "team_before.png",
       "after": "team_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/trial-alive",
       "desc": "비포: 둘 다 '승급전 통과'\n애프터: 산 쪽 붉은 '승급전 통과' · 쓰러진 쪽 흐린 회색 '승급전 실패' + '쓰러져 실패 / 다음에 다시'\n전투 기록 한 줄: '두리: 쓰러져 승급전 실패 — 다음에 다시'"
     },
     {
       "name": "①b 보스를 잡은 뒤 후퇴로 끝남 — 둘 다 실패",
       "after": "retreat_team.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/trial-alive",
       "desc": "산 쪽 '후퇴해서 실패 / 다음에 다시' · 쓰러진 쪽 '쓰러져 실패 / 다음에 다시'\n기록 줄: '○○: 후퇴해서 승급전 실패 — 다음에 다시' (전멸이면 '전멸해서')\n그림은 D 숲 트롤로 억지로 후퇴시킨 장면 — 지금 코드에서 C 사이클롭스는 이미 관문 자리(랜덤 15%)라 잡으면 [마을로]뿐, 실제로는 보스 뒤 남은 몬스터에게 전멸할 때 해당"
     },
     {
       "name": "①c 후퇴 전체 화면",
       "after": "retreat_end.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/trial-alive"
     },
     {
       "name": "② 전체 화면",
       "before": "end_before.png",
       "after": "end_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/trial-alive"
     }
   ],
-  "replaced": 170
+  "replaced": 170,
+  "decision": "#170 승급 증표로 바뀜 (12/06) — 이 브랜치는 합치지 않음"
 }
