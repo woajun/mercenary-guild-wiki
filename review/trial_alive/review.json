@@ -1,0 +1,32 @@
+{
+ "title": "승급전: 쓰러지면 실패 — 살아 있는 신청자만 통과",
+ "status": "검수 대기",
+ "branch": "claude/trial-alive",
+ "no": 157,
+ "ask": "쓰러지면 실패 — 표시가 분명한가요?",
+ "tags": [
+  "성장·랭크"
+ ],
+ "short": "승급전 쓰러지면 실패",
+ "group": "기능·화면",
+ "by": "홈 탭 세션",
+ "date": "2026-12-05",
+ "desc": "지정 보스가 쓰러지는 순간 살아 있는 신청자만 통과. 쓰러져 있던 신청자는 실패 — 신청은 남아 다음에 다시, 승급비 다시 안 냄. 커밋 1d007b2",
+ "items": [
+  {
+   "name": "① 탐험 종료 — 신청자 둘(D 둘) 중 하나는 쓰러진 채 숲 트롤을 잡음",
+   "before": "team_before.png",
+   "after": "team_after.png",
+   "status": "검수 대기",
+   "branch": "claude/trial-alive",
+   "desc": "비포: 둘 다 '승급전 통과'\n애프터: 산 쪽 붉은 '승급전 통과' · 쓰러진 쪽 흐린 회색 '승급전 실패' + '쓰러져 실패 / 다음에 다시'\n전투 기록 한 줄: '두리: 쓰러져 승급전 실패 — 다음에 다시'"
+  },
+  {
+   "name": "② 전체 화면",
+   "before": "end_before.png",
+   "after": "end_after.png",
+   "status": "검수 대기",
+   "branch": "claude/trial-alive"
+  }
+ ]
+}
