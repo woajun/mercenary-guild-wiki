@@ -1,39 +1,39 @@
 {
- "short": "거대화 유니크",
- "group": "용병 스킬",
- "status": "검수 대기",
- "by": "unique-touch",
- "branch": "claude/unique-touch-55db1a",
- "updated": "2026-12-02T13:00:00+09:00",
- "title": "방패전사 · 거대화 (유니크로 올림, 수치 올림)",
- "desc": "커밋 9c554af (claude/unique-touch-55db1a) · 왼쪽 main f416be9 · 오른쪽 이 브랜치 · 실제 사냥(숲 트롤 수배지, 직업 Lv 20 = 거대화 Lv5) · 거대화가 다 커진 순간 · 화면 360×640 게임 1배",
- "capture_note": "side-session-notes/giant_cap.gd: open -g -n -W -a Godot --position 4000,4000 (창 unfocusable) -- --portrait --bounty=troll --skiproute --mercgod --joblv=20 --weapons=big_shield,bow,dual_blades,holy_book. 방패전사 giant_t가 켜지고 40프레임 뒤 한 장. 확대는 x60~260·y150~270을 2배로. 용병 모습은 실행마다 무작위",
- "view_scale": 1,
- "scale": 1,
- "items": [
-  {
-   "name": "수치",
-   "status": "검수 완료",
-   "desc": "SkillData rarity: unique = 메테오·소생·그림자 난무·에로우레인·거대화·은신, rare = 정조준 (쓰는 규칙은 모두 같음 — 자동)\n거대화 (Lv1 → Lv3 → Lv5, 오름 폭은 옛 비율 그대로)\n• 몸 1.5배 → 1.8배\n• 시간 6초 → 8초\n• 받는 피해 감소 30/35/40% → 55/64/73%\n• 쿨 24/22/20초 → 35/32/29초\n은신 수치는 그대로"
-  },
-  {
-   "name": "거대화 다 커진 모습",
-   "before": "giant_before.png",
-   "after": "giant_after.png",
-   "status": "검수 완료",
-   "desc": "맨 앞 방패전사. 왼쪽 1.5배 · 오른쪽 1.8배"
-  },
-  {
-   "name": "거대화 확대 (2배)",
-   "before": "giant_before_zoom.png",
-   "after": "giant_after_zoom.png",
-   "status": "검수 완료",
-   "view_scale": 2,
-   "desc": "같은 장면을 잘라 2배로"
-  }
- ],
- "decision": "거대화 유니크 확정 → main 합침 d6472ab (12/02)",
- "tags": [
-  "스킬"
- ]
+  "short": "거대화 유니크",
+  "group": "용병 스킬",
+  "status": "검수 완료",
+  "by": "unique-touch",
+  "branch": "claude/unique-touch-55db1a",
+  "updated": "2026-12-02T13:00:00+09:00",
+  "title": "방패전사 · 거대화 (유니크로 올림, 수치 올림)",
+  "desc": "커밋 9c554af (claude/unique-touch-55db1a) · 왼쪽 main f416be9 · 오른쪽 이 브랜치 · 실제 사냥(숲 트롤 수배지, 직업 Lv 20 = 거대화 Lv5) · 거대화가 다 커진 순간 · 화면 360×640 게임 1배",
+  "capture_note": "side-session-notes/giant_cap.gd: open -g -n -W -a Godot --position 4000,4000 (창 unfocusable) -- --portrait --bounty=troll --skiproute --mercgod --joblv=20 --weapons=big_shield,bow,dual_blades,holy_book. 방패전사 giant_t가 켜지고 40프레임 뒤 한 장. 확대는 x60~260·y150~270을 2배로. 용병 모습은 실행마다 무작위",
+  "view_scale": 1,
+  "scale": 1,
+  "items": [
+    {
+      "name": "수치",
+      "status": "검수 완료",
+      "desc": "SkillData rarity: unique = 메테오·소생·그림자 난무·에로우레인·거대화·은신, rare = 정조준 (쓰는 규칙은 모두 같음 — 자동)\n거대화 (Lv1 → Lv3 → Lv5, 오름 폭은 옛 비율 그대로)\n• 몸 1.5배 → 1.8배\n• 시간 6초 → 8초\n• 받는 피해 감소 30/35/40% → 55/64/73%\n• 쿨 24/22/20초 → 35/32/29초\n은신 수치는 그대로"
+    },
+    {
+      "name": "거대화 다 커진 모습",
+      "before": "giant_before.png",
+      "after": "giant_after.png",
+      "status": "검수 완료",
+      "desc": "맨 앞 방패전사. 왼쪽 1.5배 · 오른쪽 1.8배"
+    },
+    {
+      "name": "거대화 확대 (2배)",
+      "before": "giant_before_zoom.png",
+      "after": "giant_after_zoom.png",
+      "status": "검수 완료",
+      "view_scale": 2,
+      "desc": "같은 장면을 잘라 2배로"
+    }
+  ],
+  "decision": "거대화 유니크 확정 → main 합침 d6472ab (12/02)",
+  "tags": [
+    "스킬"
+  ]
 }

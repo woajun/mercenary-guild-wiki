@@ -1,136 +1,136 @@
 {
- "title": "수배지 안 A 추가 검수: 모습 숨기기 · 가는 길 거리",
- "short": "수배지+",
- "group": "기능·화면",
- "status": "검수 대기",
- "by": "수배지 마무리 세션",
- "desc": "실제 게임 화면 · 세로 360×640 · 게임 1배 · 브랜치 claude/poster-a-14bf6b (확정 2d14fac) · --posterhide=eye|fog · --posterdist=word|icon. 상태: 기술 첫째·약점 공개, 실패 1",
- "note": "사용자: 높은 등급은 모습을 숨겨 상상력 자극, 소요 시간은 숫자 대신 말로",
- "view_scale": 1,
- "scale": 1,
- "items": [
-  {
-   "name": "요약 · 안 설명 · 제안",
-   "status": "검수 완료",
-   "desc": "사용자 결정: 실루엣 + 눈으로 확정, 가는 길은 글자로 확정, 숨긴 수배지에서는 약점·기술도 숨김 (2d14fac)\n\n모습 숨기기 (높은 랭크 수배지)\n· (가) 실루엣 + 눈: 몸은 검은 윤곽 한 색, 눈 자리만 노랗게 빛남 (눈 칸 + 한 겹 흐린 빛, 계단식). 눈 자리는 대상마다 적어야 함 (지금은 세 대상만)\n· (나) 안개 속 형체: 몸을 회색 안개 색으로, 3줄마다 한 칸 걸러 비워 성긴 점 + 발밑·허리·머리 높이에 들쭉날쭉한 안개 띠 (움직이지 않음, 보간 없음)\n· 제안: B랭크 이상이고 아직 한 번도 잡지 않은 수배지만 숨김. 처음 잡으면 그 수배지 그림이 드러남 (bounty_done). 이름·랭크·보상은 보임 (무엇을 잡으러 가는지는 알아야 함)\n· 캡처는 비교하려고 세 장 모두 숨김(--posterhide=…:all). 제안 규칙이면 숲 트롤 D는 그대로 보임. 그리폰은 데이터상 A랭크\n\n가는 길 거리 (분·초 숫자 없음)\n· data/bounty_routes.json len(= RouteStrip.SECONDS 짧음 8·보통 15·긺 25·가장 긺 40초)을 그대로 씀\n· (글자) 랭크·보상 줄 끝에 '가까운 길 / 조금 먼 길 / 먼 길 / 아주 먼 길'\n· (아이콘) 같은 자리에 도트 발자국 1~4쌍 (누르고 있으면 같은 말 툴팁)\n\n알게 된 것: 그리폰은 안 A 그림 칸에서 1배로 작게 나옴 (몸 크기 데이터가 그림보다 커서 2배가 안 맞음) — 이 검수와 별개"
-  },
-  {
-   "name": "(가) 실루엣 + 눈 · 숲 트롤 D",
-   "before": "a_troll.png",
-   "after": "eye_troll.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
-  },
-  {
-   "name": "(가) 실루엣 + 눈 · 그리폰 A",
-   "before": "a_griffon.png",
-   "after": "eye_griffon.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
-  },
-  {
-   "name": "(가) 실루엣 + 눈 · 레드 드래곤 S",
-   "before": "a_green_dragon.png",
-   "after": "eye_green_dragon.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
-  },
-  {
-   "name": "(나) 안개 속 형체 · 숲 트롤 D",
-   "before": "a_troll.png",
-   "after": "fog_troll.png",
-   "status": "반려",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
-  },
-  {
-   "name": "(나) 안개 속 형체 · 그리폰 A",
-   "before": "a_griffon.png",
-   "after": "fog_griffon.png",
-   "status": "반려",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
-  },
-  {
-   "name": "(나) 안개 속 형체 · 레드 드래곤 S",
-   "before": "a_green_dragon.png",
-   "after": "fog_green_dragon.png",
-   "status": "반려",
-   "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
-  },
-  {
-   "name": "가는 길 거리 · 숲 트롤 D (길 보통)",
-   "before": "word_troll.png",
-   "after": "icon_troll.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 글자 '조금 먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
-  },
-  {
-   "name": "가는 길 거리 · 그리폰 A (길 긺)",
-   "before": "word_griffon.png",
-   "after": "icon_griffon.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 글자 '먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
-  },
-  {
-   "name": "가는 길 거리 · 레드 드래곤 S (길 가장 긺)",
-   "before": "word_green_dragon.png",
-   "after": "icon_green_dragon.png",
-   "status": "검수 완료",
-   "desc": "왼쪽 글자 '아주 먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
-  },
-  {
-   "name": "숨긴 수배지 · 그리폰 A → 처음 잡은 뒤",
-   "before": "hid_griffon.png",
-   "after": "rev_griffon.png",
-   "status": "검수 완료",
-   "desc": "2d14fac · 왼쪽 아직 못 잡음: 실루엣 + 눈, 기술·약점 ??? · 오른쪽 처음 잡은 뒤: 그림·기술·약점이 드러남 (공개 규칙대로). 이름·랭크·보상·가는 길은 늘 보임 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "숨긴 수배지 · 레드 드래곤 S → 처음 잡은 뒤",
-   "before": "hid_green_dragon.png",
-   "after": "rev_green_dragon.png",
-   "status": "검수 완료",
-   "desc": "2d14fac · 왼쪽 아직 못 잡음 · 오른쪽 처음 잡은 뒤 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "숨기지 않는 수배지 · 숲 트롤 D (가는 길 글자)",
-   "before": "a_troll.png",
-   "after": "rev_troll.png",
-   "status": "검수 완료",
-   "desc": "2d14fac · D랭크는 숨기지 않음. 오른쪽 = 확정판 (랭크·보상 줄 끝 '조금 먼 길') — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "숨긴 수배지 · 나머지 B 이상 대상 눈 자리 (늑대인간 B · 고대 엔트 B · 바실리스크 A)",
-   "before": "hid_werewolf.png",
-   "after": "hid_ancient_ent.png",
-   "ref": "hid_basilisk.png",
-   "status": "검수 완료",
-   "desc": "2d14fac · 대상마다 눈 자리를 적음 (wanted_screen.EYES) — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "숨긴 수배지 · 늪 히드라 A · 고대 골렘 A",
-   "before": "hid_swamp_hydra.png",
-   "after": "hid_ancient_golem.png",
-   "status": "검수 완료",
-   "desc": "2d14fac · 히드라는 머리 셋의 눈, 골렘은 눈 틈 두 줄이 빛남 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "선배 헌터 한마디 · 그리폰 A (숨김 → 처음 잡은 뒤)",
-   "before": "hint_hid_griffon.png",
-   "after": "hint_rev_griffon.png",
-   "status": "검수 완료",
-   "desc": "c9f3cb6 · 왼쪽 아직 못 잡음: 기술·약점 ??? 자리에 작은 얼굴 + '선배 헌터' + 한 줄 · 오른쪽 처음 잡은 뒤: 기술·약점이 드러나고 한마디는 약점 아래 작게. 문장은 BountyData hint (B 이상 7종). 길드 공략 한 줄(실패 뒤)은 그대로 — 지금 안 A 수배지에는 보이지 않음 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  },
-  {
-   "name": "선배 헌터 한마디 · 레드 드래곤 S (숨김 → 처음 잡은 뒤)",
-   "before": "hint_hid_green_dragon.png",
-   "after": "hint_rev_green_dragon.png",
-   "status": "검수 완료",
-   "desc": "c9f3cb6 · '불 뿜는다. 뜨겁다. 얼음 챙겨라.' — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
-  }
- ],
- "decision": "수배지+ 확정 (실루엣·거리 글자·선배 한마디, 약점 칸·긴 글 없앰) → main 합침 b0014d6 (12/02)",
- "ask": "숨긴 수배지(실루엣·노란 눈·선배 헌터 한마디)와 처음 잡은 뒤 드러난 모습, 나머지 B 이상 대상의 눈 자리가 괜찮은지 → '적용' 또는 고칠 점",
- "tags": [
-  "현상금·지도"
- ]
+  "title": "수배지 안 A 추가 검수: 모습 숨기기 · 가는 길 거리",
+  "short": "수배지+",
+  "group": "기능·화면",
+  "status": "검수 완료",
+  "by": "수배지 마무리 세션",
+  "desc": "실제 게임 화면 · 세로 360×640 · 게임 1배 · 브랜치 claude/poster-a-14bf6b (확정 2d14fac) · --posterhide=eye|fog · --posterdist=word|icon. 상태: 기술 첫째·약점 공개, 실패 1",
+  "note": "사용자: 높은 등급은 모습을 숨겨 상상력 자극, 소요 시간은 숫자 대신 말로",
+  "view_scale": 1,
+  "scale": 1,
+  "items": [
+    {
+      "name": "요약 · 안 설명 · 제안",
+      "status": "검수 완료",
+      "desc": "사용자 결정: 실루엣 + 눈으로 확정, 가는 길은 글자로 확정, 숨긴 수배지에서는 약점·기술도 숨김 (2d14fac)\n\n모습 숨기기 (높은 랭크 수배지)\n· (가) 실루엣 + 눈: 몸은 검은 윤곽 한 색, 눈 자리만 노랗게 빛남 (눈 칸 + 한 겹 흐린 빛, 계단식). 눈 자리는 대상마다 적어야 함 (지금은 세 대상만)\n· (나) 안개 속 형체: 몸을 회색 안개 색으로, 3줄마다 한 칸 걸러 비워 성긴 점 + 발밑·허리·머리 높이에 들쭉날쭉한 안개 띠 (움직이지 않음, 보간 없음)\n· 제안: B랭크 이상이고 아직 한 번도 잡지 않은 수배지만 숨김. 처음 잡으면 그 수배지 그림이 드러남 (bounty_done). 이름·랭크·보상은 보임 (무엇을 잡으러 가는지는 알아야 함)\n· 캡처는 비교하려고 세 장 모두 숨김(--posterhide=…:all). 제안 규칙이면 숲 트롤 D는 그대로 보임. 그리폰은 데이터상 A랭크\n\n가는 길 거리 (분·초 숫자 없음)\n· data/bounty_routes.json len(= RouteStrip.SECONDS 짧음 8·보통 15·긺 25·가장 긺 40초)을 그대로 씀\n· (글자) 랭크·보상 줄 끝에 '가까운 길 / 조금 먼 길 / 먼 길 / 아주 먼 길'\n· (아이콘) 같은 자리에 도트 발자국 1~4쌍 (누르고 있으면 같은 말 툴팁)\n\n알게 된 것: 그리폰은 안 A 그림 칸에서 1배로 작게 나옴 (몸 크기 데이터가 그림보다 커서 2배가 안 맞음) — 이 검수와 별개"
+    },
+    {
+      "name": "(가) 실루엣 + 눈 · 숲 트롤 D",
+      "before": "a_troll.png",
+      "after": "eye_troll.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
+    },
+    {
+      "name": "(가) 실루엣 + 눈 · 그리폰 A",
+      "before": "a_griffon.png",
+      "after": "eye_griffon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
+    },
+    {
+      "name": "(가) 실루엣 + 눈 · 레드 드래곤 S",
+      "before": "a_green_dragon.png",
+      "after": "eye_green_dragon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (가) — 확정 (2d14fac)"
+    },
+    {
+      "name": "(나) 안개 속 형체 · 숲 트롤 D",
+      "before": "a_troll.png",
+      "after": "fog_troll.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
+    },
+    {
+      "name": "(나) 안개 속 형체 · 그리폰 A",
+      "before": "a_griffon.png",
+      "after": "fog_griffon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
+    },
+    {
+      "name": "(나) 안개 속 형체 · 레드 드래곤 S",
+      "before": "a_green_dragon.png",
+      "after": "fog_green_dragon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 안 A 그대로 · 오른쪽 숨김 (나) — 반려 (실루엣으로 확정)"
+    },
+    {
+      "name": "가는 길 거리 · 숲 트롤 D (길 보통)",
+      "before": "word_troll.png",
+      "after": "icon_troll.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 글자 '조금 먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
+    },
+    {
+      "name": "가는 길 거리 · 그리폰 A (길 긺)",
+      "before": "word_griffon.png",
+      "after": "icon_griffon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 글자 '먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
+    },
+    {
+      "name": "가는 길 거리 · 레드 드래곤 S (길 가장 긺)",
+      "before": "word_green_dragon.png",
+      "after": "icon_green_dragon.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 글자 '아주 먼 길' · 오른쪽 발자국 아이콘 — 글자로 확정 (2d14fac)"
+    },
+    {
+      "name": "숨긴 수배지 · 그리폰 A → 처음 잡은 뒤",
+      "before": "hid_griffon.png",
+      "after": "rev_griffon.png",
+      "status": "검수 완료",
+      "desc": "2d14fac · 왼쪽 아직 못 잡음: 실루엣 + 눈, 기술·약점 ??? · 오른쪽 처음 잡은 뒤: 그림·기술·약점이 드러남 (공개 규칙대로). 이름·랭크·보상·가는 길은 늘 보임 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "숨긴 수배지 · 레드 드래곤 S → 처음 잡은 뒤",
+      "before": "hid_green_dragon.png",
+      "after": "rev_green_dragon.png",
+      "status": "검수 완료",
+      "desc": "2d14fac · 왼쪽 아직 못 잡음 · 오른쪽 처음 잡은 뒤 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "숨기지 않는 수배지 · 숲 트롤 D (가는 길 글자)",
+      "before": "a_troll.png",
+      "after": "rev_troll.png",
+      "status": "검수 완료",
+      "desc": "2d14fac · D랭크는 숨기지 않음. 오른쪽 = 확정판 (랭크·보상 줄 끝 '조금 먼 길') — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "숨긴 수배지 · 나머지 B 이상 대상 눈 자리 (늑대인간 B · 고대 엔트 B · 바실리스크 A)",
+      "before": "hid_werewolf.png",
+      "after": "hid_ancient_ent.png",
+      "ref": "hid_basilisk.png",
+      "status": "검수 완료",
+      "desc": "2d14fac · 대상마다 눈 자리를 적음 (wanted_screen.EYES) — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "숨긴 수배지 · 늪 히드라 A · 고대 골렘 A",
+      "before": "hid_swamp_hydra.png",
+      "after": "hid_ancient_golem.png",
+      "status": "검수 완료",
+      "desc": "2d14fac · 히드라는 머리 셋의 눈, 골렘은 눈 틈 두 줄이 빛남 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "선배 헌터 한마디 · 그리폰 A (숨김 → 처음 잡은 뒤)",
+      "before": "hint_hid_griffon.png",
+      "after": "hint_rev_griffon.png",
+      "status": "검수 완료",
+      "desc": "c9f3cb6 · 왼쪽 아직 못 잡음: 기술·약점 ??? 자리에 작은 얼굴 + '선배 헌터' + 한 줄 · 오른쪽 처음 잡은 뒤: 기술·약점이 드러나고 한마디는 약점 아래 작게. 문장은 BountyData hint (B 이상 7종). 길드 공략 한 줄(실패 뒤)은 그대로 — 지금 안 A 수배지에는 보이지 않음 — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    },
+    {
+      "name": "선배 헌터 한마디 · 레드 드래곤 S (숨김 → 처음 잡은 뒤)",
+      "before": "hint_hid_green_dragon.png",
+      "after": "hint_rev_green_dragon.png",
+      "status": "검수 완료",
+      "desc": "c9f3cb6 · '불 뿜는다. 뜨겁다. 얼음 챙겨라.' — 캡처를 적용판으로 바꿈 (fe0d7d0: 긴 글·약점 칸 없음, 기술 줄 + 선배 한마디 + 길드 공략)"
+    }
+  ],
+  "decision": "수배지+ 확정 (실루엣·거리 글자·선배 한마디, 약점 칸·긴 글 없앰) → main 합침 b0014d6 (12/02)",
+  "ask": "숨긴 수배지(실루엣·노란 눈·선배 헌터 한마디)와 처음 잡은 뒤 드러난 모습, 나머지 B 이상 대상의 눈 자리가 괜찮은지 → '적용' 또는 고칠 점",
+  "tags": [
+    "현상금·지도"
+  ]
 }
