@@ -1,11 +1,30 @@
 {
   "title": "스킬 i 창: 쿨 한 줄 고정",
-  "status": "수정 중",
+  "status": "검수 대기",
   "branch": "claude/skill-cd-line",
   "tags": [
     "스킬"
   ],
   "ask": "모든 스킬 i 창 이름 아래 '쿨 n초'가 같은 자리에 보이나?",
-  "items": [],
+  "items": [
+    {
+      "name": "① 십자베기 — 이름 바로 아래 '쿨 5초' (용병 없이 보던 쿨이 이제 보임)",
+      "after": "cd_whirl.png",
+      "status": "검수 대기",
+      "desc": "--demo=detail --detailweapon=greatsword, 스킬 i"
+    },
+    {
+      "name": "② 기본기 베기 — 같은 자리에 '공격 간격 3초'",
+      "after": "cd_basic.png",
+      "status": "검수 대기",
+      "desc": "기본기(무기 스킬 0번)는 쿨 대신 공격 간격"
+    },
+    {
+      "name": "③ 마나 흐름이 있는 용병 — 십자베기 '쿨 4.5초' (용병 실제 값)",
+      "after": "cd_manaflow.png",
+      "status": "검수 대기",
+      "desc": "--pasjobs=all:12, Unit.cd_mult(직업 특성·종족·마나 흐름) · 설명 글의 'n초마다'·'· 쿨 n초'는 뺌, 캐스팅 시간은 그대로"
+    }
+  ],
   "no": 180
 }
