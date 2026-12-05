@@ -1,8 +1,16 @@
 {
- "title": "용병 카드에서 무기 이름(룬 전쟁망치·성서 등) 빼기",
- "status": "수정 중",
+ "title": "용병 카드: 무기 이름 빼기 (직업 이름만)",
+ "status": "검수 대기",
  "branch": "claude/no-weapon-name",
- "ask": "무기 이름 없이도 카드가 허전하지 않은지",
- "items": [],
- "no": 152
+ "ask": "무기 이름이 빠진 카드가 어색하지 않은지",
+ "items": [
+  {
+   "name": "영입 목록 카드",
+   "before": "nw_before.png",
+   "after": "nw_after.png",
+   "desc": "직업 줄 '망치전사 · 룬 전쟁망치' → '망치전사'. 직업 아이콘·줄 높이는 그대로."
+  }
+ ],
+ "desc": "무기 이름이 보이던 곳은 영입(구직자) 카드 직업 줄 하나뿐이라 거기서 뺌(용병 정보·용병단 카드엔 원래 없음). 전투 카드 정보 툴팁도 직업만. 승급 보상 창의 'C급 ○○'(새 무기 자체를 보여 주는 칸)은 그대로. 커밋 e6ae2e1 (claude/no-weapon-name).",
+ "capture_note": "--demo=guild --hallrecruit --portrait (MP_SHOTS) hr_2_list — 구직자는 실행마다 무작위"
 }
