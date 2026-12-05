@@ -1,6 +1,6 @@
 {
   "title": "Lv8 패시브 한 패시브 = 한 효과",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/passive-one",
   "tags": [
     "스킬"
@@ -10,13 +10,13 @@
     {
       "name": "① 용병 정보 패시브 칸 — Lv8 패시브는 i 목록과 같은 짧은 한 줄만 (넘치지 않음, 지금 직업 검사 Lv1이라 출혈만 자물쇠)",
       "after": "pass_rows.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "--demo=detail --pasjobs=all:12"
     },
     {
       "name": "② 출혈 i — 한 줄 + 같은 효과의 숫자 풀이 (준 피해의 50%를 3초), 아래 직업별 Lv8 목록도 같은 한 줄",
       "after": "pass_info.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "자세한 숫자는 i에서만, 숨은 효과 없음"
     }
   ],
