@@ -1,6 +1,6 @@
 {
  "title": "둘째 직업 고르기: 직업마다 '보유 n명' · 0명은 '미보유'",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/second-job-count",
  "ask": "우리 단에 없는 직업이 한눈에 보이는지",
  "items": [
@@ -9,7 +9,7 @@
    "before": "sj_before.png",
    "after": "sj_after.png",
    "desc": "방패전사 보유 2명 · 궁수·마법사·사제 보유 1명(사제는 둘째 직업으로) · 망치전사·암살자 미보유.",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "no": 141,
@@ -17,5 +17,6 @@
  "capture_note": "--demo=guild --gold=3000 --portrait + 단원 다섯(검사·방패전사 둘·궁수/사제·마법사), 첫 용병 C → 승급 심사 → 둘째 직업 고르기",
  "tags": [
   "성장·랭크"
- ]
+ ],
+ "decision": "적용 (12/05) — main 합침, 설치 기다림"
 }
