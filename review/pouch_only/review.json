@@ -1,28 +1,28 @@
 {
  "title": "돈은 마을 정산 때만 — 탐험 중 골드도 주머니에, 왼쪽 위 '증표 n · 약 nG' 대신 주머니 아이콘",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/pouch-only",
- "ask": "탐험 중 골드 숫자가 안 움직여도 헷갈리지 않는지 · 주머니 아이콘이 '마을 가면 돈'으로 읽히는지",
+ "ask": "왼쪽 위 주머니가 주머니로 보이는지 · 클리어 판에 얻은 것 나열 → [마을로]/[다음 ▶]에 주머니로 들어가는 흐름",
  "items": [
   {
    "name": "① [다음 ▶]으로 이어 걷는 중 화면 위 — 왼쪽 '증표 1 · 약 450G'와 늘어난 골드 숫자 → 골드 숫자 그대로 + 옆 작은 주머니",
    "before": "1_before.png",
    "after": "1_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/pouch-only"
   },
   {
    "name": "② 보물상자 연 순간 — '+110 G' 글자·골드 숫자 오름 → 글자 없이 주머니만 톡 (숫자 그대로)",
    "before": "2_before.png",
    "after": "2_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/pouch-only"
   },
   {
    "name": "③ 마을 길드 카운터 정산 — 증표 '탁' 뒤 금화 더미에 상자·무리 골드 몫도 (더미가 커짐), 끝난 골드는 같음 1618",
    "before": "3_before.png",
    "after": "3_after.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/pouch-only"
   }
  ],
