@@ -1,6 +1,6 @@
 {
   "title": "검사 쉬기: 칼 꽂는 사이 그림이 땅에 붙어 눕던 것",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/blade-rest-fix",
   "no": 169,
   "tags": [
@@ -14,15 +14,16 @@
       "name": "① 검사: 걷기 → 사이 그림 1 · 2 → 꽂힘 (3배) — 위 지금 · 아래 고친 뒤",
       "before": "blade_before.png",
       "after": "blade_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "사이 그림 2가 땅에 누운 칼 → 손에 쥔 채 앞으로 수평"
     },
     {
       "name": "② 망치전사도 같은 문제 (2배): 걷기 → 사이 그림 1 · 2 · 3 → 세움",
       "before": "hammer_before.png",
       "after": "hammer_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "사이 그림 2가 땅에 누운 망치 → 손 높이로 듦"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }
