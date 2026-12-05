@@ -1,8 +1,17 @@
 {
- "title": "승급 심사: 할아버지 말풍선이 용병 위에 보이게",
- "status": "수정 중",
+ "title": "승급 심사: 심사관 말풍선이 용병 그림 위에",
+ "status": "검수 대기",
  "branch": "claude/promo-bubble",
- "ask": "말풍선이 용병에 가리지 않는지",
- "items": [],
- "no": 147
+ "ask": "심사관 말풍선이 용병에 가려지지 않고 늘 위에 보이는지",
+ "items": [
+  {
+   "name": "승급전 신청 직후 심사관 말풍선",
+   "before": "pb_before.png",
+   "after": "pb_after.png",
+   "desc": "전: 말풍선 옆에 선 용병의 창·머리가 글자('다리의')를 가림 → 후: 말풍선이 용병 위에 그려짐."
+  }
+ ],
+ "desc": "용병 그림은 몬스터 위에 그리려고 z가 한 칸 높은데, 심사관 말풍선은 z 0이라 용병 뒤로 갔음. 말풍선 z를 용병보다 한 칸 위로. 커밋 5faf757 (claude/promo-bubble).",
+ "capture_note": "--demo=guild --promopick (MP_SHOTS) pp_2_after — 용병은 실행마다 무작위라 전·후 얼굴이 다름",
+ "no": 148
 }
