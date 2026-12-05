@@ -36,5 +36,5 @@
  ],
  "no": 138,
  "branch": "claude/homing-arrow",
- "decision": "보류 (12/05) — 모션은 좋음, 브랜치 claude/homing-arrow에 보관 · 지금은 올가미 화살로 충분"
+ "decision": "보류 (12/05) — 이유: '추적화살 모션들은 킵해두자. 아직 적용하기엔 좀 이른거같아. 일단은 올가미화살로 충분해' · 브랜치 claude/homing-arrow"
 }
