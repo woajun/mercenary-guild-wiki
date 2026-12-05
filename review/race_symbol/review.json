@@ -29,5 +29,5 @@
  "desc": "ui_kit.race_face가 얼굴 초상 대신 RaceIcons 상징을 그림 → 용병 정보 이름 앞·패시브 '○○ 특성' 줄·영입 카드 모두 같게. 인간은 RaceIcons.HUMAN 한 줄로 책/왕관 바꿈. 커밋 f41f18a (claude/race-icons).",
  "capture_note": "360×780 세로 --portrait --safe=47,34, 아이콘 모음은 RaceIcons.image를 6배로 이어 붙임",
  "no": 155,
- "decision": "적용 (12/05, 인간 = 책) — main 합침, 설치 기다림"
+ "decision": "적용 (12/05, 인간 = 책) — main 합침, 설치 v0.1.100"
 }
