@@ -1741,6 +1741,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
 .rv-flash { outline: 2px solid #ffd84d; outline-offset: 2px; transition: outline-color 1s; }
 .rv-pane[hidden], .rv[hidden] { display: none; }
 .rvbs { display: grid; gap: 4px; margin: 0 0 10px; }
+.rvbs > .rv { min-width: 0; margin: 4px 0 10px; }
 .rvg { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .rvg-l { font-size: 11px; color: var(--muted); min-width: 64px; display: inline-flex; flex-direction: column; line-height: 1.2; }
 .rvg-l time { font-size: 10px; opacity: .8; }
@@ -4373,6 +4374,8 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
     ps.forEach(p => {  // 탭 안 묶음 고르기: 하나만 보임, 처음엔 가장 최근 것, 고른 것은 브라우저에 기억
       const key = 'rvSel:' + p.dataset.rv, btn = p.querySelectorAll('.rvb'), cs = p.querySelectorAll('.rv[data-b]');
       const sel = d => { btn.forEach(b => b.setAttribute('aria-selected', String(b.dataset.b === d))); cs.forEach(c => c.hidden = c.dataset.b !== d);
+        const cb = p.querySelector(`.rvb[data-b="${CSS.escape(d)}"]`), cc = [...cs].find(c => c.dataset.b === d);  // 고른 묶음은 그 버튼 줄 바로 아래에 펼침 (사용자 12/05 '한참 내려야 함')
+        if (cb && cc && cb.closest('.rvg')) cb.closest('.rvg').after(cc);
         try { localStorage.setItem(key, d); } catch (e) {} dispatchEvent(new Event('resize')); };
       btn.forEach(b => b.addEventListener('click', () => sel(b.dataset.b)));
       let d = btn.length ? btn[0].dataset.b : '';
