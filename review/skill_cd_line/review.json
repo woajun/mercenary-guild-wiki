@@ -1,0 +1,11 @@
+{
+  "title": "스킬 i 창: 쿨 한 줄 고정",
+  "status": "수정 중",
+  "branch": "claude/skill-cd-line",
+  "tags": [
+    "스킬"
+  ],
+  "ask": "모든 스킬 i 창 이름 아래 '쿨 n초'가 같은 자리에 보이나?",
+  "items": [],
+  "no": 180
+}
