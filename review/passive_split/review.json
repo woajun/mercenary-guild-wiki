@@ -1,27 +1,29 @@
 {
- "title": "용병 정보 패시브 칸: 지금 직업 / 익힌 패시브 두 칸",
- "status": "검수 대기",
- "branch": "claude/passive-split",
- "ask": "한눈에 구별되나요? 글이 길지 않나요?",
- "tags": [
-  "성장·랭크",
-  "화면"
- ],
- "items": [
-  {
-   "name": "검사만 한 용병 (검사 Lv12)",
-   "before": "ps_blade_before.png",
-   "after": "ps_blade_after.png",
-   "desc": "종족 특성 맨 위 → 머리말 '지금 직업'(검사 특성) → 머리말 '익힌 패시브 · 계속 유지'(출혈 + 오른쪽 태그 [검사 아이콘 Lv8])."
-  },
-  {
-   "name": "검사 → 마법사로 바꾼 용병 (검사 Lv12 · 마법사 Lv3)",
-   "before": "ps_second_before.png",
-   "after": "ps_second_after.png",
-   "desc": "'지금 직업'은 마법사 특성. 출혈은 '계속 유지'에 [검사 Lv8] 태그로 남음. 마법사 화상은 흐리게 + 자물쇠 + [마법사 Lv8] (옛 '직업 Lv 8' 글 대신)."
-  }
- ],
- "desc": "설명 문장은 늘리지 않고 작은 머리말 둘과 출처 태그(직업 아이콘 + Lv8)만 더함. 아직 못 얻은 줄은 이 용병 직업(영입·둘째) 것만. 커밋 bd32b7c (claude/passive-split).",
- "capture_note": "360×780 세로 --portrait --safe=47,34, 용병 둘의 직업·직업 Lv을 캡처 코드로 맞춘 뒤 용병 정보 맨 아래까지 내림",
- "no": 161
+  "title": "용병 정보 패시브 칸: 지금 직업 / 익힌 패시브 두 칸",
+  "status": "수정 중",
+  "branch": "claude/passive-split",
+  "ask": "한눈에 구별되나요? 글이 길지 않나요?",
+  "tags": [
+    "성장·랭크",
+    "화면"
+  ],
+  "items": [
+    {
+      "name": "검사만 한 용병 (검사 Lv12)",
+      "before": "ps_blade_before.png",
+      "after": "ps_blade_after.png",
+      "desc": "종족 특성 맨 위 → 머리말 '지금 직업'(검사 특성) → 머리말 '익힌 패시브 · 계속 유지'(출혈 + 오른쪽 태그 [검사 아이콘 Lv8]).",
+      "status": "수정 중"
+    },
+    {
+      "name": "검사 → 마법사로 바꾼 용병 (검사 Lv12 · 마법사 Lv3)",
+      "before": "ps_second_before.png",
+      "after": "ps_second_after.png",
+      "desc": "'지금 직업'은 마법사 특성. 출혈은 '계속 유지'에 [검사 Lv8] 태그로 남음. 마법사 화상은 흐리게 + 자물쇠 + [마법사 Lv8] (옛 '직업 Lv 8' 글 대신).",
+      "status": "수정 중"
+    }
+  ],
+  "desc": "설명 문장은 늘리지 않고 작은 머리말 둘과 출처 태그(직업 아이콘 + Lv8)만 더함. 아직 못 얻은 줄은 이 용병 직업(영입·둘째) 것만. 커밋 bd32b7c (claude/passive-split).",
+  "capture_note": "360×780 세로 --portrait --safe=47,34, 용병 둘의 직업·직업 Lv을 캡처 코드로 맞춘 뒤 용병 정보 맨 아래까지 내림",
+  "no": 161
 }
