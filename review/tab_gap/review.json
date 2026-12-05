@@ -1,6 +1,6 @@
 {
  "title": "아래 탭 줄 위 빈칸 줄이기",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/tab-gap",
  "ask": "탭 위 빈칸 이 정도면 됐나요?",
  "tags": [
@@ -11,16 +11,19 @@
    "name": "여관 (목록 맨 아래까지 내림)",
    "before": "tg_inn_before.png",
    "after": "tg_inn_after.png",
-   "desc": "'자리 +1' 줄 아래 빈칸 → 탭 줄 바로 위 약 4px."
+   "desc": "'자리 +1' 줄 아래 빈칸 → 탭 줄 바로 위 약 4px.",
+   "status": "검수 완료"
   },
   {
    "name": "출전",
    "before": "tg_route_before.png",
    "after": "tg_route_after.png",
-   "desc": "[← 돌아가기]가 탭 줄 바로 위로. 띠 목록이 그만큼 길어짐."
+   "desc": "[← 돌아가기]가 탭 줄 바로 위로. 띠 목록이 그만큼 길어짐.",
+   "status": "검수 완료"
   }
  ],
  "desc": "원인: 아이폰 아래 안전 여백을 페이지 틀과 탭 자리 칸이 두 번 셈. 탭 자리 칸(hud.tab_space)에서 안전 여백·틀 여백을 빼 한 번만 셈. 여관·출전·길드·용병 정보(은퇴 줄 아래)가 같은 간격. 커밋 b3e189e (claude/tab-gap).",
  "capture_note": "360×780 세로 --portrait --safe=47,34 (아이폰 노치·홈 막대 흉내), 여관 열고 목록 맨 아래로 → 출전",
- "no": 154
+ "no": 154,
+ "decision": "적용 (12/05) — main 합침, 설치 기다림"
 }
