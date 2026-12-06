@@ -1,6 +1,6 @@
 {
   "title": "여는 화면(스플래시) — 앱 아이콘 검",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 227,
   "by": "화면·여관",
   "tags": [
@@ -15,8 +15,9 @@
       "name": "여는 화면",
       "after": "tl_splash.png",
       "desc": "휴대폰 비율 · 글자 없이 앱 아이콘의 픽셀 검만 가운데(약 90pt, 정수배) · 배경 #2b251e = 아이콘 배경 갈색 가운데 색 · 부트 스플래시와 iOS 런치 화면 같게 (금빛 글자 로고는 파일만 남김, 지금 안 씀)",
-      "status": "검수 대기"
+      "status": "검수 완료"
     }
   ],
-  "branch": "claude/title-logo"
+  "branch": "claude/title-logo",
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }
