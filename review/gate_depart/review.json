@@ -1,6 +1,6 @@
 {
   "title": "마을 출발 = 성문에서",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/gate-depart",
   "tags": [
     "출전·탐험"
@@ -12,7 +12,7 @@
   "items": [
     {
       "name": "① 출발 첫 장면",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gate-depart",
       "before": "start_before.png",
       "after": "start_after.png",
@@ -20,14 +20,14 @@
     },
     {
       "name": "② 아치를 지나 나옴",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gate-depart",
       "after": "arch_after.png",
       "desc": "귀환을 거꾸로: 용병이 앞 칸부터 차례로 열린 아치에서 나와 해자 다리를 건너 제 칸으로 (그동안 땅 멈춤, 탭하면 바로 제 칸)"
     },
     {
       "name": "③ 다리 건넘 → 걸어 나감 (54장)",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gate-depart",
       "after": "gate_film.png",
       "frames": 54,
@@ -36,5 +36,6 @@
       "step": 67,
       "desc": "다 나오면 땅이 흐르며 성문·다리가 왼쪽으로 빠지고 가는 길 지형으로. 다리 위 '통통'은 그대로. 마차 출발(전초기지)은 바뀌지 않음"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }

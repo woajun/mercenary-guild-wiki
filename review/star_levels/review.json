@@ -1,7 +1,7 @@
 {
   "title": "Lv 20 뒤 ★1~10 · 작은 주황 ★n · 다 채우면 금색 MAX",
   "status": "검수 완료",
-  "branch": "claude/star-levels",
+  "branch": "claude/star-display",
   "tags": [
     "성장·랭크",
     "스킬"
