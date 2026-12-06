@@ -1,6 +1,6 @@
 {
   "title": "기습 순서: 멈춤 → 맨 앞 +1칸 → 다 같이 전진 → 시전 → 전투",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/ambush-in-view",
   "tags": [
     "기습",
@@ -13,7 +13,7 @@
   "items": [
     {
       "name": "① 궁수 정조준 기습",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/ambush-in-view",
       "after": "snipe_film.png",
       "frames": 90,
@@ -24,7 +24,7 @@
     },
     {
       "name": "② 마법사 메테오 기습",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/ambush-in-view",
       "after": "meteor_film.png",
       "frames": 90,
@@ -35,7 +35,7 @@
     },
     {
       "name": "③ 근접 일섬 기습",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/ambush-in-view",
       "after": "issen_film.png",
       "frames": 70,
@@ -45,5 +45,6 @@
       "desc": "근접도 같은 순서 (#183 몰래 다가감 대신): 대검 용병이 맨 앞 한 칸 앞 → 대열째 전진 → 닿는 거리(6칸)에서 일섬 → 근접은 다가가고 나머지는 원래 대열\n들킴 규칙은 그대로 (들키면 지금처럼 강행)"
     }
   ],
-  "desc": "c7fa647"
+  "desc": "c7fa647",
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }
