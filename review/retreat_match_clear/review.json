@@ -1,6 +1,6 @@
 {
   "title": "후퇴 판을 클리어 판과 같은 모양으로",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/retreat-match-clear",
   "tags": [
     "출전·탐험",
@@ -12,7 +12,7 @@
   "items": [
     {
       "name": "① 클리어 판(왼쪽) · 후퇴 판 싸우는 중(오른쪽)",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/retreat-match-clear",
       "before": "clear_before.png",
       "after": "fight_after.png",
@@ -20,11 +20,12 @@
     },
     {
       "name": "② 붙기 전 후퇴 판",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/retreat-match-clear",
       "after": "walk_after.png",
       "desc": "같은 판·같은 버튼. 가운데 초록 '지금은 다 챙겨요', 주머니 줄은 빨강 없이 평소 모습"
     }
   ],
-  "desc": "8432ff4"
+  "desc": "8432ff4",
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }
