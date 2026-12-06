@@ -1,32 +1,32 @@
 {
-  "title": "일섬 기습: 화면에 다 들어오면 긋기",
-  "status": "검수 완료",
-  "branch": "claude/ambush-close",
-  "tags": [
-    "전투",
-    "스킬"
-  ],
-  "ask": "일섬 기습이 짧고 날카롭게 보이나?",
-  "items": [
-    {
-      "name": "① '!' 발견 뒤 — 검사가 방패전사 한 칸 앞으로만 나서고 대열과 함께 1배 걸음으로 다가감 (달려 나가지 않음, 새끼 트롤 둘이 아직 화면 끝에 걸침)",
-      "after": "ac_1_walk.png",
-      "status": "검수 완료",
-      "desc": "--issendemo=troll --bounty=troll --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (실제 길, 첫 무리 새끼 트롤)"
-    },
-    {
-      "name": "② 긋기 직전 — 맨 뒤 적까지 몸이 다 화면에 들어온 순간 칼을 거두고 '기습!' (이번엔 맨 앞 적 5.5칸)",
-      "after": "ac_2_draw.png",
-      "status": "검수 완료",
-      "desc": "보스 싸움(트롤 + 새끼 둘)도 같음: 6칸에서 다 들어와 그음 · 무리가 화면보다 길면 맨 앞 적 3칸에서 · 원거리(궁수 샷 등)는 그대로 멀리서"
-    },
-    {
-      "name": "③ 미끄러져 한 줄을 가름 — 선 전체가 한 화면에",
-      "after": "ac_3_cut.png",
-      "status": "검수 완료",
-      "desc": ""
-    }
-  ],
-  "no": 183,
-  "decision": "적용 결정 (12/06) — 합치기 기다림"
+ "title": "일섬 기습: 화면에 다 들어오면 긋기",
+ "status": "검수 완료",
+ "branch": "claude/ambush-close",
+ "tags": [
+  "전투",
+  "스킬"
+ ],
+ "ask": "일섬 기습이 짧고 날카롭게 보이나?",
+ "items": [
+  {
+   "name": "① '!' 발견 뒤 — 검사가 방패전사 한 칸 앞으로만 나서고 대열과 함께 1배 걸음으로 다가감 (달려 나가지 않음, 새끼 트롤 둘이 아직 화면 끝에 걸침)",
+   "after": "ac_1_walk.png",
+   "status": "검수 완료",
+   "desc": "--issendemo=troll --bounty=troll --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (실제 길, 첫 무리 새끼 트롤)"
+  },
+  {
+   "name": "② 긋기 직전 — 맨 뒤 적까지 몸이 다 화면에 들어온 순간 칼을 거두고 '기습!' (이번엔 맨 앞 적 5.5칸)",
+   "after": "ac_2_draw.png",
+   "status": "검수 완료",
+   "desc": "보스 싸움(트롤 + 새끼 둘)도 같음: 6칸에서 다 들어와 그음 · 무리가 화면보다 길면 맨 앞 적 3칸에서 · 원거리(궁수 샷 등)는 그대로 멀리서"
+  },
+  {
+   "name": "③ 미끄러져 한 줄을 가름 — 선 전체가 한 화면에",
+   "after": "ac_3_cut.png",
+   "status": "검수 완료",
+   "desc": ""
+  }
+ ],
+ "no": 183,
+ "decision": "적용 (12/06) — main 합침, 설치 기다림"
 }
