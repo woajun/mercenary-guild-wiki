@@ -1,6 +1,6 @@
 {
   "title": "기습 순서: 멈춤 → 맨 앞 +1칸 → 다 같이 전진 → 시전 → 전투",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/ambush-in-view",
   "tags": [
     "기습",
@@ -13,7 +13,7 @@
   "items": [
     {
       "name": "① 궁수 정조준 기습",
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-in-view",
       "after": "snipe_film.png",
       "frames": 70,
@@ -24,7 +24,7 @@
     },
     {
       "name": "② 마법사 메테오 기습",
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-in-view",
       "after": "meteor_film.png",
       "frames": 70,
@@ -35,7 +35,7 @@
     },
     {
       "name": "③ 근접 일섬 기습",
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-in-view",
       "after": "issen_film.png",
       "frames": 70,
