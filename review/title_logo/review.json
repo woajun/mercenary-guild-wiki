@@ -16,9 +16,9 @@
    "after": "tl_splash.png",
    "desc": "휴대폰 비율 · 글자 없이 앱 아이콘의 픽셀 검만 가운데(약 90pt, 정수배) · 배경 #2b251e = 아이콘 배경 갈색 가운데 색 · 부트 스플래시와 iOS 런치 화면 같게 (금빛 글자 로고는 파일만 남김, 지금 안 씀)",
    "status": "검수 완료",
-   "decision": "적용 (12/06) — main 합침, 설치 기다림"
+   "decision": "적용 (12/06) — main 합침, 설치 v0.1.113"
   }
  ],
  "branch": "claude/title-logo",
- "decision": "적용 (12/06) — main 합침, 설치 기다림"
+ "decision": "적용 (12/06) — main 합침, 설치 v0.1.113"
 }
