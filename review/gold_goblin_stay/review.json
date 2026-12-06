@@ -1,39 +1,39 @@
 {
-  "title": "황금 고블린: 도망 없앰 · 연막은 피해 −50%",
-  "status": "검수 완료",
-  "branch": "claude/gold-goblin-stay",
-  "tags": [
-    "몬스터"
-  ],
-  "ask": "도망 없이 끝까지 싸우고, 연막 안에서 피해가 절반만 들어가나?",
-  "items": [
-    {
-      "name": "연막 안: 들어가는 피해가 절반",
-      "status": "검수 완료",
-      "branch": "claude/gold-goblin-stay",
-      "after": "smoke_film.png",
-      "frames": 12,
-      "fw": 528,
-      "fh": 289,
-      "step": 65,
-      "desc": "졸개가 다 쓰러진 뒤 연막 2.5초. 고블린은 조금 흐릿해지지만 그대로 맞고 노려져요. 들어간 숫자는 회보라(×0.5)."
-    },
-    {
-      "name": "25초가 지나도 도망 없이 싸움",
-      "status": "검수 완료",
-      "branch": "claude/gold-goblin-stay",
-      "after": "stay_after.png",
-      "desc": "첫 타격 25초 뒤(옛 도망 20초를 넘김). 제자리에서 연막을 쓰고, 회보라 10이 줄어든 피해예요."
-    },
-    {
-      "name": "끝까지 싸워 쓰러뜨리기 직전",
-      "status": "검수 완료",
-      "branch": "claude/gold-goblin-stay",
-      "after": "kill_after.png",
-      "desc": "체력 30% 아래까지 제자리. 금화 뿌리기와 소매치기 졸개는 그대로예요."
-    }
-  ],
-  "no": 190,
-  "desc": "33de776",
-  "decision": "적용 결정 (12/06) — 합치기 기다림"
+ "title": "황금 고블린: 도망 없앰 · 연막은 피해 −50%",
+ "status": "검수 완료",
+ "branch": "claude/gold-goblin-stay",
+ "tags": [
+  "몬스터"
+ ],
+ "ask": "도망 없이 끝까지 싸우고, 연막 안에서 피해가 절반만 들어가나?",
+ "items": [
+  {
+   "name": "연막 안: 들어가는 피해가 절반",
+   "status": "검수 완료",
+   "branch": "claude/gold-goblin-stay",
+   "after": "smoke_film.png",
+   "frames": 12,
+   "fw": 528,
+   "fh": 289,
+   "step": 65,
+   "desc": "졸개가 다 쓰러진 뒤 연막 2.5초. 고블린은 조금 흐릿해지지만 그대로 맞고 노려져요. 들어간 숫자는 회보라(×0.5)."
+  },
+  {
+   "name": "25초가 지나도 도망 없이 싸움",
+   "status": "검수 완료",
+   "branch": "claude/gold-goblin-stay",
+   "after": "stay_after.png",
+   "desc": "첫 타격 25초 뒤(옛 도망 20초를 넘김). 제자리에서 연막을 쓰고, 회보라 10이 줄어든 피해예요."
+  },
+  {
+   "name": "끝까지 싸워 쓰러뜨리기 직전",
+   "status": "검수 완료",
+   "branch": "claude/gold-goblin-stay",
+   "after": "kill_after.png",
+   "desc": "체력 30% 아래까지 제자리. 금화 뿌리기와 소매치기 졸개는 그대로예요."
+  }
+ ],
+ "no": 190,
+ "desc": "33de776",
+ "decision": "적용 (12/06) — main 합침, 설치 기다림"
 }
