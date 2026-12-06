@@ -1,6 +1,6 @@
 {
   "title": "기습: 쏘는 용병과 맞는 적이 한 화면에",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/ambush-in-view",
   "tags": [
     "기습",
@@ -13,7 +13,7 @@
   "items": [
     {
       "name": "① 궁수 정조준 기습 — 맨 뒤(왼쪽 끝) 궁수",
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-in-view",
       "after": "snipe_film.png",
       "frames": 42,
@@ -24,7 +24,7 @@
     },
     {
       "name": "② 마법사 메테오 기습 — 맨 뒤 마법사",
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-in-view",
       "after": "meteor_film.png",
       "frames": 64,
