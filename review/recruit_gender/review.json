@@ -1,25 +1,25 @@
 {
-  "title": "모험가 길드 영입 카드: 이름 옆 ♀/♂",
-  "status": "검수 완료",
-  "branch": "claude/recruit-gender",
-  "tags": [
-    "영입"
-  ],
-  "ask": "영입 카드 이름 옆 ♀/♂가 용병 정보와 같은 모양으로 작게 보이나?",
-  "items": [
-    {
-      "name": "모험가 길드 영입 목록",
-      "after": "rgd_recruit_after.png",
-      "desc": "이름 바로 옆 작은 회색 ♀/♂ (용병 정보와 같은 그림). 외형 글은 없음.",
-      "status": "검수 완료"
-    },
-    {
-      "name": "레드 드래곤 전초기지 모닥불 손님",
-      "after": "rgd_camp_after.png",
-      "desc": "떠돌이 마족 카드도 이름 옆에 같은 표시.",
-      "status": "검수 완료"
-    }
-  ],
-  "no": 188,
-  "decision": "적용 결정 (12/06) — 합치기 기다림"
+ "title": "모험가 길드 영입 카드: 이름 옆 ♀/♂",
+ "status": "검수 완료",
+ "branch": "claude/recruit-gender",
+ "tags": [
+  "영입"
+ ],
+ "ask": "영입 카드 이름 옆 ♀/♂가 용병 정보와 같은 모양으로 작게 보이나?",
+ "items": [
+  {
+   "name": "모험가 길드 영입 목록",
+   "after": "rgd_recruit_after.png",
+   "desc": "이름 바로 옆 작은 회색 ♀/♂ (용병 정보와 같은 그림). 외형 글은 없음.",
+   "status": "검수 완료"
+  },
+  {
+   "name": "레드 드래곤 전초기지 모닥불 손님",
+   "after": "rgd_camp_after.png",
+   "desc": "떠돌이 마족 카드도 이름 옆에 같은 표시.",
+   "status": "검수 완료"
+  }
+ ],
+ "no": 188,
+ "decision": "적용 (12/06) — main 합침, 설치 기다림"
 }
