@@ -52,5 +52,5 @@
  "scale": 1,
  "desc": "커밋 4f9c361·d80c48d · 실제 사냥 전투 칸(고블린 무리 수배지, 보스는 멀리) · 고블린 1.5칸 간격 · 실제 속도 · 창 2배 그대로(줄이지 않음)",
  "capture_note": "scratchpad sc203.gd (FilmRec 24장 65ms, 화면 y 25~42%·x 0~80%, 1배). --bounty=chief_0_0 --skiproute --mercgod --portrait --weapons=shield,greatsword,mage_staff,holy_book · 카드 --demo=cards --rarecard (랭크 D) · 상세 --demo=detail --detailweapon=mage_staff --skillpage=w_chain",
- "decision": "적용 (12/06) — main 합침, 설치 기다림"
+ "decision": "적용 (12/06) — main 합침, 설치 v0.1.108"
 }

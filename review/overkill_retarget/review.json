@@ -43,5 +43,5 @@
  "scale": 1,
  "desc": "커밋 6b9ccc9·8a21823 · 실제 사냥 전투 칸(오우거 수배지, 보스는 멀리) · 고블린을 한 발에 죽을 체력으로 · 실제 속도",
  "capture_note": "scratchpad sc197.gd (FilmRec 22장 63ms, 화면 y 27~41% 1.5배 축소). 비포 main df9cd99 임시 worktree, 애프터 claude/overkill-retarget 8a21823. --bounty=ogre --skiproute --mercgod --portrait",
- "decision": "적용 (12/06) — main 합침, 설치 기다림"
+ "decision": "적용 (12/06) — main 합침, 설치 v0.1.108"
 }
