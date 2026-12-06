@@ -1,6 +1,6 @@
 {
   "title": "황금 고블린: 도망 없앰 · 연막은 피해 −50%",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/gold-goblin-stay",
   "tags": [
     "몬스터"
@@ -9,7 +9,7 @@
   "items": [
     {
       "name": "연막 안: 들어가는 피해가 절반",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gold-goblin-stay",
       "after": "smoke_film.png",
       "frames": 12,
@@ -20,19 +20,20 @@
     },
     {
       "name": "25초가 지나도 도망 없이 싸움",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gold-goblin-stay",
       "after": "stay_after.png",
       "desc": "첫 타격 25초 뒤(옛 도망 20초를 넘김). 제자리에서 연막을 쓰고, 회보라 10이 줄어든 피해예요."
     },
     {
       "name": "끝까지 싸워 쓰러뜨리기 직전",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "branch": "claude/gold-goblin-stay",
       "after": "kill_after.png",
       "desc": "체력 30% 아래까지 제자리. 금화 뿌리기와 소매치기 졸개는 그대로예요."
     }
   ],
   "no": 190,
-  "desc": "33de776"
+  "desc": "33de776",
+  "decision": "적용 결정 (12/06) — 합치기 기다림"
 }
