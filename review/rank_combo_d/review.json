@@ -1,34 +1,37 @@
 {
-  "title": "랭크 보상: 연계 첫 칸 D · 둘째 직업 C",
-  "status": "검수 완료",
-  "branch": "claude/rank-combo-d",
-  "tags": [
-    "랭크",
-    "연계",
-    "둘째 직업"
-  ],
-  "no": 208,
-  "by": "화면·여관",
-  "ask": "D 승급 장면에 '연계 칸 열림', C 승급 뒤 둘째 직업 고르기가 뜨나요?",
-  "items": [
-    {
-      "name": "① E → D 승급",
-      "after": "rcd_d_combo_after.png",
-      "desc": "D 승급 배지 뒤 '연계 칸 열림!' (1칸) — 둘째 직업 버튼은 안 나옴",
-      "status": "검수 완료"
-    },
-    {
-      "name": "② D → C 승급",
-      "after": "rcd_c_second_after.png",
-      "desc": "C 승급 뒤 카드 아래 [둘째 직업 고르기 ▶]",
-      "status": "검수 완료"
-    },
-    {
-      "name": "③ 둘째 직업 고르기 판",
-      "after": "rcd_c_pick_after.png",
-      "desc": "버튼을 누르면 지금처럼 직업 고르기 판 (장비값)",
-      "status": "검수 완료"
-    }
-  ],
-  "decision": "적용 결정 (12/06) — 합치기 기다림"
+ "title": "랭크 보상: 연계 첫 칸 D · 둘째 직업 C",
+ "status": "검수 완료",
+ "branch": "claude/rank-combo-d",
+ "tags": [
+  "랭크",
+  "연계",
+  "둘째 직업"
+ ],
+ "no": 208,
+ "by": "화면·여관",
+ "ask": "D 승급 장면에 '연계 칸 열림', C 승급 뒤 둘째 직업 고르기가 뜨나요?",
+ "items": [
+  {
+   "name": "① E → D 승급",
+   "after": "rcd_d_combo_after.png",
+   "desc": "D 승급 배지 뒤 '연계 칸 열림!' (1칸) — 둘째 직업 버튼은 안 나옴",
+   "status": "검수 완료",
+   "decision": "적용 (12/06) — main 합침, 설치 기다림"
+  },
+  {
+   "name": "② D → C 승급",
+   "after": "rcd_c_second_after.png",
+   "desc": "C 승급 뒤 카드 아래 [둘째 직업 고르기 ▶]",
+   "status": "검수 완료",
+   "decision": "적용 (12/06) — main 합침, 설치 기다림"
+  },
+  {
+   "name": "③ 둘째 직업 고르기 판",
+   "after": "rcd_c_pick_after.png",
+   "desc": "버튼을 누르면 지금처럼 직업 고르기 판 (장비값)",
+   "status": "검수 완료",
+   "decision": "적용 (12/06) — main 합침, 설치 기다림"
+  }
+ ],
+ "decision": "적용 (12/06) — main 합침, 설치 기다림"
 }
