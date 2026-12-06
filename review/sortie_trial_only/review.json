@@ -1,36 +1,36 @@
 {
-  "title": "출전 화면: 승급전은 이번 출전에 고른 용병만",
-  "status": "검수 완료",
-  "branch": "claude/sortie-trial-only",
-  "tags": [
-    "출전·탐험",
-    "성장·랭크"
-  ],
-  "ask": "승급전 표시가 고른 용병에게만, 그 띠가 맞을 때만 보이나?",
-  "items": [
-    {
-      "name": "신청자 둘을 골랐을 때",
-      "status": "검수 완료",
-      "branch": "claude/sortie-trial-only",
-      "after": "picked_after.png",
-      "desc": "고른 D 신청자 얼굴 위에 작은 '승급전' 깃발, 그 승급전 띠(어두운 숲)에만 띠 카드 깃발. 고르지 않은 E 신청자는 안 보임."
-    },
-    {
-      "name": "D 신청자 빼고 E 신청자 넣었을 때",
-      "status": "검수 완료",
-      "branch": "claude/sortie-trial-only",
-      "after": "swap_after.png",
-      "desc": "깃발이 E 신청자 얼굴·숲길로 옮겨 감. 어두운 숲엔 승급전 표시 없음."
-    },
-    {
-      "name": "신청자를 안 골랐을 때",
-      "status": "검수 완료",
-      "branch": "claude/sortie-trial-only",
-      "after": "none_after.png",
-      "desc": "출전 화면 어디에도 승급전 표시 없음. 증표는 지금처럼 살아 있는 출전 신청자만 받음(#170)."
-    }
-  ],
-  "no": 187,
-  "desc": "19da0cc",
-  "decision": "적용 결정 (12/06) — 합치기 기다림"
+ "title": "출전 화면: 승급전은 이번 출전에 고른 용병만",
+ "status": "검수 완료",
+ "branch": "claude/sortie-trial-only",
+ "tags": [
+  "출전·탐험",
+  "성장·랭크"
+ ],
+ "ask": "승급전 표시가 고른 용병에게만, 그 띠가 맞을 때만 보이나?",
+ "items": [
+  {
+   "name": "신청자 둘을 골랐을 때",
+   "status": "검수 완료",
+   "branch": "claude/sortie-trial-only",
+   "after": "picked_after.png",
+   "desc": "고른 D 신청자 얼굴 위에 작은 '승급전' 깃발, 그 승급전 띠(어두운 숲)에만 띠 카드 깃발. 고르지 않은 E 신청자는 안 보임."
+  },
+  {
+   "name": "D 신청자 빼고 E 신청자 넣었을 때",
+   "status": "검수 완료",
+   "branch": "claude/sortie-trial-only",
+   "after": "swap_after.png",
+   "desc": "깃발이 E 신청자 얼굴·숲길로 옮겨 감. 어두운 숲엔 승급전 표시 없음."
+  },
+  {
+   "name": "신청자를 안 골랐을 때",
+   "status": "검수 완료",
+   "branch": "claude/sortie-trial-only",
+   "after": "none_after.png",
+   "desc": "출전 화면 어디에도 승급전 표시 없음. 증표는 지금처럼 살아 있는 출전 신청자만 받음(#170)."
+  }
+ ],
+ "no": 187,
+ "desc": "19da0cc",
+ "decision": "적용 (12/06) — main 합침, 설치 기다림"
 }
