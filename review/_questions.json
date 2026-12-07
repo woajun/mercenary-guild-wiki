@@ -49,5 +49,12 @@
     "date": "12/07",
     "no": 259,
     "for": "growth_step3_job_passive"
+  },
+  {
+    "q": "#254 Lv 15에 B 승급하면 유니크 카드를 받으며 Lv 16이 되나? (레벨 = 모은 카드 수, 희귀도 Lv 8 + D면 Lv 9)",
+    "rec": "응 — 스킬북 +1 = Lv +1과 같은 규칙, MAX는 그대로라 공짜로 세지지 않고 경험치도 남음",
+    "date": "12/07",
+    "no": 260,
+    "for": "growth_step2_rare_unique"
   }
 ]
