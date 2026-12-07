@@ -1,6 +1,6 @@
 {
   "title": "홈 카드·여관에 둘째 직업 아이콘 + Lv",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 247,
   "by": "화면·여관",
   "tags": [
@@ -13,20 +13,21 @@
       "name": "① 홈 카드 직업 줄",
       "after": "sj_home.png",
       "desc": "지금 직업 [아이콘] Lv 크게 · 옆에 '· [둘째 아이콘] 20★3' 작게·흐리게(0.6) · ★는 지금 직업과 같은 규칙 · 홈 카드는 열린(C랭크~) 둘째 직업만",
-      "status": "검수 대기"
+      "status": "검수 완료"
     },
     {
       "name": "② 여관 목록",
       "after": "sj_roster.png",
       "desc": "같은 표시 ('+ 아이콘' → '· 아이콘 Lv') · 열리기 전엔 지금처럼 흐린 아이콘 + 자물쇠(Lv 없음)",
-      "status": "검수 대기"
+      "status": "검수 완료"
     },
     {
       "name": "③ 넘침 (가장 긴 경우)",
       "after": "sj_over.png",
       "desc": "홈 카드에서 지금 직업 Lv20 MAX(★) + 둘째 20★3이면 줄이 넘쳐 카드가 넓어지고 오른쪽 카드가 화면 밖으로 밀림 — 지금 직업에 ★이 없으면 들어감",
-      "status": "검수 대기"
+      "status": "검수 완료"
     }
   ],
-  "branch": "claude/second-job-badge"
+  "branch": "claude/second-job-badge",
+  "decision": "안 함 (12/07) — #253 레벨 한 줄 표시로 대체"
 }
