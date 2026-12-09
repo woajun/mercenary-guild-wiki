@@ -1,0 +1,47 @@
+{
+ "title": "암살자 융합 기습 일섬 — 은신 → 일섬: 적 뒤로 사라졌다 제자리로 돌아오며 보라색 일섬",
+ "status": "검수 대기",
+ "branch": "claude/fusion-ambush (b1832709)",
+ "tags": [
+  "암살자",
+  "융합",
+  "용병 모션"
+ ],
+ "topic": "융합·속성·밸런스",
+ "cost": "중간",
+ "group": "용병 모션",
+ "short": "기습 일섬",
+ "ask": "사라졌다 적 등 뒤에 나타나 돌아오며 긋는 보라 일섬이 은신·일섬을 합친 모습으로 읽히나요 — 적용할까요?",
+ "updated": "2026-12-10",
+ "scale": 1,
+ "desc": "12/10 융합 추가 작업 (암살자 첫 융합). 노트 융합 표 '기습 일섬'(은신 → 일섬, 순서 있음, 암살자·쌍단검 그대로). 역수로 쥐고 몸을 낮춤 → 은신 연기 속에 몸이 검보라 그림자로 흩어져 위로 사라짐(3장) → 앞 6칸 안 맨 뒤 적의 등 뒤에 그림자가 모여 나타나 더 낮게 웅크리고 뒤돌아 봄 → 제자리로 미끄러져 돌아오며(계단식 3장, 보라 잔상) 제자리~적 뒤까지 보라 한 줄 번쩍(흰빛 심 + 보라) → 한 박자 늦게(0.35초) 줄 위 적 모두 보라 베임 + 히트스톱 → 돌아온 자리에서 은신(빗나감·피해 ×1.2 등 은신 그대로). 사라졌다 돌아올 때까지 맞지도 밀리지도 않음(그림자 난무처럼). Lv5: 한 줄이 한 번 더 그어짐(위력 ×0.6). 단계(노트 그대로): Lv1 적 뒤로 사라졌다 돌아오며 보라색 일섬을 긋는다 / Lv2 피해가 강해진다(4.8 → 5.6, 일섬과 같게) / Lv3 더 오래 숨는다(은신 2 → 3초) / Lv4 더 자주 쓴다(14 → 11초) / Lv5 일섬이 두 번 그어진다 — 수치 임시. 새 파일 main/ambush_cut.gd · draw/ambush_cut_fx.gd · main/ambush_cut_demo.gd, 보라 줄·베임·잔상은 일섬 그림(BladeAuraFx)에 violet 색만 더함. 노트는 적용 때 고침",
+ "items": [
+  {
+   "name": "① 왼쪽 Lv1 · 오른쪽 Lv5 (고블린 둘, 2칸·4칸 앞)",
+   "before": "ac_lv1.png",
+   "after": "ac_lv5.png",
+   "frames": 32,
+   "fw": 360,
+   "fh": 103,
+   "step": 67,
+   "status": "검수 대기",
+   "desc": "웅크림 → 연기 속에 사라짐 → 맨 뒤 고블린 등 뒤에 나타나 뒤돌아 봄 → 돌아오며 보라 한 줄 → 한 박자 늦게 둘 다 베임 → 제자리에서 은신. Lv5는 한 줄이 한 번 더"
+  },
+  {
+   "name": "② 스킬 설명 'i' (Lv1~MAX)",
+   "after": "page.png",
+   "status": "검수 대기",
+   "view_scale": 1,
+   "desc": "유니크(금테) 아이콘 · 숫자 줄: 공격력 · 길이 6칸 · 은신 n초 · n초마다"
+  },
+  {
+   "name": "③ 아이콘 (4배)",
+   "after": "ac_icon.png",
+   "scale": 4,
+   "status": "검수 대기",
+   "desc": "오른쪽 위 후드 그림자(빛나는 두 눈) + 가운데를 가로지르는 보라 한 줄 + 줄 시작 쪽 단검 + 줄 끝 반짝"
+  }
+ ],
+ "capture_note": "MP_SHOTS=<폴더> godot --path . -- --ambushcutdemo=lv1|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=dual_blades,big_shield,holy_book,mage_staff (FilmRec k 1.6) · 설명 --demo=detail --portrait --detailweapon=dual_blades --skillpage=f_ambush_cut --shot=page.png",
+ "no": 290
+}
