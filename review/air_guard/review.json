@@ -1,0 +1,40 @@
+{
+ "title": "공중 고정 안전장치 — 이유 없이 뜬 채 멈춘 몸을 0.3초 뒤 땅으로",
+ "status": "검수 대기",
+ "branch": "claude/air-guard (4292dbfb)",
+ "tags": [
+  "버그",
+  "전투"
+ ],
+ "topic": "전투",
+ "cost": "작음",
+ "short": "공중 고정 안전장치",
+ "ask": "공중에 뜬 채 멈춘 몸이 잠깐 뒤 땅으로 내려오나요?",
+ "view_scale": 1,
+ "scale": 2,
+ "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --bounty=ogre --skiproute --mercgod --portrait --airstuck=stuck|lift (FilmRec k 1.0, 창 2배, 0.06초 간격 — 첫 장은 깨진 장이라 뺌). 보통 싸움 확인은 headless --bounty=troll|ogre|griffon|green_dragon --fast --mercgod --trace --joblv=20 --alllv=5 --weapons=rune_hammer,dual_blades,big_shield,bow + troll 1배 (dual_blades,rune_hammer,greatsword,mage_staff).",
+ "desc": "새 파일 main/air_guard.gd: 싸움·걷기 중 매 프레임 용병·몬스터(쓰러진 몸 포함)가 땅보다 1px 넘게 위에 있는데(또는 날지 않는 몬스터에 그림 높이 fly_lift가 남음) '떠 있을 이유' — 띄움 진행 중 · 내려찍기 지면 충격 · 스킬·공격 동작 중(점프 베기·비수 강하·회오리 폴짝·몬스터 도약 등 그 동작 시간표 안) · 원래 나는 몬스터·공중 페이즈·끌어내림 뒤 날아오름 · 큰 보스 몸 위 환호 · 출발 장면 뛰어내림 — 가 없는 시간이 0.3초를 넘으면 계단식 3장으로 땅에 내려놓고 돌던 각도(lift_rot) 등 띄움 표시를 지움. 원인은 고치지 않고 --trace 로그 '공중 고정 내려놓음: 이름 · 높이 · 스킬 · 상태 · meta'로 남김. headless 확인: 트롤·오우거·레드 드래곤 8배속, 트롤 1배 = 내려놓음 0번(띄움·비수 강하·단검비·회오리 정상 동작 수십 번 중). 그리폰 8배속에서 2번 걸림 — 비수 강하 뒤 암살자가 4px·17px 뜬 채(동작 끝, 스킬 없음) 남은 것 = 실제 공중 고정(나중에 원인 고칠 곳). 처음엔 그림자 난무 뒤 10px 뜬 채 남는 것도 8배속에서 보였음. 오류 없음(오우거 판 한 번 '올가미 화살 _second freed' 오류는 이 일과 무관, 전부터).",
+ "items": [
+  {
+   "name": "① 일부러 공중에 멈춰 둠 → 0.3초 뒤 내려옴",
+   "after": "ag_stuck.png",
+   "status": "검수 대기",
+   "desc": "싸움이 붙고 2초 뒤 맨 앞 용병(32px 위 + 옆으로 누움)·고블린(24px 위 + 거꾸로)·고블린 그림 높이(20px)를 멈춰 둠 → 0.3초 동안 그대로 → 세 장에 걸쳐 땅으로, 바로 섬 (로그: 높이 32 → 16 → 5 → 0)",
+   "frames": 15,
+   "fw": 720,
+   "fh": 563,
+   "step": 70
+  },
+  {
+   "name": "② 정상 띄움은 그대로 (안 깨짐 확인)",
+   "after": "ag_lift.png",
+   "status": "검수 대기",
+   "desc": "풀스윙 띄움과 같은 main.lift.launch로 고블린을 띄움 — 포물선·45°씩 공중제비·쿵 그대로, 안전장치 내려놓음 0번",
+   "frames": 15,
+   "fw": 720,
+   "fh": 563,
+   "step": 70
+  }
+ ],
+ "no": 311
+}
