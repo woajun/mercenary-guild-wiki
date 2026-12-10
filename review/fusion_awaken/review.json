@@ -1,45 +1,45 @@
 {
-  "title": "융합 = 연계를 3판 쓰면 깨닫는 별도 스킬",
-  "status": "수정 중",
-  "branch": "claude/growth-5 (21f9440e)",
-  "cost": "큼",
-  "tags": [
-    "융합",
-    "성장",
-    "첫 시작"
-  ],
-  "topic": "융합·속성·밸런스",
-  "ask": "2판째 조짐(금빛 반짝)과 3판째 '깨쳤다!'가 싸움 중에 잘 느껴지나요?",
-  "desc": "#298·#301 (노트 combo_skills 12/10·12/11 줄). 융합 재료 연계를 쓴 판을 용병마다 셈 — 2판째부터 쓸 때마다 조짐, 3판째 그 자리에서 깨침. 연계는 그대로 남고 융합은 Lv1부터 카드로 키우는 별도 스킬(단독 칸·연계 앞뒤 어디든). 카드: 직업 스킬 + 깨친 융합, 3장 중 1장은 칸에 낀 스킬. 직업 Lv 제한 없음(Lv 30 뒤 경험치 고정). 옛 'MAX·MAX면 바로 융합'은 없앰. Lv1 융합 세기·'???' 목록은 아직(수치 임시)",
-  "items": [
-    {
-      "name": "① 2판째: 연계를 쓸 때 금빛 반짝 (조짐)",
-      "after": "fz_omen.png",
-      "frames": 10,
-      "fw": 360,
-      "fh": 153,
-      "step": 80,
-      "status": "수정 중",
-      "desc": "마법사 연계 아이시클샷 → 파이어볼(빙하 덩이 재료). 시작할 때 몸이 금빛으로 살짝 + 둘레 십자 반짝 0.5초"
-    },
-    {
-      "name": "② 3판째: 그 자리에서 '○○이 깨쳤다!'",
-      "after": "fz_awake.png",
-      "frames": 44,
-      "fw": 360,
-      "fh": 460,
-      "step": 68,
-      "status": "수정 중",
-      "desc": "싸움은 안 멈춤, 탭하면 닫힘. 연계 칸은 그대로"
-    },
-    {
-      "name": "③ 깨친 뒤: 스킬 목록에 '빙하 덩이 Lv1' — 칸에 넣고 카드로 키움",
-      "after": "fz_detail.png",
-      "status": "수정 중",
-      "desc": "카드 20번 뽑아 보니 융합 15번 · 칸에 낀 스킬 20번 모두 (깨친 Lv1은 카드 수에 안 셈)"
-    }
-  ],
-  "no": 298,
-  "updated": "2026-12-11",
-  "capture_note": "사냥: open -g … --env MP_SHOTS=<폴더> --env FZ_RUNS=1(조짐)|2(깨침) --args … -s fz_cap.gd(세션 노트 폴더) -- --bounty=troll --skiproute --mercgod --portrait --weapons=mage_staff,big_shield,holy_book,bow --joblv=8 · 용병 정보: -- --demo=fusion --fusionplain --fusionpair=w_icicle:w_fireball --fusionjob=staff --portrait --shot=<png>"
+ "title": "융합 = 연계를 3판 쓰면 깨닫는 별도 스킬",
+ "status": "수정 중",
+ "branch": "claude/growth-5 (c4d554c5)",
+ "cost": "큼",
+ "tags": [
+  "융합",
+  "성장",
+  "첫 시작"
+ ],
+ "topic": "융합·속성·밸런스",
+ "ask": "2판째 조짐(금빛 반짝)과 3판째 '깨쳤다!'가 싸움 중에 잘 느껴지나요?",
+ "desc": "#298·#301 (노트 combo_skills 12/10·12/11 줄). 융합 재료 연계를 쓴 판을 용병마다 셈 — 2판째부터 쓸 때마다 조짐, 3판째 그 자리에서 깨침. 연계는 그대로 남고 융합은 Lv1부터 카드로 키우는 별도 스킬(단독 칸·연계 앞뒤 어디든). 카드: 직업 스킬 + 깨친 융합, 3장 중 1장은 칸에 낀 스킬. 직업 Lv 제한 없음(Lv 30 뒤 경험치 고정). 옛 'MAX·MAX면 바로 융합'은 없앰. Lv1 융합 세기·'???' 목록은 아직(수치 임시)",
+ "items": [
+  {
+   "name": "① 2판째: 연계를 쓸 때 금빛 반짝 (조짐)",
+   "after": "fz_omen.png",
+   "frames": 10,
+   "fw": 360,
+   "fh": 153,
+   "step": 80,
+   "status": "수정 중",
+   "desc": "마법사 연계 아이시클샷 → 파이어볼(빙하 덩이 재료). 시작할 때 몸이 금빛으로 살짝 + 둘레 십자 반짝 0.5초"
+  },
+  {
+   "name": "② 3판째: 그 자리에서 '○○이 깨쳤다!'",
+   "after": "fz_awake.png",
+   "frames": 44,
+   "fw": 360,
+   "fh": 460,
+   "step": 68,
+   "status": "수정 중",
+   "desc": "싸움은 안 멈춤, 탭하면 닫힘. 연계 칸은 그대로"
+  },
+  {
+   "name": "③ 깨친 뒤: 스킬 목록에 '빙하 덩이 Lv1' — 칸에 넣고 카드로 키움",
+   "after": "fz_detail.png",
+   "status": "수정 중",
+   "desc": "카드 20번 뽑아 보니 융합 15번 · 칸에 낀 스킬 20번 모두 (깨친 Lv1은 카드 수에 안 셈)"
+  }
+ ],
+ "no": 298,
+ "updated": "2026-12-11",
+ "capture_note": "사냥: open -g … --env MP_SHOTS=<폴더> --env FZ_RUNS=1(조짐)|2(깨침) --args … -s fz_cap.gd(세션 노트 폴더) -- --bounty=troll --skiproute --mercgod --portrait --weapons=mage_staff,big_shield,holy_book,bow --joblv=8 · 용병 정보: -- --demo=fusion --fusionplain --fusionpair=w_icicle:w_fireball --fusionjob=staff --portrait --shot=<png>"
 }

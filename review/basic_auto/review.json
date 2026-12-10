@@ -15,7 +15,7 @@
  ],
  "ask": "기본기가 오르는 순간(승급 장면 · 레벨업 카드 뒤 기본기 칸)이 잘 보이나요?",
  "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=80 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 12~55장) · 레벨업: -s basic_lv_cap.gd(세션 노트 폴더) -- --bounty=troll --skiproute --mercgod --portrait --weapons=greatsword,big_shield,holy_book,bow --joblv=5 --jobxp=0.97",
- "desc": "#268·#269 (노트 growth '기본기는 저절로'·'특수 효과'). 기본기는 레벨업 카드에서 빠지고 Lv 1에 Lv 1, E·D·C·B 승급마다 +1 — 승급을 못 하면 직업 Lv 6·10·14·18에 +1. 특수 효과(철벽·출혈 …)는 E 승급 보상, 안전망 Lv 6 (옛 Lv 8). 카드 수는 그대로 Lv마다 한 장",
+ "desc": "#268·#269 (노트 growth '기본기는 저절로'·'특수 효과'). 기본기는 레벨업 카드에서 빠지고 Lv 1에 Lv 1, E·D·C·B 승급마다 +1 — 승급을 못 하면 직업 Lv 6·10·14·18에 +1. 특수 효과(철벽·출혈 …)는 E 승급 보상, 안전망 Lv 6 (옛 Lv 8). 카드 수는 그대로 Lv마다 한 장 · 승급 때 머리 위 기본기 반짝은 3단계(#255)에서 가운데 판으로 바뀜",
  "items": [
   {
    "name": "① F → E 승급: 새 옷 뒤 기본기 반짝 → 카드 전 '새 패시브!'",
