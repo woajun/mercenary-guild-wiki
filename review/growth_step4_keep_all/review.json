@@ -1,6 +1,6 @@
 {
   "title": "성장 4단계: 키운 건 다 남게",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 256,
   "branch": "claude/growth-4 (d143244d)",
   "tags": [
@@ -13,17 +13,18 @@
     {
       "name": "① 검사 + 방패전사: 둘 다 힘이라 몫이 붙음",
       "after": "keep_a.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "검사 Lv 10 · 방패전사 Lv 10. 체력 100 × (1 + 32% + 26%) × 드워프 5% = 166"
     },
     {
       "name": "② 마법사 + 검사: 검사 힘은 마법에 안 붙음, 체력 몫만",
       "after": "keep_b.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "'(마력엔 안 붙음)' 꼬리. 체력 100 × (1 + 32% + 8%) = 140"
     }
   ],
   "topic": "성장·승급",
   "updated": "2026-12-11",
-  "capture_note": "godot --path . -- --demo=detail --portrait --joblv=10 --pasjobs=shield:10 --shot=<png> · 마법사: --detailweapon=mage_staff --pasjobs=blade:10"
+  "capture_note": "godot --path . -- --demo=detail --portrait --joblv=10 --pasjobs=shield:10 --shot=<png> · 마법사: --detailweapon=mage_staff --pasjobs=blade:10",
+  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
 }

@@ -1,47 +1,48 @@
 {
- "title": "기본기는 승급마다 저절로 +1 · 특수 효과는 E 승급 보상",
- "status": "검수 대기",
- "no": 318,
- "branch": "claude/growth-2 (83468838)",
- "tags": [
-  "성장"
- ],
- "topic": "성장·승급",
- "cost": "작음",
- "updated": "2026-12-11",
- "replaced": [
-  268,
-  269
- ],
- "ask": "기본기가 오르는 순간(승급 장면 · 레벨업 카드 뒤 기본기 칸)이 잘 보이나요?",
- "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=80 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 12~55장) · 레벨업: -s basic_lv_cap.gd(세션 노트 폴더) -- --bounty=troll --skiproute --mercgod --portrait --weapons=greatsword,big_shield,holy_book,bow --joblv=5 --jobxp=0.97",
- "desc": "#268·#269 (노트 growth '기본기는 저절로'·'특수 효과'). 기본기는 레벨업 카드에서 빠지고 Lv 1에 Lv 1, E·D·C·B 승급마다 +1 — 승급을 못 하면 직업 Lv 6·10·14·18에 +1. 특수 효과(철벽·출혈 …)는 E 승급 보상, 안전망 Lv 6 (옛 Lv 8). 카드 수는 그대로 Lv마다 한 장 · 승급 때 머리 위 기본기 반짝은 3단계(#255)에서 가운데 판으로 바뀜",
- "items": [
-  {
-   "name": "① F → E 승급: 새 옷 뒤 기본기 반짝 → 카드 전 '새 패시브!'",
-   "after": "promo_e.png",
-   "frames": 44,
-   "fw": 360,
-   "fh": 300,
-   "step": 68,
-   "status": "검수 대기",
-   "desc": "배지가 사라지면 머리 위에 기본기 아이콘이 반짝이며 'Lv 2' → 'Lv UP!' → 'E 승급 보상 — 특수 효과를 얻었어요' → 카드"
-  },
-  {
-   "name": "② 레벨업 (안전망 Lv 6): 카드를 고른 뒤 그 용병 카드의 기본기 칸",
-   "after": "lv6_slot.png",
-   "frames": 16,
-   "fw": 360,
-   "fh": 140,
-   "step": 66,
-   "status": "검수 대기",
-   "desc": "그림이 돌아와 닿은 직후 기본기 칸(맨 위 좁은 줄) 금 테두리 반짝 + 'Lv 2'가 단계 글자 자리로"
-  },
-  {
-   "name": "③ '새 패시브!' 까닭 한 줄",
-   "after": "passive_e.png",
-   "status": "검수 대기",
-   "desc": "승급으로 받으면 'E 승급 보상', 레벨로 받으면 '검사 Lv 6 보너스'"
-  }
- ]
+  "title": "기본기는 승급마다 저절로 +1 · 특수 효과는 E 승급 보상",
+  "status": "검수 완료",
+  "no": 318,
+  "branch": "claude/growth-2 (83468838)",
+  "tags": [
+    "성장"
+  ],
+  "topic": "성장·승급",
+  "cost": "작음",
+  "updated": "2026-12-11",
+  "replaced": [
+    268,
+    269
+  ],
+  "ask": "기본기가 오르는 순간(승급 장면 · 레벨업 카드 뒤 기본기 칸)이 잘 보이나요?",
+  "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=80 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 12~55장) · 레벨업: -s basic_lv_cap.gd(세션 노트 폴더) -- --bounty=troll --skiproute --mercgod --portrait --weapons=greatsword,big_shield,holy_book,bow --joblv=5 --jobxp=0.97",
+  "desc": "#268·#269 (노트 growth '기본기는 저절로'·'특수 효과'). 기본기는 레벨업 카드에서 빠지고 Lv 1에 Lv 1, E·D·C·B 승급마다 +1 — 승급을 못 하면 직업 Lv 6·10·14·18에 +1. 특수 효과(철벽·출혈 …)는 E 승급 보상, 안전망 Lv 6 (옛 Lv 8). 카드 수는 그대로 Lv마다 한 장 · 승급 때 머리 위 기본기 반짝은 3단계(#255)에서 가운데 판으로 바뀜",
+  "items": [
+    {
+      "name": "① F → E 승급: 새 옷 뒤 기본기 반짝 → 카드 전 '새 패시브!'",
+      "after": "promo_e.png",
+      "frames": 44,
+      "fw": 360,
+      "fh": 300,
+      "step": 68,
+      "status": "검수 완료",
+      "desc": "배지가 사라지면 머리 위에 기본기 아이콘이 반짝이며 'Lv 2' → 'Lv UP!' → 'E 승급 보상 — 특수 효과를 얻었어요' → 카드"
+    },
+    {
+      "name": "② 레벨업 (안전망 Lv 6): 카드를 고른 뒤 그 용병 카드의 기본기 칸",
+      "after": "lv6_slot.png",
+      "frames": 16,
+      "fw": 360,
+      "fh": 140,
+      "step": 66,
+      "status": "검수 완료",
+      "desc": "그림이 돌아와 닿은 직후 기본기 칸(맨 위 좁은 줄) 금 테두리 반짝 + 'Lv 2'가 단계 글자 자리로"
+    },
+    {
+      "name": "③ '새 패시브!' 까닭 한 줄",
+      "after": "passive_e.png",
+      "status": "검수 완료",
+      "desc": "승급으로 받으면 'E 승급 보상', 레벨로 받으면 '검사 Lv 6 보너스'"
+    }
+  ],
+  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
 }

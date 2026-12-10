@@ -1,6 +1,6 @@
 {
   "title": "성장 3단계: 몸은 직업 패시브로 — 레벨로, 승급하면 더 일찍",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 255,
   "branch": "claude/growth-3 (babd2cbe)",
   "tags": [
@@ -17,17 +17,18 @@
       "fw": 360,
       "fh": 320,
       "step": 68,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "12/11 고침 ('희귀·유니크처럼 하나하나'): 머리 위 작은 아이콘 대신 큰 아이콘(흰 번쩍·톡·테두리 금빛 반짝) + 이름 + 'Lv 1 → Lv 2' + 까닭 'E 승급 보상', 눌러서 다음. 레벨업(안전망 Lv 6)도 같은 판 ('방패전사 Lv 6')"
     },
     {
       "name": "② 용병 정보 패시브 칸: '검사 패시브 Lv 2 · 힘 +36% · 체력 +32%'",
       "after": "pass_panel.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "E랭크 검사 Lv 10 (E 승급 1단계 + 안전망 Lv 10 2단계). 'i'를 누르면 다음 단계 'D 승급 또는 직업 Lv 14'. 레벨로 오르면 머리 위 '패시브 Lv n' + 기록 한 줄"
     }
   ],
   "topic": "성장·승급",
   "updated": "2026-12-11",
-  "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=130 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 24~129장, 세로 180~500) · 패시브 줄: -- --demo=detail --joblv=10 --portrait --shot=<png>"
+  "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=130 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 24~129장, 세로 180~500) · 패시브 줄: -- --demo=detail --joblv=10 --portrait --shot=<png>",
+  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
 }
