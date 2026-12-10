@@ -1,35 +1,36 @@
 {
- "title": "길드 창고 화면",
- "status": "수정 중",
- "branch": "claude/guild-storage",
- "tags": [
-  "길드·여관",
-  "보상·주머니"
- ],
- "no": 205,
- "by": "화면·여관",
- "ask": "[창고]를 누르면 옆 창고 방으로 화면이 밀려가고, [← 돌아가기]로 홀로 돌아오나요?",
- "items": [
-  {
-   "name": "① 길드 아래 버튼 줄",
-   "after": "gst_btns_after.png",
-   "desc": "[용병 영입]·[승급 심사] 아래 같은 크기 [창고] · 설명 '보관 7개'",
-   "status": "수정 중"
-  },
-  {
-   "name": "② 창고 판",
-   "after": "gst_list_after.png",
-   "desc": "용병단 공용 칸 하나 · 같은 증표는 겹쳐 '×n' · 누른 칸(사이클롭스 ×2) 이름과 '승급전용' 한 줄이 위에",
-   "status": "수정 중"
-  },
-  {
-   "name": "③ 빈 창고",
-   "after": "gst_empty_after.png",
-   "desc": "'창고가 비어 있어요 — 탐험에서 주운 아이템이 여기로 와요'",
-   "status": "수정 중"
-  }
- ],
- "later": true,
- "cost": "중간",
- "topic": "보상·주머니·창고"
+  "title": "길드 창고 화면",
+  "status": "검수 완료",
+  "branch": "claude/guild-storage",
+  "tags": [
+    "길드·여관",
+    "보상·주머니"
+  ],
+  "no": 205,
+  "by": "화면·여관",
+  "ask": "[창고]를 누르면 옆 창고 방으로 화면이 밀려가고, [← 돌아가기]로 홀로 돌아오나요?",
+  "items": [
+    {
+      "name": "① 길드 아래 버튼 줄",
+      "after": "gst_btns_after.png",
+      "desc": "[용병 영입]·[승급 심사] 아래 같은 크기 [창고] · 설명 '보관 7개'",
+      "status": "검수 완료"
+    },
+    {
+      "name": "② 창고 판",
+      "after": "gst_list_after.png",
+      "desc": "용병단 공용 칸 하나 · 같은 증표는 겹쳐 '×n' · 누른 칸(사이클롭스 ×2) 이름과 '승급전용' 한 줄이 위에",
+      "status": "검수 완료"
+    },
+    {
+      "name": "③ 빈 창고",
+      "after": "gst_empty_after.png",
+      "desc": "'창고가 비어 있어요 — 탐험에서 주운 아이템이 여기로 와요'",
+      "status": "검수 완료"
+    }
+  ],
+  "later": true,
+  "cost": "중간",
+  "topic": "보상·주머니·창고",
+  "decision": "12/10 — 용병단 금고 기획으로 합침 (claude/guild-storage는 바탕으로 씀)"
 }
