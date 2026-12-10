@@ -1,0 +1,30 @@
+{
+ "title": "원거리 기습 카메라: 발견부터 천천히 넘어가기",
+ "status": "검수 대기",
+ "branch": "claude/ambush-cam-smooth",
+ "tags": [
+  "기습",
+  "카메라"
+ ],
+ "topic": "출전·탐험",
+ "ask": "발견부터 천천히 넘어가서 쏘기 전에 자리에 가 있는 이 카메라로 할까요?",
+ "updated": "2026-12-10",
+ "desc": "#303 뒤 '기습 직전 카메라가 휙' 고침: 기습 시점을 '!' 순간부터 나선 뒤 자리(_step_x)로 한 번 목표를 잡고, 1배 걸음 빠르기(FOLLOW_PX, 처음엔 ACCEL로 천천히 출발)로 넘김. 나서는 동안 목표를 다시 세지 않음. 쏠 수 있는데 아직 자리에 못 닿았으면 최대 0.5초까지 기다림. 원거리 기습 동안은 싸움판 전체 앵글(#261)과 오가지 않음. 맞은 뒤 0.3초 뒤 돌아오기(MAX_PX)는 그대로",
+ "capture_note": "--bounty=ogre --mercgod --portrait --weapons=big_shield,greatsword,bow,mage_staff --ambushpick=w_snipe --ambushfilm (가는 길 첫 고블린 무리, '!'부터 0.125초마다 90장 · 전투 띠 · 게임 1배). 왼쪽 지금(main v0.1.123) · 오른쪽 고친 뒤",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "궁수 정조준 기습 ('!' → 쏨 → 맞음 → 돌아옴): 왼쪽 지금 · 오른쪽 고친 뒤",
+   "before": "amb_snipe_before.png",
+   "after": "amb_snipe_after.png",
+   "frames": 90,
+   "fw": 360,
+   "fh": 108,
+   "step": 125,
+   "status": "검수 대기",
+   "desc": "지금: 무리가 다 들어가는 전체 앵글이라 쏘기 전엔 시점이 안 움직이고, 6칸에서 쏜 뒤 넘어감. 고친 뒤: '!'부터 한 프레임 1px 이하로 천천히 넘어가 쏘는 용병 화면 x 95에서 10칸(사거리 끝) 쏨, 목표는 '!' 때 한 번만 정함"
+  }
+ ],
+ "no": 306
+}
