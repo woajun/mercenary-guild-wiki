@@ -44,5 +44,5 @@
   ],
   "capture_note": "MP_SHOTS=<폴더> godot --path . -- --blizzarddemo=lv1|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (FilmRec k 1.25, 0.085초) · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=f_blizzard --shot=page.png",
   "no": 289,
-  "decision": "적용 결정 (12/10) — 합치기 기다림"
+  "decision": "적용 (12/10) — main 합침, 설치 기다림"
 }
