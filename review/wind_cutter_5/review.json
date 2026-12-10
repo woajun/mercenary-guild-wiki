@@ -1,38 +1,39 @@
 {
- "title": "윈드 커터 — 칼날 하나가 최대 5마리, 벨 때마다 흐려지고 약해짐 (12/10)",
- "status": "검수 대기",
- "branch": "claude/wind-cutter-5 (cddce753)",
- "tags": [
-  "마법사",
-  "스킬 고침"
- ],
- "topic": "새 스킬·스킬 고침",
- "group": "용병 모션",
- "short": "윈드 커터 5마리",
- "cost": "작음",
- "ask": "윈드 커터가 다섯 마리까지 베며 점점 흐려지고 약해지는 이 모습으로 할까요?",
- "updated": "2026-12-10",
- "scale": 1,
- "desc": "12/10 사용자 요청 \"최대 5번 치고, 칠 때마다 투명도 주고 살짝씩 약해지게\". 칼날 하나가 줄 위 적을 최대 5마리까지 벰 — 벨 때마다 피해 ×0.85 (1 · 0.85 · 0.72 · 0.61 · 0.52, 임시, Lv5 출혈도 그 번 피해 기준), 칼날·바람 꼬리가 100% → 85 → 70 → 55 → 다섯째 40%로 흐려짐, 다섯째를 벤 뒤 그 자리에서 흩어짐(화면 끝 흩어짐 그림 그대로). Lv3 칼날 둘은 각자 5마리. 숫자 줄 '칼날 n개 · 각 5마리', Lv1 글 '최대 5마리 벤다'. 장면은 검수 장면(--winddemo=six), 줄은 슬라임·고블린·오크·고블린·슬라임·고블린, 기절로 세워 둠, 게임 1배.",
- "items": [
-  {
-   "name": "① Lv1 — 적 여섯 줄: 다섯까지 베며 흐려지고 약해짐, 여섯째는 안 베임",
-   "after": "wc_six.png",
-   "frames": 26,
-   "fw": 360,
-   "fh": 83,
-   "step": 66,
-   "status": "검수 대기",
-   "desc": "피해 16 → 13 → 11 → 10 → 8, 다섯째(슬라임)에서 칼날이 흩어지고 맨 뒤 고블린은 그대로"
-  },
-  {
-   "name": "② 스킬 설명 'i' (Lv1~MAX)",
-   "after": "page.png",
-   "view_scale": 1,
-   "status": "검수 대기",
-   "desc": "Lv1 글 '최대 5마리 벤다' · 숫자 줄 '칼날 n개 · 각 5마리'"
-  }
- ],
- "capture_note": "MP_SHOTS=<폴더> open -g -n -a Godot --env MP_SHOTS=… --args --path . -- --winddemo=six --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (창 720폭이면 필름 360×83 그대로, 1080폭이면 nearest로 2/3) · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=w_windcut --shot=page.png → 설명 창만 잘라 647×607",
- "no": 304
+  "title": "윈드 커터 — 칼날 하나가 최대 5마리, 벨 때마다 흐려지고 약해짐 (12/10)",
+  "status": "검수 완료",
+  "branch": "claude/wind-cutter-5 (cddce753)",
+  "tags": [
+    "마법사",
+    "스킬 고침"
+  ],
+  "topic": "새 스킬·스킬 고침",
+  "group": "용병 모션",
+  "short": "윈드 커터 5마리",
+  "cost": "작음",
+  "ask": "윈드 커터가 다섯 마리까지 베며 점점 흐려지고 약해지는 이 모습으로 할까요?",
+  "updated": "2026-12-10",
+  "scale": 1,
+  "desc": "12/10 사용자 요청 \"최대 5번 치고, 칠 때마다 투명도 주고 살짝씩 약해지게\". 칼날 하나가 줄 위 적을 최대 5마리까지 벰 — 벨 때마다 피해 ×0.85 (1 · 0.85 · 0.72 · 0.61 · 0.52, 임시, Lv5 출혈도 그 번 피해 기준), 칼날·바람 꼬리가 100% → 85 → 70 → 55 → 다섯째 40%로 흐려짐, 다섯째를 벤 뒤 그 자리에서 흩어짐(화면 끝 흩어짐 그림 그대로). Lv3 칼날 둘은 각자 5마리. 숫자 줄 '칼날 n개 · 각 5마리', Lv1 글 '최대 5마리 벤다'. 장면은 검수 장면(--winddemo=six), 줄은 슬라임·고블린·오크·고블린·슬라임·고블린, 기절로 세워 둠, 게임 1배.",
+  "items": [
+    {
+      "name": "① Lv1 — 적 여섯 줄: 다섯까지 베며 흐려지고 약해짐, 여섯째는 안 베임",
+      "after": "wc_six.png",
+      "frames": 26,
+      "fw": 360,
+      "fh": 83,
+      "step": 66,
+      "status": "검수 완료",
+      "desc": "피해 16 → 13 → 11 → 10 → 8, 다섯째(슬라임)에서 칼날이 흩어지고 맨 뒤 고블린은 그대로"
+    },
+    {
+      "name": "② 스킬 설명 'i' (Lv1~MAX)",
+      "after": "page.png",
+      "view_scale": 1,
+      "status": "검수 완료",
+      "desc": "Lv1 글 '최대 5마리 벤다' · 숫자 줄 '칼날 n개 · 각 5마리'"
+    }
+  ],
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -a Godot --env MP_SHOTS=… --args --path . -- --winddemo=six --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (창 720폭이면 필름 360×83 그대로, 1080폭이면 nearest로 2/3) · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=w_windcut --shot=page.png → 설명 창만 잘라 647×607",
+  "no": 304,
+  "decision": "적용 결정 (12/10) — 합치기·설치 기다림"
 }
