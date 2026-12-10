@@ -1,29 +1,29 @@
 {
- "title": "성장 4단계: 키운 건 다 남게",
- "status": "수정 중",
- "no": 256,
- "branch": "claude/growth-4 (d143244d)",
- "tags": [
-  "성장"
- ],
- "cost": "작음",
- "ask": "다른 직업 패시브 줄('방패전사 패시브 Lv 2 · 힘 +12% · 체력 +26%')이 뜻이 바로 읽히나요?",
- "desc": "#256 (노트 growth '둘째 직업'·'받은 건 다 남음'). 지금 든 직업 패시브는 전부, 배운 다른 직업은 몫만 — 피해 50%(같은 결일 때만: 힘끼리·마력끼리) · 체력 25% (임시). 특수 효과는 두 직업 것 모두 켜짐(2단계부터 그대로). 셋째 직업·전직은 없음",
- "items": [
-  {
-   "name": "① 검사 + 방패전사: 둘 다 힘이라 몫이 붙음",
-   "after": "keep_a.png",
-   "status": "수정 중",
-   "desc": "검사 Lv 10 · 방패전사 Lv 10. 체력 100 × (1 + 32% + 26%) × 드워프 5% = 166"
-  },
-  {
-   "name": "② 마법사 + 검사: 검사 힘은 마법에 안 붙음, 체력 몫만",
-   "after": "keep_b.png",
-   "status": "수정 중",
-   "desc": "'(마력엔 안 붙음)' 꼬리. 체력 100 × (1 + 32% + 8%) = 140"
-  }
- ],
- "topic": "성장·승급",
- "updated": "2026-12-11",
- "capture_note": "godot --path . -- --demo=detail --portrait --joblv=10 --pasjobs=shield:10 --shot=<png> · 마법사: --detailweapon=mage_staff --pasjobs=blade:10"
+  "title": "성장 4단계: 키운 건 다 남게",
+  "status": "검수 대기",
+  "no": 256,
+  "branch": "claude/growth-4 (d143244d)",
+  "tags": [
+    "성장"
+  ],
+  "cost": "작음",
+  "ask": "다른 직업 패시브 줄('방패전사 패시브 Lv 2 · 힘 +12% · 체력 +26%')이 뜻이 바로 읽히나요?",
+  "desc": "#256 (노트 growth '둘째 직업'·'받은 건 다 남음'). 지금 든 직업 패시브는 전부, 배운 다른 직업은 몫만 — 피해 50%(같은 결일 때만: 힘끼리·마력끼리) · 체력 25% (임시). 특수 효과는 두 직업 것 모두 켜짐(2단계부터 그대로). 셋째 직업·전직은 없음",
+  "items": [
+    {
+      "name": "① 검사 + 방패전사: 둘 다 힘이라 몫이 붙음",
+      "after": "keep_a.png",
+      "status": "검수 대기",
+      "desc": "검사 Lv 10 · 방패전사 Lv 10. 체력 100 × (1 + 32% + 26%) × 드워프 5% = 166"
+    },
+    {
+      "name": "② 마법사 + 검사: 검사 힘은 마법에 안 붙음, 체력 몫만",
+      "after": "keep_b.png",
+      "status": "검수 대기",
+      "desc": "'(마력엔 안 붙음)' 꼬리. 체력 100 × (1 + 32% + 8%) = 140"
+    }
+  ],
+  "topic": "성장·승급",
+  "updated": "2026-12-11",
+  "capture_note": "godot --path . -- --demo=detail --portrait --joblv=10 --pasjobs=shield:10 --shot=<png> · 마법사: --detailweapon=mage_staff --pasjobs=blade:10"
 }
