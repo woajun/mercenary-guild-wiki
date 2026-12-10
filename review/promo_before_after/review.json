@@ -1,35 +1,36 @@
 {
- "title": "승급 장면: 옷 비포 → 애프터",
- "status": "검수 대기",
- "no": 262,
- "cost": "작음",
- "tags": [
-  "랭크",
-  "화면"
- ],
- "ask": "옛 옷 → 새 옷 이렇게 보여 주면 될까요?",
- "desc": "12/07 사용자 '랭크 승급할 때도 이전 복장 비포랑 다음 복장 애프터 보여줘'.",
- "items": [
-  {
-   "name": "승급 장면 (D → C)",
-   "after": "ps_film.png",
-   "status": "검수 대기",
-   "desc": "빛 → 옛 옷은 제자리, 새 옷이 오른쪽으로 나와 나란히 + 금빛 화살표\n잠깐(0.55초) 뒤 옛 옷은 흐려 사라지고 새 옷이 가운데로 → 방방 → 배지\n누르면 끝 모습으로 건너뜀 · 글 없음",
-   "frames": 52,
-   "fw": 360,
-   "fh": 281,
-   "step": 69
-  },
-  {
-   "name": "끝 장면",
-   "after": "ps_end.png",
-   "status": "검수 대기",
-   "desc": "새 옷(C) 한 명만 남고 배지 '랭크 승급!'"
-  }
- ],
- "topic": "성장·승급",
- "branch": "claude/promo-before-after (826ca25b)",
- "view_scale": 2,
- "scale": 1,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --env MP_SHOTS=<폴더> --args --path . --position 4000,4000 -- --demo=guild --promoshow --portrait (FilmRec k 2.0 = 게임 1배, 52장 · 한 장 약 69ms)"
+  "title": "승급 장면: 옷 비포 → 애프터",
+  "status": "검수 완료",
+  "no": 262,
+  "cost": "작음",
+  "tags": [
+    "랭크",
+    "화면"
+  ],
+  "ask": "옛 옷 → 새 옷 이렇게 보여 주면 될까요?",
+  "desc": "12/07 사용자 '랭크 승급할 때도 이전 복장 비포랑 다음 복장 애프터 보여줘'.",
+  "items": [
+    {
+      "name": "승급 장면 (D → C)",
+      "after": "ps_film.png",
+      "status": "검수 완료",
+      "desc": "빛 → 옛 옷은 제자리, 새 옷이 오른쪽으로 나와 나란히 + 금빛 화살표\n잠깐(0.55초) 뒤 옛 옷은 흐려 사라지고 새 옷이 가운데로 → 방방 → 배지\n누르면 끝 모습으로 건너뜀 · 글 없음",
+      "frames": 52,
+      "fw": 360,
+      "fh": 281,
+      "step": 69
+    },
+    {
+      "name": "끝 장면",
+      "after": "ps_end.png",
+      "status": "검수 완료",
+      "desc": "새 옷(C) 한 명만 남고 배지 '랭크 승급!'"
+    }
+  ],
+  "topic": "성장·승급",
+  "branch": "claude/promo-before-after (826ca25b)",
+  "view_scale": 2,
+  "scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --env MP_SHOTS=<폴더> --args --path . --position 4000,4000 -- --demo=guild --promoshow --portrait (FilmRec k 2.0 = 게임 1배, 52장 · 한 장 약 69ms)",
+  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
 }

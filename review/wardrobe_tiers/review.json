@@ -1,34 +1,38 @@
 {
- "title": "옷장: 든 직업 옷 · 지난 등급 옷 골라 입기",
- "status": "검수 대기",
- "no": 246,
- "cost": "작음",
- "tags": ["성장·랭크", "화면"],
- "ask": "든 직업 옷·지난 등급 옷을 이렇게 골라 입으면 될까요?",
- "desc": "12/10~11 사용자 결정 (노트 costume): 한 번이라도 든 직업 옷 · F부터 지금 랭크까지 단계. 안 오른 랭크 옷은 없음, 승급하면 고른 단계는 풀림.",
- "items": [
-  {
-   "name": "옷장 (C랭크 검사)",
-   "after": "wt_1_wardrobe.png",
-   "status": "검수 대기",
-   "desc": "위 줄 = 입을 직업 옷 (한 번 든 방패전사 Lv1도 있음)\n아래 줄 = 단계 F~C (D 위는 없음) · 안내 글 뺌"
-  },
-  {
-   "name": "C랭크가 E 옷을 고름",
-   "after": "wt_2_low_tier.png",
-   "status": "검수 대기",
-   "desc": "필드·카드 모두 E 가죽 옷 · 무기는 그대로"
-  },
-  {
-   "name": "첫째(검사)로 돌아와도 둘째(궁수) 옷",
-   "after": "wt_3_second_outfit.png",
-   "status": "검수 대기",
-   "desc": "궁수 옷 C 단계 + 검사 검"
-  }
- ],
- "topic": "직업",
- "branch": "claude/wardrobe-tiers (feeabc42)",
- "view_scale": 1,
- "scale": 1,
- "capture_note": "open -g -n -W -a Godot --args --path . --position 4000,4000 -s <노트 폴더>/wardrobe_tiers_cap.gd -- --portrait --fresh --outdir=<폴더>"
+  "title": "옷장: 든 직업 옷 · 지난 등급 옷 골라 입기",
+  "status": "검수 완료",
+  "no": 246,
+  "cost": "작음",
+  "tags": [
+    "성장·랭크",
+    "화면"
+  ],
+  "ask": "든 직업 옷·지난 등급 옷을 이렇게 골라 입으면 될까요?",
+  "desc": "12/10~11 사용자 결정 (노트 costume): 한 번이라도 든 직업 옷 · F부터 지금 랭크까지 단계. 안 오른 랭크 옷은 없음, 승급하면 고른 단계는 풀림.",
+  "items": [
+    {
+      "name": "옷장 (C랭크 검사)",
+      "after": "wt_1_wardrobe.png",
+      "status": "검수 완료",
+      "desc": "위 줄 = 입을 직업 옷 (한 번 든 방패전사 Lv1도 있음)\n아래 줄 = 단계 F~C (D 위는 없음) · 안내 글 뺌"
+    },
+    {
+      "name": "C랭크가 E 옷을 고름",
+      "after": "wt_2_low_tier.png",
+      "status": "검수 완료",
+      "desc": "필드·카드 모두 E 가죽 옷 · 무기는 그대로"
+    },
+    {
+      "name": "첫째(검사)로 돌아와도 둘째(궁수) 옷",
+      "after": "wt_3_second_outfit.png",
+      "status": "검수 완료",
+      "desc": "궁수 옷 C 단계 + 검사 검"
+    }
+  ],
+  "topic": "직업",
+  "branch": "claude/wardrobe-tiers (feeabc42)",
+  "view_scale": 1,
+  "scale": 1,
+  "capture_note": "open -g -n -W -a Godot --args --path . --position 4000,4000 -s <노트 폴더>/wardrobe_tiers_cap.gd -- --portrait --fresh --outdir=<폴더>",
+  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
 }
