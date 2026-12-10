@@ -1,40 +1,41 @@
 {
- "title": "공중 고정 안전장치 — 이유 없이 뜬 채 멈춘 몸을 0.3초 뒤 땅으로",
- "status": "검수 대기",
- "branch": "claude/air-guard (6c3a5905)",
- "tags": [
-  "버그",
-  "전투"
- ],
- "topic": "전투",
- "cost": "작음",
- "short": "공중 고정 안전장치",
- "ask": "공중에 뜬 채 멈춘 몸이 잠깐 뒤 땅으로 내려오나요?",
- "view_scale": 1,
- "scale": 2,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --bounty=ogre --skiproute --mercgod --portrait --airstuck=stuck|lift (FilmRec k 1.0, 창 2배, 0.06초 간격 — 첫 장은 깨진 장이라 뺌). 보통 싸움 확인은 headless --bounty=troll|ogre|griffon|green_dragon --fast --mercgod --trace --joblv=20 --alllv=5 --weapons=rune_hammer,dual_blades,big_shield,bow + troll 1배 (dual_blades,rune_hammer,greatsword,mage_staff).",
- "desc": "원인(사용자 단서 '방패전사가 슬라임에 붙어 싸우다 분열될 때'): 분열체가 쓰러진 슬라임 자리를 높이까지 그대로 이어받았음 — 슬라임이 내려찍기 지면 충격으로 툭 뜬 순간(또는 띄움·도약 중) 쓰러지면 꼬마 슬라임이 그 공중 높이에서 태어나는데 땅으로 내려오는 처리가 없어 뜬 채 멈춤(밀침 넉백은 옆으로만 밀어 공중 그대로). 고침: 분열체는 늘 땅에서 태어남(battle_flow.kill_monster) — 검수 장면 --airstuck=split로 확인(고치기 전 높이 8 그대로 → 고친 뒤 0), 슬라임 수배지 셋(큰 슬라임·킹 슬라임·우두머리 슬라임) 8배속에서 꼬마 슬라임 내려놓음 0번. 함께 고침: 배속이 높으면 지면 충격이 겹쳐 공중 높이를 땅으로 잡던 것(pop_y0). 안전장치(그대로): 새 파일 main/air_guard.gd — 싸움·걷기 중 매 프레임 용병·몬스터(쓰러진 몸 포함)가 땅보다 1px 넘게 위에 있는데(또는 날지 않는 몬스터에 그림 높이가 남음) '떠 있을 이유'(띄움 진행 중 · 지면 충격 · 스킬·공격 동작 중 · 원래 나는 몬스터·공중 페이즈·끌어내림 뒤 날아오름 · 큰 보스 몸 위 환호 · 출발 장면 뛰어내림)가 없는 시간이 0.3초를 넘으면 계단식 3장으로 땅에 내려놓고 돌던 각도 등을 지움, --trace 로그 '공중 고정 내려놓음: 이름 · 높이 · 스킬 · 상태 · meta'. headless: 트롤·오우거·레드 드래곤 8배속·트롤 1배 내려놓음 0번. 남은 실제 공중 고정: 8배속 비수 강하 뒤 암살자가 4~17px 뜬 채(안전장치가 내려놓음, 원인은 나중). 오류 없음(올가미 화살 _second freed 오류는 전부터).",
- "items": [
-  {
-   "name": "① 일부러 공중에 멈춰 둠 → 0.3초 뒤 내려옴",
-   "after": "ag_stuck.png",
-   "status": "검수 대기",
-   "desc": "싸움이 붙고 2초 뒤 맨 앞 용병(32px 위 + 옆으로 누움)·고블린(24px 위 + 거꾸로)·고블린 그림 높이(20px)를 멈춰 둠 → 0.3초 동안 그대로 → 세 장에 걸쳐 땅으로, 바로 섬 (로그: 높이 32 → 16 → 5 → 0)",
-   "frames": 15,
-   "fw": 720,
-   "fh": 563,
-   "step": 70
-  },
-  {
-   "name": "② 정상 띄움은 그대로 (안 깨짐 확인)",
-   "after": "ag_lift.png",
-   "status": "검수 대기",
-   "desc": "풀스윙 띄움과 같은 main.lift.launch로 고블린을 띄움 — 포물선·45°씩 공중제비·쿵 그대로, 안전장치 내려놓음 0번",
-   "frames": 15,
-   "fw": 720,
-   "fh": 563,
-   "step": 70
-  }
- ],
- "no": 311
+  "title": "공중 고정 안전장치 — 이유 없이 뜬 채 멈춘 몸을 0.3초 뒤 땅으로",
+  "status": "검수 완료",
+  "branch": "claude/air-guard (6c3a5905)",
+  "tags": [
+    "버그",
+    "전투"
+  ],
+  "topic": "전투",
+  "cost": "작음",
+  "short": "공중 고정 안전장치",
+  "ask": "공중에 뜬 채 멈춘 몸이 잠깐 뒤 땅으로 내려오나요?",
+  "view_scale": 1,
+  "scale": 2,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --bounty=ogre --skiproute --mercgod --portrait --airstuck=stuck|lift (FilmRec k 1.0, 창 2배, 0.06초 간격 — 첫 장은 깨진 장이라 뺌). 보통 싸움 확인은 headless --bounty=troll|ogre|griffon|green_dragon --fast --mercgod --trace --joblv=20 --alllv=5 --weapons=rune_hammer,dual_blades,big_shield,bow + troll 1배 (dual_blades,rune_hammer,greatsword,mage_staff).",
+  "desc": "원인(사용자 단서 '방패전사가 슬라임에 붙어 싸우다 분열될 때'): 분열체가 쓰러진 슬라임 자리를 높이까지 그대로 이어받았음 — 슬라임이 내려찍기 지면 충격으로 툭 뜬 순간(또는 띄움·도약 중) 쓰러지면 꼬마 슬라임이 그 공중 높이에서 태어나는데 땅으로 내려오는 처리가 없어 뜬 채 멈춤(밀침 넉백은 옆으로만 밀어 공중 그대로). 고침: 분열체는 늘 땅에서 태어남(battle_flow.kill_monster) — 검수 장면 --airstuck=split로 확인(고치기 전 높이 8 그대로 → 고친 뒤 0), 슬라임 수배지 셋(큰 슬라임·킹 슬라임·우두머리 슬라임) 8배속에서 꼬마 슬라임 내려놓음 0번. 함께 고침: 배속이 높으면 지면 충격이 겹쳐 공중 높이를 땅으로 잡던 것(pop_y0). 안전장치(그대로): 새 파일 main/air_guard.gd — 싸움·걷기 중 매 프레임 용병·몬스터(쓰러진 몸 포함)가 땅보다 1px 넘게 위에 있는데(또는 날지 않는 몬스터에 그림 높이가 남음) '떠 있을 이유'(띄움 진행 중 · 지면 충격 · 스킬·공격 동작 중 · 원래 나는 몬스터·공중 페이즈·끌어내림 뒤 날아오름 · 큰 보스 몸 위 환호 · 출발 장면 뛰어내림)가 없는 시간이 0.3초를 넘으면 계단식 3장으로 땅에 내려놓고 돌던 각도 등을 지움, --trace 로그 '공중 고정 내려놓음: 이름 · 높이 · 스킬 · 상태 · meta'. headless: 트롤·오우거·레드 드래곤 8배속·트롤 1배 내려놓음 0번. 남은 실제 공중 고정: 8배속 비수 강하 뒤 암살자가 4~17px 뜬 채(안전장치가 내려놓음, 원인은 나중). 오류 없음(올가미 화살 _second freed 오류는 전부터).",
+  "items": [
+    {
+      "name": "① 일부러 공중에 멈춰 둠 → 0.3초 뒤 내려옴",
+      "after": "ag_stuck.png",
+      "status": "검수 완료",
+      "desc": "싸움이 붙고 2초 뒤 맨 앞 용병(32px 위 + 옆으로 누움)·고블린(24px 위 + 거꾸로)·고블린 그림 높이(20px)를 멈춰 둠 → 0.3초 동안 그대로 → 세 장에 걸쳐 땅으로, 바로 섬 (로그: 높이 32 → 16 → 5 → 0)",
+      "frames": 15,
+      "fw": 720,
+      "fh": 563,
+      "step": 70
+    },
+    {
+      "name": "② 정상 띄움은 그대로 (안 깨짐 확인)",
+      "after": "ag_lift.png",
+      "status": "검수 완료",
+      "desc": "풀스윙 띄움과 같은 main.lift.launch로 고블린을 띄움 — 포물선·45°씩 공중제비·쿵 그대로, 안전장치 내려놓음 0번",
+      "frames": 15,
+      "fw": 720,
+      "fh": 563,
+      "step": 70
+    }
+  ],
+  "no": 311,
+  "decision": "적용 결정 (12/10) — 합치기·설치 기다림"
 }
