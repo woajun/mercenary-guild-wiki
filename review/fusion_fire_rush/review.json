@@ -1,6 +1,6 @@
 {
   "title": "마법사 융합 파이어 러시 (파이어볼 → 속사): 파이어볼을 속사처럼 빠르게 연달아(Lv1 2발 · Lv4 5발), 발마다 다른 적에게 + 화상",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/fusion-fire-rush (8a9b8c8b)",
   "tags": [
     "마법사",
@@ -23,7 +23,7 @@
       "fw": 360,
       "fh": 170,
       "step": 56,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "장면 로그: Lv1 피해 21·20·0, 화상 3초 / Lv5 피해 43·41·21, 화상 4.5초 · 밀린 거리 모두 0 (밀쳐냄 없음)"
     },
     {
@@ -33,13 +33,13 @@
       "fw": 360,
       "fh": 170,
       "step": 56,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "장면 로그: 피해 22·21·21·21·21, 화상 4.5초 (불덩이 크기는 Lv1과 같음). 장면만 고블린 간격을 좁혀 다섯 모두 사거리 6칸 안"
     },
     {
       "name": "③ 스킬 설명 'i' (Lv1~MAX)",
       "after": "page.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "view_scale": 1,
       "desc": "숫자 줄: Lv1~3 불덩이 2발 × 공격력 · Lv4·MAX 5발, 화상 n초, 모두 8초마다. 유니크 융합(보라 테두리)"
     },
@@ -47,10 +47,11 @@
       "name": "④ 아이콘 (4배): 바꾸지 않음",
       "after": "rush_icon.png",
       "scale": 4,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "작은 화염구 셋이 비스듬히 줄지어 날아감 (속사 모양과 결이 같아 그대로 둠)"
     }
   ],
   "capture_note": "open -g -n -W --env MP_SHOTS=<폴더> -a /Applications/Godot.app --args --path . --position 4000,4000 -- --firerushdemo=lv1|lv4|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=mage_staff · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=f_fire_triple --shot=page.png (1080×1920 → 720×1280)",
-  "no": 288
+  "no": 288,
+  "decision": "적용 결정 (12/10) — 합치기 기다림"
 }

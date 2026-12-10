@@ -1,6 +1,6 @@
 {
   "title": "검사 융합 일도양단 — 일섬 → 내려찍기: 내달려 뛰어올라 위에서 아래로 세로 일섬",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/fusion-ildo (12be4cfc)",
   "tags": [
     "검사",
@@ -24,13 +24,13 @@
       "fw": 337,
       "fh": 240,
       "step": 66,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "검을 높이 든 채 1~2칸 내달림 → 뛰어올라 세로 일섬(빛줄기가 위로 더 길게, 하늘에서 내리꽂힘) → 착지해 그 자리에 남음. Lv5는 세로줄 위 고블린·박쥐만 베이고 한 칸 뒤 고블린은 안 베임, 남은 세로 검기가 한 번 더"
     },
     {
       "name": "② 스킬 설명 'i' (Lv1~MAX)",
       "after": "page.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "view_scale": 1,
       "desc": "유니크(금테) 아이콘 · 사거리 2칸 · 숫자 줄: 공격력 · 돌진 1칸(Lv3부터 2칸) · n초마다"
     },
@@ -38,10 +38,11 @@
       "name": "③ 아이콘 (4배)",
       "after": "il_icon.png",
       "scale": 4,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "위 칼자루에서 땅까지 세로 흰 검기 + 좌우로 갈라져 튀는 조각 + 왼쪽 빠르기 줄 + 땅 불티"
     }
   ],
   "capture_note": "MP_SHOTS=<폴더> godot --path . -- --ildodemo=lv1|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (FilmRec k 1.6) · 설명 --demo=detail --portrait --detailweapon=greatsword --skillpage=f_ildo --shot=page.png",
-  "no": 284
+  "no": 284,
+  "decision": "적용 결정 (12/10) — 합치기 기다림"
 }
