@@ -32,5 +32,5 @@
   "view_scale": 2,
   "scale": 1,
   "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --env MP_SHOTS=<폴더> --args --path . --position 4000,4000 -- --demo=guild --promoshow --portrait (FilmRec k 2.0 = 게임 1배, 52장 · 한 장 약 69ms)",
-  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
+  "decision": "적용 (12/11) — 설치 v0.1.139"
 }

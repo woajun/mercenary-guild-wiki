@@ -34,5 +34,5 @@
   "view_scale": 1,
   "scale": 1,
   "capture_note": "open -g -n -W -a Godot --args --path . --position 4000,4000 -s <노트 폴더>/wardrobe_tiers_cap.gd -- --portrait --fresh --outdir=<폴더>",
-  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
+  "decision": "적용 (12/11) — 설치 v0.1.139"
 }
