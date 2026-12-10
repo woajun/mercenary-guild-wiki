@@ -1,14 +1,41 @@
 {
  "title": "원거리 기습 카메라: 사거리 + 1칸이 화면 오른쪽 끝, 맨 앞은 가운데까지",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/ambush-cam",
- "by": "ambush-cam 세션",
  "tags": [
   "기습",
   "카메라"
  ],
  "topic": "출전·탐험",
- "desc": "원거리 기습 때 쏘는 용병을 화면 왼쪽 끝에 두던 것을, 사거리 + 1칸 자리가 화면 오른쪽 끝에 오게 바꿈 (맨 앞은 화면 가운데를 넘지 않음)",
- "items": [],
- "no": 302
+ "ask": "원거리 기습 때 용병단이 화면 왼쪽 절반에, 사거리 끝이 오른쪽 끝에 오는 이 카메라로 할까요?",
+ "updated": "2026-12-10",
+ "desc": "노트 bounty_forest '원거리 기습 카메라 (12/10 바꿈)': 지금은 쏘는 용병을 화면 왼쪽 끝 한 칸 안쪽에 둬서 뒤 대열이 화면 밖으로 사라짐 → 고친 뒤 기습 용병의 사거리 + 1칸 자리가 화면 오른쪽 끝에 닿게 밀고, 맨 앞(기습 용병)은 화면 가운데를 넘지 않음. 쏘는 시점·맞은 뒤 0.3초 뒤 천천히 돌아오기·근접 기습은 그대로",
+ "capture_note": "--bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,bow,mage_staff --ambushpick=<스킬> --ambushfilm (MP_SHOTS, 전투 띠만 · 0.125초마다 90장 · 게임 1배). 왼쪽 지금(main) · 오른쪽 고친 뒤",
+ "view_scale": 1,
+ "scale": 1,
+ "items": [
+  {
+   "name": "① 사거리 긴 기습 — 궁수 정조준 (사거리 240): 왼쪽 지금 · 오른쪽 고친 뒤",
+   "before": "amb_snipe_before.png",
+   "after": "amb_snipe_after.png",
+   "frames": 90,
+   "fw": 360,
+   "fh": 108,
+   "step": 125,
+   "status": "검수 대기",
+   "desc": "쏘는 용병 화면 x: 지금 38(뒤 대열 화면 밖) → 고친 뒤 97(대열 모두 왼쪽 절반, 사거리 끝 + 1칸이 오른쪽 끝)"
+  },
+  {
+   "name": "② 사거리 짧은 기습 — 마법사 파이어볼 (사거리 150): 왼쪽 지금 · 오른쪽 고친 뒤",
+   "before": "amb_fireball_before.png",
+   "after": "amb_fireball_after.png",
+   "frames": 90,
+   "fw": 360,
+   "fh": 108,
+   "step": 125,
+   "status": "검수 대기",
+   "desc": "쏘는 용병 화면 x: 지금 70 → 고친 뒤 184 (사거리 + 1칸이면 186이라 가운데 180에서 멈춤 — 걸음 차로 몇 px)"
+  }
+ ],
+ "no": 303
 }
