@@ -63,5 +63,5 @@
   ],
   "capture_note": "MP_SHOTS=<폴더> godot --path . -- --winddemo=lv1|lv3|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (FilmRec 화면 폭 전부, k 2 = 게임 1배) · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=w_windcut --shot=page.png · 이 화면이 창 1080폭이면 필름은 540×124 → 360×83으로 nearest 줄임, 설명은 창 부분만 잘라 640×600",
   "no": 283,
-  "decision": "적용 결정 (12/10) — 합치기 기다림"
+  "decision": "적용 (12/10) — 설치 v0.1.120"
 }
