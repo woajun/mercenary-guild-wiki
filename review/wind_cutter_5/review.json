@@ -35,5 +35,5 @@
   ],
   "capture_note": "MP_SHOTS=<폴더> open -g -n -a Godot --env MP_SHOTS=… --args --path . -- --winddemo=six --bounty=ogre --skiproute --mercgod --portrait --weapons=big_shield,greatsword,holy_book,mage_staff (창 720폭이면 필름 360×83 그대로, 1080폭이면 nearest로 2/3) · 설명 --demo=detail --portrait --detailweapon=mage_staff --skillpage=w_windcut --shot=page.png → 설명 창만 잘라 647×607",
   "no": 304,
-  "decision": "적용 결정 (12/10) — 합치기·설치 기다림"
+  "decision": "적용 (12/10) — 설치 v0.1.123"
 }
