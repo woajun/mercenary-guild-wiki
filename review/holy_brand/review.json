@@ -1,0 +1,45 @@
+{
+  "no": 219,
+  "title": "사제 빛의 낙인 — 앞 적에 금빛 낙인 + 빛 피해, 낙인 찍힌 적을 때린 동료가 회복",
+  "status": "검수 대기",
+  "branch": "claude/holy-brand (2c355d97)",
+  "tags": [
+    "사제",
+    "새 스킬"
+  ],
+  "topic": "새 스킬·스킬 고침",
+  "cost": "중간",
+  "short": "빛의 낙인",
+  "ask": "사제 빛의 낙인 — 낙인 찍힌 적을 때리면 동료가 회복하는 이 모습으로 할까요?",
+  "updated": "2026-12-10",
+  "scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --branddemo=lv1|lv5 --bounty=ogre --skiproute --mercgod --portrait --weapons=holy_book,greatsword,big_shield,bow (FilmRec k 1.8, 0.08초) · 설명 --demo=detail --portrait --detailweapon=holy_book --skillpage=w_brand --branddemo=page · 보통 싸움 확인 --bounty=troll --skiproute --fast --mercgod --alllv=5 --loadout=w_brand,w_heal,w_pillar (headless)",
+  "desc": "12/10 노트 skill_list '사제 빛의 낙인 (12/10 바꿈' — 옛 보호의 빛(보관, 게임엔 없었음) 대신. 성서 스킬 순서: 성광(기본기) · 치유의 빛 · 빛의 낙인 · 빛의 기둥 · 소생 · 성역. 사제가 성광 자세 그대로 책에서 빛을 쏨(성광 빛 그림 그대로) → 사거리 안 맨 앞 적(보스가 있으면 보스)에 맞으면 빛 피해 + 머리 위 작은 금빛 문양(원 + 십자, 계단식 2장 깜빡, 끝나기 1초 전엔 빨리 깜빡) → 낙인이 남은 동안 그 적을 때린 동료(사제 자신도)는 준 피해의 일부만큼 회복: 초록 십자 반짝(거대화 Lv5 그림 그대로) + '+n'(0.4초마다 모아서), 지속 피해(출혈·화상·독)는 빠짐 · Lv5 낙인이 끝날 때(시간이 다 되거나 적이 쓰러질 때) 터짐: 금빛 원 3장 + 둘레 1칸 적에게 빛 피해. 단계: Lv1 낙인을 찍어 피해를 주고, 그 적을 때린 동료가 회복한다 / Lv2 피해가 강해진다 / Lv3 낙인이 오래간다 / Lv4 회복이 늘어난다 / Lv5 낙인이 끝날 때 터지며 둘레 적에게 빛 피해. 수치 임시(밸런스 검증 없음): 위력 성광의 1.5배(1.2 → Lv2 1.5) · 낙인 5초(Lv3 8초) · 회복 준 피해 15%(Lv4 25%, 사제 회복 패시브도 곱함) · 쿨 10초 · 터짐 위력 × 0.6 · 사거리 150. 결과 화면엔 '빛의 낙인' 한 줄(피해 + 회복). 보통 싸움(트롤, headless)에서 저절로 트롤에 낙인 → 검사·방패전사·사제 회복, 오류 없음. 새 파일 main/holy_brand.gd · main/brand_demo.gd, 그림은 SkillFx brand_mark·brand_burst. 노트는 적용 때 고침",
+  "items": [
+    {
+      "name": "① 왼쪽 Lv1 (고블린 하나) · 오른쪽 Lv5 (고블린 셋 — 낙인이 끝나며 터짐)",
+      "before": "br_lv1.png",
+      "after": "br_lv5.png",
+      "frames": 45,
+      "fw": 191,
+      "fh": 138,
+      "step": 80,
+      "status": "검수 대기",
+      "desc": "사제 빛이 고블린에 맞음 → 머리 위 금빛 문양 깜빡 → 검사가 벨 때마다 검사·사제에게 초록 반짝 '+n' (둘 다 체력 절반에서 시작). Lv5는 장면을 짧게 하려고 낙인 시간을 2초로 줄여 찍음 — 끝나는 순간 금빛 원 3장이 퍼지며 둘레 고블린 모두 빛 피해"
+    },
+    {
+      "name": "② 스킬 설명 'i' (Lv1~MAX)",
+      "after": "br_page.png",
+      "status": "검수 대기",
+      "view_scale": 1,
+      "desc": "숫자 줄: 공격력 · 낙인 n초 · 회복 = 준 피해 n%. MAX 줄은 단계 글 '낙인이 끝날 때 터지며 둘레 적에게 빛 피해'"
+    },
+    {
+      "name": "③ 아이콘 (4배)",
+      "after": "br_icon.png",
+      "scale": 4,
+      "status": "검수 대기",
+      "desc": "적 머리 위 낙인 문양(금빛 원 + 십자, 가운데 흰 점)을 크게, 일반 주황 틀"
+    }
+  ]
+}
