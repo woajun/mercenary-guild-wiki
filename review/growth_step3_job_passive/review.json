@@ -30,5 +30,5 @@
   "topic": "성장·승급",
   "updated": "2026-12-11",
   "capture_note": "승급: MP_SHOTS=<폴더> MP_FILM_N=130 godot --path . -- --demo=guild --promoshow --promorank=0 --portrait (ps_card 24~129장, 세로 180~500) · 패시브 줄: -- --demo=detail --joblv=10 --portrait --shot=<png>",
-  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
+  "decision": "적용 (12/11) — 설치 v0.1.142"
 }

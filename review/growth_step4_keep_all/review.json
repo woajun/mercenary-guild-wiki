@@ -26,5 +26,5 @@
   "topic": "성장·승급",
   "updated": "2026-12-11",
   "capture_note": "godot --path . -- --demo=detail --portrait --joblv=10 --pasjobs=shield:10 --shot=<png> · 마법사: --detailweapon=mage_staff --pasjobs=blade:10",
-  "decision": "적용 결정 (12/11) — 합치기·설치 기다림"
+  "decision": "적용 (12/11) — 설치 v0.1.142"
 }
