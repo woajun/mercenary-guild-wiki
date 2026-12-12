@@ -23,5 +23,5 @@
   "scale": 2,
   "desc": "용병 정보에서 다른 용병으로 넘기는 기능을 모두 없앴어요(화살표·n/m·점·밀어 넘기기). 위쪽은 제목과 닫기만 남아요.",
   "capture_note": "SceneTree 캡처(360×640 창 2배) main.tscn -- --portrait --fresh, 용병 4명, open_detail(mercs[0]) 위쪽 150px. 전 = main 0316b1ea. 검사: --import · --demo=detail · --flowtest 오류 0.",
-  "decision": "적용 결정 (12/13) — 넘기기·점까지 아예 없앤 모양으로 마무리 중, 끝나면 설치"
+  "decision": "적용 (12/12) — 넘기기·점·밀기 모두 없앰"
 }
