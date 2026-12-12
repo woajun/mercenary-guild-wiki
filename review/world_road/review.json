@@ -1,45 +1,46 @@
 {
- "title": "큰 길 (실험) — 마을에서 잿빛 둥지까지 한 줄로 이어진 길",
- "status": "검수 대기",
- "branch": "claude/world-road (3b6a6e0b)",
- "tags": [
-  "실험",
-  "출전·탐험"
- ],
- "topic": "가는 길",
- "cost": "큼",
- "short": "이어진 큰 길",
- "ask": "마을에서 깊은 곳까지 이어진 길, 이렇게 될까요?",
- "view_scale": 1,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --explore=ash_nest --ladderto=ash_nest --worldroad --mercgod --portrait --fullparty --roaddemo=film (fork: --explore=twin_pass --ladderto=twin_pass --roaddemo=fork · wagon: --travel=wagon --gold=2000 --roaddemo=wagon)",
- "desc": "테스트 인자 --worldroad에서만 나와요. 표 WorldRoad: 구간 = 띠 차례, 구간 안 칸 차례, 구간마다 갈림길 하나(보상 갈래 / 안전 갈래, 관문 앞에서 다시 만남 · 달빛 웅덩이 = 찾았을 때만 셋째 갈래), 모자란 갈래는 지형만 다른 '길 칸'(임시). 걸어서: 마을에서 목표 칸까지 칸마다 지형 구간 하나, 무리는 보상 갈래·관문·목표 칸에만(구간마다 한두 무리). 갈림길마다 #328 이정표 장면, 버튼 그림 = 그 갈래 지형. 마차(--travel=wagon): 목표에서 가장 가까운 열린 전초기지까지 건너뜀(마차삯 그대로). 파견 계산용 길 길이 WorldRoad.span(지나는 구간·칸·갈림길·무리 수)은 만들어 두었고, 파견 계획이 main에 들어오면 연결해요. 수치 검증 없음.",
- "items": [
-  {
-   "name": "① 마을 → 잿빛 둥지, 지형이 이어짐 (빠르게)",
-   "after": "wr_film.png",
-   "status": "검수 대기",
-   "desc": "길 그림만 처음부터 끝까지 40장 · 위에 띠·칸 이름\n마을 문 → 풀밭 → 숲길 → 어두운 숲 → 바위 언덕 → 밤의 숲 → 늪 → 불탄 숲 · 용암",
-   "frames": 40,
-   "fw": 360,
-   "fh": 246,
-   "step": 300
-  },
-  {
-   "name": "② 갈림길 (이정표 앞 멈춤)",
-   "after": "wr_fork.png",
-   "status": "검수 대기",
-   "desc": "버튼 = 그 갈래 지형 한 장 + 이름\n고블린 덤불 (! · 금화) / 빈터 길 (상자)"
-  },
-  {
-   "name": "③ 마차로 건너뛰기 (바위 언덕 전초기지)",
-   "after": "wr_wagon.png",
-   "status": "검수 대기",
-   "desc": "마을 대신 전초기지 마차에서 내려 걸어 나감 → 바위 언덕길부터",
-   "frames": 30,
-   "fw": 360,
-   "fh": 246,
-   "step": 205
-  }
- ],
- "no": 334
+  "title": "큰 길 (실험) — 마을에서 잿빛 둥지까지 한 줄로 이어진 길",
+  "status": "검수 완료",
+  "branch": "claude/world-road (3b6a6e0b)",
+  "tags": [
+    "실험",
+    "출전·탐험"
+  ],
+  "topic": "가는 길",
+  "cost": "큼",
+  "short": "이어진 큰 길",
+  "ask": "마을에서 깊은 곳까지 이어진 길, 이렇게 될까요?",
+  "view_scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --explore=ash_nest --ladderto=ash_nest --worldroad --mercgod --portrait --fullparty --roaddemo=film (fork: --explore=twin_pass --ladderto=twin_pass --roaddemo=fork · wagon: --travel=wagon --gold=2000 --roaddemo=wagon)",
+  "desc": "테스트 인자 --worldroad에서만 나와요. 표 WorldRoad: 구간 = 띠 차례, 구간 안 칸 차례, 구간마다 갈림길 하나(보상 갈래 / 안전 갈래, 관문 앞에서 다시 만남 · 달빛 웅덩이 = 찾았을 때만 셋째 갈래), 모자란 갈래는 지형만 다른 '길 칸'(임시). 걸어서: 마을에서 목표 칸까지 칸마다 지형 구간 하나, 무리는 보상 갈래·관문·목표 칸에만(구간마다 한두 무리). 갈림길마다 #328 이정표 장면, 버튼 그림 = 그 갈래 지형. 마차(--travel=wagon): 목표에서 가장 가까운 열린 전초기지까지 건너뜀(마차삯 그대로). 파견 계산용 길 길이 WorldRoad.span(지나는 구간·칸·갈림길·무리 수)은 만들어 두었고, 파견 계획이 main에 들어오면 연결해요. 수치 검증 없음.",
+  "items": [
+    {
+      "name": "① 마을 → 잿빛 둥지, 지형이 이어짐 (빠르게)",
+      "after": "wr_film.png",
+      "status": "검수 완료",
+      "desc": "길 그림만 처음부터 끝까지 40장 · 위에 띠·칸 이름\n마을 문 → 풀밭 → 숲길 → 어두운 숲 → 바위 언덕 → 밤의 숲 → 늪 → 불탄 숲 · 용암",
+      "frames": 40,
+      "fw": 360,
+      "fh": 246,
+      "step": 300
+    },
+    {
+      "name": "② 갈림길 (이정표 앞 멈춤)",
+      "after": "wr_fork.png",
+      "status": "검수 완료",
+      "desc": "버튼 = 그 갈래 지형 한 장 + 이름\n고블린 덤불 (! · 금화) / 빈터 길 (상자)"
+    },
+    {
+      "name": "③ 마차로 건너뛰기 (바위 언덕 전초기지)",
+      "after": "wr_wagon.png",
+      "status": "검수 완료",
+      "desc": "마을 대신 전초기지 마차에서 내려 걸어 나감 → 바위 언덕길부터",
+      "frames": 30,
+      "fw": 360,
+      "fh": 246,
+      "step": 205
+    }
+  ],
+  "no": 334,
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림 (테스트 인자 --worldroad로만)"
 }
