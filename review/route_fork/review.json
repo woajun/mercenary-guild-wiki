@@ -1,0 +1,45 @@
+{
+ "title": "가는 길 갈림길 (실험) — 이정표 앞에서 언덕길·숲길 고르기",
+ "status": "검수 대기",
+ "branch": "claude/route-fork (b85a31e2)",
+ "tags": [
+  "실험",
+  "가는 길"
+ ],
+ "topic": "가는 길",
+ "cost": "중간",
+ "short": "가는 길 갈림길",
+ "ask": "가는 길 갈림길, 이런 모습이면 될까요?",
+ "view_scale": 1,
+ "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --explore=even_wood --mercgod --portrait --fullparty --routefork=hill|forest (판이 뜨고 0.8초 뒤 rf_pick, 저절로 고른 뒤 FilmRec 24장 0.2초 간격)",
+ "desc": "테스트 인자 --routefork에서만 나와요 (평소 게임엔 아직 없음). 첫 무리 뒤 이정표가 다가와 맨 앞 용병 앞에서 땅이 멈춤 → 아래 판에서 고름 → 그 길로 오르거나 내려감 → 앞쪽 지형이 바위 언덕 / 어두운 숲으로. 시험 규칙: 언덕길 = 무리 하나 더 + 잡으면 골드 · 숲길 = 길 위 상자 확정 (수치 검증 없음). 그림은 지형 부품 조합 + 이정표·갈라지는 길만 더함.",
+ "items": [
+  {
+   "name": "① 이정표 앞 멈춤 · 고르기 판",
+   "after": "rf_pick.png",
+   "status": "검수 대기",
+   "desc": "위·아래 화살표 판 · 오른쪽 위 바위 언덕, 아래 숲길\n버튼: 언덕길 (! · 금화) / 숲길 (상자)"
+  },
+  {
+   "name": "② 언덕길 고름 → 올라감",
+   "after": "rf_hill.png",
+   "status": "검수 대기",
+   "desc": "2px 계단식으로 올라 언덕 위를 걷고, 뒤쪽은 바위 언덕 지형",
+   "frames": 24,
+   "fw": 360,
+   "fh": 196,
+   "step": 210
+  },
+  {
+   "name": "③ 숲길 고름 → 내려감",
+   "after": "rf_forest.png",
+   "status": "검수 대기",
+   "desc": "숲길로 내려가 어두운 숲으로, 길 위 상자",
+   "frames": 24,
+   "fw": 360,
+   "fh": 196,
+   "step": 210
+  }
+ ],
+ "no": 328
+}
