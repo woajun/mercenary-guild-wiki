@@ -38,5 +38,5 @@
   "no": 298,
   "updated": "2026-12-13",
   "capture_note": "open -g … --env MP_SHOTS=<폴더> --env MP_FILM_N=40 --args … -s fs_cap.gd(세션 노트 폴더) -- --demo=fusion --fusionpair=w_icicle:w_fireball --fusionjob=staff --portrait (아이시클샷 Lv3 · 1초 뒤 짝을 넣음)",
-  "decision": "적용 결정 (12/13) — 합치기·설치 기다림"
+  "decision": "적용 (12/13) — 설치 v0.1.147"
 }
