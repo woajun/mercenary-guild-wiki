@@ -1,6 +1,6 @@
 {
   "title": "연계 스킬 고르기 쉽게",
-  "status": "작업 중",
+  "status": "수정 중",
   "no": 322,
   "by": "화면·여관",
   "tags": [
@@ -11,5 +11,7 @@
   "cost": "작음",
   "ask": "연계 스킬 고르기, 전보다 덜 헤매나요?",
   "branch": "claude/combo-pick-ux",
-  "items": []
+  "items": [],
+  "later": true,
+  "decision": ""
 }
