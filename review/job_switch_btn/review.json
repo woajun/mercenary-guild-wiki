@@ -1,6 +1,6 @@
 {
   "title": "직업 바꾸기 버튼 — 무기 바꿔 들기가 한눈에",
-  "status": "검수 대기",
+  "status": "수정 중",
   "no": 323,
   "by": "화면·여관",
   "tags": [
@@ -17,20 +17,20 @@
       "before": "row_before.png",
       "after": "row_after.png",
       "desc": "작은 [활 ⇄] → 금테 [칼 ⇄ 활]",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "② 누르기 전 → 누른 뒤",
       "before": "press_before.png",
       "after": "press_after.png",
       "desc": "검사 → 궁수로 바꿔 듦, 버튼도 [활 ⇄ 칼]로",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "③ 잠김 (C랭크 전)",
       "after": "locked.png",
       "desc": "흐린 틀 + 자물쇠 C, 못 누름",
-      "status": "검수 대기"
+      "status": "수정 중"
     }
   ],
   "updated": "2026-12-12",
