@@ -1,41 +1,42 @@
 {
- "title": "융합 = 연계에 짝을 넣으면 바로 (숨은 보너스)",
- "status": "검수 대기",
- "branch": "claude/fusion-simple (a3731f08)",
- "cost": "큼",
- "tags": [
-  "융합",
-  "성장",
-  "첫 시작"
- ],
- "topic": "융합·속성·밸런스",
- "ask": "연계에 짝을 넣으면 바로 융합 — 이대로 될까요?",
- "desc": "#298 다시 (노트 principles·combo_skills 12/13 '융합은 숨은 보너스'). 연계 칸에 짝을 넣으면 바로 융합 — MAX 조건·3판 깨달음·조짐 없음. 융합 단계 = 앞 A 단계(뒤 B는 열쇠). 따로 된 융합 스킬·카드·레벨업 없음, 칸은 연계 칸 그대로. 연계 앞 A는 지금 직업 스킬만(직업 바꾸면 그 칸 비움). growth-5는 버리고 main에서 새로",
- "items": [
-  {
-   "name": "① 짝을 넣자마자 발견 장면 (이름만)",
-   "after": "fs_found.png",
-   "frames": 40,
-   "fw": 360,
-   "fh": 640,
-   "step": 68,
-   "status": "검수 대기",
-   "desc": "아이시클샷 → 파이어볼을 연계 칸에 넣는 순간: 두 아이콘이 다가와 번쩍 → 빙하 덩이 아이콘 + 이름. 처음 한 번만"
-  },
-  {
-   "name": "② 연계 칸 = 금빛 융합 아이콘, 단계 = A",
-   "after": "fs_slot.png",
-   "status": "검수 대기",
-   "desc": "칸은 연계 칸 그대로, 아이콘만 융합. 단계 글자는 하나(아이시클샷 Lv3 — 파이어볼 MAX여도 Lv3)"
-  },
-  {
-   "name": "③ '연계로 만들기' A 목록 = 지금 직업 스킬만",
-   "after": "fs_alist.png",
-   "status": "검수 대기",
-   "desc": "A는 마법사 스킬만 나옴. B 목록은 다른 직업에서 연 스킬도 그대로"
-  }
- ],
- "no": 298,
- "updated": "2026-12-13",
- "capture_note": "open -g … --env MP_SHOTS=<폴더> --env MP_FILM_N=40 --args … -s fs_cap.gd(세션 노트 폴더) -- --demo=fusion --fusionpair=w_icicle:w_fireball --fusionjob=staff --portrait (아이시클샷 Lv3 · 1초 뒤 짝을 넣음)"
+  "title": "융합 = 연계에 짝을 넣으면 바로 (숨은 보너스)",
+  "status": "검수 완료",
+  "branch": "claude/fusion-simple (a3731f08)",
+  "cost": "큼",
+  "tags": [
+    "융합",
+    "성장",
+    "첫 시작"
+  ],
+  "topic": "융합·속성·밸런스",
+  "ask": "연계에 짝을 넣으면 바로 융합 — 이대로 될까요?",
+  "desc": "#298 다시 (노트 principles·combo_skills 12/13 '융합은 숨은 보너스'). 연계 칸에 짝을 넣으면 바로 융합 — MAX 조건·3판 깨달음·조짐 없음. 융합 단계 = 앞 A 단계(뒤 B는 열쇠). 따로 된 융합 스킬·카드·레벨업 없음, 칸은 연계 칸 그대로. 연계 앞 A는 지금 직업 스킬만(직업 바꾸면 그 칸 비움). growth-5는 버리고 main에서 새로",
+  "items": [
+    {
+      "name": "① 짝을 넣자마자 발견 장면 (이름만)",
+      "after": "fs_found.png",
+      "frames": 40,
+      "fw": 360,
+      "fh": 640,
+      "step": 68,
+      "status": "검수 완료",
+      "desc": "아이시클샷 → 파이어볼을 연계 칸에 넣는 순간: 두 아이콘이 다가와 번쩍 → 빙하 덩이 아이콘 + 이름. 처음 한 번만"
+    },
+    {
+      "name": "② 연계 칸 = 금빛 융합 아이콘, 단계 = A",
+      "after": "fs_slot.png",
+      "status": "검수 완료",
+      "desc": "칸은 연계 칸 그대로, 아이콘만 융합. 단계 글자는 하나(아이시클샷 Lv3 — 파이어볼 MAX여도 Lv3)"
+    },
+    {
+      "name": "③ '연계로 만들기' A 목록 = 지금 직업 스킬만",
+      "after": "fs_alist.png",
+      "status": "검수 완료",
+      "desc": "A는 마법사 스킬만 나옴. B 목록은 다른 직업에서 연 스킬도 그대로"
+    }
+  ],
+  "no": 298,
+  "updated": "2026-12-13",
+  "capture_note": "open -g … --env MP_SHOTS=<폴더> --env MP_FILM_N=40 --args … -s fs_cap.gd(세션 노트 폴더) -- --demo=fusion --fusionpair=w_icicle:w_fireball --fusionjob=staff --portrait (아이시클샷 Lv3 · 1초 뒤 짝을 넣음)",
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림"
 }
