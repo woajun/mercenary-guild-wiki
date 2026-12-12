@@ -1,6 +1,6 @@
 {
   "title": "용병 정보 넘기기 — 밀어서 넘기기",
-  "status": "수정 중",
+  "status": "검수 대기",
   "no": 324,
   "by": "화면·여관",
   "tags": [
@@ -9,6 +9,34 @@
   "topic": "화면",
   "cost": "작음",
   "ask": "넘기기 버튼을 없애고 밀어서 넘기기로 할까요?",
-  "branch": "claude/detail-pager",
-  "items": []
+  "branch": "claude/detail-pager (7a78882a)",
+  "items": [
+    {
+      "name": "① 위쪽 전 → 후",
+      "before": "dp_top_before.png",
+      "after": "dp_top_after.png",
+      "desc": "버튼과 '1 / 4' 대신 작은 점(지금 용병이 밝은 점)",
+      "status": "검수 대기"
+    },
+    {
+      "name": "② 그림을 왼쪽으로 밀기 → 다음 용병",
+      "after": "dp_swipe.png",
+      "frames": 11,
+      "fw": 720,
+      "fh": 300,
+      "step": 60,
+      "desc": "떼는 순간 넘어가고 새 그림이 오른쪽에서 2칸 계단식으로 들어옴, 점도 바뀜",
+      "status": "검수 대기"
+    },
+    {
+      "name": "③ 점도 뺀 모습",
+      "after": "dp_nodots.png",
+      "desc": "점까지 없애면 이렇게 (PAGER_DOTS = false)",
+      "status": "검수 대기"
+    }
+  ],
+  "view_scale": 1,
+  "scale": 2,
+  "desc": "위 '< 1/4 >' 버튼을 없애고, 큰 그림을 좌우로 밀면 앞·뒤 용병으로 넘어가요(순서·한 바퀴 도는 것 그대로). 위에는 작은 점만 남겼고, 점도 한 줄로 뺄 수 있어요.",
+  "capture_note": "cap.gd(SceneTree, 360×640 창 2배) main.tscn -- --portrait --fresh, 용병 4명으로 채운 뒤 open_detail. 그림 위 마우스 끌기를 push_input으로: 왼쪽 80px = 다음(1→2), 위로 150px 끌기 = 스크롤 0→103·용병 그대로, 가로 30px = 안 넘김, 오른쪽 90px = 앞(2→1). 전 = main 0316b1ea, 후 = 7a78882a. ③은 PAGER_DOTS = false와 같은 모습(점 숨김). 검사: --import · --demo=detail · --flowtest 오류 0."
 }
