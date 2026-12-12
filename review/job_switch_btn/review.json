@@ -1,6 +1,6 @@
 {
   "title": "직업 바꾸기 버튼 — 무기 바꿔 들기가 한눈에",
-  "status": "수정 중",
+  "status": "검수 대기",
   "no": 323,
   "by": "화면·여관",
   "tags": [
@@ -10,6 +10,30 @@
   "topic": "화면",
   "cost": "작음",
   "ask": "이 버튼을 보면 무기를 바꿔 드는 거라고 바로 알겠나요?",
-  "branch": "claude/job-switch-btn",
-  "items": []
+  "branch": "claude/job-switch-btn (221f6dbc)",
+  "items": [
+    {
+      "name": "① 직업 줄 전 → 후",
+      "before": "row_before.png",
+      "after": "row_after.png",
+      "desc": "작은 [활 ⇄] → 금테 [칼 ⇄ 활]",
+      "status": "검수 대기"
+    },
+    {
+      "name": "② 누르기 전 → 누른 뒤",
+      "before": "press_before.png",
+      "after": "press_after.png",
+      "desc": "검사 → 궁수로 바꿔 듦, 버튼도 [활 ⇄ 칼]로",
+      "status": "검수 대기"
+    },
+    {
+      "name": "③ 잠김 (C랭크 전)",
+      "after": "locked.png",
+      "desc": "흐린 틀 + 자물쇠 C, 못 누름",
+      "status": "검수 대기"
+    }
+  ],
+  "updated": "2026-12-12",
+  "desc": "용병 정보의 작은 ⇄ 버튼을 [지금 직업 ⇄ 둘째 직업] 아이콘이 든 금테 버튼으로 키움. 누르면 둘째 직업 무기로 바꿔 듦 (홈에서만).",
+  "capture_note": "main.tscn을 360×640 창에 --portrait --fresh, 맨 앞 용병을 C랭크 · 둘째 궁수(Lv7)로 만든 뒤 detail.open_detail. 2배 크기로 직업 줄만 자름. 전 = main(0316b1ea, 다른 무작위 용병), 후 = 221f6dbc. ②는 버튼 pressed를 직접 보냄. ③ 잠김은 실제 게임에선 C랭크 전엔 둘째 직업이 없어 버튼 자체가 안 나오므로, 랭크를 E로 낮추고 버튼만 다시 만들어 끼워 찍음."
 }
