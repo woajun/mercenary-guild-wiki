@@ -1,6 +1,6 @@
 {
   "title": "큰 지도 (실험) — 큰 길 표를 그대로 그린 세로 지도",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/world-road (2dc5ff4e)",
   "tags": [
     "실험",
@@ -17,21 +17,22 @@
     {
       "name": "① 가운데 — 깃발 · 고른 보스 반짝",
       "after": "wr_map.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "트롤 다리 옆 깃발 + 파티 얼굴\n오우거 숲 금테 깜빡 · 갈림길 두 갈래"
     },
     {
       "name": "② 아래 끝 — 마을에서 출발",
       "after": "wr_map_low.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "마을 성문 → 이븐숲 → 슬라임 웅덩이 → 갈림길\n띠 사이 전초기지 천막"
     },
     {
       "name": "③ 위 끝 — 안 가 본 곳은 안개",
       "after": "wr_map_top.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "다음 띠는 어둡게(실루엣) · 그 위는 안개 '? ? ?'"
     }
   ],
-  "no": 336
+  "no": 336,
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림 (테스트 인자 --worldroad로만)"
 }
