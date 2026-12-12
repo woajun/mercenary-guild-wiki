@@ -1,6 +1,6 @@
 {
   "title": "바꿔 들기 — 용병 정보 맨 아래 큰 버튼",
-  "status": "검수 대기",
+  "status": "수정 중",
   "no": 323,
   "by": "화면·여관",
   "tags": [
@@ -17,20 +17,20 @@
       "before": "js_top_before.png",
       "after": "js_top_after.png",
       "desc": "직업 줄 옆 작은 ⇄ 버튼을 없애고 지금 직업만",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "② 맨 아래 큰 버튼",
       "after": "js_bottom.png",
       "desc": "폭 가득 금테 [검 ⇄ 활 바꿔 들기], 높이 40, 아래 작은 [은퇴]와 띄움",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "③ 누른 뒤 · 홈 밖",
       "before": "js_pressed.png",
       "after": "js_away.png",
       "desc": "누르면 활로 바꿔 들고 버튼이 [활 ⇄ 검]으로 · 홈 밖(사냥 중)엔 흐리게, 못 누름",
-      "status": "검수 대기"
+      "status": "수정 중"
     }
   ],
   "updated": "2026-12-12",
