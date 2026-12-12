@@ -35,5 +35,6 @@
   ],
   "updated": "2026-12-12",
   "desc": "직업 줄엔 지금 직업만 두고, 맨 아래 은퇴 위 폭 가득 금테 큰 버튼에 '가는 곳'만 보여요: 가는 직업 아이콘(크게) + '궁수로'. 바꾸면 '검사로'로 뒤집혀요. 홈 밖에선 흐리게, 둘째 직업이 없으면 버튼이 없어요.",
-  "capture_note": "SceneTree 캡처(360×640 창 2배) main.tscn -- --portrait --fresh, mercs[0]을 C랭크·둘째 궁수 Lv7로 → open_detail, 맨 아래로 스크롤, 버튼 pressed, state=travel로 흐림. 전 = main 0316b1ea. 검사: --import · --demo=detail · --flowtest 오류 0."
+  "capture_note": "SceneTree 캡처(360×640 창 2배) main.tscn -- --portrait --fresh, mercs[0]을 C랭크·둘째 궁수 Lv7로 → open_detail, 맨 아래로 스크롤, 버튼 pressed, state=travel로 흐림. 전 = main 0316b1ea. 검사: --import · --demo=detail · --flowtest 오류 0.",
+  "shelved": true
 }

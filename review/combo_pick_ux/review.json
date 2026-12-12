@@ -1,41 +1,42 @@
 {
- "title": "연계 스킬 고르기 쉽게",
- "status": "검수 대기",
- "no": 322,
- "by": "화면·여관",
- "tags": [
-  "스킬",
-  "화면"
- ],
- "topic": "화면",
- "cost": "작음",
- "ask": "쿨이 먼저 보이는 연계 고르기, 이대로 될까요?",
- "branch": "claude/combo-pick (7a11a3f1)",
- "items": [
-  {
-   "name": "① B 고르기: 줄마다 쿨 먼저 · 위 막대 '= 긴 쪽'",
-   "before": "cpb_before.png",
-   "after": "cpb_after.png",
-   "status": "검수 대기",
-   "desc": "A 윈드 커터 ⏱4.5 — 메테오 ⏱11처럼 A보다 긴 B는 주황. B를 고르면 막대 끝에 '= ⏱11'"
-  },
-  {
-   "name": "② 용병 정보 칸: 연계 칸 오른쪽 위에 칸 쿨",
-   "before": "cps_before.png",
-   "after": "cps_after.png",
-   "status": "검수 대기",
-   "desc": "빙하 덩이 ⏱6.3 (융합 쿨) · 윈드 커터 → 메테오 ⏱11 (긴 쪽)"
-  },
-  {
-   "name": "③ 사냥 중 파티 카드 연계 칸도",
-   "before": "cpc_before.png",
-   "after": "cpc_after.png",
-   "status": "검수 대기",
-   "desc": "같은 칸 쿨을 오른쪽 위에 작게"
-  }
- ],
- "decision": "",
- "updated": "2026-12-13",
- "desc": "사용자 '연계 만들 때는 쿨이 중요 — 둘 중 긴 쿨을 씀'. 고르기 목록 줄마다 이름 옆에 시계+초를 먼저, A → B 막대에 연계 쿨 미리 보기('= 긴 쪽', A보다 긴 B는 주황), 연계 칸 오른쪽 위에 칸 쿨. 그 밖에: A·B 상자를 누르면 그쪽을 다시 고름(되돌리기), 융합 짝 B는 금테 + 융합 이름. 새 규칙(A는 지금 직업, 바로 융합, 직업마다 칸 따로) 위 — fusion-simple 다음 브랜치",
- "capture_note": "왼쪽 지금(claude/fusion-simple) · 오른쪽 고친 뒤. 목록·칸: -s cp_cap.gd -- --demo=fusion --fusionjob=staff --fusionpair=w_icicle:w_fireball --fusionplain --portrait (2번 칸 A = 윈드 커터, B = 메테오) · 카드: -s cpb_cap.gd -- --bounty=troll --skiproute --mercgod --portrait --weapons=mage_staff,big_shield,holy_book,bow --joblv=8 (스크립트는 세션 노트 폴더)"
+  "title": "연계 스킬 고르기 쉽게",
+  "status": "검수 대기",
+  "no": 322,
+  "by": "화면·여관",
+  "tags": [
+    "스킬",
+    "화면"
+  ],
+  "topic": "화면",
+  "cost": "작음",
+  "ask": "쿨이 먼저 보이는 연계 고르기, 이대로 될까요?",
+  "branch": "claude/combo-pick (7a11a3f1)",
+  "items": [
+    {
+      "name": "① B 고르기: 줄마다 쿨 먼저 · 위 막대 '= 긴 쪽'",
+      "before": "cpb_before.png",
+      "after": "cpb_after.png",
+      "status": "검수 대기",
+      "desc": "A 윈드 커터 ⏱4.5 — 메테오 ⏱11처럼 A보다 긴 B는 주황. B를 고르면 막대 끝에 '= ⏱11'"
+    },
+    {
+      "name": "② 용병 정보 칸: 연계 칸 오른쪽 위에 칸 쿨",
+      "before": "cps_before.png",
+      "after": "cps_after.png",
+      "status": "검수 대기",
+      "desc": "빙하 덩이 ⏱6.3 (융합 쿨) · 윈드 커터 → 메테오 ⏱11 (긴 쪽)"
+    },
+    {
+      "name": "③ 사냥 중 파티 카드 연계 칸도",
+      "before": "cpc_before.png",
+      "after": "cpc_after.png",
+      "status": "검수 대기",
+      "desc": "같은 칸 쿨을 오른쪽 위에 작게"
+    }
+  ],
+  "decision": "",
+  "updated": "2026-12-13",
+  "desc": "사용자 '연계 만들 때는 쿨이 중요 — 둘 중 긴 쿨을 씀'. 고르기 목록 줄마다 이름 옆에 시계+초를 먼저, A → B 막대에 연계 쿨 미리 보기('= 긴 쪽', A보다 긴 B는 주황), 연계 칸 오른쪽 위에 칸 쿨. 그 밖에: A·B 상자를 누르면 그쪽을 다시 고름(되돌리기), 융합 짝 B는 금테 + 융합 이름. 새 규칙(A는 지금 직업, 바로 융합, 직업마다 칸 따로) 위 — fusion-simple 다음 브랜치",
+  "capture_note": "왼쪽 지금(claude/fusion-simple) · 오른쪽 고친 뒤. 목록·칸: -s cp_cap.gd -- --demo=fusion --fusionjob=staff --fusionpair=w_icicle:w_fireball --fusionplain --portrait (2번 칸 A = 윈드 커터, B = 메테오) · 카드: -s cpb_cap.gd -- --bounty=troll --skiproute --mercgod --portrait --weapons=mage_staff,big_shield,holy_book,bow --joblv=8 (스크립트는 세션 노트 폴더)",
+  "shelved": true
 }
