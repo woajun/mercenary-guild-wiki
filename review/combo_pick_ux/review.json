@@ -9,9 +9,8 @@
   ],
   "topic": "화면",
   "cost": "작음",
-  "ask": "연계 스킬 고르기, 전보다 덜 헤매나요?",
+  "ask": "쿨이 먼저 보이는 연계 고르기, 이대로 될까요?",
   "branch": "claude/combo-pick-ux",
   "items": [],
-  "later": true,
   "decision": ""
 }
