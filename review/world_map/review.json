@@ -1,37 +1,37 @@
 {
- "title": "큰 지도 (실험) — 큰 길 표를 그대로 그린 세로 지도",
- "status": "검수 대기",
- "branch": "claude/world-road (2dc5ff4e)",
- "tags": [
-  "실험",
-  "지도"
- ],
- "topic": "지도",
- "cost": "중간",
- "short": "큰 지도",
- "ask": "큰 길 지도, 이렇게 보면 될까요?",
- "view_scale": 1,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --ladderto=wyvern_cliff --worldroad --mercgod --portrait --fullparty --mapflag=troll_bridge --roaddemo=map=ogre_wood",
- "desc": "테스트 인자 --worldroad에서만, 출전 화면 머리의 작은 지도 단추로 들어가요(파견 계획 화면이 main에 들어오면 그 화면 위로 옮겨요). 아래 마을 → 위 잿빛 둥지 세로 스크롤. 칸 = 출전 카드와 같은 보스 그림(만나거나 잡았으면 색, 아니면 실루엣) · 길 칸 = 그 지형 한 조각 · 갈림길 = 갈라졌다 다시 만나는 흙길 · 전초기지 = 천막 · 관문·마을 = 작은 성문. 잡은 칸 금테, 다음 띠는 어둡게, 그 위는 안개. 파견 중인 파티 = 깃발 + 얼굴(지금은 테스트로 출전 파티를 트롤 다리에), 파견 계획에서 보스를 고르면 그 칸이 금테로 깜빡(지금은 테스트로 오우거 숲).",
- "items": [
-  {
-   "name": "① 가운데 — 깃발 · 고른 보스 반짝",
-   "after": "wr_map.png",
-   "status": "검수 대기",
-   "desc": "트롤 다리 옆 깃발 + 파티 얼굴\n오우거 숲 금테 깜빡 · 갈림길 두 갈래"
-  },
-  {
-   "name": "② 아래 끝 — 마을에서 출발",
-   "after": "wr_map_low.png",
-   "status": "검수 대기",
-   "desc": "마을 성문 → 이븐숲 → 슬라임 웅덩이 → 갈림길\n띠 사이 전초기지 천막"
-  },
-  {
-   "name": "③ 위 끝 — 안 가 본 곳은 안개",
-   "after": "wr_map_top.png",
-   "status": "검수 대기",
-   "desc": "다음 띠는 어둡게(실루엣) · 그 위는 안개 '? ? ?'"
-  }
- ],
- "no": 336
+  "title": "큰 지도 (실험) — 큰 길 표를 그대로 그린 세로 지도",
+  "status": "검수 대기",
+  "branch": "claude/world-road (2dc5ff4e)",
+  "tags": [
+    "실험",
+    "현상금·지도"
+  ],
+  "topic": "지도",
+  "cost": "중간",
+  "short": "큰 지도",
+  "ask": "큰 길 지도, 이렇게 보면 될까요?",
+  "view_scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --ladderto=wyvern_cliff --worldroad --mercgod --portrait --fullparty --mapflag=troll_bridge --roaddemo=map=ogre_wood",
+  "desc": "테스트 인자 --worldroad에서만, 출전 화면 머리의 작은 지도 단추로 들어가요(파견 계획 화면이 main에 들어오면 그 화면 위로 옮겨요). 아래 마을 → 위 잿빛 둥지 세로 스크롤. 칸 = 출전 카드와 같은 보스 그림(만나거나 잡았으면 색, 아니면 실루엣) · 길 칸 = 그 지형 한 조각 · 갈림길 = 갈라졌다 다시 만나는 흙길 · 전초기지 = 천막 · 관문·마을 = 작은 성문. 잡은 칸 금테, 다음 띠는 어둡게, 그 위는 안개. 파견 중인 파티 = 깃발 + 얼굴(지금은 테스트로 출전 파티를 트롤 다리에), 파견 계획에서 보스를 고르면 그 칸이 금테로 깜빡(지금은 테스트로 오우거 숲).",
+  "items": [
+    {
+      "name": "① 가운데 — 깃발 · 고른 보스 반짝",
+      "after": "wr_map.png",
+      "status": "검수 대기",
+      "desc": "트롤 다리 옆 깃발 + 파티 얼굴\n오우거 숲 금테 깜빡 · 갈림길 두 갈래"
+    },
+    {
+      "name": "② 아래 끝 — 마을에서 출발",
+      "after": "wr_map_low.png",
+      "status": "검수 대기",
+      "desc": "마을 성문 → 이븐숲 → 슬라임 웅덩이 → 갈림길\n띠 사이 전초기지 천막"
+    },
+    {
+      "name": "③ 위 끝 — 안 가 본 곳은 안개",
+      "after": "wr_map_top.png",
+      "status": "검수 대기",
+      "desc": "다음 띠는 어둡게(실루엣) · 그 위는 안개 '? ? ?'"
+    }
+  ],
+  "no": 336
 }
