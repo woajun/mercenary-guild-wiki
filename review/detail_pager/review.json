@@ -1,6 +1,6 @@
 {
   "title": "용병 정보 넘기기 없앰 — 위쪽은 제목·닫기만",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 324,
   "by": "화면·여관",
   "tags": [
@@ -16,11 +16,12 @@
       "before": "dp_top_before.png",
       "after": "dp_top_after.png",
       "desc": "'< 1/4 >' 없이 제목·닫기만 — 다른 용병은 정보를 닫고 카드를 눌러 봄",
-      "status": "검수 대기"
+      "status": "검수 완료"
     }
   ],
   "view_scale": 1,
   "scale": 2,
   "desc": "용병 정보에서 다른 용병으로 넘기는 기능을 모두 없앴어요(화살표·n/m·점·밀어 넘기기). 위쪽은 제목과 닫기만 남아요.",
-  "capture_note": "SceneTree 캡처(360×640 창 2배) main.tscn -- --portrait --fresh, 용병 4명, open_detail(mercs[0]) 위쪽 150px. 전 = main 0316b1ea. 검사: --import · --demo=detail · --flowtest 오류 0."
+  "capture_note": "SceneTree 캡처(360×640 창 2배) main.tscn -- --portrait --fresh, 용병 4명, open_detail(mercs[0]) 위쪽 150px. 전 = main 0316b1ea. 검사: --import · --demo=detail · --flowtest 오류 0.",
+  "decision": "적용 결정 (12/13) — 넘기기·점까지 아예 없앤 모양으로 마무리 중, 끝나면 설치"
 }
