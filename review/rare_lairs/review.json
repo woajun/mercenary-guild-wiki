@@ -1,12 +1,12 @@
 {
- "title": "랜덤 보스 따로 점 — 황금 고블린·거미 여왕·그리폰·외눈 사이클롭스 늘 나옴",
- "status": "수정 중",
- "branch": "claude/rare-lairs",
- "tags": [
-  "지도",
-  "보스"
- ],
- "ask": "",
- "items": [],
- "no": 386
+  "title": "랜덤 보스 따로 점(늘 나옴) · 작은 점 갈림길",
+  "status": "수정 중",
+  "branch": "claude/rare-lairs",
+  "tags": [
+    "지도",
+    "보스"
+  ],
+  "ask": "",
+  "items": [],
+  "no": 386
 }
