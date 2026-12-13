@@ -1,6 +1,6 @@
 {
   "title": "큰 지도 — 보스 점 아래 현상금 글자 뺌",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/battle-bar (09449418)",
   "tags": [
     "지도",
@@ -18,8 +18,9 @@
       "name": "큰 지도",
       "before": "before.png",
       "after": "after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "점 아래 금액 없음"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — 09449418만 골라 합치기·설치 기다림"
 }
