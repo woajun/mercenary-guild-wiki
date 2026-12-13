@@ -1,6 +1,6 @@
 {
   "title": "파견 뒤 실제 전투 1단계 (실험 §29) — 보낸 파티가 뒤에서 진짜 전투",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/dispatch-real-1 (cd445e1a)",
   "tags": [
     "실험",
@@ -17,14 +17,15 @@
     {
       "name": "① 보낸 뒤 홈",
       "after": "dr_card.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "세 파티가 뒤에서 실제 전투 중 · 왼쪽 위 측정 줄(fps · 처리 · 뒤 3 · ms · MB)"
     },
     {
       "name": "② 돌아와 보고서",
       "after": "dr_report.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "실제 전투 결과가 같은 보고서 모양으로: 마석·현상금·경험치 | 잃은 것 · 손익 / 예상"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — 설치 기다림"
 }

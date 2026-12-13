@@ -1,6 +1,6 @@
 {
   "title": "파견 진행 화면 걷기 (실험) — 땅이 걷는 속도로 · 걷기 모션",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/dispatch-steps (13f5c7fd)",
   "tags": [
     "실험",
@@ -17,12 +17,13 @@
     {
       "name": "가는 중 걷기",
       "after": "sw_walk.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "frames": 8,
       "fw": 360,
       "fh": 300,
       "step": 0.25,
       "desc": "0.25초 간격 8장 — 땅이 왼쪽으로 흐르고 다리가 움직임 (초당 46px)"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — 설치 기다림"
 }
