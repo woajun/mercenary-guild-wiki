@@ -1,6 +1,6 @@
 {
-  "title": "이정표 — 뒤 어두운 겹 빼고 발밑 그림자만",
-  "status": "검수 완료",
+  "title": "이정표 뒤 흙길 흔적 빼기",
+  "status": "수정 중",
   "branch": "claude/battle-bar (fa5fe5f8)",
   "tags": [
     "지도",
@@ -18,9 +18,8 @@
       "name": "2갈래 · 3갈래",
       "before": "sign_before.png",
       "after": "sign_after.png",
-      "status": "검수 완료",
+      "status": "수정 중",
       "desc": "왼쪽 2갈래 · 오른쪽 3갈래"
     }
-  ],
-  "decision": "폐기 (12/13) — 비포가 나음, 원래 그림 유지"
+  ]
 }
