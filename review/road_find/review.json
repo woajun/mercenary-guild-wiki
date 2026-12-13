@@ -1,43 +1,44 @@
 {
- "title": "길 찾기 — 이정표에서 직접 골라 목표 보스로, 전투 화면 지도",
- "status": "검수 대기",
- "branch": "claude/road-find (109a3135, 되돌림판 위)",
- "tags": [
-  "지도",
-  "출전"
- ],
- "topic": "지도",
- "cost": "중간",
- "short": "길 찾기",
- "ask": "이정표 → 지도 펴서 확인 → 고르기, 이 흐름이면 될까요?",
- "view_scale": 1,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --explore=goblin_bush --mercgod --portrait --fullparty --roaddemo=find",
- "desc": "목표 보스가 갈래 칸에 있으면 그 갈림길도 직접 고름. 버튼은 지형·이름만. 목표 갈래 = 그 자리에서 보스. 다른 갈래 = 그 갈래 무리·상자 + 관문 무리를 지나 돌아서 목표(멀어짐, 벌 없음). 전투 화면 왼쪽 위 지도 단추, 펴는 동안 멈춤. 처음 3번은 이정표 앞에서 단추 반짝.",
- "items": [
-  {
-   "name": "① 이정표 앞 — 지도 단추 반짝",
-   "after": "wf_1.png",
-   "status": "검수 대기",
-   "desc": "왼쪽 위 지도 단추 금테 반짝\n버튼엔 갈래 이름만"
-  },
-  {
-   "name": "② 지도를 폄 — 고를 갈래 반짝",
-   "after": "wf_2.png",
-   "status": "검수 대기",
-   "desc": "지금 자리 깃발 · 목표 빨간 테 + X\n빨간 점선 · 목표 쪽 갈래 금테 반짝"
-  },
-  {
-   "name": "③ 목표 갈래를 고름",
-   "after": "wf_3.png",
-   "status": "검수 대기",
-   "desc": "이정표를 지나 그 갈래로"
-  },
-  {
-   "name": "④ 목표 보스 앞",
-   "after": "wf_4.png",
-   "status": "검수 대기",
-   "desc": "목표 갈래 = 그 칸에서 바로 보스"
-  }
- ],
- "no": 351
+  "title": "길 찾기 — 이정표에서 직접 골라 목표 보스로, 전투 화면 지도",
+  "status": "검수 완료",
+  "branch": "claude/road-find (109a3135, 되돌림판 위)",
+  "tags": [
+    "지도",
+    "출전"
+  ],
+  "topic": "지도",
+  "cost": "중간",
+  "short": "길 찾기",
+  "ask": "이정표 → 지도 펴서 확인 → 고르기, 이 흐름이면 될까요?",
+  "view_scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --explore=goblin_bush --mercgod --portrait --fullparty --roaddemo=find",
+  "desc": "목표 보스가 갈래 칸에 있으면 그 갈림길도 직접 고름. 버튼은 지형·이름만. 목표 갈래 = 그 자리에서 보스. 다른 갈래 = 그 갈래 무리·상자 + 관문 무리를 지나 돌아서 목표(멀어짐, 벌 없음). 전투 화면 왼쪽 위 지도 단추, 펴는 동안 멈춤. 처음 3번은 이정표 앞에서 단추 반짝.",
+  "items": [
+    {
+      "name": "① 이정표 앞 — 지도 단추 반짝",
+      "after": "wf_1.png",
+      "status": "검수 완료",
+      "desc": "왼쪽 위 지도 단추 금테 반짝\n버튼엔 갈래 이름만"
+    },
+    {
+      "name": "② 지도를 폄 — 고를 갈래 반짝",
+      "after": "wf_2.png",
+      "status": "검수 완료",
+      "desc": "지금 자리 깃발 · 목표 빨간 테 + X\n빨간 점선 · 목표 쪽 갈래 금테 반짝"
+    },
+    {
+      "name": "③ 목표 갈래를 고름",
+      "after": "wf_3.png",
+      "status": "검수 완료",
+      "desc": "이정표를 지나 그 갈래로"
+    },
+    {
+      "name": "④ 목표 보스 앞",
+      "after": "wf_4.png",
+      "status": "검수 완료",
+      "desc": "목표 갈래 = 그 칸에서 바로 보스"
+    }
+  ],
+  "no": 351,
+  "decision": "적용 결정 (12/13) — 설치 기다림"
 }
