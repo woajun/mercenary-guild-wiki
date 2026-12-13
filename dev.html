@@ -1380,6 +1380,7 @@ var row=h.dataset.r==="row",O=["방패전사", "망치전사", "검사", "암살
 .rv-pane[hidden], .rv[hidden] { display: none; }
 .rvbs { display: grid; gap: 4px; margin: 0 0 10px; }
 .rvbs > .rv { min-width: 0; margin: 4px 0 10px; }
+.rvg > .rv { flex: 0 0 100%; min-width: 0; margin: 4px 0 10px; }  /* 버튼 줄 사이에 펼친 카드 = 한 줄 전부 */
 .rvg { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .rvg-l { font-size: 11px; color: var(--muted); min-width: 64px; display: inline-flex; flex-direction: column; line-height: 1.2; }
 .rvg-l time { font-size: 10px; opacity: .8; }
@@ -5274,7 +5275,10 @@ E 카드는 신청자가 여관에 있어(출전 안 함) 평소처럼 ???</p></
       const key = 'rvSel:' + p.dataset.rv, btn = p.querySelectorAll('.rvb'), cs = p.querySelectorAll('.rv[data-b]');
       const sel = d => { btn.forEach(b => b.setAttribute('aria-selected', String(b.dataset.b === d))); cs.forEach(c => c.hidden = c.dataset.b !== d);
         const cb = p.querySelector(`.rvb[data-b="${CSS.escape(d)}"]`), cc = [...cs].find(c => c.dataset.b === d);  // 고른 묶음은 그 버튼 줄 바로 아래에 펼침 (사용자 12/05 '한참 내려야 함')
-        if (p.dataset.rv === '검수 완료' && cb && cc && cb.closest('.rvg')) cb.closest('.rvg').after(cc);  // 검수 완료만 (쌓여서 김) — 검수 대기는 아래 제자리 (사용자 12/05: 사이에 끼면 다른 묶음을 못 봄)
+        if (p.dataset.rv === '검수 완료' && cb && cc && cb.closest('.rvg')) {  // 검수 완료만 (쌓여서 김) — 검수 대기는 아래 제자리 (사용자 12/05: 사이에 끼면 다른 묶음을 못 봄)
+          const g = cb.closest('.rvg'); g.after(cc); cc.hidden = false;  // 먼저 줄 밖으로 빼고 버튼 자리를 잼
+          const top = cb.offsetTop, row = [...g.querySelectorAll('.rvb')].filter(b => b.offsetTop === top);
+          row[row.length - 1].after(cc); }  // 누른 버튼이 든 화면 한 줄 바로 아래 (사용자 12/14 '누른 줄 바로 아래에 열리게')
         try { localStorage.setItem(key, d); } catch (e) {} dispatchEvent(new Event('resize')); };
       const done = p.dataset.rv === '검수 완료';  // 검수 완료: 고른 것을 다시 누르면 닫힘 (사용자 12/05 '아래 것을 보고 싶은데 선택 해제가 안 됨')
       btn.forEach(b => b.addEventListener('click', () => (done && b.getAttribute('aria-selected') === 'true') ? sel('') : sel(b.dataset.b)));
