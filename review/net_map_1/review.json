@@ -1,0 +1,19 @@
+{
+  "title": "그물 지도 1단계 — 출전 탭 = 지도, 목표 골라 걸어가기",
+  "status": "검수 대기",
+  "branch": "claude/net-map-1 (49b3ca7d)",
+  "tags": ["지도", "출전"],
+  "topic": "지도",
+  "cost": "큼",
+  "short": "그물 지도 1단계",
+  "ask": "출전 = 이 지도에서 보스를 눌러 [출발 ▶], 이 흐름으로 갈까요?",
+  "no": 355,
+  "view_scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --ladderto=troll_bridge --fullparty --mercgod --portrait --netdemo=far|near|go=troll_bridge",
+  "desc": "아래 탭 [출전] = 그물 지도(옛 띠 카드는 없앰). 보스 점을 누르면 목표, [출발 ▶] = 지금 자리에서 최단 길로 점마다 걸어감. 갈래 점에선 이정표, 지도를 펴면 목표 쪽이 반짝. 랭크 제한 없음. 마을 기능·[마을로] 없애기는 다음 단계.",
+  "items": [
+    {"name": "① 멀리 보기 1배", "after": "nm_far.png", "status": "검수 대기", "desc": "지나간 곳 + 이웃까지 보임, 그 위 안개\n목표(트롤 다리) 금빛 귀퉁이 + 점선"},
+    {"name": "② 가까이 보기 2배", "after": "nm_near.png", "status": "검수 대기", "desc": "깃발 둘레 · 보스 얼굴·이름·현상금 · 길 범례\n안개 가장자리는 '???'"},
+    {"name": "③ 목표 골라 출발 (필름)", "after": "nm_go_film.png", "frames": 5, "fw": 360, "fh": 640, "status": "검수 대기", "labels": ["목표 고름", "걸어감", "갈래 점 이정표", "지도: 목표 쪽 반짝", "고른 길로"], "desc": "지나는 보스 점 = 무리만, 목표에서 보스\n다른 점을 고르면 그 점에서 다시 최단 길"}
+  ]
+}
