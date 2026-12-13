@@ -1,0 +1,49 @@
+{
+ "title": "레드 드래곤 전초기지: 지금 그림 → 다듬은 안 '드디어 여기까지'",
+ "short": "레드 드래곤 전초기지",
+ "group": "그림",
+ "by": "종족 마을 그림 세션",
+ "status": "검수 대기",
+ "branch": "claude/race-villages (cd9e6f11)",
+ "tags": [
+  "화면"
+ ],
+ "topic": "화면",
+ "ask": "처음 보는 순간 '드디어 여기까지' 느낌이 나는지, 이 방향으로 바꿀지",
+ "desc": "잿빛 둥지 띠 마차 출발지(fort). 지금 = Outposts._o_fort(목책·망대·화로·멀리 붉은 산). 다듬은 안 = 새 그림 RedCampArt: 검붉은 하늘·낮은 연기 · 멀리 화산 어깨 둥지에 웅크린 레드 드래곤 그림자(마을 쪽을 봄, 눈만 붉게 깜빡) · 그을린 바위 첨탑·불씨 남은 탄 나무 · 부서진 목책 · 큰 짐승 갈비뼈 · 먼저 간 용병들의 검·방패 무덤 · 기운 낡은 천막(덧댄 조각·탄 아랫단)·찢긴 붉은 깃발 · 발톱 자국 말뚝 · 갈라진 잿빛 땅 틈 불빛 · 재·불티. 천막·모닥불 자리는 지금과 같아 출발 장면(소품만)에도 그대로 얹을 수 있음. 지금은 검수 인자 --villagedemo=fort_now|fort_rough만 (홈 배경 자리에 그려 봄 — 실제로는 출발 장면에서 보임).",
+ "view_scale": 1,
+ "capture_note": "MP_SHOTS=<폴더> RV_K=2.05 open -g -n -W -a Godot --args --path . --position 4000,4000 -- --portrait --fullparty --villagedemo (한 배경만 띄우기: --villagedemo=<배경>)",
+ "items": [
+  {
+   "name": "① 전체: 지금 → 다듬은 안",
+   "before": "rv_fort_now.png",
+   "after": "rv_fort_rough.png",
+   "status": "검수 대기"
+  },
+  {
+   "name": "② 왼쪽 확대 — 천막 · 깃발 · 무덤",
+   "before": "rv_fort_now_l.png",
+   "after": "rv_fort_rough_l.png",
+   "status": "검수 대기",
+   "desc": "기운 낡은 천막·찢긴 깃발·상자 · 검·방패 무덤 · 부서진 목책"
+  },
+  {
+   "name": "③ 오른쪽 확대 — 화산 · 용 그림자 · 갈비뼈 · 모닥불",
+   "before": "rv_fort_now_r.png",
+   "after": "rv_fort_rough_r.png",
+   "status": "검수 대기",
+   "desc": "화산 어깨 둥지의 웅크린 용(눈만 깜빡) · 큰 갈비뼈 · 발톱 자국 말뚝 · 땅 틈 불빛"
+  },
+  {
+   "name": "④ 움직임 (다듬은 안, 불빛 3장)",
+   "after": "rv_fort_rough_film.png",
+   "status": "검수 대기",
+   "desc": "용 눈·화산 용암·땅 틈·모닥불만",
+   "frames": 6,
+   "fw": 351,
+   "fh": 224,
+   "step": 160
+  }
+ ],
+ "no": 345
+}
