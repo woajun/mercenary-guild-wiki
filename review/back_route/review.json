@@ -2,7 +2,7 @@
   "title": "지나온 길은 지도로 — 목표 이동 · 목표 쉼터 쉬어 가기",
   "status": "검수 대기",
   "later": false,
-  "branch": "claude/back-route (714c4613)",
+  "branch": "claude/back-route",
   "tags": [
     "지도"
   ],
