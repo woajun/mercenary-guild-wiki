@@ -1,37 +1,38 @@
 {
- "title": "되돌림판 — A안(파견) 빼고 갈림길·큰 길·지도만",
- "status": "검수 대기",
- "branch": "claude/rollback-road (be524eca)",
- "tags": [
-  "실험",
-  "지도"
- ],
- "topic": "지도",
- "cost": "중간",
- "short": "되돌림판",
- "ask": "파견 없이 예전 출전 + 큰 길·갈림길·지도, 이 판으로 갈까요?",
- "view_scale": 1,
- "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --ladderto=twin_pass --fullparty --mercgod --portrait --roaddemo=pick (갈림길: --explore=twin_pass ... --roaddemo=fork)",
- "desc": "stable-1213(v0.1.147) 위에 갈림길(#328)·큰 길(#334)·큰 지도(#336)만 다시 얹음. 파견(홈 카드·두 단계 출전·상황판)은 없음 — 출전은 예전처럼 띠 카드 → [출발 ▶] → 싸움 끝까지 봄. 큰 길은 평소에 켜짐. 레벨업 카드는 그대로.",
- "items": [
-  {
-   "name": "① 출전 화면 — 머리에 지도 단추",
-   "after": "wr_pick.png",
-   "status": "검수 대기",
-   "desc": "예전 띠 카드 그대로\n오른쪽 위 작은 지도 단추"
-  },
-  {
-   "name": "② 지도 — 지금 갈 띠 반짝",
-   "after": "wr_pick_map.png",
-   "status": "검수 대기",
-   "desc": "파견 깃발 없음\n지금 갈 띠 첫 칸(쌍둥이 고개)이 금테로 반짝"
-  },
-  {
-   "name": "③ 이정표에서 직접 고름",
-   "after": "wr_fork.png",
-   "status": "검수 대기",
-   "desc": "마을에서 걸어가다 이정표 앞 멈춤\n저절로 고르기(8초) 없음 — 누를 때까지 기다림"
-  }
- ],
- "no": 349
+  "title": "되돌림판 — A안(파견) 빼고 갈림길·큰 길·지도만",
+  "status": "검수 완료",
+  "branch": "claude/rollback-road (be524eca)",
+  "tags": [
+    "실험",
+    "지도"
+  ],
+  "topic": "지도",
+  "cost": "중간",
+  "short": "되돌림판",
+  "ask": "파견 없이 예전 출전 + 큰 길·갈림길·지도, 이 판으로 갈까요?",
+  "view_scale": 1,
+  "capture_note": "MP_SHOTS=<폴더> open -g -n -W -a Godot --args --path . --position 4000,4000 -- --ladderto=twin_pass --fullparty --mercgod --portrait --roaddemo=pick (갈림길: --explore=twin_pass ... --roaddemo=fork)",
+  "desc": "stable-1213(v0.1.147) 위에 갈림길(#328)·큰 길(#334)·큰 지도(#336)만 다시 얹음. 파견(홈 카드·두 단계 출전·상황판)은 없음 — 출전은 예전처럼 띠 카드 → [출발 ▶] → 싸움 끝까지 봄. 큰 길은 평소에 켜짐. 레벨업 카드는 그대로.",
+  "items": [
+    {
+      "name": "① 출전 화면 — 머리에 지도 단추",
+      "after": "wr_pick.png",
+      "status": "검수 완료",
+      "desc": "예전 띠 카드 그대로\n오른쪽 위 작은 지도 단추"
+    },
+    {
+      "name": "② 지도 — 지금 갈 띠 반짝",
+      "after": "wr_pick_map.png",
+      "status": "검수 완료",
+      "desc": "파견 깃발 없음\n지금 갈 띠 첫 칸(쌍둥이 고개)이 금테로 반짝"
+    },
+    {
+      "name": "③ 이정표에서 직접 고름",
+      "after": "wr_fork.png",
+      "status": "검수 완료",
+      "desc": "마을에서 걸어가다 이정표 앞 멈춤\n저절로 고르기(8초) 없음 — 누를 때까지 기다림"
+    }
+  ],
+  "no": 349,
+  "decision": "적용 (12/13) — 설치 v0.1.153"
 }
