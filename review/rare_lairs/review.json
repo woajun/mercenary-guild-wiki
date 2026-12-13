@@ -40,5 +40,5 @@
   "view_scale": 1,
   "capture_note": "--fullparty --mercgod --portrait --netall --netdemo=lairs · 이정표: --fast --netat=gold_den --netdemo=go=orc_hill",
   "desc": "랜덤 보스 넷이 자기 굴 점을 가짐 — 큰 길 작은 점에서 갈라지는 막다른 옆길 끝, 가면 늘 나옴(확률 없앰). 세기 한 랭크 위·보상 결정 1 + 조각 5~10 그대로. 승급전 지정 보스도 그 굴에. 안개 '???'에서 시작.",
-  "decision": "적용 (12/14) — hunt-resume와 함께 합치기·설치 기다림"
+  "decision": "적용 (12/14) — 설치 v0.1.180"
 }
