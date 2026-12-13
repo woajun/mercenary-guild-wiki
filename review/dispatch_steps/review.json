@@ -1,6 +1,6 @@
 {
   "title": "파견 계획 두 단계 (실험) — ① 현상금 고르기 → ② 용병 고르기",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/dispatch-steps (8069b60d)",
   "tags": [
     "실험",
@@ -17,19 +17,19 @@
     {
       "name": "① 현상금 고르기",
       "after": "ds_1.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "보스 목록만 · 아래 [← 돌아가기]"
     },
     {
       "name": "② 용병 고르기",
       "after": "ds_2.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "맨 위 고른 현상금(오우거) — 누르면 ①\n용병 · 준비 ▼ · 계산 판 · [← 이전] [보며 출발] [보내기]"
     },
     {
       "name": "①→② 넘어감",
       "after": "ds_film.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "frames": 3,
       "fw": 360,
       "fh": 640,
