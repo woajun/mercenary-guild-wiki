@@ -1,24 +1,24 @@
 {
   "title": "이정표 뒤 흙길 흔적 빼기",
-  "status": "수정 중",
-  "branch": "claude/battle-bar (fa5fe5f8)",
+  "status": "검수 대기",
+  "branch": "claude/battle-bar (d9572496 · 그림자 되돌림 8669d528)",
   "tags": [
     "지도",
     "화면"
   ],
   "topic": "화면",
   "cost": "작음",
-  "short": "이정표 그림자",
-  "ask": "테 없는 기둥·판 + 발밑 작은 그림자 — 이대로 될까요?",
+  "short": "이정표 흙길 흔적",
+  "ask": "이정표 뒤 계단 같은 흙길 흔적만 뺌 (겹·테는 그대로) — 이대로 될까요?",
   "no": 365,
   "view_scale": 1,
-  "desc": "기둥·판 뒤에 비켜 보이던 어두운 같은 모양 겹을 빼고 발밑에 2px 납작한 그림자. 고른 판 금테·뒤 흙길은 그대로.",
+  "desc": "이정표 바로 뒤 땅의 갈라지는 흙길 한 토막을 뺌. 기둥·판의 어두운 겹·테는 원래대로.",
   "items": [
     {
       "name": "2갈래 · 3갈래",
       "before": "sign_before.png",
       "after": "sign_after.png",
-      "status": "수정 중",
+      "status": "검수 대기",
       "desc": "왼쪽 2갈래 · 오른쪽 3갈래"
     }
   ]
