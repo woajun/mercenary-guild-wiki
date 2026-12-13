@@ -1288,10 +1288,12 @@ var row=h.dataset.r==="row",O=["방패전사", "망치전사", "검사", "암살
 </section><style>
 .cam details{border:1px solid #6a6760;border-radius:8px;margin:8px 0;background:rgba(255,255,255,.03)}
 .cam summary{cursor:pointer;padding:6px 10px;font-weight:600}
-.cam table{border-collapse:collapse;width:100%;font-size:12.5px}
+.cam table{border-collapse:collapse;width:100%;font-size:12.5px;table-layout:fixed}
+.cam td{overflow-wrap:anywhere}
+.cam th:nth-child(1){width:15%}.cam th:nth-child(2){width:17%}.cam th:nth-child(4){width:16%}.cam th:nth-child(5){width:20%}
 .cam th{text-align:left;font-weight:600;color:#cfcac0;padding:4px 6px;border-top:1px solid #4a4843}
 .cam td{padding:4px 6px;vertical-align:top;border-top:1px solid #3a3833}
-.cam td.f{white-space:nowrap;font-family:ui-monospace,monospace;font-size:11px;color:#a9c8e8}
+.cam td.f{word-break:break-all;width:22%;font-family:ui-monospace,monospace;font-size:11px;color:#a9c8e8}
 .cam td.k{font-family:ui-monospace,monospace;font-size:11px;color:#e8d8a8}
 .cam .lead{color:#a9a59b;font-size:13px;margin:4px 0 8px}
 .cam ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
