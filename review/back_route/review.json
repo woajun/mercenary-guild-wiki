@@ -1,12 +1,12 @@
 {
- "title": "되돌아가는 길 — 뒤쪽 목표면 되돌아가는 갈래 · 목표 쉼터 저절로 쉬어 가기",
- "status": "수정 중",
- "later": false,
- "branch": "claude/back-route",
- "tags": [
-  "지도"
- ],
- "ask": "",
- "items": [],
- "no": 382
+  "title": "되돌아가는 길 — 지도 닫는 순간 돌아서기 컷 · 되돌아가는 갈래 · 목표 쉼터 쉬어 가기",
+  "status": "수정 중",
+  "later": false,
+  "branch": "claude/back-route",
+  "tags": [
+    "지도"
+  ],
+  "ask": "",
+  "items": [],
+  "no": 382
 }
