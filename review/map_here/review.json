@@ -1,8 +1,11 @@
 {
   "title": "지도 깃발 = 길 위 어디쯤",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/sign-count (bc699e52)",
-  "tags": ["지도", "화면"],
+  "tags": [
+    "지도",
+    "화면"
+  ],
   "topic": "지도",
   "cost": "작음",
   "short": "지도 지금 자리",
@@ -12,6 +15,19 @@
   "capture_note": "MP_SHOTS=<폴더> open -g … -- --ladderto=troll_bridge --fullparty --mercgod --portrait --netdemo=here=wyvern_cliff",
   "desc": "전투 화면에서 편 지도: 깃발 = 지금 점과 다음 점 사이 길 위 (그 구간 걸은 거리 ÷ 구간 길이). 싸움·휴식 중엔 그 자리 그대로. 이번 탐험 지나온 길 = 진한 선, 이번 판 남은 길 = 흰 점선.",
   "items": [
-    {"name": "① 같은 구간 처음쯤 → 중간쯤", "after": "here.png", "frames": 2, "fw": 360, "fh": 640, "status": "검수 대기", "labels": ["구간 8%", "구간 55%"], "desc": "인간 마을 → 고개 전초기지 길 첫 구간\n깃발이 길 선을 따라 나아감"}
-  ]
+    {
+      "name": "① 같은 구간 처음쯤 → 중간쯤",
+      "after": "here.png",
+      "frames": 2,
+      "fw": 360,
+      "fh": 640,
+      "status": "검수 완료",
+      "labels": [
+        "구간 8%",
+        "구간 55%"
+      ],
+      "desc": "인간 마을 → 고개 전초기지 길 첫 구간\n깃발이 길 선을 따라 나아감"
+    }
+  ],
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림"
 }
