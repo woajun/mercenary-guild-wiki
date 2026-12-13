@@ -1,0 +1,56 @@
+{
+  "title": "후퇴·전멸 귀환 — 지도로 쉼터까지 · 길드 구조대",
+  "status": "검수 대기",
+  "later": false,
+  "branch": "claude/back-route (714c4613)",
+  "tags": [
+    "지도",
+    "귀환"
+  ],
+  "topic": "지도",
+  "cost": "보통",
+  "short": "후퇴·전멸 귀환",
+  "ask": "구조대 부르기 → 지도 → 카운터 흐름이 괜찮은지 봐 주세요.",
+  "no": 394,
+  "view_scale": 1,
+  "capture_note": "--fullparty --mercgod --fast --portrait --netall --backafter=orc_hill --netdemo=back=orc_hill,x --backretreat (전멸 --backwipe)",
+  "desc": "후퇴: 0.8초 뛰어 나간 뒤 어두워지면 지도에서 깃발이 지나온 길로 쉼터까지 회색으로 → 쉼터 정산. 전멸 = 모험가 길드 구조대(#222): 주머니 터짐 뒤 '사냥 실패' [구조대 부르기 ▶] → 연막 '펑' + 구조대원 실루엣 → 어두워짐 → 지도에서 흐린 깃발이 쉼터까지 천천히(후퇴의 2배, 시작 마을이 아니라 지나온 쉼터) → 카운터에 구조대원이 기대 섬 · 정산 판 '떨어뜨림 −nG (구조비)'. 쉼터에서 쉬어 가기는 지도 이동 없음.",
+  "items": [
+    {
+      "name": "① 후퇴: 뛰어 나감 → 어두워짐 → 지도에서 쉼터까지 회색",
+      "after": "retreat_film.png",
+      "status": "검수 대기",
+      "desc": "오크 언덕→고블린 덤불→인간 마을",
+      "frames": 6,
+      "fw": 200,
+      "fh": 355,
+      "step": 450
+    },
+    {
+      "name": "② 전멸: 쓰러짐 → '사냥 실패' [구조대 부르기] → 연막·실루엣 → 지도",
+      "after": "wipe_film1.png",
+      "status": "검수 대기",
+      "desc": "테스트는 1.2초 뒤 저절로 누름",
+      "frames": 6,
+      "fw": 200,
+      "fh": 355,
+      "step": 450
+    },
+    {
+      "name": "③ 지도에서 쉼터까지 천천히 → 도착 → 카운터",
+      "after": "wipe_film2.png",
+      "status": "검수 대기",
+      "desc": "흐린 회색 번짐",
+      "frames": 6,
+      "fw": 200,
+      "fh": 355,
+      "step": 450
+    },
+    {
+      "name": "④ 카운터: 줄 끝 구조대원 · '떨어뜨림 (구조비)'",
+      "after": "counter.png",
+      "status": "검수 대기",
+      "desc": "구조대원 = 승급 방의 그 사람 (반투명·팔짱)"
+    }
+  ]
+}
