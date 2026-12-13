@@ -1,6 +1,6 @@
 {
   "title": "이정표 뒤 흙길 흔적 빼기",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/battle-bar (d9572496 · 그림자 되돌림 8669d528)",
   "tags": [
     "지도",
@@ -18,8 +18,9 @@
       "name": "2갈래 · 3갈래",
       "before": "sign_before.png",
       "after": "sign_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "왼쪽 2갈래 · 오른쪽 3갈래"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — d9572496만 골라 합치기·설치 기다림"
 }
