@@ -1,0 +1,25 @@
+{
+  "title": "이정표 — 뒤 어두운 겹 빼고 발밑 그림자만",
+  "status": "검수 대기",
+  "branch": "claude/battle-bar (fa5fe5f8)",
+  "tags": [
+    "지도",
+    "화면"
+  ],
+  "topic": "화면",
+  "cost": "작음",
+  "short": "이정표 그림자",
+  "ask": "테 없는 기둥·판 + 발밑 작은 그림자 — 이대로 될까요?",
+  "no": 365,
+  "view_scale": 1,
+  "desc": "기둥·판 뒤에 비켜 보이던 어두운 같은 모양 겹을 빼고 발밑에 2px 납작한 그림자. 고른 판 금테·뒤 흙길은 그대로.",
+  "items": [
+    {
+      "name": "2갈래 · 3갈래",
+      "before": "sign_before.png",
+      "after": "sign_after.png",
+      "status": "검수 대기",
+      "desc": "왼쪽 2갈래 · 오른쪽 3갈래"
+    }
+  ]
+}

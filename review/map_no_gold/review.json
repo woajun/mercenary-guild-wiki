@@ -1,12 +1,25 @@
 {
-  "title": "지도에서 현상금 금화 숫자 빼기",
-  "status": "수정 중",
-  "branch": "claude/battle-bar",
-  "no": 358,
+  "title": "큰 지도 — 보스 점 아래 현상금 글자 뺌",
+  "status": "검수 대기",
+  "branch": "claude/battle-bar (09449418)",
   "tags": [
     "지도",
     "화면"
   ],
-  "ask": "",
-  "items": []
+  "topic": "지도",
+  "cost": "작음",
+  "short": "지도 현상금 뺌",
+  "ask": "점엔 보스 그림·이름만, 아래 줄은 '목표: 이름'만 — 이대로 될까요?",
+  "no": 358,
+  "view_scale": 1,
+  "desc": "보스 점 아래 'nG'와 목표 줄 '· nG'를 뺌. 지금 도감 상세엔 현상금 표시가 없음 (넣을지는 따로).",
+  "items": [
+    {
+      "name": "큰 지도",
+      "before": "before.png",
+      "after": "after.png",
+      "status": "검수 대기",
+      "desc": "점 아래 금액 없음"
+    }
+  ]
 }
