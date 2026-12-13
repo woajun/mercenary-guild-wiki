@@ -1,11 +1,11 @@
 {
- "title": "사냥 중 지도도 점 눌러 목표 바꾸기",
- "status": "수정 중",
- "branch": "claude/trip-map-tap",
- "tags": [
-  "지도"
- ],
- "ask": "",
- "items": [],
- "no": 379
+  "title": "사냥 중 지도 — 점 눌러 목표 바꾸기 · 기본 확대 · 숨은 길 알림 글",
+  "status": "수정 중",
+  "branch": "claude/trip-map-tap",
+  "tags": [
+    "지도"
+  ],
+  "ask": "",
+  "items": [],
+  "no": 379
 }
