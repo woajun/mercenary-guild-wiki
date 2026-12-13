@@ -1,0 +1,12 @@
+{
+ "title": "지도 현재 위치를 칸 사이까지",
+ "status": "수정 중",
+ "branch": "claude/sign-count",
+ "tags": [
+  "지도",
+  "화면"
+ ],
+ "ask": "",
+ "items": [],
+ "no": 360
+}
