@@ -42,5 +42,5 @@
   "scale": 2,
   "capture_note": "실제 게임 화면 (claude/walk-cam, MP_SHOTS=<폴더> open -g -n -a Godot --args --path . --position 4000,4000 -- …, 2배). ① ③ --bounty=ogre --mercgod --portrait --fightcamdemo=group(가는 길 둘째 무리) · ② --bounty=cyclops --skiproute --mercgod --portrait --weapons=big_shield,bow,mage_staff,bow --fightcamdemo=wide. 그림은 156으로 고친 뒤(202504ef) 다시 찍음. headless 확인(--trace '싸움 시점: 중심 화면 x', 목표 156): --explore=even_wood·--bounty=ogre --skiproute·--explore=ash_nest --ladderto=ash_nest 152~159 · --flowtest 오류 없음.",
   "desc": "사용자 12/14 결정 — 싸움 카메라를 규칙 하나로. 그 무리에서 처음 붙은 순간(main.engaged가 처음 참)부터 그 무리를 다 잡을 때까지(물러남·넉백으로 잠깐 풀려도 그대로): [맨 뒤 산 용병 − 한 칸]과 [맨 끝 싸움 몬스터 + 한 칸(보스는 몸 오른쪽 끝)]의 정중앙이 화면 x 156(가운데 − 한 칸, 걷기와 같은 기준 — 사용자 12/14 고침, 2c6e1cdb). 셀 몬스터는 싸움에 들어온 것만 — 몸이 화면 안에 걸치거나 싸움 선 + 1.5칸 안(멀리서 오는 무리·화면 밖에서 새로 생긴 것은 안 셈), 쓰러진 용병 빼고. 그 폭이 화면보다 넓으면 맨 뒤 용병 − 한 칸이 화면 왼쪽 끝(몬스터 쪽만 잘림). 흔들림 막기: 목표가 3px 넘게 바뀔 때만 따라감, 한 프레임 최대 2px·감속·정수 픽셀. 없앤 것: 붙는 순간 앵글(맨 앞 용병·맨 앞 적 가운데)·REPAN 2칸·싸움 중 고정·화면 밖 3초 다시 맞춤·'!' 앵글이 싸움으로 이어짐. 발견·기습 시점은 #377 spot_cam · 걷기 카메라 #373 · 맨 뒤 용병 화면 밖 되돌림 · 흔들림 · 몬스터 생기는 자리.",
-  "decision": "적용 (12/14) — main 합침, 설치 기다림"
+  "decision": "적용 (12/14) — 설치 v0.1.174"
 }
