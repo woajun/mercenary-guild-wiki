@@ -1,7 +1,7 @@
 {
   "title": "사냥 중 지도 — 점 눌러 목표 바꾸기",
   "status": "검수 대기",
-  "branch": "claude/trip-map-tap",
+  "branch": "claude/trip-map-tap (1dde7325)",
   "tags": [
     "지도"
   ],
