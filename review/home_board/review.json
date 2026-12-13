@@ -1,6 +1,6 @@
 {
   "title": "홈 아래 = 용병 현황판 (실험) — 모든 용병 · 파견 중 / 쉬는 중 / 다침",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 346,
   "branch": "claude/main-party (2655aca7)",
   "ask": "현황판 이 모양이면 될까요?",
@@ -12,13 +12,13 @@
     {
       "name": "① 홈 현황판",
       "after": "hb_1_home.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "출전 4 (줄 머리 ▶ = [출전]) · 아래로 쉬는 중 · 다침"
     },
     {
       "name": "② 아래로 끌기",
       "after": "hb_2_scroll.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "쉬는 중 4 · 다침 2 (흐리게 + 빨간 +)"
     }
   ],
@@ -27,5 +27,5 @@
   "view_scale": 1,
   "capture_note": "open -g -n -W -a Godot --args --path <wt7> --position 4000,4000 -s mainparty_cap.gd(노트 폴더) -- --fresh --portrait --fullparty --out=<폴더>",
   "desc": "홈 아래 = 가진 용병 모두 (§30 주력 파티 하나에 맞춤).\n출전 중(주력 파티 · 줄 머리 누르면 [출전]) · 쉬는 중 · 다침(흐리게 + 빨간 +).\n작은 카드 = 얼굴 · 이름 · 직업 아이콘 + Lv · 체력 → 누르면 용병 정보. 많으면 손가락 스크롤. 위험은 체력·✕·+로만.",
-  "decision": "접음 (12/13) — A안 되돌림"
+  "decision": "폐기 (12/13) — 실험 되돌림"
 }

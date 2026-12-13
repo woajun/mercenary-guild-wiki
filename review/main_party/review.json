@@ -1,6 +1,6 @@
 {
   "title": "주력 파티 하나로 (§30) — [출발 ▶]이 바로 지금 전투로",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/main-party (2655aca7)",
   "tags": [
     "실험",
@@ -17,20 +17,21 @@
     {
       "name": "① ② 용병",
       "after": "mp_1_plan.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "계산 판 아래 [← 이전] [출발 ▶]"
     },
     {
       "name": "② [출발] → 전투",
       "after": "mp_2_battle.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "주력 파티가 바로 길로 (예전 흐름)"
     },
     {
       "name": "③ 귀환 뒤 홈",
       "after": "mp_3_home.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "현황판: 출전 4 · 쉬는 중 (돌아오면 다침 묶음은 쉬어서 없어짐)"
     }
-  ]
+  ],
+  "decision": "폐기 (12/13) — 실험 되돌림"
 }
