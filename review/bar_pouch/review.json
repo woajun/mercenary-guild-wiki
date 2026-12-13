@@ -1,12 +1,37 @@
 {
-  "title": "전투 단추 줄에 [주머니]",
-  "no": 366,
-  "status": "수정 중",
-  "branch": "claude/bar-pouch",
+  "title": "전투 단추 줄 [주머니]",
+  "status": "검수 대기",
+  "branch": "claude/bar-pouch (7495f014)",
   "tags": [
     "주머니",
     "화면"
   ],
-  "ask": "",
-  "items": []
+  "topic": "화면",
+  "cost": "보통",
+  "short": "단추 줄 주머니",
+  "ask": "[지도] [주머니] … [바로 출발] [후퇴] [II], 왼쪽 위 주머니는 없앰 — 이대로 될까요?",
+  "no": 366,
+  "view_scale": 1,
+  "capture_note": "--netdemo=bar=wyvern_cliff · --pouchdemo --bounty=green_dragon --skiproute --portrait",
+  "desc": "[지도] 옆에 [주머니]: 주머니 그림 + 작게 '마석 nG'(1만부터 72K) · '아이템 n'. 줍거나 클리어 몫이 날아 들어오면 이 단추로 와서 톡·통통. 누르면 지금처럼 주머니 판(멈춤). 왼쪽 위 주머니 아이콘·아이템 줄은 없앰.",
+  "items": [
+    {
+      "name": "① 단추 줄 (휴식 중)",
+      "after": "bar.png",
+      "status": "검수 대기",
+      "desc": "[지도] [주머니] · +2 [바로 출발] [후퇴] [II]"
+    },
+    {
+      "name": "② 주울 때 통통",
+      "after": "bounce.png",
+      "status": "검수 대기",
+      "desc": "주머니 그림이 위 4px → 바닥 → 2px (4장)"
+    },
+    {
+      "name": "③ 눌러 연 판",
+      "after": "view.png",
+      "status": "검수 대기",
+      "desc": "싸우는 중: [주머니] · [후퇴 (흘림)] [▶]"
+    }
+  ]
 }
