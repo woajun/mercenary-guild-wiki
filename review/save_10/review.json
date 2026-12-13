@@ -1,6 +1,6 @@
 {
   "title": "저장 칸 10개",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/save-10",
   "tags": [
     "화면"
@@ -17,7 +17,7 @@
     {
       "name": "설정 [저장] 상자: 칸 10개 손가락 스크롤",
       "after": "save_10_after.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "칸 목록을 조금 내린 모습 — 칸 4 끝 · 칸 5·6 빈 칸 · 칸 7 저장됨"
     }
   ],
