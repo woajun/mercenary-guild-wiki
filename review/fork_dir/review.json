@@ -1,6 +1,6 @@
 {
   "title": "이정표 줄에 지도 방향 화살표",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/fork-4 (2fa4959d)",
   "tags": [
     "지도",
@@ -18,25 +18,25 @@
     {
       "name": "① 4갈래 — 늑대 전초기지: 카드 · 같은 때 지도",
       "after": "four.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "↑ 고블린 덤불 · → 이븐숲 · ↘ 거미줄 숲 · ↙ 늑대 고개"
     },
     {
       "name": "② 같은 자리 길 위 이정표 (확대)",
       "after": "sign.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "위 판 ↑(끝 꺾음) · → · ↘ · ↙(왼쪽)"
     },
     {
       "name": "③ 2갈래 — 고개 전초기지 (+ 되돌아가기 ↘)",
       "after": "two.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "쌍둥이 고개에서 올라와 온 쪽 ↘"
     },
     {
       "name": "④ 인간 마을 3갈래",
       "after": "village.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "→ 엘더숲 · ← 고블린 덤불 · ↓ 이븐숲"
     }
   ]
