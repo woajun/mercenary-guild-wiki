@@ -1,11 +1,34 @@
 {
  "title": "설정 저장 칸 삭제",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/slot-delete",
  "tags": [
   "설정"
  ],
- "ask": "",
- "items": [],
- "no": 374
+ "ask": "삭제 버튼 자리·묻는 글 괜찮은지",
+ "items": [
+  {
+   "name": "① 칸을 고른 줄",
+   "after": "sd_pick_after.png",
+   "status": "검수 대기",
+   "desc": "2번 칸을 고름: 아래 줄 [2번 칸에 저장] [불러오기] [삭제](작은 회색)"
+  },
+  {
+   "name": "② 묻는 줄",
+   "after": "sd_ask_after.png",
+   "status": "검수 대기",
+   "desc": "[삭제]를 누르면 같은 줄이 '2번 칸을 지울까요? / 되돌릴 수 없어요' [취소] [지우기](빨강)"
+  },
+  {
+   "name": "③ 지운 뒤",
+   "after": "sd_empty_after.png",
+   "status": "검수 대기",
+   "desc": "2번 칸이 '2 · 빈 칸', 고른 칸 그대로 — [불러오기]·[삭제]는 흐림"
+  }
+ ],
+ "no": 374,
+ "updated": "2026-12-14",
+ "topic": "설정",
+ "desc": "12/14 사용자 '설정에서 세이브파일 삭제도 추가': 저장 칸 상자 아래 고정 줄 [n번 칸에 저장] [불러오기] 옆에 작은 회색 [삭제](빈 칸이면 흐리게·안 눌림) → 같은 줄이 'n번 칸을 지울까요? 되돌릴 수 없어요' [취소] [지우기](빨강) → 그 칸 파일만 지움 → 칸이 'n · 빈 칸', 고른 칸은 그대로 · 지금 진행(자동 저장)은 안 건드림",
+ "capture_note": "--demo=settings --portrait --slotdelete (MP_SHOTS → sd_1_pick·sd_2_ask·sd_3_empty, 테스트 칸 test_slot_n은 끝에 지움)"
 }
