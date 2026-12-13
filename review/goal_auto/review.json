@@ -1,6 +1,6 @@
 {
   "title": "목표 있으면 이정표에서 목표 쪽이 미리 골라짐",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/battle-bar (5b03b4ac)",
   "tags": [
     "지도",
@@ -18,13 +18,13 @@
     {
       "name": "① 목표 있음",
       "after": "ga_goal.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "아래 줄 금테 '트윈헤드 오우거까지 2칸 · 2'"
     },
     {
       "name": "② 목표 없음",
       "after": "ga_none.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "골라진 줄 없음 · 줄마다 '→ 다음 큰 점'"
     }
   ]
