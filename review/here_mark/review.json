@@ -1,6 +1,6 @@
 {
   "title": "지도 지금 자리 — 얼굴 금테 배지",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/here-mark (e97d45d5, map-1to1 위)",
   "tags": [
     "지도",
@@ -18,14 +18,15 @@
     {
       "name": "① 전투 화면 지도 · 큰 지도 (확대)",
       "after": "here.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "왼쪽: 걷는 중 길 위 · 오른쪽: 마을에서 큰 지도 2배"
     },
     {
       "name": "② 전투 화면 지도 전체",
       "after": "trip_map.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "다른 점·목표 표시와 구별"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림"
 }

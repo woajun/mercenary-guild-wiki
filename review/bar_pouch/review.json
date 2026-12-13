@@ -1,6 +1,6 @@
 {
   "title": "전투 단추 줄 [주머니]",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/bar-pouch (7495f014)",
   "tags": [
     "주머니",
@@ -18,20 +18,21 @@
     {
       "name": "① 단추 줄 (휴식 중)",
       "after": "bar.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "[지도] [주머니] · +2 [바로 출발] [후퇴] [II]"
     },
     {
       "name": "② 주울 때 통통",
       "after": "bounce.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "주머니 그림이 위 4px → 바닥 → 2px (4장)"
     },
     {
       "name": "③ 눌러 연 판",
       "after": "view.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "싸우는 중: [주머니] · [후퇴 (흘림)] [▶]"
     }
-  ]
+  ],
+  "decision": "적용 결정 (12/13) — 합치기·설치 기다림"
 }
