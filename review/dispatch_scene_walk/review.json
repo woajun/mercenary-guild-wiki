@@ -1,0 +1,28 @@
+{
+  "title": "파견 진행 화면 걷기 (실험) — 땅이 걷는 속도로 · 걷기 모션",
+  "status": "검수 대기",
+  "branch": "claude/dispatch-steps (13f5c7fd)",
+  "tags": [
+    "실험",
+    "파견"
+  ],
+  "topic": "출전·탐험",
+  "short": "진행 화면 걷기",
+  "ask": "이제 걷는 것처럼 보이나요?",
+  "view_scale": 1,
+  "capture_note": "open -g -n -W -a Godot --args --path <wt3> --position 4000,4000 -s scene_walk_cap.gd(노트 폴더) -- --fresh --portrait --fullparty --ladderto=troll_bridge --out=<폴더>",
+  "desc": "홈 파티 카드를 누르면 보이는 위 화면: 전에는 길 전체를 가는 시간 내내 늘려 땅이 초당 몇 px만 흐르고, 용병 그림 시계가 멈춰 정지한 채 미끄러졌음.\n이제 땅은 평소 행군 속도(초당 약 45px)로 흐르고 지형 바뀜은 시간 비율 그대로, 걷기 장이 넘어감. 쉬기·싸움 동안은 멈춤.",
+  "no": 339,
+  "items": [
+    {
+      "name": "가는 중 걷기",
+      "after": "sw_walk.png",
+      "status": "검수 대기",
+      "frames": 8,
+      "fw": 360,
+      "fh": 300,
+      "step": 0.25,
+      "desc": "0.25초 간격 8장 — 땅이 왼쪽으로 흐르고 다리가 움직임 (초당 46px)"
+    }
+  ]
+}
