@@ -1,0 +1,40 @@
+{
+  "title": "파견 계획 두 단계 (실험) — ① 현상금 고르기 → ② 용병 고르기",
+  "status": "검수 대기",
+  "branch": "claude/dispatch-steps (8069b60d)",
+  "tags": [
+    "실험",
+    "파견"
+  ],
+  "topic": "출전·탐험",
+  "short": "파견 두 단계",
+  "ask": "현상금 먼저 → 용병, 이 순서·모양이면 될까요?",
+  "view_scale": 1,
+  "capture_note": "open -g -n -W -a Godot --args --path <wt3> --position 4000,4000 -s dispatch_steps_cap.gd(노트 폴더) -- --fresh --portrait --fullparty --ladderto=troll_bridge --out=<폴더>",
+  "desc": "아래 탭 [출전]: ① 현상금만 크게 — 초상 · 랭크 · 적정 Lv · 해골(지금 파티 기준, 파티 없으면 안 보임) · 현상금. 줄을 누르면 바로 ②.\n② 맨 위 고른 현상금 한 줄(누르면 ①) · 얻을 것 · 약점 → 용병 → 준비 ▼ → 계산 판 → [← 이전] [보며 출발] [보내기].\n규칙·수치 그대로. #337(큰 길 연결) 위에 만듦.",
+  "no": 338,
+  "items": [
+    {
+      "name": "① 현상금 고르기",
+      "after": "ds_1.png",
+      "status": "검수 대기",
+      "desc": "보스 목록만 · 아래 [← 돌아가기]"
+    },
+    {
+      "name": "② 용병 고르기",
+      "after": "ds_2.png",
+      "status": "검수 대기",
+      "desc": "맨 위 고른 현상금(오우거) — 누르면 ①\n용병 · 준비 ▼ · 계산 판 · [← 이전] [보며 출발] [보내기]"
+    },
+    {
+      "name": "①→② 넘어감",
+      "after": "ds_film.png",
+      "status": "검수 대기",
+      "frames": 3,
+      "fw": 360,
+      "fh": 640,
+      "step": 1.0,
+      "desc": "목록 → 오우거 줄 누름 → ②"
+    }
+  ]
+}
