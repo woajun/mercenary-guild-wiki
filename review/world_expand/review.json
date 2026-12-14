@@ -1,6 +1,6 @@
 {
   "title": "지도 다시 — 길마다 성격(짧은·긴·옆길·상자·숨은 장소·온천) · 산맥·새 지역",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "no": 389,
   "branch": "claude/world-expand (d3e54192)",
   "tags": [
@@ -18,22 +18,23 @@
       "name": "① 지도 전체 — 길 성격 꼬리표",
       "before": "full_2x.png",
       "after": "full_kinds.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "왼쪽 지난번 2배 판, 오른쪽 새 판 1배 — 꼬리표: 짧·긴·옆·상(상자)·숨(숨은 장소)·온(온천), 검수용 글자"
     },
     {
       "name": "② 온천",
       "before": "sp_ahead.png",
       "after": "sp_rest.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "온천 점을 지나면 앞에 웅덩이·김 → 닿으면 멈춰 쉬고 모두 체력 다 참"
     },
     {
       "name": "③ 숨은 장소가 드러나는 순간 (2배)",
       "before": "h_before.png",
       "after": "h_after.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "엘름포드–엘더숲 길: 갈림 점을 지나기 전엔 옆길 없음 → 지난 뒤 옆길과 '???'가 나타남"
     }
-  ]
+  ],
+  "decision": "적용 (12/15) — 합치기·설치 기다림"
 }
