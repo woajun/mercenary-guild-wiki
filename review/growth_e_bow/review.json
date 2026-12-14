@@ -1,9 +1,37 @@
 {
- "title": "성장안 E 실험 — 궁수 스킬은 써서 큼",
- "status": "수정 중",
- "branch": "claude/growth-e-bow",
- "ask": "궁수 스킬이 써서 크는 게 보이는지 봐 주세요.",
- "cost": "중간",
- "items": [],
- "no": 397
+  "title": "성장안 E 실험 — 궁수 스킬은 써서 큼",
+  "status": "검수 대기",
+  "branch": "claude/growth-e-bow-ef9ea5",
+  "ask": "궁수 스킬이 써서 크는 게 보이는지 봐 주세요.",
+  "cost": "중간",
+  "items": [
+    {
+      "name": "① 용병 정보 — 숙련 막대 · 스킬 막대 · 일반/특수/궁극 칸",
+      "after": "ge_1_detail.png",
+      "status": "검수 대기",
+      "desc": "위 금빛 '궁술 Lv 2 · 스킬 Lv 합 3/4 · 처치 41/50', 스킬 줄마다 '쓴 횟수 13/20 · 피해 300/400', 안 연 스킬은 '궁술 Lv n에 열림'"
+    },
+    {
+      "name": "② 스킬 정보 'i' — 다음 Lv까지",
+      "after": "ge_2_page.png",
+      "status": "검수 대기",
+      "desc": "머리 아래 '다음 Lv: 쓴 횟수 7/10 · 피해 120/150' 막대"
+    },
+    {
+      "name": "③ 전투 중 Lv 업",
+      "after": "ge_3_battle.png",
+      "status": "검수 대기",
+      "desc": "오르는 순간 궁수 머리 위 '속사 Lv2!' 1초 (숙련이 오르면 '궁술 Lv 3! · 올가미 화살 열림')"
+    }
+  ],
+  "no": 397,
+  "tags": [
+    "성장안",
+    "궁수"
+  ],
+  "topic": "성장안",
+  "short": "궁수 써서 큼",
+  "view_scale": 1,
+  "capture_note": "--growthedemo --bounty=troll --skiproute --mercgod --portrait --weapons=bow,big_shield,greatsword,holy_book (장면용으로 샷 Lv2·속사 Lv1·숙련 2를 넣고 찍음)",
+  "desc": "궁수만 성장안 E (스위치 GameData.GROWTH_E_BOW). 레벨업 카드 없음 — 스킬마다 쓴 횟수와 준 피해를 둘 다 채우면 +1 Lv (Lv1→2: 10번 · 150, 갈수록 늘어남). 지속 피해는 안 셈. 궁술 숙련 Lv = 궁수 스킬 Lv 합 + 처치 수 → 오를 때마다 다음 궁수 스킬이 열림. 칸 셋: 일반(샷) · 특수(연 스킬 하나, 갈아 끼움) · 궁극(에로우레인). 연계·섞는 스킬·보조 무기 칸은 이번엔 뺌. 몸 세기는 지금 직업 패시브 그대로. 수치는 모두 임시."
 }
