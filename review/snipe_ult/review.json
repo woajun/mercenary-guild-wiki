@@ -1,0 +1,14 @@
+{
+  "title": "궁수 궁극 둘: 화살비 · 정조준",
+  "status": "검수 대기",
+  "branch": "claude/snipe-ult (11adbb05)",
+  "tags": ["성장안 E", "스킬"],
+  "ask": "정조준이 궁극으로 보이고 궁극 칸에서 화살비와 골라 끼워지나",
+  "items": [
+    {"name": "배울 스킬 목록 (궁수, 궁술 Lv 6)", "after": "su_1_learn.png", "desc": "'궁극' 묶음에 에로우레인과 정조준이 함께, 둘 다 보라 테두리. 정조준은 지금처럼 궁술 Lv 6에 열림.", "status": "검수 대기"},
+    {"name": "궁극 칸 고르기 (둘 다 배움)", "after": "su_2_pick.png", "desc": "궁극 칸을 누르면 배운 궁극 둘이 나옴. 처음엔 먼저 연 에로우레인이 '이 칸'.", "status": "검수 대기"},
+    {"name": "정조준으로 바꿔 끼운 뒤", "after": "su_3_slot.png", "desc": "궁극 칸에 정조준(보라). 특수 칸을 바꿔도 고른 궁극은 그대로 남음.", "status": "검수 대기"}
+  ],
+  "desc": "성장안 E에서 궁극을 직업마다 목록으로 (궁수만 둘, 나머지는 하나). 궁극 칸은 하나 — 둘 다 배웠으면 칸 고르기에서 하나를 골라 끼움, 처음엔 먼저 연 것. E에선 궁극 스킬을 보라(유니크)로 보임(아이콘 테두리·스킬 상세·오름 판·카드). 보스 카드 정조준은 궁수 용병에게만, 상자 스킬북엔 궁극이 빠짐.",
+  "capture_note": "--growthedemo=ult --bounty=troll --skiproute --mercgod --portrait --weapons=bow,bow,big_shield,holy_book (창, MP_SHOTS). 로그: 보스 카드 정조준 받을 용병 = 궁수 둘만."
+}
