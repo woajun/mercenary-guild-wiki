@@ -1,0 +1,35 @@
+{
+  "title": "성장안 E 모든 직업 (숙련·막기·회복)",
+  "status": "검수 대기",
+  "branch": "claude/growth-e-all",
+  "ask": "직업마다 써서 크는 막대·숙련 이름·오름 판이 알아보기 쉬운가",
+  "cost": "중간",
+  "items": [
+    {
+      "name": "① 방패전사 — 막기는 막은 피해로",
+      "after": "ge_all_1_shield.png",
+      "status": "검수 대기",
+      "desc": "용병 정보: 직업 줄 '방패전사 · 방패술 Lv 3', 막대 '쓴 횟수 · 막음 n/m'(막기), 안 연 스킬은 '방패술 Lv n에 열림', 섞는 스킬 방섬 조건"
+    },
+    {
+      "name": "② 사제 — 치유는 회복량으로",
+      "after": "ge_all_2_relic.png",
+      "status": "검수 대기",
+      "desc": "'쓴 횟수 · 회복 n/m'. 소생 같은 버프는 쓴 횟수만"
+    },
+    {
+      "name": "③ 숙련 오름 판 (검술)",
+      "after": "ge_all_3_panel.png",
+      "status": "검수 대기",
+      "desc": "'검술 UP!' Lv a → b · 새 스킬 열림 · [배울 스킬 ▶]"
+    }
+  ],
+  "no": 401,
+  "tags": [
+    "성장",
+    "성장안 E"
+  ],
+  "topic": "숙련",
+  "short": "성장안 E 모든 직업",
+  "view_scale": 1
+}
