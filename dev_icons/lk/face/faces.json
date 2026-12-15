@@ -1,0 +1,251 @@
+[
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "5a3418",
+		"img": "dev_icons/lk/face/eye_color_5a3418.png",
+		"name": "갈색",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "1a1a1a",
+		"img": "dev_icons/lk/face/eye_color_1a1a1a.png",
+		"name": "검은",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "2a6ad0",
+		"img": "dev_icons/lk/face/eye_color_2a6ad0.png",
+		"name": "파란",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "2a8a4a",
+		"img": "dev_icons/lk/face/eye_color_2a8a4a.png",
+		"name": "초록",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "c8841a",
+		"img": "dev_icons/lk/face/eye_color_c8841a.png",
+		"name": "호박색",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "6a7078",
+		"img": "dev_icons/lk/face/eye_color_6a7078.png",
+		"name": "회색",
+		"note": "보통 눈 색 6가지 같은 확률 · 하나 15.5%",
+		"rare": false
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "d0202e",
+		"img": "dev_icons/lk/face/eye_color_d0202e.png",
+		"name": "붉은",
+		"note": "희귀 눈 색 7% (모든 종족) · 하나 1.75%",
+		"rare": true
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "8a3ad0",
+		"img": "dev_icons/lk/face/eye_color_8a3ad0.png",
+		"name": "보라",
+		"note": "희귀 눈 색 7% (모든 종족) · 하나 1.75%",
+		"rare": true
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "f0c020",
+		"img": "dev_icons/lk/face/eye_color_f0c020.png",
+		"name": "금",
+		"note": "희귀 눈 색 7% (모든 종족) · 하나 1.75%",
+		"rare": true
+	},
+	{
+		"group": "eye_color",
+		"group_name": "눈 색",
+		"id": "1ab0b0",
+		"img": "dev_icons/lk/face/eye_color_1ab0b0.png",
+		"name": "청록",
+		"note": "희귀 눈 색 7% (모든 종족) · 하나 1.75%",
+		"rare": true
+	},
+	{
+		"group": "big_eyes",
+		"group_name": "눈 모양",
+		"id": "off",
+		"img": "dev_icons/lk/face/big_eyes_off.png",
+		"name": "보통 눈 (한 칸)",
+		"rare": false
+	},
+	{
+		"group": "big_eyes",
+		"group_name": "눈 모양",
+		"id": "on",
+		"img": "dev_icons/lk/face/big_eyes_on.png",
+		"name": "큰 눈 (세로 2칸·속눈썹 한 점)",
+		"note": "큰 눈: 남자 25% · 여자 50%",
+		"rare": false
+	},
+	{
+		"group": "body_type",
+		"group_name": "성별 얼굴",
+		"id": "default",
+		"img": "dev_icons/lk/face/body_type_default.png",
+		"name": "남자",
+		"rare": false
+	},
+	{
+		"group": "body_type",
+		"group_name": "성별 얼굴",
+		"id": "female",
+		"img": "dev_icons/lk/face/body_type_female.png",
+		"name": "여자 (속눈썹·입술)",
+		"note": "남녀 50% · 여자는 몸통 모양도 다름",
+		"rare": false
+	},
+	{
+		"group": "bangs",
+		"group_name": "앞머리",
+		"id": "off",
+		"img": "dev_icons/lk/face/bangs_off.png",
+		"name": "앞머리 없음",
+		"rare": false
+	},
+	{
+		"group": "bangs",
+		"group_name": "앞머리",
+		"id": "on",
+		"img": "dev_icons/lk/face/bangs_on.png",
+		"name": "앞머리 있음",
+		"note": "40% — 넘긴·짧게 친 머리(NO_BANGS 9가지)는 없음",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "none",
+		"img": "dev_icons/lk/face/accessory_none.png",
+		"name": "없음",
+		"note": "무게 5 · 50.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "scar",
+		"img": "dev_icons/lk/face/accessory_scar.png",
+		"name": "뺨의 흉터",
+		"note": "무게 1 · 10.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "freckles",
+		"img": "dev_icons/lk/face/accessory_freckles.png",
+		"name": "주근깨",
+		"note": "무게 1.2 · 12.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "glasses",
+		"img": "dev_icons/lk/face/accessory_glasses.png",
+		"name": "안경",
+		"note": "무게 0.8 · 8.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "earring",
+		"img": "dev_icons/lk/face/accessory_earring.png",
+		"name": "귀걸이",
+		"note": "무게 1 · 10.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "flower",
+		"img": "dev_icons/lk/face/accessory_flower.png",
+		"name": "머리꽃",
+		"note": "무게 0.6 · 6.0%",
+		"rare": false
+	},
+	{
+		"group": "accessory",
+		"group_name": "장신구",
+		"id": "eyepatch",
+		"img": "dev_icons/lk/face/accessory_eyepatch.png",
+		"name": "안대",
+		"note": "무게 0.4 · 4.0%",
+		"rare": false
+	},
+	{
+		"group": "race",
+		"group_name": "종족 얼굴 특징",
+		"id": "human",
+		"img": "dev_icons/lk/face/race_human.png",
+		"name": "인간 — 없음 (기준)",
+		"note": "그 종족 첫 피부·첫 머리색, 짧은 머리",
+		"rare": false
+	},
+	{
+		"group": "race",
+		"group_name": "종족 얼굴 특징",
+		"id": "beast",
+		"img": "dev_icons/lk/face/race_beast.png",
+		"name": "수인족 — 머리 위 동물 귀",
+		"note": "그 종족 첫 피부·첫 머리색, 짧은 머리",
+		"rare": false
+	},
+	{
+		"group": "race",
+		"group_name": "종족 얼굴 특징",
+		"id": "elf",
+		"img": "dev_icons/lk/face/race_elf.png",
+		"name": "엘프 — 뒤로 뻗은 뾰족귀",
+		"note": "그 종족 첫 피부·첫 머리색, 짧은 머리",
+		"rare": false
+	},
+	{
+		"group": "race",
+		"group_name": "종족 얼굴 특징",
+		"id": "dwarf",
+		"img": "dev_icons/lk/face/race_dwarf.png",
+		"name": "드워프 — 덥수룩한 수염 (남자만)",
+		"note": "그 종족 첫 피부·첫 머리색, 짧은 머리 · 여자 드워프는 수염 없음",
+		"rare": false
+	},
+	{
+		"group": "race",
+		"group_name": "종족 얼굴 특징",
+		"id": "demon",
+		"img": "dev_icons/lk/face/race_demon.png",
+		"name": "마족 — 관자놀이 작은 뿔 둘",
+		"note": "그 종족 첫 피부·첫 머리색, 짧은 머리",
+		"rare": false
+	}
+]
