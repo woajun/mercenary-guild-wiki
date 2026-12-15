@@ -1,6 +1,6 @@
 {
   "title": "구조대 장면 — 카운터의 그 구조대원이 밧줄 타고 내려와 땅에 서기 · 연막 계단식",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/rescue-smoke",
   "tags": [
     "전멸",
@@ -19,31 +19,31 @@
       "before": "before.png",
       "after": "after_1.png",
       "desc": "밧줄 내려옴 ② · 다 내려옴 · 밧줄 잡고 · 밧줄 끝(잔상) · 떨어짐",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "② 착지 '탁' → '펑' → 퍼지며 손 뻗음 → 조각 (실제 크기 1배)",
       "after": "after_2.png",
       "desc": "착지 뒤 밧줄 거둠",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "③ 확대 — 밧줄 잡음 · 착지 · 손 뻗음",
       "after": "zoom.png",
       "desc": "용병 그림 그대로 (옷·얼굴)",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "④ 나란히 — 카운터의 구조대원 / 필드 서 있음 / 필드 밧줄 잡음",
       "after": "compare.png",
       "desc": "같은 그림 칸 크기로 맞춤 · 카운터는 원래대로 반투명",
-      "status": "검수 대기"
+      "status": "수정 중"
     },
     {
       "name": "⑤ 탐험 종료 카운터 — 전(발 뜸) / 후(바닥)",
       "after": "counter.png",
       "desc": "왼쪽 전 · 오른쪽 후",
-      "status": "검수 대기"
+      "status": "수정 중"
     }
   ],
   "no": 418
