@@ -1,0 +1,30 @@
+{
+  "title": "오름 판 '눌러서 계속'을 판 밖으로",
+  "status": "검수 대기",
+  "branch": "claude/e-learn-groups",
+  "ask": "계속 글이 판 밖에 있어 판이 깔끔한가",
+  "cost": "작음",
+  "no": 408,
+  "tags": [
+    "성장",
+    "성장안 E"
+  ],
+  "topic": "숙련",
+  "short": "계속 글 판 밖",
+  "view_scale": 1,
+  "items": [
+    {
+      "name": "① 스킬 Lv 오름 판",
+      "before": "ge_pn_skill_before.png",
+      "after": "ge_pn_skill.png",
+      "status": "검수 대기",
+      "desc": "판 안엔 내용과 [배울 스킬 ▶]만 — '눌러서 계속 ▶'은 판 바로 아래 바깥 작은 검은 띠(글자만 깜빡, 뒤 카드 글자가 비치지 않게). 누르는 곳은 화면 아무 데나 그대로. 기본기·직업 패시브·새 패시브 판도 같은 판이라 같게"
+    },
+    {
+      "name": "② 숙련 오름 판 (검술)",
+      "after": "ge_pn_mast.png",
+      "status": "검수 대기",
+      "desc": "같은 모양"
+    }
+  ]
+}
