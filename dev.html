@@ -55,7 +55,9 @@
 .bt-stage .lb { font-size: 13px; color: var(--muted); }
 .mo-more { display: flex; gap: 8px; flex-wrap: wrap; margin: -4px 0 10px; }
 .mo-more .mo-hint { font: inherit; font-size: 14px; padding: 3px 12px; background: transparent; cursor: pointer; }
-.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-left: 3px; vertical-align: middle; border: 1px solid var(--line); }
+.sw { display: inline-block; width: 28px; height: 28px; border-radius: 4px; vertical-align: middle; border: 1px solid #6b675e; }
+.hc { display: flex; align-items: center; gap: 6px; margin: 2px 0 8px; font-size: 13px; color: #b9b6ad; }
+.hc span { margin-right: 4px; }  /* 종족 머리색 (12/15 '작아서 안 보여' — 10px → 28px, 제 줄로) */
 @keyframes mo-spr { from { background-position-x: 0%; } to { background-position-x: 100%; } }
 @media (prefers-reduced-motion: reduce) { .spr { animation-duration: calc(var(--d) * 2); } }
 
@@ -5693,7 +5695,7 @@ window.addEventListener('hashchange', openHash); openHash();
     for (const r of ['human', 'beast', 'elf', 'dwarf', 'demon'].filter(x => H[x])) {
       const cell = o => `<div class="mo-t wp${o.race_only ? ' ro' : ''}"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${o.race_only ? '<b class="rtag">고유</b> ' : ''}${e(o.name)}${o.v === 'bangs' ? ' · 앞머리' : ''}<small>${e(o.style)}</small></div></div>`;
       const ord = a => a.slice().sort((x, y) => (y.race_only ? 1 : 0) - (x.race_only ? 1 : 0));
-      h += `<h4>${e(H[r].name)} <small>${e(r)} · 종족 머리색 ${H[r].hairs.map(x => `<i class="sw" style="background:#${x}"></i>`).join('')}</small></h4>`
+      h += `<h4>${e(H[r].name)} <small>${e(r)}</small></h4><div class="hc"><span>머리색</span>${H[r].hairs.map(x => `<i class="sw" style="background:#${x}"></i>`).join('')}</div>`
         + '<h5 class="hx">남자</h5><div class="mo-grid hd">' + ord(H[r].items.filter(o => o.v !== 'female')).map(cell).join('') + '</div>'
         + '<h5 class="hx">여자</h5><div class="mo-grid hd">' + ord(H[r].items.filter(o => o.v === 'female')).map(cell).join('') + '</div>';
     }
