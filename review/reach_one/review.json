@@ -1,53 +1,54 @@
 {
- "title": "사거리 하나: 켜 둔 스킬 사거리로 서기",
- "short": "사거리 하나",
- "group": "기능·화면",
- "status": "검수 대기",
- "branch": "claude/reach-one",
- "tags": [
-  "전투"
- ],
- "by": "사거리 세션",
- "ask": "기습 뒤 원거리가 그 자리에서 바로 싸우나",
- "desc": "실제 게임 화면 · 오우거(--skiproute) · 직업 Lv20 · 용병 안 죽음 · 왼쪽 main(8b3abdef) · 오른쪽 claude/reach-one f9f6b6df · 게임 2배 창을 ½로",
- "note": "땅 멈춤·설 자리를 무기 기본 사거리(활 7.5칸) 대신 켜 둔 공격 중 가장 짧은 스킬 사거리 × 0.97로 (보스 앞 칸 한가운데 안쪽 맞춤 없음)",
- "items": [
-  {
-   "name": "① 궁수 넷 정조준 기습 → 싸움",
-   "status": "검수 대기",
-   "branch": "claude/reach-one",
-   "before": "bow_before.png",
-   "after": "bow_after.png",
-   "desc": "속사·화살비·정조준(가장 짧은 사거리 8.8칸)만 든 궁수 넷 · 붙을 때 가장 가까운 적까지 main 5.1칸 → 8.4칸 (가는 길 무리는 둘 다 7칸쯤 — 기습이 먼저 붙음)",
-   "frames": 90,
-   "fw": 540,
-   "fh": 163,
-   "step": 130
-  },
-  {
-   "name": "② 방패·마법사·사제·궁수 파이어볼 기습",
-   "status": "검수 대기",
-   "branch": "claude/reach-one",
-   "before": "mix_before.png",
-   "after": "mix_after.png",
-   "desc": "맨 앞 마법사(6.2칸) 기준 · 붙은 뒤 사제·궁수가 앞으로 걷는 거리 2.2 → 1.7칸 (가는 길 무리 평균)",
-   "frames": 90,
-   "fw": 540,
-   "fh": 163,
-   "step": 130
-  },
-  {
-   "name": "③ 근접 넷 풀스윙 기습 (그대로여야 함)",
-   "status": "검수 대기",
-   "branch": "claude/reach-one",
-   "before": "mel_before.png",
-   "after": "mel_after.png",
-   "desc": "근접은 스킬 사거리 = 옛 무기 사거리(2.5칸) · 붙는 거리·앞으로 나서는 거리가 판마다 흔들리는 범위 안에서 같음",
-   "frames": 90,
-   "fw": 540,
-   "fh": 163,
-   "step": 130
-  }
- ],
- "no": 405
+  "title": "사거리 하나: 켜 둔 스킬 사거리로 서기",
+  "short": "사거리 하나",
+  "group": "기능·화면",
+  "status": "검수 완료",
+  "branch": "claude/reach-one",
+  "tags": [
+    "전투"
+  ],
+  "by": "사거리 세션",
+  "ask": "기습 뒤 원거리가 그 자리에서 바로 싸우나",
+  "desc": "실제 게임 화면 · 오우거(--skiproute) · 직업 Lv20 · 용병 안 죽음 · 왼쪽 main(8b3abdef) · 오른쪽 claude/reach-one f9f6b6df · 게임 2배 창을 ½로",
+  "note": "땅 멈춤·설 자리를 무기 기본 사거리(활 7.5칸) 대신 켜 둔 공격 중 가장 짧은 스킬 사거리 × 0.97로 (보스 앞 칸 한가운데 안쪽 맞춤 없음)",
+  "items": [
+    {
+      "name": "① 궁수 넷 정조준 기습 → 싸움",
+      "status": "검수 완료",
+      "branch": "claude/reach-one",
+      "before": "bow_before.png",
+      "after": "bow_after.png",
+      "desc": "속사·화살비·정조준(가장 짧은 사거리 8.8칸)만 든 궁수 넷 · 붙을 때 가장 가까운 적까지 main 5.1칸 → 8.4칸 (가는 길 무리는 둘 다 7칸쯤 — 기습이 먼저 붙음)",
+      "frames": 90,
+      "fw": 540,
+      "fh": 163,
+      "step": 130
+    },
+    {
+      "name": "② 방패·마법사·사제·궁수 파이어볼 기습",
+      "status": "검수 완료",
+      "branch": "claude/reach-one",
+      "before": "mix_before.png",
+      "after": "mix_after.png",
+      "desc": "맨 앞 마법사(6.2칸) 기준 · 붙은 뒤 사제·궁수가 앞으로 걷는 거리 2.2 → 1.7칸 (가는 길 무리 평균)",
+      "frames": 90,
+      "fw": 540,
+      "fh": 163,
+      "step": 130
+    },
+    {
+      "name": "③ 근접 넷 풀스윙 기습 (그대로여야 함)",
+      "status": "검수 완료",
+      "branch": "claude/reach-one",
+      "before": "mel_before.png",
+      "after": "mel_after.png",
+      "desc": "근접은 스킬 사거리 = 옛 무기 사거리(2.5칸) · 붙는 거리·앞으로 나서는 거리가 판마다 흔들리는 범위 안에서 같음",
+      "frames": 90,
+      "fw": 540,
+      "fh": 163,
+      "step": 130
+    }
+  ],
+  "no": 405,
+  "decision": "적용 (12/15) — 합치기·설치 기다림"
 }
