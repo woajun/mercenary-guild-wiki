@@ -1,0 +1,65 @@
+{
+ "title": "'!' 발견 둘러보기를 무리 세기대로",
+ "short": "둘러보기 세기대로",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "branch": "claude/skip-lookaround",
+ "tags": [
+  "카메라",
+  "전투"
+ ],
+ "by": "사거리 세션",
+ "ask": "약한 무리는 둘러보기 없이 바로 기습 · 비슷한 무리는 짧게 · 강한 무리·보스는 그대로 — 세 가지가 구분되어 보이고, '짧게'의 길이가 알맞나",
+ "desc": "실제 게임 화면 · 이븐숲 출전(--explore=even_wood, 용병 하나) · 위험 판정 = 옛 출전 화면 '쉬움·알맞음·Lv n 권장' 기준(적정 Lv + 4 이상 쉬움 · 적정 미만 강함, 출전 평균 직업 Lv) · 숙련 Lv은 --emast로 맞춤(혼자면 F 적정 Lv 5: 12 = 쉬움 · 6 = 알맞음 · 1 = 강함) · 처음 보는 몬스터는 다 보여 주는 규칙이라 장면에선 --peekseen(모두 본 것으로) · 용병 안 죽음 · 처음 '!'부터 약 5초 · claude/skip-lookaround e13f4e49 · 게임 2배",
+ "no": 429,
+ "items": [
+  {
+   "status": "검수 대기",
+   "branch": "claude/skip-lookaround",
+   "name": "① 약한 무리 (위험 '쉬움') → 둘러보기 없이 바로 기습",
+   "after": "sl_easy.png",
+   "desc": "'!' 뒤 카메라가 무리 쪽으로 밀리지 않고 걷기 구도 그대로 다가가 바로 기습",
+   "frames": 44,
+   "fw": 720,
+   "fh": 217,
+   "step": 122,
+   "scale": 2
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/skip-lookaround",
+   "name": "② 비슷한 무리 (위험 '알맞음') → 짧게",
+   "after": "sl_fit.png",
+   "desc": "무리 쪽으로 절반쯤만 밀고(가장 가까운 몬스터는 늘 화면 안) 머무는 시간도 절반(0.3초) → 기습 시전 (값 PEEK_SHORT 0.5, 임시)",
+   "frames": 44,
+   "fw": 720,
+   "fh": 217,
+   "step": 120,
+   "scale": 2
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/skip-lookaround",
+   "name": "③ 강한 무리 (위험 'Lv n 권장') → 그대로",
+   "after": "sl_hard.png",
+   "desc": "지금처럼 무리 맨 끝까지 다 보이게 밀고 0.6초 머문 뒤 기습 시전",
+   "frames": 44,
+   "fw": 720,
+   "fh": 217,
+   "step": 113,
+   "scale": 2
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/skip-lookaround",
+   "name": "④ 보스 (숲 트롤) → 그대로",
+   "after": "sl_boss.png",
+   "desc": "보스는 세기와 상관없이 늘 다 보여 줌 (숙련 30이어도) · 처음 보는 몬스터 종류·떠돌이 강적도 같음",
+   "frames": 44,
+   "fw": 720,
+   "fh": 217,
+   "step": 110,
+   "scale": 2
+  }
+ ]
+}
