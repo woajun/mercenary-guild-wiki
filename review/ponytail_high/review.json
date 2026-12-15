@@ -1,35 +1,42 @@
 {
- "title": "포니테일 묶는 자리 올림",
- "status": "검수 대기",
- "branch": "claude/ponytail-high (a75b2294)",
- "tags": [
-  "외형"
- ],
- "ask": "묶는 자리가 올라가 귀여워 보이나",
- "items": [
-  {
-   "name": "인간 여자 (서기)",
-   "before": "pt_human_before.png",
-   "after": "pt_human_after.png",
-   "desc": "묶는 끈이 귀 높이에서 정수리 바로 뒤(머리 위에서 둘째 줄)로 올라감. 꼬리는 거기서 뒤로 살짝 튀어나왔다 내려오고, 끝은 턱 높이에서 끝남(전엔 목 아래까지).",
-   "status": "검수 대기"
-  },
-  {
-   "name": "엘프 여자 (서기)",
-   "before": "pt_elf_before.png",
-   "after": "pt_elf_after.png",
-   "desc": "같은 규칙 — 포니테일은 종족 공용.",
-   "status": "검수 대기"
-  },
-  {
-   "name": "걷기 한 장 (인간 · 엘프)",
-   "before": "pt_walk_before.png",
-   "after": "pt_walk_after.png",
-   "desc": "걷는 장에선 꼬리 아래쪽이 한 칸 뒤로 흔들림(전과 같음).",
-   "status": "검수 대기"
-  }
- ],
- "desc": "UnitMercArt._ponytail 조각 자리만 옮김, 도트 결·색 그대로. 투구·후드 규칙(_capped)은 손대지 않음.",
- "capture_note": "용병 그림(_compose_merc)을 바로 6배로 찍음, 활 든 F 랭크 옷. 비포 = main 89ff17fd, 애프터 = 이 브랜치.",
- "no": 414
+  "title": "묶은 머리 다듬기: 포니테일 · 양갈래",
+  "status": "검수 대기",
+  "branch": "claude/ponytail-high (a75b2294 · 2ee13282)",
+  "tags": [
+    "외형"
+  ],
+  "ask": "묶은 자리가 높고 두 갈래가 보여 귀여운가",
+  "items": [
+    {
+      "name": "인간 여자 (서기)",
+      "before": "pt_human_before.png",
+      "after": "pt_human_after.png",
+      "desc": "묶는 끈이 귀 높이에서 정수리 바로 뒤(머리 위에서 둘째 줄)로 올라감. 꼬리는 거기서 뒤로 살짝 튀어나왔다 내려오고, 끝은 턱 높이에서 끝남(전엔 목 아래까지).",
+      "status": "검수 대기"
+    },
+    {
+      "name": "엘프 여자 (서기)",
+      "before": "pt_elf_before.png",
+      "after": "pt_elf_after.png",
+      "desc": "같은 규칙 — 포니테일은 종족 공용.",
+      "status": "검수 대기"
+    },
+    {
+      "name": "걷기 한 장 (인간 · 엘프)",
+      "before": "pt_walk_before.png",
+      "after": "pt_walk_after.png",
+      "desc": "걷는 장에선 꼬리 아래쪽이 한 칸 뒤로 흔들림(전과 같음).",
+      "status": "검수 대기"
+    },
+    {
+      "name": "양갈래 (인간 · 엘프 여자, 서기)",
+      "before": "tt_before.png",
+      "after": "tt_after.png",
+      "desc": "전: 뒤로 넘긴 긴 생머리 + 분홍 리본처럼 보임. 후: 귀 위 높이 양쪽에서 묶은 두 다발 — 뒤쪽 다발은 뒤통수 옆 리본에서 뒤로 툭 튀어나와 등으로 내려옴(몸과 1px 틈), 앞쪽 다발은 귀 앞 리본에서 얼굴 옆으로 내려와 어깨 앞에 끝만 보임. 머리 위 가르마 한 줄(어두운 2px). 리본 색 그대로. 걷는 장에선 뒤쪽 다발 아래가 한 칸 흔들림.",
+      "status": "검수 대기"
+    }
+  ],
+  "desc": "UnitMercArt._ponytail·_twin_tails 조각 자리만 옮김 + 양갈래 앞쪽 다발 _twin_front(머리 위 층, 투구·후드는 그 위에 그려져 가림), 도트 결·색 그대로. 투구·후드 규칙(_capped)은 손대지 않음.",
+  "capture_note": "용병 그림(_compose_merc)을 바로 6배로 찍음, 활 든 F 랭크 옷. 비포 = main 89ff17fd, 애프터 = 이 브랜치.",
+  "no": 414
 }
