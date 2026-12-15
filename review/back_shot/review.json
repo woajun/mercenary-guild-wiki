@@ -1,39 +1,39 @@
 {
- "title": "궁수 숙련 패시브: 뒷걸음 사격",
- "short": "뒷걸음 사격",
- "group": "기능·화면",
- "status": "검수 대기",
- "branch": "claude/back-shot",
- "tags": [
-  "전투"
- ],
- "by": "사거리 세션",
- "ask": "붙은 적에게서 물러나며 쏘는 게 궁수답게 보이나",
- "desc": "실제 게임 화면 · 오우거(--skiproute) · 궁수 혼자(--solo=bow) · 용병 안 죽음 · claude/back-shot 349c8b0d · 게임 2배 창을 ½로 · 장면용: 고블린 걸음 ×4 (평소엔 화살에 밀려 한 칸 안까지 잘 안 옴)",
- "items": [
-  {
-   "name": "① 궁술 Lv 9 (제자리) → Lv 10 (쏘며 물러남)",
-   "status": "검수 대기",
-   "branch": "claude/back-shot",
-   "before": "bs_lv9.png",
-   "after": "bs_lv10.png",
-   "desc": "고블린이 붙은 순간 샷: Lv 9는 그 자리에서 쏨 · Lv 10은 쏘는 자세 그대로 3장에 걸쳐 한 칸(24px) 뒤로 (한 싸움에 한 번, 그 뒤 그 자리에서 싸움)",
-   "frames": 40,
-   "fw": 540,
-   "fh": 163,
-   "step": 86
-  },
-  {
-   "name": "② 궁술 Lv 20 — 1.5칸",
-   "status": "검수 대기",
-   "branch": "claude/back-shot",
-   "after": "bs_lv20.png",
-   "desc": "같은 장면, 1.5칸(36px) 물러남",
-   "frames": 40,
-   "fw": 540,
-   "fh": 163,
-   "step": 86
-  }
- ],
- "no": 417
+  "title": "궁수 숙련 패시브: 뒷걸음 사격",
+  "short": "뒷걸음 사격",
+  "group": "기능·화면",
+  "status": "수정 중",
+  "branch": "claude/back-shot",
+  "tags": [
+    "전투"
+  ],
+  "by": "사거리 세션",
+  "ask": "붙은 적에게서 물러나며 쏘는 게 궁수답게 보이나",
+  "desc": "실제 게임 화면 · 오우거(--skiproute) · 궁수 혼자(--solo=bow) · 용병 안 죽음 · claude/back-shot 349c8b0d · 게임 2배 창을 ½로 · 장면용: 고블린 걸음 ×4 (평소엔 화살에 밀려 한 칸 안까지 잘 안 옴)",
+  "items": [
+    {
+      "name": "① 궁술 Lv 9 (제자리) → Lv 10 (쏘며 물러남)",
+      "status": "수정 중",
+      "branch": "claude/back-shot",
+      "before": "bs_lv9.png",
+      "after": "bs_lv10.png",
+      "desc": "고블린이 붙은 순간 샷: Lv 9는 그 자리에서 쏨 · Lv 10은 쏘는 자세 그대로 3장에 걸쳐 한 칸(24px) 뒤로 (한 싸움에 한 번, 그 뒤 그 자리에서 싸움)",
+      "frames": 40,
+      "fw": 540,
+      "fh": 163,
+      "step": 86
+    },
+    {
+      "name": "② 궁술 Lv 20 — 1.5칸",
+      "status": "수정 중",
+      "branch": "claude/back-shot",
+      "after": "bs_lv20.png",
+      "desc": "같은 장면, 1.5칸(36px) 물러남",
+      "frames": 40,
+      "fw": 540,
+      "fh": 163,
+      "step": 86
+    }
+  ],
+  "no": 417
 }
