@@ -1,8 +1,35 @@
 {
  "title": "연 보물상자는 열린 채 · 다시 보상 없음",
- "status": "수정 중",
+ "status": "검수 대기",
  "branch": "claude/map-small-goal",
- "ask": "",
- "items": [],
- "no": 448
+ "ask": "한 번 연 상자를 다시 지날 때 뚜껑 젖힌 채 놓여 있고(골드·멈춤 없음), 지도에서 안 연 상자와 구별되는지 봐 주세요.",
+ "items": [
+  {
+   "name": "① 연 상자 점을 다시 지남 — 열린 상자, 멈추지 않음",
+   "after": "after_1.png",
+   "desc": "게임 2배",
+   "scale": 2,
+   "view_scale": 2,
+   "status": "검수 대기"
+  },
+  {
+   "name": "② 지도 표시: 왼쪽 연 상자 · 오른쪽 안 연 상자",
+   "after": "after_2.png",
+   "desc": "게임 3배 (지도 2배 화면에서 자름)",
+   "scale": 3,
+   "view_scale": 3,
+   "status": "검수 대기"
+  }
+ ],
+ "no": 448,
+ "tags": [
+  "지도"
+ ],
+ "replaced": [],
+ "topic": "지도",
+ "cost": "보통",
+ "short": "연 상자 한 번만",
+ "view_scale": 1,
+ "capture_note": "--fresh --ereward --netdemo=chest=p14_2,p14_3 --netat=goblin_bush (오크 언덕 길 상자 점을 이미 연 것으로)",
+ "desc": "연 상자 점은 저장(세이브·사냥 중 체크포인트 — 연 즉시 저장해 껐다 켜도 다시 못 엶). 다시 지나면 무리는 그대로 나오고, 상자는 뚜껑 젖힌 채 놓여 있음: 열기 연출·골드·땅 멈춤·머리 위 상자 아이콘 없음. 지도에선 금띠·자물쇠 없는 흐린 빈 상자 + 젖힌 뚜껑."
 }
