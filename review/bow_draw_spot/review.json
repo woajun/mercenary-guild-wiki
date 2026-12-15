@@ -40,5 +40,5 @@
   "view_scale": 1,
   "capture_note": "① --portrait --drawsheet · ②③ --bounty=troll --mercgod --portrait --weapons=big_shield,bow,greatsword,bow --bowdrawdemo (BowDrawDemo, MP_SHOTS)",
   "desc": "사용자 12/15 '발견하면 손에 들어줘' → 모든 직업. '!' 순간부터 그 싸움이 끝날 때까지 전투 준비: 서서 보면 battle, 걸으면 무기를 든 채(ready). 꺼낼 땐 계단식 사이 그림. 다음 무리로 다시 걸을 땐 원래 move.",
-  "decision": "적용 (12/15) — 설치 기다림"
+  "decision": "적용 (12/15) — 설치 v0.1.189"
 }
