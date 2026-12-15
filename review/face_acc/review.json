@@ -8,7 +8,7 @@
       "name": "세 장신구 전 → 후 (사람 보통 눈 · 엘프 위 눈 · 마족 큰 눈)",
       "before": "",
       "after": "fa_sheet.png",
-      "scale": 0.24,
+      "scale": 4,
       "status": "검수 대기",
       "desc": "왼쪽 셋 = 전, 오른쪽 셋 = 후"
     }
