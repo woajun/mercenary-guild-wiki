@@ -32,6 +32,7 @@
 .mo-open:hover { border-color: var(--muted); }
 .mo-hint { font-size: 12px; color: var(--link); border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; white-space: nowrap; font-weight: 400; }
 .job > summary .mo-hint { margin-left: auto; }
+.hx{margin:10px 0 4px;font-size:12px;color:#b9b6ad;font-weight:600}
 .mo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-bottom: 16px; }
 .mo-grid.of { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
 .mo-t { border: 1px solid var(--line); border-radius: 4px; background: #8fa08a; padding: 6px 4px 4px; display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; }
@@ -5646,11 +5647,13 @@ window.addEventListener('hashchange', openHash); openHash();
       + dedupe(wj.items).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(lab(o))}<small>tier ${'FEDCBAS'.indexOf(o.rank)}</small></div></div>`).join('') + '</div>';
   }).join('');
   const hairHtml = () => {
-    const H = L.hair || {}, V = {'': '기본', female: '여성', bangs: '앞머리'};
-    let h = '<p class="muted">투구·후드를 벗긴 얼굴 · 아래 작은 글씨는 코드 이름 (hair_style). 머리색은 종족마다 기본 한 가지로 그렸어요.</p>';
+    const H = L.hair || {};
+    let h = '<p class="muted">투구·후드를 벗긴 얼굴 · 종족마다 남자 · 여자 줄 · 아래 작은 글씨는 코드 이름 (hair_style). 머리색은 종족마다 기본 한 가지로 그렸어요. 모양은 남녀 같이 쓰고, 여자는 긴 머리 · 남자는 짧은 머리가 자주 나와요(×3).</p>';
     for (const r of ['human', 'beast', 'elf', 'dwarf', 'demon'].filter(x => H[x])) {
-      h += `<h4>${e(H[r].name)} <small>${e(r)} · 종족 머리색 ${H[r].hairs.map(x => `<i class="sw" style="background:#${x}"></i>`).join('')}</small></h4><div class="mo-grid hd">`
-        + H[r].items.map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(o.name)}${o.v ? ' · ' + V[o.v] : ''}<small>${e(o.style)}</small></div></div>`).join('') + '</div>';
+      const cell = o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(o.name)}${o.v === 'bangs' ? ' · 앞머리' : ''}<small>${e(o.style)}</small></div></div>`;
+      h += `<h4>${e(H[r].name)} <small>${e(r)} · 종족 머리색 ${H[r].hairs.map(x => `<i class="sw" style="background:#${x}"></i>`).join('')}</small></h4>`
+        + '<h5 class="hx">남자</h5><div class="mo-grid hd">' + H[r].items.filter(o => o.v !== 'female').map(cell).join('') + '</div>'
+        + '<h5 class="hx">여자</h5><div class="mo-grid hd">' + H[r].items.filter(o => o.v === 'female').map(cell).join('') + '</div>';
     }
     h += '<h4>머리색 <small>뽑을 때 고르는 색 (HAIR_COLORS · 희귀 RARE_HAIR_COLORS)</small></h4><div class="mo-grid hd">'
       + (L.hair_colors || []).map(o => `<div class="mo-t wp"><img src="${o.img}" alt="" loading="lazy"><div class="lb">${e(o.name)}${o.rare ? ' · 희귀' : ''}<small>#${e(o.hex)}</small></div></div>`).join('') + '</div>';
