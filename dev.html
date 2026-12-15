@@ -232,6 +232,11 @@ h1 { font-family: var(--font-body); font-weight: 700; font-size: 20px; line-heig
 .tabs { background: var(--bg); z-index: 5; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 4px; padding: 5px 0; border-bottom: 1px solid var(--line); }
 .trow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 3px; }  /* 가로로 넘치지 않게 줄바꿈 (12/14) */
 .trow + .trow { padding-top: 4px; border-top: 1px dashed var(--line); }
+.gtab { font: inherit; font-size: 14px; font-weight: 600; line-height: 22px; padding: 2px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+.gtab[aria-current="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.gtab .dot { margin-left: 3px; }
+.tab[hidden] { display: none; }
+.tsearch { margin-left: auto; font: inherit; font-size: 13px; width: 150px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
 .tab { flex: none; font-size: 13px; line-height: 20px; padding: 2px 9px; white-space: nowrap; }
 .tab .dot { margin-left: 3px; }
 .tsep { display: none; }
@@ -346,7 +351,7 @@ h2 small, .looks h4 small { color: var(--muted); font-weight: 400; font-size: 12
     <h1>개발 노트</h1>
     <div class="meta"><span>용병단 키우기 · 노트 50개</span><span>갱신 2026-12-15</span><button id="next-new" type="button" hidden>새 줄 <b></b>개 ↓</button><a href="./play/">게임</a></div>
   </header>
-  <nav class="tabs" aria-label="주제"><a class="tab" href="#" data-topic="" aria-current="true">전체</a><a class="tab" href="#t-핵심 재미" data-topic="핵심 재미">핵심 재미<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-원칙" data-topic="원칙">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-흐름" data-topic="흐름">흐름<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-세계관" data-topic="세계관">세계관<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장안" data-topic="성장안">성장안<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-속성" data-topic="속성">속성<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병 영입" data-topic="용병 영입">용병 영입<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-기믹" data-topic="기믹">기믹<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-보관" data-topic="보관">보관<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-새 규칙 후보" data-topic="새 규칙 후보">새 규칙 후보<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기">결정 대기<i class="dot" aria-hidden="true"></i></a><span class="tsep" aria-hidden="true"></span><a class="tab" href="#t-직업 목록" data-topic="직업 목록">직업 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 한눈에" data-topic="스킬 한눈에">스킬 한눈에<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-융합" data-topic="융합">융합<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크별" data-topic="랭크별">랭크별<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-사거리" data-topic="사거리">사거리<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-지도" data-topic="지도">지도<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-난이도" data-topic="난이도">난이도<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-카메라" data-topic="카메라">카메라<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-외형" data-topic="외형">외형<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-효과음" data-topic="효과음">효과음<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-검수" data-topic="검수">검수<i class="dot" aria-hidden="true"></i></a></nav>
+  <nav class="tabs" aria-label="주제"><div class="trow g1"><button type="button" class="gtab" data-g="기획" aria-current="false">기획<i class="dot" aria-hidden="true"></i></button><button type="button" class="gtab" data-g="시스템" aria-current="false">시스템<i class="dot" aria-hidden="true"></i></button><button type="button" class="gtab" data-g="콘텐츠" aria-current="false">콘텐츠<i class="dot" aria-hidden="true"></i></button><button type="button" class="gtab" data-g="표" aria-current="false">표<i class="dot" aria-hidden="true"></i></button><button type="button" class="gtab" data-g="그림·소리" aria-current="false">그림·소리<i class="dot" aria-hidden="true"></i></button><button type="button" class="gtab" data-g="검수" aria-current="false">검수<i class="dot" aria-hidden="true"></i></button><input class="tsearch" type="search" placeholder="노트 찾기" aria-label="노트 찾기"></div><div class="trow g2"><a class="tab" href="#t-핵심 재미" data-topic="핵심 재미" data-g="기획">핵심 재미<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-원칙" data-topic="원칙" data-g="기획">원칙<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-흐름" data-topic="흐름" data-g="기획">흐름<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-세계관" data-topic="세계관" data-g="기획">세계관<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장" data-topic="성장" data-g="시스템">성장<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-성장안" data-topic="성장안" data-g="시스템">성장안<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬" data-topic="스킬" data-g="시스템">스킬<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-속성" data-topic="속성" data-g="시스템">속성<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업" data-topic="직업" data-g="시스템">직업<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크" data-topic="랭크" data-g="시스템">랭크<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-용병 영입" data-topic="용병 영입" data-g="시스템">용병 영입<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-전투" data-topic="전투" data-g="시스템">전투<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-현상금" data-topic="현상금" data-g="콘텐츠">현상금<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-기믹" data-topic="기믹" data-g="콘텐츠">기믹<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-나중" data-topic="나중" data-g="기획">나중<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-보관" data-topic="보관" data-g="기획">보관<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-새 규칙 후보" data-topic="새 규칙 후보" data-g="기획">새 규칙 후보<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-결정 대기" data-topic="결정 대기" data-g="기획">결정 대기<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-직업 목록" data-topic="직업 목록" data-g="표">직업 목록<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-스킬 한눈에" data-topic="스킬 한눈에" data-g="표">스킬 한눈에<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-융합" data-topic="융합" data-g="표">융합<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-랭크별" data-topic="랭크별" data-g="표">랭크별<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-사거리" data-topic="사거리" data-g="표">사거리<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-지도" data-topic="지도" data-g="콘텐츠">지도<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-난이도" data-topic="난이도" data-g="콘텐츠">난이도<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-카메라" data-topic="카메라" data-g="그림·소리">카메라<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-외형" data-topic="외형" data-g="그림·소리">외형<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-효과음" data-topic="효과음" data-g="그림·소리">효과음<i class="dot" aria-hidden="true"></i></a><a class="tab" href="#t-검수" data-topic="검수" data-g="검수">검수<i class="dot" aria-hidden="true"></i></a></div></nav>
   <div class="filters" role="group" aria-label="보기"><button data-f="" aria-pressed="true">전체</button><button data-f="pending" aria-pressed="false">적용 전 <b></b></button><button data-f="applying" aria-pressed="false">적용 중 <b></b></button><button data-f="waiting" aria-pressed="false">검수 대기 <b></b></button></div>
 
   
@@ -5577,14 +5582,26 @@ function rowMatch(r, f) {
   return r.classList.contains('k-' + f);
 }
 let curFilter = '';
-let curTopic = '';  // 주제 탭: 누르면 그 주제만 보인다 ('' = 전체)
+let curTopic = '';  // 주제 탭: 누르면 그 주제만 보인다 ('' = 전체 — 찾기·보기 필터 때)
+let curGroup = '';  // 위 줄 묶음 (12/15 두 층)
+let curQ = '';  // 노트 찾기
+const groupOf = tp => { const t = document.querySelector(`.tab[data-topic="${CSS.escape(tp)}"]`); return t ? t.dataset.g : ''; };
+const firstOf = g => { let last = ''; try { last = localStorage.getItem('devTab:' + g) || ''; } catch (er) {} return last && groupOf(last) === g ? last : (document.querySelector(`.tab[data-g="${CSS.escape(g)}"]`) || {dataset: {}}).dataset.topic || ''; };
+function setTopic(tp) {
+  curTopic = tp; if (tp) curGroup = groupOf(tp);
+  try { if (tp) { localStorage.setItem('devTab:' + curGroup, tp); localStorage.setItem('devTab', tp); } } catch (er) {}
+  history.replaceState(null, '', tp ? '#t-' + tp : location.pathname + location.search);
+}
 function applyFilter() {
   document.body.classList.toggle('show-pending', curFilter === 'pending');
   document.body.classList.toggle('filtering', !!curFilter);
   document.querySelectorAll('.row').forEach(r => r.classList.toggle('f-hide', !rowMatch(r, curFilter)));
   document.querySelectorAll('details.note').forEach(d => d.classList.toggle('f-hide', !!curFilter && !d.querySelector('.row:not(.f-hide)')));
-  document.querySelectorAll('section.group').forEach(g => g.classList.toggle('f-hide', (!!curTopic && g.id !== 't-' + curTopic) || (!!curFilter && !g.querySelector('details.note:not(.f-hide)'))));
-  document.querySelectorAll('.tab[data-topic]').forEach(t => t.setAttribute('aria-current', String(t.dataset.topic === curTopic)));
+  const q = curQ.trim().toLowerCase();
+  if (q) document.querySelectorAll('details.note').forEach(d => { if (!d.classList.contains('f-hide') && !d.textContent.toLowerCase().includes(q)) d.classList.add('f-hide'); });
+  document.querySelectorAll('section.group').forEach(g => g.classList.toggle('f-hide', (!!curTopic && g.id !== 't-' + curTopic) || (!!curFilter && !g.querySelector('details.note:not(.f-hide)')) || (!!q && !(g.querySelector('details.note') ? g.querySelector('details.note:not(.f-hide)') : g.textContent.toLowerCase().includes(q)))));
+  document.querySelectorAll('.tab[data-topic]').forEach(t => { t.setAttribute('aria-current', String(t.dataset.topic === curTopic)); t.hidden = t.dataset.g !== curGroup; });
+  document.querySelectorAll('.gtab').forEach(b => b.setAttribute('aria-current', String(b.dataset.g === curGroup)));
   const rows = [...document.querySelectorAll('.row')];
   document.querySelectorAll('.filters button').forEach(b => {
     b.setAttribute('aria-pressed', String(b.dataset.f === curFilter));
@@ -5593,13 +5610,15 @@ function applyFilter() {
       : rows.filter(r => !r.classList.contains('sub') && rowMatch(r, b.dataset.f)).length;
   });
 }
-document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => { curFilter = b.dataset.f; applyFilter(); window.scrollTo(0, 0); }));
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => { curFilter = b.dataset.f; if (curFilter) setTopic(''); else if (!curTopic) setTopic(firstOf(curGroup)); applyFilter(); window.scrollTo(0, 0); }));  // 보기 필터는 모든 주제에서
 document.querySelectorAll('.tab[data-topic]').forEach(t => t.addEventListener('click', e => {
   e.preventDefault();
-  curTopic = t.dataset.topic;
-  history.replaceState(null, '', curTopic ? '#t-' + curTopic : location.pathname + location.search);
+  setTopic(t.dataset.topic);
   applyFilter(); window.scrollTo(0, 0);
 }));
+document.querySelectorAll('.gtab').forEach(b => b.addEventListener('click', () => { curGroup = b.dataset.g; setTopic(firstOf(curGroup)); applyFilter(); window.scrollTo(0, 0); }));
+const ts = document.querySelector('.tsearch');
+if (ts) ts.addEventListener('input', () => { curQ = ts.value; if (curQ.trim()) setTopic(''); else setTopic(firstOf(curGroup)); applyFilter(); });
 // 빨간 점: 확인한 줄은 localStorage에 기억
 const KEY = 'devSeen';
 const seen = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
@@ -5612,6 +5631,7 @@ function refreshDots() {
     const sec = document.getElementById('t-' + t.dataset.topic);
     t.classList.toggle('has-new', !!(sec && sec.querySelector('.row[data-new]:not(.seen)')));
   });
+  document.querySelectorAll('.gtab').forEach(b => b.classList.toggle('has-new', !!document.querySelector(`.tab.has-new[data-g="${CSS.escape(b.dataset.g)}"]`)));
   applyFilter && curFilter !== 'new' && applyFilter();
   const b = document.getElementById('next-new');
   b.hidden = left.length === 0; b.querySelector('b').textContent = left.length;
@@ -5630,9 +5650,9 @@ refreshDots();
 // 링크로 들어오면 그 노트를 펼친다
 function openHash() {
   const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-  if (!el) return;
+  if (!el) { if (!curTopic && !curQ && !curFilter) { let last = ''; try { last = localStorage.getItem('devTab') || ''; } catch (er) {} setTopic(groupOf(last) ? last : firstOf(document.querySelector('.gtab')?.dataset.g || '')); applyFilter(); } return; }
   const g = el.closest('section.group');
-  if (g) { curTopic = g.id.slice(2); applyFilter(); }
+  if (g) { curTopic = g.id.slice(2); curGroup = groupOf(curTopic); applyFilter(); }
   if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
 }
 window.addEventListener('hashchange', openHash); openHash();
@@ -5764,16 +5784,8 @@ window.addEventListener('hashchange', openHash); openHash();
   requestAnimationFrame(rvTick);
   // 위쪽 줄: 보기 필터(전체·적용 전)를 주제 탭 줄 오른쪽 끝으로
   const tb = document.querySelector('.tabs'), fl = document.querySelector('.filters');
-  if (tb && fl) {  // 두 줄: 1줄 글 노트 탭 / 2줄 목록 탭 + 오른쪽 끝 보기 필터 (스크롤 없음)
-    const r1 = document.createElement('div'), r2 = document.createElement('div');
-    r1.className = r2.className = 'trow';
-    let sep = false;
-    [...tb.childNodes].forEach(n => {
-      if (n.classList && n.classList.contains('tsep')) { sep = true; n.remove(); return; }
-      (sep ? r2 : r1).appendChild(n);
-    });
-    r2.appendChild(fl);
-    tb.append(r1, r2);
+  if (tb && fl) {  // 두 층 (12/15): 위 줄 큰 묶음 + 찾기 / 아래 줄 그 묶음 탭 + 오른쪽 끝 보기 필터
+    tb.querySelector('.trow.g2').appendChild(fl);
     const fixH = () => document.documentElement.style.setProperty('--tabs-h', tb.offsetHeight + 'px');  // 아래 묶음 탭(직업·등급)이 붙을 높이
     fixH(); addEventListener('resize', fixH); addEventListener('load', fixH);
   }
