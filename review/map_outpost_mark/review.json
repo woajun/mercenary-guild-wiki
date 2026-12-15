@@ -1,15 +1,39 @@
 {
-  "title": "지도 축소 때 전초기지가 한눈에",
-  "status": "검수 대기",
-  "branch": "claude/map-outpost-mark (dfaa76e5)",
-  "tags": ["지도"],
-  "scale": 1,
-  "ask": "[-]로 줄였을 때 전초기지(주황 받침·천막)와 마을(흰 받침)이 다른 점보다 한눈에 띄나",
-  "items": [
-    {"name": "가장 멀리 (0.3배, 지도 다 밝힘): 왼쪽 지금 · 오른쪽 고친 뒤", "before": "min_before.png", "after": "min_after.png", "scale": 1, "desc": "전초기지: 갈색 5px 네모 → 어두운 받침 + 밝은 주황 테두리 안 작은 천막·불 한 점 + 짧은 이름('늑대 전초기지' → '늑대 기지'). 마을: 그대로 + 같은 받침(흰 테두리). 축소해도 받침·천막 크기는 같음.", "status": "검수 대기"},
-    {"name": "1배: 왼쪽 지금 · 오른쪽 고친 뒤", "before": "far_before.png", "after": "far_after.png", "scale": 1, "desc": "같은 규칙. 이름은 점·길을 다 그린 뒤 맨 위에 (길 점에 안 가림).", "status": "검수 대기"},
-    {"name": "기본 배율 2배: 바뀌지 않음", "before": "near_before.png", "after": "near_after.png", "scale": 1, "desc": "가까이 보기 천막·성 그림은 그대로 (다른 곳은 '지금' 배지 깜빡임뿐).", "status": "검수 대기"}
-  ],
-  "desc": "그물 지도 멀리 보기(2배 아래)에서 전초기지(camp 점 모두)와 마을에 같은 크기 받침을 두르고, 전초기지는 가까이 보기 천막을 줄인 모양 + 짧은 이름. 새 그림 없음 — 가까이 보기 천막 모양을 작게, 테두리만 더함.",
-  "capture_note": "--portrait --netall --fullparty --netdemo=min|far|near (창, MP_SHOTS). 비포 = main 8d7b05c8, 애프터 = dfaa76e5."
+ "title": "지도 축소 때 전초기지가 한눈에",
+ "status": "검수 대기",
+ "branch": "claude/map-outpost-mark (dfaa76e5)",
+ "tags": [
+  "지도"
+ ],
+ "scale": 1,
+ "ask": "[-]로 줄였을 때 전초기지(주황 받침·천막)와 마을(흰 받침)이 다른 점보다 한눈에 띄나",
+ "items": [
+  {
+   "name": "가장 멀리 (0.3배, 지도 다 밝힘): 왼쪽 지금 · 오른쪽 고친 뒤",
+   "before": "min_before.png",
+   "after": "min_after.png",
+   "scale": 1,
+   "desc": "전초기지: 갈색 5px 네모 → 어두운 받침 + 밝은 주황 테두리 안 작은 천막·불 한 점 + 짧은 이름('늑대 전초기지' → '늑대 기지'). 마을: 그대로 + 같은 받침(흰 테두리). 축소해도 받침·천막 크기는 같음.",
+   "status": "검수 대기"
+  },
+  {
+   "name": "1배: 왼쪽 지금 · 오른쪽 고친 뒤",
+   "before": "far_before.png",
+   "after": "far_after.png",
+   "scale": 1,
+   "desc": "같은 규칙. 이름은 점·길을 다 그린 뒤 맨 위에 (길 점에 안 가림).",
+   "status": "검수 대기"
+  },
+  {
+   "name": "기본 배율 2배: 바뀌지 않음",
+   "before": "near_before.png",
+   "after": "near_after.png",
+   "scale": 1,
+   "desc": "가까이 보기 천막·성 그림은 그대로 (다른 곳은 '지금' 배지 깜빡임뿐).",
+   "status": "검수 대기"
+  }
+ ],
+ "desc": "그물 지도 멀리 보기(2배 아래)에서 전초기지(camp 점 모두)와 마을에 같은 크기 받침을 두르고, 전초기지는 가까이 보기 천막을 줄인 모양 + 짧은 이름. 새 그림 없음 — 가까이 보기 천막 모양을 작게, 테두리만 더함.",
+ "capture_note": "--portrait --netall --fullparty --netdemo=min|far|near (창, MP_SHOTS). 비포 = main 8d7b05c8, 애프터 = dfaa76e5.",
+ "no": 430
 }
