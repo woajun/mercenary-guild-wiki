@@ -1,44 +1,43 @@
 {
-  "title": "발견 뒤 궁수 활을 손에 듦",
+  "title": "발견 뒤 전투 준비 자세 (모든 직업)",
   "status": "검수 대기",
   "branch": "claude/bow-draw-spot",
-  "ask": "발견 뒤 궁수가 활을 손에 든 모습이 자연스러운가",
+  "ask": "발견 뒤 용병들이 무기를 꺼내 든 모습이 자연스러운가",
   "cost": "작음",
   "items": [
     {
-      "name": "① '!' 직후",
-      "after": "bd_1_spot.png",
+      "name": "① 7직업 표",
+      "after": "bd_sheet.png",
       "status": "검수 대기",
-      "desc": "'!' 멈칫 순간 등에 멘 활을 꺼내(이어지는 동작 2장) 화살을 건 전투 대기 자세로 — 궁수 둘(청록 머리·갈색 머리)"
+      "view_scale": 2,
+      "desc": "줄마다 방패·검사·망치·암살자·궁수·마법사·사제 — 왼쪽부터 발견 전 걷기(move) → 꺼내는 사이 그림(계단식) → 든 채 걷기(ready) → 맨 오른쪽 서서 봄(battle). 망치는 원래 어깨에 걸쳐 들고 있어 걷기 그대로, 서면 battle"
     },
     {
-      "name": "② 엿보기 → 기습 대기 (필름)",
+      "name": "② '!' → 엿보기·기습 대기 (필름)",
       "after": "bd_film_spot.png",
       "frames": 16,
       "fw": 720,
       "fh": 601,
       "step": 115,
       "status": "검수 대기",
-      "desc": "엿보기로 화면이 밀렸다 돌아오는 동안 서서 보면 전투 대기 자세 그대로"
+      "desc": "'!' 멈칫부터 서서 보는 동안 모두 전투 대기 자세"
     },
     {
-      "name": "③ 기습 대기 중 걷기",
+      "name": "③ 기습 대기 중 걷기 → 다시 걸을 때",
       "after": "bd_2_wait.png",
+      "before": "bd_3_walk.png",
       "status": "검수 대기",
-      "desc": "들키기 전 다가가는 동안 걸을 땐 활을 한 손에 쥐고 끝을 앞 아래로 (쉬기 자세처럼) — 서면 다시 전투 대기 자세"
-    },
-    {
-      "name": "④ 싸움 끝, 다시 걸을 때",
-      "after": "bd_3_walk.png",
-      "status": "검수 대기",
-      "desc": "다음 무리로 걸을 땐(발견 전) 원래대로 활을 등에 멤"
+      "desc": "들키기 전 다가갈 땐 무기를 든 채 걸음(검사 칼·궁수 활·방패 앞으로) — 싸움이 끝나 다음 무리로 걸을 땐 원래대로(검·활 등에 멤)"
     }
   ],
   "no": 399,
-  "tags": ["궁수", "자세"],
+  "tags": [
+    "자세",
+    "직업"
+  ],
   "topic": "자세",
-  "short": "발견 뒤 활 듦",
+  "short": "발견 뒤 무기 듦",
   "view_scale": 1,
-  "capture_note": "--bounty=troll --mercgod --portrait --weapons=big_shield,bow,greatsword,bow --bowdrawdemo (BowDrawDemo, MP_SHOTS)",
-  "desc": "사용자 12/15 '발견부터 기습까지 활을 등에 메고 있어 어색해, 발견하면 손에 들어줘'. '!' 순간부터 그 싸움이 끝날 때까지 궁수는 활을 손에 듦 — 서 있으면 전투 대기(화살 건 채), 걸으면 활을 한 손에 쥐고 끝을 앞 아래로. 꺼낼 땐 2장 계단식. 다음 무리로 다시 걸을 땐 등에 멤. 궁수만, 성장안 E와 상관없이 모든 궁수."
+  "capture_note": "① --portrait --drawsheet · ②③ --bounty=troll --mercgod --portrait --weapons=big_shield,bow,greatsword,bow --bowdrawdemo (BowDrawDemo, MP_SHOTS)",
+  "desc": "사용자 12/15 '발견하면 손에 들어줘' → 모든 직업. '!' 순간부터 그 싸움이 끝날 때까지 전투 준비: 서서 보면 battle, 걸으면 무기를 든 채(ready). 꺼낼 땐 계단식 사이 그림. 다음 무리로 다시 걸을 땐 원래 move."
 }
