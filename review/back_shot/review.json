@@ -1,59 +1,64 @@
 {
-  "title": "궁수 숙련 패시브: 거리 벌리기 (옛 뒷걸음 사격)",
-  "short": "거리 벌리기",
-  "group": "기능·화면",
-  "status": "수정 중",
-  "branch": "claude/back-shot",
-  "tags": [
-    "전투"
-  ],
-  "by": "사거리 세션",
-  "ask": "적이 붙으면 스스로 뒤로 폴짝 물러나는 게 궁수답게 보이나 (10초마다) · 새 아이콘이 '뒤로 폴짝'으로 읽히나",
-  "desc": "실제 게임 화면 · 우두머리 숲 늑대(chief_0_3, --skiproute) · 늑대 원래 속도 · 장면용으로 늑대 체력 ×6(쿨 10초 뒤 두 번째 폴짝까지 싸움이 이어지게) · 궁수 혼자(--solo=bow) · 용병 안 죽음 · 숙련은 --emast · claude/back-shot c43ddc77 · 게임 2배 창을 ½로",
-  "items": [
-    {
-      "status": "수정 중",
-      "branch": "claude/back-shot",
-      "name": "① 궁술 Lv 9 (그대로) → Lv 10 (붙으면 폴짝, 10초마다)",
-      "before": "bs_lv9.png",
-      "after": "bs_lv10.png",
-      "desc": "늑대가 붙는 순간: Lv 9는 그 자리 · Lv 10은 하던 동작이 끝나자 뒤로 폴짝 한 칸 + 머리 위 아이콘 '톡' → 쿨 동안 다시 붙어도 그대로 → 10초 뒤 다시 폴짝 (쏘는 것과 상관없음, 늘 한 칸)",
-      "frames": 96,
-      "fw": 540,
-      "fh": 163,
-      "step": 147
-    },
-    {
-      "status": "수정 중",
-      "branch": "claude/back-shot",
-      "name": "③ 용병 정보 — 열리기 전 / 연 뒤",
-      "before": "bs_info_lock.png",
-      "after": "bs_info_open.png",
-      "desc": "패시브 칸 '궁수 패시브' 줄 바로 아래: 아이콘 · '거리 벌리기' · 작게 '궁술 Lv 10' — 열리기 전엔 흐리게 + 자물쇠 · 연 뒤 그림은 전투 중 쿨이 도는 때(아이콘 위 쿨 부채꼴, 스킬 버튼과 같은 모양) (패시브 칸은 배울 스킬 목록 아래, 맨 아래로 내린 화면)"
-    },
-    {
-      "status": "수정 중",
-      "branch": "claude/back-shot",
-      "name": "④ 'i' 설명",
-      "after": "bs_info_i.png",
-      "desc": "줄을 누르면 설명 '적이 한 칸 안에 붙으면 뒤로 폴짝 물러나 거리를 벌려요 (10초마다)'"
-    },
-    {
-      "status": "수정 중",
-      "branch": "claude/back-shot",
-      "name": "⑤ 아이콘 전 / 후 (1배)",
-      "before": "icon_before.png",
-      "after": "icon_after.png",
-      "desc": "16×16 · 패시브 아이콘 테(초록) — 용병 정보 줄·머리 위 '톡'·오름 판 같은 그림 · dev_icons/mp_back_shot.png도 새 그림"
-    },
-    {
-      "status": "수정 중",
-      "branch": "claude/back-shot",
-      "name": "⑤ 아이콘 전 / 후 (4배)",
-      "before": "icon_before_x4.png",
-      "after": "icon_after_x4.png",
-      "desc": "공중의 궁수(오른쪽 = 적을 보고 활) + 뒤(왼쪽)로 넘어가 내려앉는 하늘색 폴짝 화살표 + 뛴 자리 흙먼지"
-    }
-  ],
-  "no": 417
+ "title": "궁수 숙련 패시브: 거리 벌리기 (옛 뒷걸음 사격)",
+ "short": "거리 벌리기",
+ "group": "기능·화면",
+ "status": "검수 대기",
+ "branch": "claude/back-shot",
+ "tags": [
+  "전투"
+ ],
+ "by": "사거리 세션",
+ "ask": "적이 붙으면 스스로 뒤로 폴짝 물러나는 게 궁수답게 보이나 (10초마다) · 새 아이콘이 '뒤로 폴짝'으로 읽히나",
+ "desc": "실제 게임 화면 · 우두머리 숲 늑대(chief_0_3, --skiproute) · 늑대 원래 속도 · 장면용으로 늑대 체력 ×6(쿨 10초 뒤 두 번째 폴짝까지 싸움이 이어지게) · 궁수 혼자(--solo=bow) · 용병 안 죽음 · 숙련은 --emast · claude/back-shot 528bc93f · 필름은 게임 1.5배, 용병 정보는 2배",
+ "items": [
+  {
+   "status": "검수 대기",
+   "branch": "claude/back-shot",
+   "name": "① 궁술 Lv 9 (그대로) → Lv 10 (붙으면 폴짝, 10초마다)",
+   "before": "bs_lv9.png",
+   "after": "bs_lv10.png",
+   "desc": "늑대가 붙는 순간: Lv 9는 그 자리 · Lv 10은 하던 동작이 끝나자 뒤로 폴짝 한 칸 + 머리 위 아이콘 '톡' → 쿨 동안 다시 붙어도 그대로 → 10초 뒤 다시 폴짝 (쏘는 것과 상관없음, 늘 한 칸)",
+   "frames": 96,
+   "fw": 540,
+   "fh": 163,
+   "step": 147,
+   "scale": 1.5
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/back-shot",
+   "name": "③ 용병 정보 — 열리기 전 / 연 뒤",
+   "before": "bs_info_lock.png",
+   "after": "bs_info_open.png",
+   "desc": "패시브 칸 '궁수 패시브' 줄 바로 아래: 아이콘 · '거리 벌리기' · 작게 '궁술 Lv 10' · 한 줄 '붙은 적에게서 뒤로 폴짝 (10초마다)' (잘리지 않음) — 열리기 전엔 흐리게 + 자물쇠 · 연 뒤 그림은 전투 중 쿨이 도는 때(아이콘 위 쿨 부채꼴, 스킬 버튼과 같은 모양) (패시브 칸은 배울 스킬 목록 아래, 맨 아래로 내린 화면)",
+   "scale": 2
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/back-shot",
+   "name": "④ 'i' 설명",
+   "after": "bs_info_i.png",
+   "desc": "줄을 누르면 같은 글 '붙은 적에게서 뒤로 폴짝 (10초마다)'",
+   "scale": 2
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/back-shot",
+   "name": "⑤ 아이콘 전 / 후 (1배)",
+   "before": "icon_before.png",
+   "after": "icon_after.png",
+   "desc": "16×16 · 패시브 아이콘 테(초록) — 용병 정보 줄·머리 위 '톡'·오름 판 같은 그림 · dev_icons/mp_back_shot.png도 새 그림",
+   "scale": 1
+  },
+  {
+   "status": "검수 대기",
+   "branch": "claude/back-shot",
+   "name": "⑤ 아이콘 전 / 후 (4배)",
+   "before": "icon_before_x4.png",
+   "after": "icon_after_x4.png",
+   "desc": "공중의 궁수(오른쪽 = 적을 보고 활) + 뒤(왼쪽)로 넘어가 내려앉는 하늘색 폴짝 화살표 + 뛴 자리 흙먼지",
+   "scale": 4
+  }
+ ],
+ "no": 417
 }
