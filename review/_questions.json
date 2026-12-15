@@ -112,6 +112,6 @@
     "rec": "뺀다 — 배울 스킬 = 아직 안 배운 것만",
     "date": "12/15",
     "no": 440,
-    "for": "equip_other_skills"
+    "for": "merc_info_learned"
   }
 ]
