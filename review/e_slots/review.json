@@ -1,6 +1,6 @@
 {
   "title": "특수 칸 늘리기 (숙련 15·30)",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/growth-e-all",
   "ask": "특수 칸이 늘고 쿨이 길어지는 것이 잘 보이는가",
   "cost": "중간",
@@ -8,19 +8,19 @@
     {
       "name": "① 숙련 15 — 특수 2칸",
       "after": "ge_sl_1_m15.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "둘 끼우면 각 쿨 ×1.5 (하나만 끼우면 그대로)"
     },
     {
       "name": "② 특수 칸 고르기",
       "after": "ge_sl_2_pick.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "같은 칸 종류 스킬만, 다른 칸에 든 것은 그 칸 이름 — '비우기'로 하나만 끼울 수 있음"
     },
     {
       "name": "③ 숙련 30 — 특수 3칸",
       "after": "ge_sl_3_m30.png",
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "셋 끼우면 각 쿨 ×2"
     }
   ],
@@ -31,5 +31,6 @@
   ],
   "topic": "칸",
   "short": "특수 칸 늘리기",
-  "view_scale": 1
+  "view_scale": 1,
+  "decision": "적용 (12/15) — 합치기·설치 기다림"
 }
