@@ -36,5 +36,5 @@
   "desc": "그물 지도 멀리 보기(2배 아래)에서 전초기지(camp 점 모두)와 마을에 같은 크기 받침을 두르고, 전초기지는 가까이 보기 천막을 줄인 모양 + 짧은 이름. 새 그림 없음 — 가까이 보기 천막 모양을 작게, 테두리만 더함.",
   "capture_note": "--portrait --netall --fullparty --netdemo=min|far|near (창, MP_SHOTS). 비포 = main 8d7b05c8, 애프터 = dfaa76e5.",
   "no": 430,
-  "decision": "적용 (12/15) — 합치기·설치 기다림"
+  "decision": "적용 (12/15) — 설치 v0.1.211"
 }
