@@ -1,13 +1,13 @@
 {
   "title": "숙련 UP 판 숫자 오르기 (Lv·체력·공격력)",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/mast-icons",
   "ask": "Lv·체력·공격력이 오르는 게 눈에 들어오나",
   "items": [
     {
       "name": "① 궁술 Lv 12 → 13 판 (필름, 왼쪽 → 오른쪽)",
       "after": "ge_ps_film.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "frames": 24,
       "fw": 288,
       "fh": 204,
@@ -19,7 +19,7 @@
     {
       "name": "② 다 오른 판",
       "after": "ge_ps_up.png",
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "끝: 'Lv 13' 금빛 · 체력 +26 · 공격력 +6.5% 금빛"
     }
   ],
