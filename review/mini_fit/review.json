@@ -1,7 +1,7 @@
 {
   "title": "작은 화면 맞추기 — 전투 카드 스킬 3개면 아래가 잘리던 것",
   "status": "검수 완료",
-  "decision": "바로 적용 (버그)",
+  "decision": "바로 적용 (버그) — 설치 v0.1.198",
   "branch": "claude/mini-fit (c01b132f)",
   "tags": [
     "화면"
