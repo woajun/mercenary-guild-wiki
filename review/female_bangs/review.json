@@ -1,7 +1,14 @@
 {
- "title": "여자 머리에도 앞머리",
- "status": "수정 중",
- "ask": "여자 머리에 앞머리가 붙어 자연스러운가",
- "items": [],
- "no": 413
+  "title": "여자 머리에 앞머리",
+  "status": "검수 대기",
+  "branch": "claude/ponytail-high (f6a09ea4)",
+  "tags": ["외형"],
+  "ask": "여자 머리에 앞머리가 붙어 자연스러운가",
+  "items": [
+    {"name": "인간 여자 머리 줄 (짧은·단발·웨이브·포니테일·양갈래·땋은·곱슬)", "before": "fb_human_before.png", "after": "fb_human_after.png", "desc": "이마를 덮는 앞머리(남자 앞머리와 같은 그림: 눈썹 위 한 줄 + 끝 1px 들쭉날쭉). 뻗친·까까머리 같은 NO_BANGS 모양은 그대로 없음.", "status": "검수 대기"},
+    {"name": "엘프 여자 (공용 + 허리까지 생머리·나뭇잎 땋음)", "after": "fb_elf_after.png", "desc": "엘프 고유 머리도 NO_BANGS가 아니면 앞머리. 반묶음(half_up)은 NO_BANGS라 없음.", "status": "검수 대기"},
+    {"name": "드워프 여자 (공용 + 꼭대기 상투)", "after": "fb_dwarf_after.png", "desc": "같은 규칙.", "status": "검수 대기"}
+  ],
+  "desc": "여자는 늘 앞머리(남자는 지금처럼 40%). 새 용병은 growth.random_look이, 옛 저장 여자 용병은 그림(UnitMercArt)에서 바로 붙음 — 저장 옮기기 없음. 투구·후드는 그 위에 그려져 지금처럼 가림.",
+  "capture_note": "용병 그림(_compose_merc)을 바로 4배로 찍음, 활 든 F 랭크 옷. 비포 = 이 브랜치 앞 커밋(포니테일·양갈래 바뀐 뒤), 애프터 = f6a09ea4."
 }
