@@ -17,5 +17,5 @@
   ],
   "desc": "unit_merc_art.gd 양갈래만: 옛 휜 뒤 다발·리본을 없애고 TWIN_TIE_Y(3)·TWIN_END_Y(8)·TWIN_BACK_X·TWIN_FRONT_X로 곧은 두 다발 + 머리끈. 모든 종족 같은 그림.",
   "capture_note": "용병 그림을 SubViewport에 그려 머리~어깨를 자른 시트 (창, open -g, 게임 6배를 화면 그대로). 전 = adaed15f(B안 끝 얇게), 후 = 5a77e4fe.",
-  "decision": "적용 (12/15) — 합치기·설치 기다림"
+  "decision": "적용 (12/15) — 설치 v0.1.215"
 }
