@@ -1,39 +1,39 @@
 {
- "title": "궁수 숙련 패시브: 뒷걸음 사격",
- "short": "뒷걸음 사격",
- "group": "기능·화면",
- "status": "검수 대기",
- "branch": "claude/back-shot",
- "tags": [
-  "전투"
- ],
- "by": "사거리 세션",
- "ask": "붙은 적에게서 물러나며 쏘는 게 궁수답게 보이나",
- "desc": "실제 게임 화면 · 우두머리 숲 늑대(chief_0_3, --skiproute) · 늑대 원래 속도 · 궁수 혼자(--solo=bow) · 용병 안 죽음 · claude/back-shot a8cad073 · 게임 2배 창을 ½로",
- "items": [
-  {
-   "name": "① 궁술 Lv 9 (제자리) → Lv 10 (쏘며 물러남)",
-   "status": "검수 대기",
-   "branch": "claude/back-shot",
-   "before": "bs_lv9.png",
-   "after": "bs_lv10.png",
-   "desc": "늑대가 붙은 순간 샷: Lv 9는 제자리 · Lv 10은 뒤로 폴짝(3px 떠오름, 꼭대기에서 화살 → 착지 웅크림) 한 칸 — 그 화살에 맞은 늑대는 반 칸 밀려 0.3초 휘청·멈춤 (한 싸움에 한 번)",
-   "frames": 40,
-   "fw": 540,
-   "fh": 163,
-   "step": 85
-  },
-  {
-   "name": "② 궁술 Lv 20 — 1.5칸",
-   "status": "검수 대기",
-   "branch": "claude/back-shot",
-   "after": "bs_lv20.png",
-   "desc": "같은 장면, 1.5칸 폴짝",
-   "frames": 40,
-   "fw": 540,
-   "fh": 163,
-   "step": 85
-  }
- ],
- "no": 417
+  "title": "궁수 숙련 패시브: 뒷걸음 사격",
+  "short": "뒷걸음 사격",
+  "group": "기능·화면",
+  "status": "수정 중",
+  "branch": "claude/back-shot",
+  "tags": [
+    "전투"
+  ],
+  "by": "사거리 세션",
+  "ask": "붙은 적에게서 물러나며 쏘는 게 궁수답게 보이나",
+  "desc": "실제 게임 화면 · 우두머리 숲 늑대(chief_0_3, --skiproute) · 늑대 원래 속도 · 궁수 혼자(--solo=bow) · 용병 안 죽음 · claude/back-shot a8cad073 · 게임 2배 창을 ½로",
+  "items": [
+    {
+      "name": "① 궁술 Lv 9 (제자리) → Lv 10 (쏘며 물러남)",
+      "status": "수정 중",
+      "branch": "claude/back-shot",
+      "before": "bs_lv9.png",
+      "after": "bs_lv10.png",
+      "desc": "늑대가 붙은 순간 샷: Lv 9는 제자리 · Lv 10은 뒤로 폴짝(3px 떠오름, 꼭대기에서 화살 → 착지 웅크림) 한 칸 — 그 화살에 맞은 늑대는 반 칸 밀려 0.3초 휘청·멈춤 (한 싸움에 한 번)",
+      "frames": 40,
+      "fw": 540,
+      "fh": 163,
+      "step": 85
+    },
+    {
+      "name": "② 궁술 Lv 20 — 1.5칸",
+      "status": "수정 중",
+      "branch": "claude/back-shot",
+      "after": "bs_lv20.png",
+      "desc": "같은 장면, 1.5칸 폴짝",
+      "frames": 40,
+      "fw": 540,
+      "fh": 163,
+      "step": 85
+    }
+  ],
+  "no": 417
 }
