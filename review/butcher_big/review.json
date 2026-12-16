@@ -1,0 +1,24 @@
+{
+ "title": "고블린 굴 보스 — 고블린 도살자 크기·무게",
+ "status": "검수 대기",
+ "branch": "claude/butcher-big (9b5d157a)",
+ "tags": [
+  "몬스터"
+ ],
+ "topic": "보스·띠",
+ "short": "도살자 1.3배·230kg",
+ "ask": "1.3배 도살자가 보스 방에서 용병 옆에 선 크기가 맞는지",
+ "updated": "2026-12-17",
+ "view_scale": 1,
+ "desc": "12/17 사용자 수치 고침: 무게 80 → 230kg · 몸 1.3배 (monster_data scale 1.3 — 그림은 새로 그리지 않고 크기만). 보이는 몸 크기(size)도 28×42 → 36×55로 같이 (다른 배율 몬스터와 같은 방식 — 체력바·맞는 칸이 커진 몸과 맞게). 고블린 굴 맨 아래 보스 방(낮은 천장)에서 실제로 끝까지 내려가 싸워 봄: 천장·벽·횃불에 끼거나 잘리지 않음. 체력·공격·기술은 그대로.",
+ "capture_note": "실제 던전: --portrait --dungeon=goblin_cave --fast --mercgod, 도살자와 맞붙고 1.1초 뒤 (side-session-notes/butcher_cap.gd --mode=butcher)",
+ "items": [
+  {
+   "name": "① 보스 방 — 용병과 같이 선 모습",
+   "after": "fight.png",
+   "status": "검수 대기",
+   "desc": "왼쪽 용병 넷 · 고블린 둘 · 오른쪽 1.3배 고블린 도살자 (체력바가 머리 위)"
+  }
+ ],
+ "no": 549
+}
