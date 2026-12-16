@@ -45,5 +45,5 @@
  ],
  "no": 543,
  "desc": "사용자 12/16 '적용 시작': #498 용병단 랭크 기획안(review/company_rank) 게임에 넣기. 숫자는 기획 그대로 임시. 본거지·금고는 company_rank_hq 묶음. 코드 claude/codex-in-guild fae56df6 · 5ea352e4 · 9e09a740 (12/16 고칠 점: 배지 조건 판)",
- "decision": "적용 결정 (12/16) — 합치기 기다림"
+ "decision": "적용 (12/16) — 설치 v0.1.251"
 }
