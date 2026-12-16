@@ -1,11 +1,11 @@
 {
   "title": "기습 스킬도 그 스킬의 노리는 대상을 따름",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/ambush-target",
   "ask": "기습 창 스킬 줄 아래 작은 '→ 노리는 대상'이 읽히나 · '맨 뒤 적'일 때 더 다가가 맨 뒤 적을 쏘는 게 장면에서 보이나",
   "items": [
     {
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-target",
       "name": "① 기습 창 — 전(왼쪽) · 후(오른쪽)",
       "after": "at_1_menu.png",
@@ -13,7 +13,7 @@
       "scale": 4
     },
     {
-      "status": "검수 대기",
+      "status": "수정 중",
       "branch": "claude/ambush-target",
       "name": "② 속사 기습 '맨 뒤 적' — 세 발 모두 맨 뒤 적에게",
       "after": "at_2_rapid.png",
