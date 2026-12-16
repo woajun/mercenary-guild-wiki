@@ -1,0 +1,35 @@
+{
+ "title": "직업별 스킬 ④ 스킬 태그 — 이름 아래 작은 글자",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
+ "tags": [
+  "스킬",
+  "UI"
+ ],
+ "topic": "새 스킬·스킬 고침",
+ "short": "스킬 태그",
+ "ask": "스킬 이름 아래 작은 태그 글자(근접 · 타격 · 넉백), 이 자리·크기로 적용할까요?",
+ "no": 526,
+ "updated": "2026-12-16",
+ "view_scale": 1,
+ "capture_note": "실제 사냥 --portrait --bounty=troll --fast --mercgod --weapons=big_shield,greatsword,rune_hammer,holy_book --emast=8 --nopop, 1500프레임 뒤 망치전사 스킬 'i' 맨 위 (캡처 스크립트는 커밋 안 함)",
+ "desc": "노트 표의 태그(닿는 방식 · 공격 결(여럿) · 거는 상태)를 직업 스킬 82개 데이터에 tags로 그대로 넣고(scripts/data/skill_data.gd), 스킬 'i' 페이지 이름 바로 아래 작은 황토색 글자로 보임. 몬스터 태그 배율은 이번에 안 함. 전투 규칙에 쓰는 옛 기술 태그(SkillTags: 패링·끌어내림 등)는 그대로 따로 둠.",
+ "items": [
+  {
+   "name": "① 풀스윙",
+   "after": "01_fullswing.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "이름 아래 '근접 · 타격 · 넉백'."
+  },
+  {
+   "name": "② 지진 찍기 (새)",
+   "after": "02_quake.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "이름 아래 '범위 · 타격 · 기절'. 아이콘은 내려찍기를 흙빛으로 물들여 빌림(③)."
+  }
+ ]
+}

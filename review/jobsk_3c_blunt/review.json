@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ③ 새 스킬 — 망치전사",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (93eeefe9)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "전투"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "새 스킬 망치전사",
- "ask": "",
- "no": 512,
+ "ask": "망치전사 새 스킬 다섯(지진 찍기·산 가르기·폭풍 회전·분노·피의 갈증) 움직임, 이 껍데기로 적용할까요?",
+ "no": 521,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --alllv=3 --nopop --loadout=<그 스킬> — 처음 쓴 순간 몇 프레임 뒤 전투 띠를 쓴 용병(원거리는 앞 적) 둘레로 2배 (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_quake.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "내려찍기 동작 → 땅 충격파·흙 이랑 + 화면 흔들림, 둘레 2~3칸 땅 위 적 모두 피해 + 기절."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_storm.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "회오리 동작으로 나가지 않고 그 자리에서 6~10바퀴 — 바퀴마다 둘레 적 모두(바람 줄기 그림 빌림)."
   }
  ]

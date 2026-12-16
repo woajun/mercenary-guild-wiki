@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ③ 새 스킬 — 궁수",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (93eeefe9)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "전투"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "새 스킬 궁수",
- "ask": "",
- "no": 514,
+ "ask": "궁수 새 스킬 넷(약점 포착·부채·튕기는·그물 화살)과 올가미 Lv5 둘레 속박을 그물 화살로 옮긴 것, 적용할까요?",
+ "no": 523,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --alllv=3 --nopop --loadout=<그 스킬> — 처음 쓴 순간 몇 프레임 뒤 전투 띠를 쓴 용병(원거리는 앞 적) 둘레로 2배 (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_fan.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "부채꼴로 3~5발 — 앞 적부터 발마다 다른 적."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_net.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "올가미 밧줄 화살이 맞은 적 + 둘레 1~2칸 적을 모두 속박('속박!'). 옛 올가미 Lv5 둘레 속박을 그대로 옮김 → 올가미 Lv5는 이제 피해만 강해짐, 그물 화살은 올가미 Lv5에 얻는 덤."
   }
  ]

@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ③ 새 스킬 — 암살자",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (93eeefe9)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "전투"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "새 스킬 암살자",
- "ask": "",
- "no": 513,
+ "ask": "암살자 새 스킬 다섯(연막·그림자 분신·독 단검·비수 폭풍·뒤잡기) 움직임, 이 껍데기로 적용할까요?",
+ "no": 522,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --alllv=3 --nopop --loadout=<그 스킬> — 처음 쓴 순간 몇 프레임 뒤 전투 띠를 쓴 용병(원거리는 앞 적) 둘레로 2배 (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_clone.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "보라 그림자 분신이 곁에 5~8초 — 받는 공격 30~40%를 대신 맞고('분신'), 내 공격마다 30~50%만큼 따라 벰."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_backstab.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "사거리 안 맨 뒤 적 뒤로 보라 연기와 함께 순간이동 → 벰(치명 +30%) → 0.35초 뒤 제자리로."
   }
  ]

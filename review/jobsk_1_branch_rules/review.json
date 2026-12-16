@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ① 갈래 · 문턱 · 입수 방법 — 스킬 화면에 진행",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (965aa121)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "성장"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "갈래·문턱·입수",
- "ask": "",
- "no": 504,
+ "ask": "갈래 문턱(숙련 Lv 3·8·15) + 입수 방법을 채우면 배우는 규칙과 진행 글, 이대로 적용할까요?",
+ "no": 517,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --fast --mercgod --weapons=big_shield,greatsword,bow,holy_book --emast=8 --nopop, 1500프레임 뒤 궁수 용병 정보·'i' (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_learn_list.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "궁수(궁술 Lv 8): 기본기 쏘기 · 한 적 끊기(속사 · 정조준) · 무리 쓸기(화살비) · 묶고 지키기(올가미 · 선회 · 마름쇠) · 덤(화염 속사 · 폭발 화살 · 불의 비). 못 배운 줄은 흐린 아이콘·자물쇠 + 문턱 ✓ · 입수 진행 막대. 오른쪽 작은 칸 = 특수/궁극. (새 스킬은 ③에서 더해짐)"
   },
   {
@@ -28,8 +28,16 @@
    "after": "02_page_snipe.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "정조준: 갈래 한 적 끊기 · 궁술 Lv 8에 문턱 / 문턱 궁술 Lv 8 ✓ / 입수 한 발에 큰 피해 20번 1/20 막대. 못 배운 스킬은 '진행' 칸을 빼고 이 칸에서 봄."
+  },
+  {
+   "name": "③ 입수 방법을 채운 순간 '새 스킬!'",
+   "after": "03_new_skill.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "사냥 중 검사가 '한 칼로 큰 피해 20번'을 채워 일섬을 배움 → 가운데 '새 스킬!' 판. 뒤 목록은 망치전사(둔기술 Lv 8): 지진 찍기 '적 기절시키기 20번 3/20' 처럼 문턱 ✓ 뒤 입수 진행."
   }
  ]
 }

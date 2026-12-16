@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ③ 새 스킬 — 검사",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (93eeefe9)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "전투"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "새 스킬 검사",
- "ask": "",
- "no": 511,
+ "ask": "검사 새 스킬 넷(연속 베기·검무·반격 자세·칼날 장막) 움직임, 이 껍데기로 적용할까요?",
+ "no": 520,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --alllv=3 --nopop --loadout=<그 스킬> — 처음 쓴 순간 몇 프레임 뒤 전투 띠를 쓴 용병(원거리는 앞 적) 둘레로 2배 (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_bladedance.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "제자리에서 앞뒤로 돌며 0.25초마다 둘레 1.5~2칸 적을 벰 — 흰 칼 궤적 원."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_bladeveil.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "2~3.5초 동안 둘레 동료(자신 포함)를 노린 공격을 모두 쳐냄(피해 0, '쳐냄') + 닿는 적에게 반격. 빛 방패 그림을 빌림."
   }
  ]

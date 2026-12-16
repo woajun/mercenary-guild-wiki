@@ -1,15 +1,15 @@
 {
  "title": "직업별 스킬 ③ 새 스킬 — 사제",
- "status": "수정 중",
- "branch": "claude/job-skills-d11fb2 (93eeefe9)",
+ "status": "검수 대기",
+ "branch": "claude/job-skills-d11fb2 (965aa121 · fa3491eb · 93eeefe9 · c150e857 · 8d0602f4)",
  "tags": [
   "스킬",
   "전투"
  ],
  "topic": "새 스킬·스킬 고침",
  "short": "새 스킬 사제",
- "ask": "",
- "no": 516,
+ "ask": "사제 새 스킬 넷(회복의 기도·보호막·신의 방패·심판) 움직임, 이 껍데기로 적용할까요?",
+ "no": 525,
  "updated": "2026-12-16",
  "view_scale": 1,
  "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --alllv=3 --nopop --loadout=<그 스킬> — 처음 쓴 순간 몇 프레임 뒤 전투 띠를 쓴 용병(원거리는 앞 적) 둘레로 2배 (캡처 스크립트는 커밋 안 함)",
@@ -20,7 +20,7 @@
    "after": "01_barrier.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "막이 없는 맨 앞 동료에게 최대 체력 25~40%를 막는 막(빛 방패 그림) 6~10초."
   }
  ]
