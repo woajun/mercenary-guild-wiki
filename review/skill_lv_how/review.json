@@ -1,6 +1,6 @@
 {
   "title": "스킬 정보 — Lv마다 오르는 방법 (쓴 횟수·피해)",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/skill-lv-how (bb34613e, claude/skill-page-gap 3cdba94e 위)",
   "ask": "Lv별 효과 줄마다 그 Lv에 오르는 방법이 작고 흐린 한 줄 문장으로 읽히나 (속사 '속사 25번 · 피해 450', 쏘기 '궁술 Lv 5')",
   "items": [
@@ -9,7 +9,7 @@
       "after": "rapid.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "Lv2 '속사 10번 · 피해 200' / Lv3 '속사 25번 · 피해 450' / Lv4 '속사 50번 · 피해 1,050' / MAX '속사 90번 · 피해 2,150' (Lv1 배움)."
     },
     {
@@ -17,7 +17,7 @@
       "after": "shot.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "숙련을 따라 오름: Lv2 '궁술 Lv 5' / Lv3 '궁술 Lv 10' / Lv4 '궁술 Lv 15' / MAX '궁술 Lv 20' (Lv1 배움, 지난 Lv1은 흐림)."
     }
   ],
