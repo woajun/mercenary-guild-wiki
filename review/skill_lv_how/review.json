@@ -1,6 +1,6 @@
 {
   "title": "스킬 정보 — Lv마다 오르는 방법 (쓴 횟수·피해)",
-  "status": "검수 대기",
+  "status": "수정 중",
   "branch": "claude/skill-lv-how (606b96db, claude/skill-page-gap 3cdba94e 위)",
   "ask": "Lv별 효과 줄마다 그 Lv에 오르는 방법이 작고 흐린 줄로 보이나 (속사 = 쓴 횟수·피해, 쏘기 = 궁술 Lv)",
   "items": [
@@ -9,7 +9,7 @@
       "after": "rapid.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "Lv2 쓴 횟수 10 · 피해 200 / Lv3 25 · 450 / Lv4 50 · 1,050 / MAX 90 · 2,150 (Lv1 배움)."
     },
     {
@@ -17,7 +17,7 @@
       "after": "shot.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "수정 중",
       "desc": "숙련을 따라 오름: Lv2 궁술 Lv 5 / Lv3 10 / Lv4 15 / MAX 20 (Lv1 배움, 지난 Lv1은 흐림)."
     }
   ],
