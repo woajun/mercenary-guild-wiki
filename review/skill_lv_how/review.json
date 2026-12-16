@@ -1,6 +1,6 @@
 {
   "title": "스킬 정보 — Lv마다 오르는 방법 (쓴 횟수·피해)",
-  "status": "검수 대기",
+  "status": "검수 완료",
   "branch": "claude/skill-lv-how (a4675bf3, claude/skill-page-gap 3cdba94e 위)",
   "ask": "Lv1 줄에 '배움'이 없고, 지금 단계가 '지금' 글자 없이 하늘색 테두리·밝은 바탕·하늘색 Lv만으로 바로 보이나 · 오르는 법 한 줄(속사 '속사 25번 · 피해 450', 쏘기 '궁술 Lv 5')은 그대로",
   "items": [
@@ -9,7 +9,7 @@
       "after": "rapid.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "지금 Lv1: '지금'·'배움' 없음, 하늘색 테두리·밝은 바탕·하늘색 Lv1 / Lv2 '속사 10번 · 피해 200' · Lv3 '속사 25번 · 피해 450' · Lv4 '속사 50번 · 피해 1,050' · MAX '속사 90번 · 피해 2,150'."
     },
     {
@@ -17,11 +17,12 @@
       "after": "shot.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "검수 대기",
+      "status": "검수 완료",
       "desc": "지금 Lv2: 오른쪽 '지금' 없음 · 지난 Lv1은 흐림 + ✓(그대로), '배움' 없음 / Lv2 '궁술 Lv 5' · Lv3 '궁술 Lv 10' · Lv4 '궁술 Lv 15' · MAX '궁술 Lv 20'."
     }
   ],
   "no": 491,
   "desc": "Lv별 효과 줄: Lv1은 오르는 법 줄 없음(배우는 법은 아래 칸) · 그 밖 Lv은 셋째 줄(작고 흐리게) — 보통 스킬 '스킬 이름 + 쓴 횟수 · 양'('속사 25번 · 피해 450', 횟수만 세면 '방패벽 30번') · 기본기 '궁술 Lv 5' · 섞는 스킬 '정조준 Lv 2'. 지금 단계는 '지금' 글자 없이 하늘색 테두리·밝은 바탕·하늘색 Lv(Lv 글자는 원래 하늘색이라 더 바꾸지 않음). 지난 단계 흐림 + ✓ 그대로.",
-  "capture_note": "--demo=detail --detailweapon=bow --emast=8 --skillpage=w_rapid / w_shot, Lv별 효과 칸만 잘라 냄. 창 = 게임 3배. 전 = bb34613e(배움·지금 있음), 후 = a4675bf3. 캡처 코드는 커밋 안 함."
+  "capture_note": "--demo=detail --detailweapon=bow --emast=8 --skillpage=w_rapid / w_shot, Lv별 효과 칸만 잘라 냄. 창 = 게임 3배. 전 = bb34613e(배움·지금 있음), 후 = a4675bf3. 캡처 코드는 커밋 안 함.",
+  "decision": "적용 (12/16) — 합치기·설치 기다림"
 }
