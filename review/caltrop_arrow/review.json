@@ -1,43 +1,44 @@
 {
- "title": "궁수 마름쇠 화살 — 적 1칸 앞 땅에 마름쇠를 깔아 밟은 적을 느리게",
- "status": "검수 대기",
- "branch": "claude/caltrop-arrow-2f73ae (cdd96d72)",
- "tags": [
-  "스킬"
- ],
- "topic": "새 스킬·스킬 고침",
- "short": "마름쇠 화살",
- "ask": "마름쇠가 적 1칸 앞 땅에 깔리고, 밟은 적이 느려지는지 → 적용 / 고칠 점",
- "no": 503,
- "updated": "2026-12-16",
- "view_scale": 1,
- "scale": 3,
- "capture_note": "실제 사냥: --portrait --bounty=troll --skiproute --mercgod --solo=bow --emast=30 --nopop --alllv=1 --loadout=w_caltrop,!ult:bow (화면 240×100을 3배, 캡처 스크립트는 커밋 안 함) · 보통 싸움 확인 --bounty=troll --skiproute --fast --mercgod --alllv=1|5 --loadout=w_caltrop --trace (headless)",
- "desc": "12/16 노트 jobsk_bow '마름쇠 화살 (새)'. 궁수가 쏘기 자세로 마름쇠 묶음을 단 화살을 쏨 → 맨 앞 땅 위 적의 1칸 앞(궁수 쪽) 땅에 포물선으로 꽂힘 → 묶음이 풀려 마름쇠가 튀어 오르며 둘레에 흩어짐(계단식 3장) → 꽂힌 화살과 마름쇠가 남음 → 끝날 때 두 장에 걸쳐 흐려지며 사라짐. 밟은 땅 위 적: 기존 둔화(이동·공격 −40%, 화살비 Lv5와 같은 파란 표시) + 작은 피해(서 있으면 1초마다), 나간 뒤 둔화 1.5초 남음. 나는 적(떠 있는 동안)은 안 걸리고 노리지도 않음. 수치 임시: 피해 위력 ×0.4(Lv2 0.5) · 5초(Lv3 7초) · 쿨 10초(Lv4 8초) · 범위 둘레 1칸(Lv5 1.5칸) · 사거리 180. 여는 규칙·입수 방법은 없음 — 지금은 테스트 '스킬 Lv 일괄'로만 씀. 새 파일 main/caltrop_arrow.gd, 투사체 그림 caltrop_arrow, 아이콘 추가",
- "items": [
-  {
-   "name": "① 쏘는 순간",
-   "after": "01_shot.png",
-   "scale": 3,
-   "view_scale": 1,
-   "status": "검수 대기",
-   "desc": "궁수 머리 위 마름쇠 화살 아이콘, 촉 뒤에 회색 마름쇠 뭉치를 묶은 화살이 앞 적(트롤 새끼) 쪽 땅으로 날아감"
-  },
-  {
-   "name": "② 깔린 마름쇠",
-   "after": "02_spread.png",
-   "scale": 3,
-   "view_scale": 1,
-   "status": "검수 대기",
-   "desc": "땅에 비스듬히 꽂힌 화살과 둘레에 흩어진 마름쇠(가시 하나가 위로). 트롤이 밟고 지나가 느려짐(얼굴 옆 파란 표시)"
-  },
-  {
-   "name": "③ 밟고 느려진 적",
-   "after": "03_slowed.png",
-   "scale": 3,
-   "view_scale": 1,
-   "status": "검수 대기",
-   "desc": "마름쇠 위에 선 트롤 새끼 둘: 파란 둔화 표시 + 작은 피해 '5'"
-  }
- ]
+  "title": "궁수 마름쇠 화살 — 적 1칸 앞 땅에 마름쇠를 깔아 밟은 적을 느리게",
+  "status": "검수 완료",
+  "branch": "claude/caltrop-arrow-2f73ae (cdd96d72)",
+  "tags": [
+    "스킬"
+  ],
+  "topic": "새 스킬·스킬 고침",
+  "short": "마름쇠 화살",
+  "ask": "마름쇠가 적 1칸 앞 땅에 깔리고, 밟은 적이 느려지는지 → 적용 / 고칠 점",
+  "no": 503,
+  "updated": "2026-12-16",
+  "view_scale": 1,
+  "scale": 3,
+  "capture_note": "실제 사냥: --portrait --bounty=troll --skiproute --mercgod --solo=bow --emast=30 --nopop --alllv=1 --loadout=w_caltrop,!ult:bow (화면 240×100을 3배, 캡처 스크립트는 커밋 안 함) · 보통 싸움 확인 --bounty=troll --skiproute --fast --mercgod --alllv=1|5 --loadout=w_caltrop --trace (headless)",
+  "desc": "12/16 노트 jobsk_bow '마름쇠 화살 (새)'. 궁수가 쏘기 자세로 마름쇠 묶음을 단 화살을 쏨 → 맨 앞 땅 위 적의 1칸 앞(궁수 쪽) 땅에 포물선으로 꽂힘 → 묶음이 풀려 마름쇠가 튀어 오르며 둘레에 흩어짐(계단식 3장) → 꽂힌 화살과 마름쇠가 남음 → 끝날 때 두 장에 걸쳐 흐려지며 사라짐. 밟은 땅 위 적: 기존 둔화(이동·공격 −40%, 화살비 Lv5와 같은 파란 표시) + 작은 피해(서 있으면 1초마다), 나간 뒤 둔화 1.5초 남음. 나는 적(떠 있는 동안)은 안 걸리고 노리지도 않음. 수치 임시: 피해 위력 ×0.4(Lv2 0.5) · 5초(Lv3 7초) · 쿨 10초(Lv4 8초) · 범위 둘레 1칸(Lv5 1.5칸) · 사거리 180. 여는 규칙·입수 방법은 없음 — 지금은 테스트 '스킬 Lv 일괄'로만 씀. 새 파일 main/caltrop_arrow.gd, 투사체 그림 caltrop_arrow, 아이콘 추가",
+  "items": [
+    {
+      "name": "① 쏘는 순간",
+      "after": "01_shot.png",
+      "scale": 3,
+      "view_scale": 1,
+      "status": "검수 완료",
+      "desc": "궁수 머리 위 마름쇠 화살 아이콘, 촉 뒤에 회색 마름쇠 뭉치를 묶은 화살이 앞 적(트롤 새끼) 쪽 땅으로 날아감"
+    },
+    {
+      "name": "② 깔린 마름쇠",
+      "after": "02_spread.png",
+      "scale": 3,
+      "view_scale": 1,
+      "status": "검수 완료",
+      "desc": "땅에 비스듬히 꽂힌 화살과 둘레에 흩어진 마름쇠(가시 하나가 위로). 트롤이 밟고 지나가 느려짐(얼굴 옆 파란 표시)"
+    },
+    {
+      "name": "③ 밟고 느려진 적",
+      "after": "03_slowed.png",
+      "scale": 3,
+      "view_scale": 1,
+      "status": "검수 완료",
+      "desc": "마름쇠 위에 선 트롤 새끼 둘: 파란 둔화 표시 + 작은 피해 '5'"
+    }
+  ],
+  "decision": "적용 결정 (12/16) — 합치기 기다림"
 }
