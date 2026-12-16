@@ -1,30 +1,31 @@
 {
- "title": "마법사 덤 — 위장술",
- "status": "검수 대기",
- "branch": "claude/doppel-slime (2b9561aa)",
- "tags": [
-  "스킬"
- ],
- "topic": "마법사",
- "short": "위장술",
- "ask": "위장한 마법사가 몬스터로 보이고 적이 다른 용병을 노리는지",
- "updated": "2026-12-16",
- "view_scale": 1,
- "desc": "마법사 덤 스킬 (자신). 입수 = 도플갱어 슬라임 1마리 잡기 (문턱 없음). 그 싸움의 적 몬스터 하나(일반 먼저, 없으면 보스)의 모습으로 최대 10초 — 몬스터의 평소 공격·기술 대상 고르기에서 빠짐 (모두 위장 중이면 그대로). 마법이 터져 피해를 주면 '위장 풀림'(캐스팅 시작으론 안 풀림 → 메테오 3초 영창도 위장한 채). 쿨 24→16초 임시. 범위: 점프 착지처럼 전원을 바로 도는 일부 공격은 위장해도 맞음.",
- "capture_note": "실제 사냥: open -g -n -a Godot --args --path <worktree> --position 4000,4000 --fixed-fps 60 -s side-session-notes/doppel_cap.gd -- --portrait --bounty=wolf_rider --skiproute --fast --mercgod --alllv=1 --weapons=big_shield,greatsword,bow,mage_staff --loadout=w_disguise,w_meteor --mode=disguise (위장하면 1배, 늑대 탄 고블린 체력 20배). 한 칸 = 360×640 화면에서 잘라 2배.",
- "items": [
-  {
-   "name": "① 위장 전",
-   "after": "before.png",
-   "status": "검수 대기",
-   "desc": "맨 왼쪽 둘 중 오른쪽이 마법사 (메테오 영창). 적은 앞줄과 싸움"
-  },
-  {
-   "name": "② 위장 중 — 몬스터 모습, 적은 다른 용병을 노림",
-   "after": "during.png",
-   "status": "검수 대기",
-   "desc": "맨 왼쪽 늑대 탄 고블린(오른쪽을 봄)이 위장한 마법사 (곁 무리가 다 쓰러져 보스 모습을 빌림). 진짜 늑대 탄 고블린은 맨 앞 방패전사를 침"
-  }
- ],
- "no": 538
+  "title": "마법사 덤 — 위장술",
+  "status": "검수 완료",
+  "branch": "claude/doppel-slime (2b9561aa)",
+  "tags": [
+    "스킬"
+  ],
+  "topic": "마법사",
+  "short": "위장술",
+  "ask": "위장한 마법사가 몬스터로 보이고 적이 다른 용병을 노리는지",
+  "updated": "2026-12-16",
+  "view_scale": 1,
+  "desc": "마법사 덤 스킬 (자신). 입수 = 도플갱어 슬라임 1마리 잡기 (문턱 없음). 그 싸움의 적 몬스터 하나(일반 먼저, 없으면 보스)의 모습으로 최대 10초 — 몬스터의 평소 공격·기술 대상 고르기에서 빠짐 (모두 위장 중이면 그대로). 마법이 터져 피해를 주면 '위장 풀림'(캐스팅 시작으론 안 풀림 → 메테오 3초 영창도 위장한 채). 쿨 24→16초 임시. 범위: 점프 착지처럼 전원을 바로 도는 일부 공격은 위장해도 맞음.",
+  "capture_note": "실제 사냥: open -g -n -a Godot --args --path <worktree> --position 4000,4000 --fixed-fps 60 -s side-session-notes/doppel_cap.gd -- --portrait --bounty=wolf_rider --skiproute --fast --mercgod --alllv=1 --weapons=big_shield,greatsword,bow,mage_staff --loadout=w_disguise,w_meteor --mode=disguise (위장하면 1배, 늑대 탄 고블린 체력 20배). 한 칸 = 360×640 화면에서 잘라 2배.",
+  "items": [
+    {
+      "name": "① 위장 전",
+      "after": "before.png",
+      "status": "검수 완료",
+      "desc": "맨 왼쪽 둘 중 오른쪽이 마법사 (메테오 영창). 적은 앞줄과 싸움"
+    },
+    {
+      "name": "② 위장 중 — 몬스터 모습, 적은 다른 용병을 노림",
+      "after": "during.png",
+      "status": "검수 완료",
+      "desc": "맨 왼쪽 늑대 탄 고블린(오른쪽을 봄)이 위장한 마법사 (곁 무리가 다 쓰러져 보스 모습을 빌림). 진짜 늑대 탄 고블린은 맨 앞 방패전사를 침"
+    }
+  ],
+  "no": 538,
+  "decision": "적용 결정 (12/16) — 합치기 기다림"
 }
