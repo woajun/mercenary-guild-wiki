@@ -1,6 +1,6 @@
 {
  "title": "굴 앞 판: 되돌아가기 단추 없앰 → [들어가기] [지도]",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/gate-no-return",
  "view_scale": 1,
  "tags": [
@@ -19,8 +19,9 @@
    "after": "after_1.png",
    "desc": "게임 2배 화면을 0.48로 줄임",
    "scale": 0.96,
-   "status": "수정 중"
+   "status": "검수 완료"
   }
  ],
- "no": 552
+ "no": 552,
+ "decision": "적용 결정 (12/17) — [다른 곳으로] 고친 뒤 바로 설치 (다시 검수 없음)"
 }
