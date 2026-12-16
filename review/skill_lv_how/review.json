@@ -1,27 +1,27 @@
 {
   "title": "스킬 정보 — Lv마다 오르는 방법 (쓴 횟수·피해)",
-  "status": "수정 중",
-  "branch": "claude/skill-lv-how (606b96db, claude/skill-page-gap 3cdba94e 위)",
-  "ask": "Lv별 효과 줄마다 그 Lv에 오르는 방법이 작고 흐린 줄로 보이나 (속사 = 쓴 횟수·피해, 쏘기 = 궁술 Lv)",
+  "status": "검수 대기",
+  "branch": "claude/skill-lv-how (bb34613e, claude/skill-page-gap 3cdba94e 위)",
+  "ask": "Lv별 효과 줄마다 그 Lv에 오르는 방법이 작고 흐린 한 줄 문장으로 읽히나 (속사 '속사 25번 · 피해 450', 쏘기 '궁술 Lv 5')",
   "items": [
     {
       "name": "속사 Lv별 효과: 전(왼쪽) · 후(오른쪽)",
       "after": "rapid.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "수정 중",
-      "desc": "Lv2 쓴 횟수 10 · 피해 200 / Lv3 25 · 450 / Lv4 50 · 1,050 / MAX 90 · 2,150 (Lv1 배움)."
+      "status": "검수 대기",
+      "desc": "Lv2 '속사 10번 · 피해 200' / Lv3 '속사 25번 · 피해 450' / Lv4 '속사 50번 · 피해 1,050' / MAX '속사 90번 · 피해 2,150' (Lv1 배움)."
     },
     {
       "name": "쏘기(기본기) Lv별 효과: 전(왼쪽) · 후(오른쪽)",
       "after": "shot.png",
       "scale": 3,
       "view_scale": 1,
-      "status": "수정 중",
-      "desc": "숙련을 따라 오름: Lv2 궁술 Lv 5 / Lv3 10 / Lv4 15 / MAX 20 (Lv1 배움, 지난 Lv1은 흐림)."
+      "status": "검수 대기",
+      "desc": "숙련을 따라 오름: Lv2 '궁술 Lv 5' / Lv3 '궁술 Lv 10' / Lv4 '궁술 Lv 15' / MAX '궁술 Lv 20' (Lv1 배움, 지난 Lv1은 흐림)."
     }
   ],
   "no": 491,
-  "desc": "Lv별 효과 줄마다 셋째 줄 '오름 · …' (효과 글·숫자보다 작고 흐리게): Lv1 = '배움'(배우는 법 칸에 있음) · 보통 스킬(다른 직업 스킬도) = 그 Lv까지 쓴 횟수·양(growth_e use_need·dmg_need, 양 단어 amount_word — 쓴 횟수만 세는 스킬은 횟수만) · 기본기 = 그 숙련 Lv(BASIC_AT, '궁술 Lv 5') · 섞는 스킬 = 앞 스킬 Lv('속사 Lv 2'). 이미 지난 Lv은 지금처럼 줄 전체가 흐림.",
+  "desc": "Lv별 효과 줄마다 셋째 줄(효과 글·숫자보다 작고 흐리게, 머리말 없음): Lv1 = '배움'(배우는 법 칸에 있음) · 보통 스킬(다른 직업 스킬도) = '스킬 이름 + 그 Lv까지 쓴 횟수 · 양'('속사 25번 · 피해 450', growth_e use_need·dmg_need·amount_word — 쓴 횟수만 세는 스킬은 '방패벽 30번') · 기본기 = 그 숙련 Lv('궁술 Lv 5', BASIC_AT) · 섞는 스킬 = 앞 스킬 Lv('정조준 Lv 2'). 이미 지난 Lv은 지금처럼 줄 전체가 흐림.",
   "capture_note": "--demo=detail --detailweapon=bow --emast=8 --skillpage=w_rapid / w_shot, Lv별 효과 칸만 잘라 냄. 창 = 게임 3배. 전 = claude/skill-page-gap 3cdba94e. 캡처 코드는 커밋 안 함."
 }
