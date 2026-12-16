@@ -1,6 +1,6 @@
 {
  "title": "무기로 직업 바꿈 ② 시험용 불꽃 활 — 불 속성 스킬",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/weapon-job (f3d83efe · 68ab0b86, main ae231f5d 위 · 시작 전 태그 stable-1217)",
  "tags": [
   "스킬",
@@ -20,7 +20,7 @@
    "after": "01_vault.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "여관 금고 칸에 불꽃 활(활 그림 불색 + 작은 불꽃) · '궁수 무기 · 불 속성 · 용병 정보 [무기 바꾸기]에서 끼움'."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_page_rapid.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "아이콘 불색 + 귀퉁이 불꽃, 태그 아래 '불 속성 (불꽃 활)' 한 줄. 이름·수치는 그대로."
   },
   {
@@ -36,7 +36,7 @@
    "after": "03_fight.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "오른쪽 궁수(보리)가 불꽃 활 속사 — 촉에 불꽃 붙은 화살 · 머리 위 불색 속사 아이콘 · 카드의 쏘기·속사 버튼도 불색. 맞은 트롤·늑대에 화상."
   }
  ]
