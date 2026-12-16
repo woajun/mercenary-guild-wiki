@@ -1,6 +1,6 @@
 {
  "title": "무기로 직업 바꿈 ① 둘째 직업 없앰 · 무기 칸",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/weapon-job (f3d83efe · 68ab0b86, main ae231f5d 위 · 시작 전 태그 stable-1217)",
  "tags": [
   "성장",
@@ -20,7 +20,7 @@
    "after": "01_detail_before.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "방패전사 방패술 Lv 12: 체력 아래 무기 칸 '무기 · 거대방패 / 방패전사로 싸움 · 기본 무기' [바꾸기]. 맨 아래 큰 둘째 직업 버튼은 없어짐."
   },
   {
@@ -28,7 +28,7 @@
    "after": "02_pick.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "기본 무기(든 것) + 금고의 불꽃 활 '궁수로 싸움 · 궁술 Lv 1 · 경험치 ×1.5' [끼우기]."
   },
   {
@@ -36,8 +36,9 @@
    "after": "03_detail_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "직업 줄이 '궁수 · 궁술 Lv 1'로, 무기 칸 '불꽃 활 / 궁수로 싸움 · 원래 방패전사 Lv 12', 스킬 칸·배울 스킬이 궁수 것(기본기 쏘기, 불색 아이콘). 체력 136→138 (원래 방패술 체력 그대로 + 궁술 몫)."
   }
- ]
+ ],
+ "decision": "적용 결정 (12/17) — #560 검수 뒤 같이 합침 (한 브랜치 claude/weapon-job)"
 }
