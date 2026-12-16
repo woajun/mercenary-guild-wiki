@@ -1,0 +1,24 @@
+{
+ "title": "이븐숲 보스 — 거대 뿔토끼",
+ "status": "검수 대기",
+ "branch": "claude/giant-rabbit (2cbbf7a9)",
+ "tags": [
+  "몬스터"
+ ],
+ "topic": "보스·띠",
+ "short": "거대 뿔토끼",
+ "ask": "거대 뿔토끼가 용병보다 확실히 커 보이는지",
+ "updated": "2026-12-16",
+ "view_scale": 1,
+ "desc": "이름: '우두머리 뿔토끼' → '거대 뿔토끼' (수배지·도감·지도·결과·'발견!' 글 모두, id chief_0_0 그대로). 몸 3배: 싸움 그림 = 지금(우두머리 1.35배)의 3배, 보스 그림(도감·지도·갈림길·승급·결과)도 같은 배율로 칸에 맞춤. 세기: 체력 36 → 100 · 공격 2.64 → 15 (곁 무리 2마리·현상금 26은 그대로). 뿔토끼 체력 18 → 20: 바꾼 곳은 bounty_data chief_0_0 pack 한 곳 — 가는 길 무리·다른 칸의 뿔토끼도 모두 이 값을 읽음.",
+ "capture_note": "실제 사냥: open -g -n -a Godot --args --path <worktree> --position 4000,4000 --fixed-fps 60 -s side-session-notes/doppel_cap.gd -- --portrait --bounty=chief_0_0 --fast --mercgod --mode=giant (보스가 나오면 1배, 체력 30배). 싸움이 붙은 0.1초 뒤, 360×640 화면에서 잘라 2배.",
+ "items": [
+  {
+   "name": "① 싸움 — 크기 비교",
+   "after": "fight.png",
+   "status": "검수 대기",
+   "desc": "왼쪽 용병 넷 · 가운데 보통 뿔토끼 둘 · 오른쪽 거대 뿔토끼 (기습 직후)"
+  }
+ ],
+ "no": 542
+}
