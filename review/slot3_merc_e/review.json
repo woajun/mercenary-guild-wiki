@@ -1,9 +1,10 @@
 {
-  "title": "출전 3칸째 = 첫 용병 E · 4칸째 = 용병단 E (용병단 랭크 정해지면)",
-  "status": "수정 중",
-  "branch": "claude/slot3-merc-e",
-  "ask": "",
-  "items": [],
-  "no": 496,
-  "later": true
+ "title": "출전 3칸째 = 첫 용병 E · 4칸째 = 용병단 E (용병단 랭크 정해지면)",
+ "status": "검수 완료",
+ "branch": "claude/slot3-merc-e",
+ "ask": "",
+ "items": [],
+ "no": 496,
+ "later": true,
+ "decision": "폐기 (12/17) — 지난 얘기"
 }
