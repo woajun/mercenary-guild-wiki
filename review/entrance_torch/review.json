@@ -29,5 +29,5 @@
  "view_scale": 1,
  "desc": "사용자 결정 #616 (12/18): 어두운 굴에 들어갈 때마다 맨 앞 용병이 입구 벽 횃불을 뽑아 듦 — 30초 · 5칸, 마지막 5초 깜빡임(3칸) · 꺼져 갈 때 처음 한 번 안내 · 처음 주던 횃불 한 개 없앰. 새 파일 main/entrance_torch.gd · 벽 그림 TorchArt.wall. 저장: torch_gifts 없앰, torch_tip(안내 봄) 더함.",
  "capture_note": "--dungeon=goblin_cave --mercgod --portrait (창, 화면 밖) — 안내 그림은 --allscrolls로 소모품 칸이 보이게. 뽑기 ① 장면은 캡처에서만 벽에 꽂힌 채 잠깐 잡아 둠(실제는 0.15초). headless --dungeon=goblin_cave --fast --mercgod: 입구 횃불 → 안내 → 다 탐 확인.",
- "decision": "적용 결정 (12/18) — 합치기 기다림"
+ "decision": "적용 (12/18) — 설치 v0.1.278"
 }
