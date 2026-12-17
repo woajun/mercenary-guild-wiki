@@ -1,12 +1,19 @@
 {
  "title": "전멸해도 구직자 바뀜",
- "status": "수정 중",
- "branch": "claude/wipe-new-guests (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/wipe-new-guests",
+ "ask": "전멸 뒤 구직자가 새로 바뀌는 게 맞는가",
+ "items": [
+  {
+   "name": "전멸(길드 구조대로 귀환)하면 같은 마을로 돌아와도 길드 구직자를 새로 뽑음 — 클리어 귀환과 같게 · 후퇴·보스 못 잡은 귀환·껐다 켜기는 지금처럼 그대로(머무는 곳이 바뀌었을 때만 그곳 손님)",
+   "status": "검수 대기",
+   "desc": "battle_flow._new_guests에 전멸 결과를 더함. 트롤 수배지에서 전멸 → 같은 시작 마을(v_human)로 돌아옴 → 구직자 새로 뽑힘을 로그로 확인"
+  }
+ ],
  "tags": [
   "영입"
  ],
  "replaced": [],
- "no": 631
+ "no": 631,
+ "desc": "사용자 12/18. 최신 main(v0.1.285) 위 claude/wipe-new-guests c3d745d8"
 }
