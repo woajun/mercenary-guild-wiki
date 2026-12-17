@@ -1,7 +1,7 @@
 {
  "title": "시작 지도 — 길드가 알려 준 근처 보스 밝혀 두기",
  "status": "검수 대기",
- "branch": "claude/guild-known-bosses (44078f1a, main v0.1.262 b21b848e 위)",
+ "branch": "claude/guild-known-bosses (697eb9a8, main v0.1.262 b21b848e 위)",
  "ask": "튜토리얼 끝 지도에 근처 F 보스(이븐숲·고블린 덤불·엘더숲)가 이름·그림으로 보이고, 첫 줄 '길드가 알려 준 근처 현상금 — 골라서 출발하세요'가 뜨는지",
  "items": [
   {
