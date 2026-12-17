@@ -1,8 +1,26 @@
 {
- "title": "스킬북 숨김 (지우지 않고 스위치로 끔)",
- "status": "수정 중",
- "branch": "claude/skillbook-hide (만드는 중)",
- "ask": "",
- "items": [],
- "no": 599
+  "title": "스킬북 숨김 — 스위치 하나로 끔",
+  "status": "검수 대기",
+  "branch": "claude/skillbook-hide",
+  "no": "",
+  "ask": "상자·보스 대신 보상이 괜찮은가",
+  "desc": "사용자 12/17. main 위 claude/skillbook-hide 6537a9fb. 그림 없음(글만).",
+  "items": [
+    {
+      "name": "스위치 한 곳: MainSkillBook.ENABLED = false (scripts/main/skill_book.gd) — true로 바꾸면 그대로 되살아남. 코드·데이터(boss_book_data·skill_book·e_reward) 지우지 않음",
+      "status": "검수 대기"
+    },
+    {
+      "name": "대신 보상: 상자 = 골드만(지금도 늘 나오던 골드, 빈 상자 아님) · 보스 = 지금 '스킬북 안 나올 때' 몫 그대로(결정 하나 + 부산물 '○○의 가죽')",
+      "status": "검수 대기"
+    },
+    {
+      "name": "안 보임: 금고의 스킬북 칸·[읽기](칸 수에도 안 셈) · 스킬 화면 '스킬북은 입수 방법을 건너뜀' 글",
+      "status": "검수 대기"
+    },
+    {
+      "name": "이미 가진 책은 저장(금고)에 그대로 남고 안 보임 — 스위치를 켜면 다시 보임",
+      "status": "검수 대기"
+    }
+  ]
 }
