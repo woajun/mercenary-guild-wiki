@@ -1,8 +1,9 @@
 {
  "title": "드워프 여성 검사 — 걸을 때 칼 안 보임",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/dwarf-sword-walk (만드는 중)",
  "ask": "",
  "items": [],
- "no": 597
+ "no": 597,
+ "decision": "폐기 (12/18 사용자)"
 }
