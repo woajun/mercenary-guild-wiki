@@ -1,8 +1,15 @@
 {
- "title": "업고 후퇴 — 쓰러진 동료를 업고·끌고 전장을 떠남",
+ "title": "업고 귀환",
  "status": "수정 중",
- "branch": "claude/carry-home (만드는 중)",
+ "branch": "claude/carry-home",
+ "tags": [
+  "연출"
+ ],
+ "topic": "귀환",
+ "short": "업고 귀환",
  "ask": "",
- "items": [],
- "no": 575
+ "no": 583,
+ "updated": "2026-12-17",
+ "view_scale": 1,
+ "items": []
 }
