@@ -1,6 +1,6 @@
 {
  "title": "업고 후퇴 — 쓰러진 동료를 데리고 전장을 떠남",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/carry-home (6797f15d · b375ccdf, main c7ac9e8d 위)",
  "tags": [
   "연출",
@@ -20,7 +20,7 @@
    "after": "01_pose_strip.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "왼쪽부터 방패전사·검사·망치전사·암살자·궁수·마법사·사제가 하나를 어깨에 메고 둘을 끔. 위 줄·아래 줄 = 걷기 두 장 (윗몸 흔들림)."
   },
   {
@@ -28,8 +28,9 @@
    "after": "02_alone_three.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "숲 트롤 사냥에서 셋이 쓰러지고 검사 혼자 남음 → [마을로] 걷기: 하나는 어깨에, 둘은 끌고 왼쪽으로 느리게 나감."
   }
- ]
+ ],
+ "decision": "적용 결정 (12/17) — 합치기 기다림"
 }
