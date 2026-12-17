@@ -1,14 +1,29 @@
 {
  "title": "버그: 스킬 상세 [자동][멈춤][수동]이 폰 위쪽에 가려짐",
  "status": "수정 중",
- "branch": "claude/skill-hand-safe (만드는 중)",
- "ask": "",
- "items": [],
+ "branch": "claude/skill-hand-safe (63fa1717, main 3eb0d6f2 v0.1.271 위)",
+ "ask": "스킬 상세 맨 위 줄을 노치 아래로 내렸어요, 이대로 적용할까요?",
+ "items": [
+  {
+   "name": "① 전 / 후 (노치 자리 붉은 띠)",
+   "after": "01_before_after.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "수정 중",
+   "desc": "전: 줄이 노치 안에 걸림 · 후: 노치 바로 아래."
+  }
+ ],
  "tags": [
   "스킬",
   "UI",
   "버그"
  ],
  "replaced": [],
- "no": 608
+ "no": 608,
+ "topic": "스킬",
+ "short": "스킬 상세 노치",
+ "updated": "2026-12-17",
+ "view_scale": 1,
+ "capture_note": "실제 사냥 --portrait --bounty=troll --skiproute --mercgod --safe=36,26 (아이폰 노치 높이 흉내), 싸움 중 스킬 칸 누름 → 스킬 상세. 붉은 띠 = 노치·상태 줄 자리, 왼쪽 = 전(main) · 오른쪽 = 후 (캡처 스크립트는 커밋 안 함)",
+ "desc": "원인: 스킬 상세 화면만 맨 위 줄을 화면 끝에서 8px에 놓고 안전 영역(main.safe_top)을 안 봄. 고침: [← 돌아가기]·[자동][멈춤][수동] 줄과 그 아래 스크롤 시작을 safe_top만큼 내림. 같은 화면 위쪽은 이 줄 하나뿐."
 }
