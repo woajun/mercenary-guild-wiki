@@ -1,0 +1,14 @@
+{
+ "title": "버그: 스킬 상세 [자동][멈춤][수동]이 폰 위쪽에 가려짐",
+ "status": "수정 중",
+ "branch": "claude/skill-hand-safe (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "스킬",
+  "UI",
+  "버그"
+ ],
+ "replaced": [],
+ "no": 608
+}
