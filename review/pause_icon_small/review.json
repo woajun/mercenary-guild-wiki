@@ -1,12 +1,22 @@
 {
  "title": "하늘의 큰 II 멈춤 표시",
- "status": "수정 중",
- "branch": "claude/pause-icon-small (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/pause-icon-small",
+ "ask": "멈췄을 때 왼쪽 위 지명 줄 옆 작은 '❚❚ 멈춤'으로 멈춘 걸 알 수 있고 장면은 안 가리나",
+ "items": [
+  {
+   "status": "검수 대기",
+   "branch": "claude/pause-icon-small",
+   "name": "싸움 중 멈춤 (위: 고치기 전 · 아래: 고친 뒤)",
+   "before": "pause_before.png",
+   "after": "pause_after.png",
+   "desc": "고치기 전: 하늘 가운데 큰 ❚❚ · 고친 뒤: 지명 줄 옆 작은 '❚❚ 멈춤', 하늘은 비어 있음 (360×300, 실제 화면 크기)"
+  }
+ ],
  "tags": [
   "UI"
  ],
  "replaced": [],
- "no": 691
+ "no": 691,
+ "desc": "실제 게임 화면 · 이븐숲 출전(--explore=even_wood, 용병 안 죽음, 저장 안 함), 싸움이 붙자 II를 누른 순간 · 옛: 전투 띠 하늘 가운데 큰 반투명 막대 둘(20×44) · 새: 왼쪽 위 지명 줄('숲 입구 초입 ● ● ○') 바로 오른쪽에 작은 '❚❚ 멈춤' 칩(어두운 반투명 바탕) — 지명 줄이 없는 화면(수배지 바로 사냥 등)에선 그 줄 자리(왼쪽 위) · ▶·[후퇴] 버튼은 그대로 · claude/pause-icon-small ddc23f4c"
 }
