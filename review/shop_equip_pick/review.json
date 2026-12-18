@@ -1,0 +1,13 @@
+{
+ "title": "가게 맡기기 — 얼굴 누르면 소모품 고르기 판",
+ "status": "수정 중",
+ "branch": "claude/shop-equip-pick (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "소모품",
+  "UI"
+ ],
+ "replaced": [],
+ "no": 660
+}
