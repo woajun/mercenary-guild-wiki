@@ -1,0 +1,12 @@
+{
+ "title": "'끌어서 자리 바꾸기' 도움말 없앰",
+ "status": "수정 중",
+ "branch": "claude/no-drag-hint (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI"
+ ],
+ "replaced": [],
+ "no": 653
+}
