@@ -1,0 +1,13 @@
+{
+ "title": "전투 카드 스킬 → 스킬 정보에서 스킬 바꾸기 (싸우지 않을 때만)",
+ "status": "수정 중",
+ "branch": "claude/skill-swap-battle (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "스킬"
+ ],
+ "replaced": [],
+ "no": 674
+}
