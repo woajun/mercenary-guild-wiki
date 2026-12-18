@@ -1,12 +1,28 @@
 {
  "title": "아래 주머니 버튼 두 줄 겹침",
- "status": "수정 중",
- "branch": "claude/pouch-text-overlap (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/pouch-text-overlap",
+ "ask": "사냥 중 아래 주머니 버튼의 '부산물 366G' / '아이템 0' 두 줄이 붙지 않고 또렷하게 떨어져 보이는지",
+ "items": [
+  {
+   "name": "① 주머니 버튼",
+   "before": "before.png",
+   "after": "after.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "전: 두 줄 사이 줄 간격 -2라 윗줄 받침과 아랫줄 글자가 붙음. 후: 줄 간격 3 — 글 크기(10)·자리·버튼 크기(92×52) 그대로, 두 줄 묶음은 버튼 높이 가운데."
+  }
+ ],
  "tags": [
   "UI"
  ],
  "replaced": [],
- "no": 689
+ "no": 689,
+ "topic": "UI",
+ "short": "주머니 버튼 두 줄",
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "desc": "12/19 사용자 전투 캡처 — 사냥 중 아래 줄 지도 옆 주머니 버튼(hud._build_pouch_btn)의 '부산물 nG' / '아이템 n' 두 줄이 붙어 겹침. 줄 간격만 -2 → 3 (두 줄 높이 20 → 25px, 버튼 52px 안). 고친 파일 main/hud.gd 한 줄.",
+ "capture_note": "--bounty=troll --fast --mercgod --portrait (창, 화면 밖 · 저장 안 씀). 캡처 스크립트가 주머니 값을 366G로 맞춤. 그림 = 720×1280 화면의 버튼 둘레 260×120 (화면 2배 크기). headless: 시작 · --flowtest · --bounty=troll 오류 0."
 }
