@@ -1,12 +1,18 @@
 {
  "title": "입구 벽 횃불은 고블린 굴만",
- "status": "수정 중",
- "branch": "claude/wall-torch-goblin (만드는 중)",
- "ask": "",
+ "status": "검수 대기",
+ "branch": "claude/wall-torch-goblin",
+ "ask": "입구 벽 횃불(들어갈 때 뽑는 30초 횃불)을 고블린 굴에만 남기고, 여왕 거미굴·수정 동굴은 가져온 횃불·라이트로만 밝히는 게 괜찮은지",
  "items": [],
  "tags": [
   "어두운 굴"
  ],
  "replaced": [],
- "no": 685
+ "no": 685,
+ "topic": "어두운 굴",
+ "short": "벽 횃불은 고블린 굴만",
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "desc": "12/19 사용자 '응 고블린 굴에만 남겨'. 입구 벽 횃불(굴에 들어갈 때마다 맨 앞 용병이 벽에서 뽑아 드는 30초 횃불, 소모품 칸이 횃불로 바뀜)을 고블린 굴 던전에서만. 여왕 거미굴(숲길·보스)·수정 동굴엔 벽 횃불·뽑는 장면이 없고 가져온 횃불(소모품 칸)·라이트로만 밝힘 — 숲길에서 켜 둔 횃불은 굴 안에서 그대로 이어짐(남은 시간 그대로). 표 한 줄: DungeonData 고블린 굴 \"wall_torch\": true (다른 던전·칸은 없으면 없음 — 새 던전에 벽 횃불을 두려면 이 줄만). 바뀐 곳 main/entrance_torch.gd(has_wall)·data/dungeon_data.gd.",
+ "capture_note": "규칙 변경이라 그림 없음. headless(저장 안 씀): --dungeon=goblin_cave 입구 횃불 뽑음 1번 · --dungeon=crystal_cave 0번 · 시작 · --flowtest 오류 0. 여왕 거미굴 숲길은 DungeonData에 없어 벽 횃불 없음(같은 검사)."
 }
