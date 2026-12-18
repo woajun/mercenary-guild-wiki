@@ -1,0 +1,13 @@
+{
+ "title": "마차 도착 — 마을마다 그 마을 입구에서 내림",
+ "status": "수정 중",
+ "branch": "claude/wagon-arrive-town (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "마을",
+  "모션"
+ ],
+ "replaced": [],
+ "no": 671
+}
