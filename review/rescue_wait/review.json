@@ -1,20 +1,20 @@
 {
  "title": "구조대 — 용병 정보를 닫은 뒤에 뜸",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/rescue-wait",
  "ask": "용병 정보를 닫은 뒤에 구조대 판이 뜨는 게 맞는가",
  "items": [
   {
    "name": "① 용병 정보가 열린 채 전멸 → '사냥 실패'(구조대) 판이 뜨지 않고 기다림 (그 위 스킬 상세가 열려 있어도)",
    "after": "1_detail_open.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "scale": 2,
    "desc": "게임 2배. 그물 길 싸움 중 용병 정보를 열고 파티가 모두 쓰러진 뒤 5초 — 용병 정보 그대로, 구조대 판 없음"
   },
   {
    "name": "② 용병 정보를 닫아 전투 화면으로 돌아오면 그때 '사냥 실패' 판 + [구조대 부르기 ▶] — 전투 화면에서 전멸하면 지금 그대로",
    "after": "2_closed_rescue.png",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "scale": 2,
    "desc": "게임 2배. ①에서 [닫기] 뒤 0.7초"
   }
@@ -24,5 +24,6 @@
  ],
  "replaced": [],
  "no": 647,
- "desc": "사용자 12/18 버그. 최신 main(e86efd87) 위 claude/rescue-wait b01abbaa"
+ "desc": "사용자 12/18 버그. 최신 main(e86efd87) 위 claude/rescue-wait b01abbaa",
+ "decision": "적용 결정 (12/18) — 합치기 기다림"
 }
