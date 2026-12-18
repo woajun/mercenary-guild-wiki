@@ -1,12 +1,20 @@
 {
  "title": "'끌어서 자리 바꾸기' 도움말 없앰",
- "status": "수정 중",
- "branch": "claude/no-drag-hint (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/no-drag-hint (ca98a10a, main 15a0b395 v0.1.292 위)",
+ "ask": "홈 용병 카드 위 '끌어서 자리 바꾸기' 안내(손가락·글)를 없앨까요?",
+ "items": [
+  {
+   "name": "① 바뀐 것 (글)",
+   "text": "출전 용병이 처음 둘이 될 때 한 번 뜨던 안내 — 화면을 어둡게 덮고 손가락이 1번 카드를 옆 칸으로 두 번 끄는 장면 + '끌어서 자리 바꾸기' 글 — 를 없앰. 카드를 끌어 자리 바꾸기는 그대로. 같이 지운 것: 저장 키 drag_tip_seen(옛 저장에 남아 있어도 읽지 않음), main.drag_tip_seen, party_cards의 안내 코드(drag_tip_check·tip_tick), hud의 매 프레임 닫기 호출, 테스트(overkill_test·pouch_tap_test)의 안내 끄기 줄.",
+   "status": "검수 대기"
+  }
+ ],
  "tags": [
   "UI"
  ],
  "replaced": [],
- "no": 653
+ "no": 653,
+ "updated": "2026-12-18",
+ "desc": "용병 카드 위 '끌어서 자리 바꾸기' 도움말 레이어 삭제 — 기능(끌어 자리 바꾸기)은 그대로, 관련 저장 키·변수·테스트 줄 함께 지움. 그림 없음(없어진 것이라 글로만)."
 }
