@@ -25,5 +25,5 @@
  "replaced": [],
  "no": 647,
  "desc": "사용자 12/18 버그. 최신 main(e86efd87) 위 claude/rescue-wait b01abbaa",
- "decision": "적용 결정 (12/18) — 합치기 기다림"
+ "decision": "적용 (12/18) — 설치 v0.1.292"
 }

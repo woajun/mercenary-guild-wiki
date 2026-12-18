@@ -39,5 +39,5 @@
  "view_scale": 1,
  "capture_note": "실제 게임: ①② --portrait --bounty=wolf_rider --skiproute --mercgod --weapons=big_shield,bow,holy_book,big_shield 늑대 탄 고블린 사냥에서 낙마 0.1초·1.3초의 화면을 보스 둘레로 잘라 2배 · ③ --demo=codex 도감 상세 · --fullparty 방패전사 밀치기 스킬 상세 (1배). 캡처 스크립트는 커밋 안 함.",
  "desc": "늑대 탄 고블린에 약점 특성 '기수'(WeakTraitData rider). 넉백(넉백 스크롤 · 밀치기·방패 강타·방패 밀기 등 밀치는 스킬 모두 — combat._knockback)을 맞으면 낙마: 3초 땅에서 허우적, 받는 피해 ×1.5, 기수 공격 없음, 늑대 혼자 근처 용병 물기 → 다시 올라탐. 올라탄 뒤 4초(임시)는 다시 안 떨어짐. 도감 약점·특성 칩, 넉백 태그 스킬 상세 '넉백' 칩. 가게 추천 wolf_rider 슬로우 → 넉백 '늑대 위에서 균형을 잃기 쉬움'.",
- "decision": "적용 결정 (12/18) — 합치기 기다림"
+ "decision": "적용 (12/18) — 설치 v0.1.292"
 }
