@@ -1,0 +1,12 @@
+{
+ "title": "용병 카드 잠긴 스킬 칸 — 다음 하나만",
+ "status": "수정 중",
+ "branch": "claude/next-lock-only (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI"
+ ],
+ "replaced": [],
+ "no": 651
+}
