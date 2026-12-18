@@ -18,5 +18,5 @@
  "replaced": [],
  "no": 658,
  "desc": "사용자 12/18. claude/shop-trait-why(e6704902) 위 claude/shop-no-rank b14e53af. 가게: 그 곳 근처 보스 약점 스크롤 모두(weak_count 지움) · 보호막 처음부터 어디서나(SHIELD_AT 지움) · 체력 포션·스크롤 모든 등급 처음부터(TIER_AT 지움 — 비싼 값이 막음) · 흐린 '용병단 ○랭크부터' 줄과 그 코드 지움",
- "decision": "적용 결정 (12/18) — 합치기 기다림"
+ "decision": "적용 (12/18) — 설치 v0.1.296"
 }
