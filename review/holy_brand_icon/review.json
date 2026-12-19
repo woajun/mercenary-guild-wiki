@@ -1,6 +1,6 @@
 {
  "title": "빛의 낙인 아이콘: 칼이 한눈에 보이게",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/holy-brand-icon (84d75e24, main f3a65217 위)",
  "ask": "빛의 낙인 아이콘을 ② 빛살 시안(브랜치에 들어간 것)으로 할까요, ① 낙인 원 시안으로 할까요?",
  "items": [
@@ -9,7 +9,7 @@
    "after": "01_icons.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "왼쪽부터 main 지금 그림 · 시안 ① 낙인 원 · 시안 ② 빛살 (16×16을 8배로)."
   },
   {
@@ -17,7 +17,7 @@
    "after": "02_card_1.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "사제 넷, 칸 차례: 기본기(성광) · 빛의 낙인 · 빛의 기둥 · 치유의 빛 · 회복의 기도. 시안 ①은 바로 아래 빛의 기둥과 바닥 원이 겹쳐 보임."
   },
   {
@@ -25,7 +25,7 @@
    "after": "03_card_2.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "같은 칸, 시안 ②. 칸 글자가 Lv와 겹치는 건 이 브랜치가 main 위라서(겹침 고침은 skill_name_overlap 따로)."
   }
  ],
