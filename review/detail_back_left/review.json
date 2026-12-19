@@ -1,9 +1,27 @@
 {
  "title": "용병 정보 돌아가기를 왼쪽 위로 — 스킬 화면과 같은 자리",
- "status": "수정 중",
- "branch": "claude/detail-back-left (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/detail-back-left 0f59662d",
+ "ask": "용병 정보의 오른쪽 위 '닫기 ×'를 지우고, 스킬 상세와 같은 왼쪽 위 [← 돌아가기](같은 만들기 함수 ui_kit.back_btn)로 바꿨어요 — 자리·모양이 맞나요?",
+ "items": [
+  {
+   "name": "용병 정보 전/후",
+   "before": "db_before.png",
+   "after": "db_after.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "전: 왼쪽 위 '용병 정보' 글, 오른쪽 위 '닫기 ×'. 후: 왼쪽 위(노치 아래) [← 돌아가기] 96×34, 그 오른쪽에 '용병 정보'(싸우는 중엔 '일시정지 중'). 게임 화면 1배(360×640). 두 장은 시험 용병이 달라 얼굴·이름이 달라요."
+  },
+  {
+   "name": "스킬 상세 (같은 자리 비교)",
+   "after": "db_skill.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "스킬 상세의 [← 돌아가기] — 용병 정보 후와 같은 자리·크기·모양이에요(둘 다 ui_kit.back_btn)."
+  }
+ ],
  "tags": [
   "UI",
   "용병 정보"
