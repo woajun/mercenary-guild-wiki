@@ -1,0 +1,13 @@
+{
+ "title": "가게: 안 파는 등급의 보유 소모품 줄(여기서는 안 팔아요) 숨김",
+ "status": "수정 중",
+ "branch": "claude/shop-hide-unsold (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "가게"
+ ],
+ "replaced": [],
+ "no": 809
+}
