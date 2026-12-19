@@ -1,0 +1,13 @@
+{
+ "title": "버그: 정산 판 부산물 줄 이름 빠짐 ('의 전리품 ×2')",
+ "status": "수정 중",
+ "branch": "claude/settle-noname (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "결과"
+ ],
+ "replaced": [],
+ "no": 748
+}

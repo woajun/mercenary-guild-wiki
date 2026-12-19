@@ -1,0 +1,13 @@
+{
+ "title": "버그: 결과 화면에 사냥 안 한 보스(큰 슬라임)가 놓친 대상으로 뜸",
+ "status": "수정 중",
+ "branch": "claude/result-missed-target (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "결과"
+ ],
+ "replaced": [],
+ "no": 747
+}
