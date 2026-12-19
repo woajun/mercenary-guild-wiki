@@ -31,5 +31,5 @@
  "view_scale": 1,
  "desc": "12/20 사용자 '불꽃 활은 샐러맨더 같은 불 속성 몬스터 잡으면 가끔 나오는 아이템으로'.",
  "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g · --fresh --bounty=green_dragon --skiproute(저장 안 씀) --firebow=1(테스트: 늘 떨굼). headless --fresh·--flowtest·도감 상세 오류 0.",
- "decision": "적용 결정 (12/20) — 합치기 기다림"
+ "decision": "적용 (12/20) — 설치 v0.1.361"
 }
