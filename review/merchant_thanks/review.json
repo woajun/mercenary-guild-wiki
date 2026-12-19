@@ -1,13 +1,24 @@
 {
  "title": "떠돌이 상인: 샀으면 떠날 때 '고맙네!'",
- "status": "수정 중",
- "branch": "claude/merchant-thanks (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/merchant-thanks",
+ "ask": "떠돌이 상인이 떠날 때 하나라도 샀으면 머리 위에 작은 하트가 톡 튀어 올라 1.2초 — 이 정도면 괜찮은지",
+ "items": [
+  {
+   "name": "산 뒤 떠날 때 하트",
+   "after": "heart.png",
+   "status": "검수 대기",
+   "desc": "짐 메고 걸어가기 시작한 순간 머리 위 하트."
+  }
+ ],
  "tags": [
   "상인",
   "모션"
  ],
  "replaced": [],
- "no": 741
+ "no": 741,
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "desc": "12/19 사용자 '갈 때 샀으면 고맙네! 해 줄까?' → '아니면 아이콘으로 하트?' → 하트로. 짐을 다 메고 왼쪽으로 걸어가기 시작할 때, 이번 판에서 하나라도 샀으면 상인 머리 위('!'와 같은 자리)에 하트 1.2초 — 처음 0.3초 동안 4px 통 튀어 올랐다 내려앉음. 글 없음. 하트 모양은 환각 하트(StatusMarks.HEART) 빌림, 검은 테 + 붉은 분홍. 안 샀으면 지금 으쓱 그대로(하트 없음). main/road_merchant.gd(떠날 때 부름) · draw/merchant_art.gd(그림)만.",
+ "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g로 뒤에 · 저장 안 씀. --explore=even_wood --merchanttest(테스트가 섬광 두 장 산 뒤 떠남), 하트 뜬 지 0.15초. 왼쪽 화면 위쪽 · 오른쪽 상인 2배 확대. headless 같은 실행 오류 0 (fork_map_peek 끝날 때 오류는 원래 있던 것)."
 }
