@@ -1,13 +1,24 @@
 {
  "title": "떠돌이 상인 줄: '가방 n장' → '보유 n'",
- "status": "수정 중",
- "branch": "claude/merchant-have-text (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/merchant-have-text",
+ "ask": "떠돌이 상인 줄 아래 작은 글을 '가방 n장' 대신 '보유 n'(단위 없음)으로 — 괜찮은지",
+ "items": [
+  {
+   "name": "떠돌이 상인 판",
+   "after": "panel.png",
+   "status": "검수 대기",
+   "desc": "횃불 '보유 0' · 최하급 섬광 '보유 1'(방금 한 장 삼)."
+  }
+ ],
  "tags": [
   "UI",
   "상인"
  ],
  "replaced": [],
- "no": 740
+ "no": 740,
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "desc": "12/19 사용자 '떠돌이 상인 \"가방 2장\" 어색한데, 보유 2개인 건가?' → 맞음, 글 바꿈. main/road_merchant.gd 줄 아래 작은 글 '가방 %d장' → '보유 %d' (횃불에 '장'이 어색해 단위 뺌). 주석 몇 줄도 같은 말로. 다른 곳은 손대지 않음.",
+ "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g로 뒤에 · 저장 안 씀. --explore=even_wood --merchanttest(테스트가 섬광 한 장 산 뒤) 판 부분 자름. headless --merchanttest 오류 0 (fork_map_peek 끝날 때 오류는 원래 있던 것)."
 }
