@@ -1,0 +1,13 @@
+{
+ "title": "버그: 슬라임 웅덩이 옆길 보물상자 — 이어진 길처럼 보이는데 막다른 길",
+ "status": "수정 중",
+ "branch": "claude/side-spot-deadend (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "지도"
+ ],
+ "replaced": [],
+ "no": 794
+}
