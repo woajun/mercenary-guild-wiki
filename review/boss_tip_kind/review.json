@@ -1,0 +1,13 @@
+{
+ "title": "보스 추천 소모품: 등급 이름 빼고 종류 이름으로 (최하급 섬광 → 섬광 스크롤)",
+ "status": "수정 중",
+ "branch": "claude/boss-tip-kind (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "소모품"
+ ],
+ "replaced": [],
+ "no": 811
+}
