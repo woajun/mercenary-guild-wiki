@@ -1,18 +1,18 @@
 {
  "title": "몬스터 기술 끊기: 표시 뜬 기술만 넉백·기절로 · 끊긴 뒤 15초 못 끊음",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/foe-interrupt",
  "ask": "예고의 금빛 테두리·⚡로 끊을 수 있는 기술인 줄 알아보이나, 밀치기에 '끊김!'으로 기술이 안 나가는 게 보이나",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/foe-interrupt",
    "name": "① 예고 → 밀치기 → 끊김!",
    "after": "foe_interrupt_1.png",
    "desc": "위: 망치 내려치기 바닥 붉은 예고에 금빛 테두리·⚡ · 가운데: 방패전사 밀치기가 맞음 · 아래: 기술이 안 나가고 기사가 비틀 + 머리 위 '끊김!' (0.1초 간격 필름에서 세 장)"
   },
   {
-   "status": "검수 대기",
+   "status": "수정 중",
    "branch": "claude/foe-interrupt",
    "name": "② 끊을 수 있는 예고 표시 (2배 확대)",
    "after": "foe_interrupt_2.png",
