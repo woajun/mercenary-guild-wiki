@@ -1,0 +1,13 @@
+{
+ "title": "도감 소모품 목록: 종류별 한 줄(등급 이름 없이) · 두루마리 배경 없앰",
+ "status": "수정 중",
+ "branch": "claude/codex-item-kinds (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "도감"
+ ],
+ "replaced": [],
+ "no": 798
+}
