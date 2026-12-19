@@ -38,5 +38,5 @@
  "capture_note": "글로만 바뀐 줄 (그림 없음). 시험: --bounty=troll 싸움에서 ScrollData.line·tier_line 글과 섬광 눈부심 시간 확인(저장 안 씀)",
  "desc": "scroll_fx: tier_k·foe_rank·한도 로그 지움, apply 배율 = ScrollData.power(id), 속성 부여 양 = imbue_sec(id). ScrollData: TIER_HALF·tier_cap_tag 지움, tier_line에서 랭크 말 지움, TIER_CAP 주석 바꿈. scroll_shop: 랭크 칩 지움. CLAUDE.md 줄 고침.",
  "updated": "2026-12-20",
- "decision": "적용 결정 (12/20) — 합치기 기다림"
+ "decision": "적용 (12/20) — 설치 v0.1.360"
 }
