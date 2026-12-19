@@ -1,0 +1,12 @@
+{
+ "title": "몬스터 기술 끊기: 표시 뜬 기술만 넉백·기절로 · 끊긴 뒤 15초 못 끊음",
+ "status": "수정 중",
+ "branch": "claude/foe-interrupt (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "전투"
+ ],
+ "replaced": [],
+ "no": 715
+}
