@@ -1,0 +1,13 @@
+{
+ "title": "가게 등급을 쉼터마다 다르게 — 근처 보스 랭크에 맞는 등급 + 한 단계 아래",
+ "status": "수정 중",
+ "branch": "claude/shop-tiers-by-place (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "소모품",
+  "가게"
+ ],
+ "replaced": [],
+ "no": 799
+}
