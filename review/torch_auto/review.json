@@ -1,12 +1,35 @@
 {
  "title": "횃불 저절로 켜짐 · 켜진 동안 칸 주황 빛",
- "status": "수정 중",
- "branch": "claude/torch-auto (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/torch-auto",
+ "ask": "굴에서 빛이 없으면 횃불을 낀 용병이 저절로 켜고(다 타면 짐 횃불로 이어 켬), 켜진 동안 칸 테두리가 주황으로 빛나는 게 괜찮은지",
+ "items": [
+  {
+   "name": "① 저절로 켜는 순간",
+   "after": "auto_lighting.png",
+   "scale": 2,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "고블린 굴. 입구 벽 횃불이 다 타 깜깜해지자, 소모품 칸에 횃불을 낀 돌쇠가 무기를 넣고 팔을 들어 횃불을 켜는 중 (0.5초, 걸음은 그대로). 아직 칸은 주황 빛 없음."
+  },
+  {
+   "name": "② 켜진 뒤 칸 주황",
+   "after": "auto_lit.png",
+   "scale": 2,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "불이 붙어 둘레가 밝아짐. 돌쇠의 소모품 칸 테두리가 주황으로 은은히 빛남(천천히 밝아졌다 어두워짐) · 아이콘 아래 남은 시간 막대는 그대로."
+  }
+ ],
  "tags": [
   "소모품"
  ],
  "replaced": [],
- "no": 698
+ "no": 698,
+ "topic": "소모품",
+ "short": "횃불 저절로 켜짐",
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "desc": "12/19 사용자 '횃불 사용감이 안 좋아' → 노트 '횃불 저절로 켜짐'. 횃불을 낀 용병이 어두운 곳(어둠 단계 2 이상)에서 걷기·싸움 중 빛이 하나도 없으면(입구 벽 횃불이 타는 중이면 안 켬) 맨 앞에서부터 한 명이 짧은 동작으로 켬 → 5분. 다 탄 자기 횃불은 짐에 남은 횃불이 있으면 한 장 빼서 저절로 이어 켬, 없으면 꺼짐. 켜진 동안 그 용병 소모품 칸 테두리가 주황으로 은은히 빛남. 고친 파일 main/dark_cave.gd(켜기·이어 켜기) · main/scrolls.gd(칸 빛 값) · draw/scroll_slot_art.gd(주황 테두리). 참고: 칸을 누르면 판이 열리는 규칙(횃불도 눌러 켜지 않음)은 따로 slot_tap_rule 브랜치 — 이 브랜치만으론 칸을 누르면 아직 바로 켜짐.",
+ "capture_note": "--dungeon=goblin_cave --fast --mercgod --portrait (창, 화면 밖 · 저장 안 씀). 캡처 스크립트가 짐에 횃불 3장을 넣고 맨 뒤 용병 칸에 횃불을 끼움, 켜는 동작 중·켜진 1.5초 뒤 찍음. 이어 켬 시험: 켠 횃불을 2초로 줄이면 짐 2 → 1 → 0으로 이어 켜고 마지막엔 꺼짐. headless: 시작 · --flowtest · --bounty=troll --allscrolls · --dungeon=goblin_cave · --dungeon=queen_nest · --explore=even_wood 오류 0."
 }
