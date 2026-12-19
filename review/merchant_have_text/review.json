@@ -1,0 +1,13 @@
+{
+ "title": "떠돌이 상인 줄: '가방 n장' → '보유 n'",
+ "status": "수정 중",
+ "branch": "claude/merchant-have-text (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "상인"
+ ],
+ "replaced": [],
+ "no": 740
+}
