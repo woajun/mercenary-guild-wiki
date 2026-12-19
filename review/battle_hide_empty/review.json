@@ -1,0 +1,12 @@
+{
+ "title": "사냥 중엔 출전한 용병 수만큼만 카드 칸",
+ "status": "수정 중",
+ "branch": "claude/battle-hide-empty (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI"
+ ],
+ "replaced": [],
+ "no": 697
+}
