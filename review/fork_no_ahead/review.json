@@ -1,6 +1,6 @@
 {
  "title": "이정표 고르는 동안 하얀 점선(남은 길) 숨김",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/fork-no-ahead",
  "ask": "고르는 동안엔 하얀 점선 없이, 고른 뒤에만 고른 길로 점선이 나오면 되나요?",
  "items": [
@@ -9,14 +9,14 @@
    "after": "picking.png",
    "desc": "전: 기본 갈래(아래쪽)로 하얀 점선이 이어짐 → 후: 갈림 점에서 끝",
    "scale": 1,
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "name": "고른 뒤 큰 지도",
    "after": "after_pick.png",
    "desc": "고른 길로 하얀 점선이 다시 보임",
    "scale": 1,
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "tags": [
@@ -26,5 +26,6 @@
  "no": 745,
  "view_scale": 1,
  "desc": "7f08c97c\n· 이정표에서 고르는 동안 하얀 점선(이번 판 남은 길)을 갈림 점에서 끊어요. 아직 안 정한 기본 갈래가 정해진 길처럼 보이지 않게.\n· 고르면 고른 길로 다시 깔려 점선이 다시 보여요.\n· 모든 지도가 같은 길 데이터(world_walk.trip)를 그려서 그 한 곳만 고쳤어요. 간이 지도는 원래 하얀 점선을 안 그려서 그림이 같아요.\n· 하얀 실선(걸어온 길)·빨간 점선(목표까지)은 그대로.",
- "capture_note": "임시 코드 (커밋 안 함): --explore=goblin_bush --fullparty --fast · 엘름포드 3갈래에서 사냥 중 지도를 펴서 찍음 · 저장 끈 시험"
+ "capture_note": "임시 코드 (커밋 안 함): --explore=goblin_bush --fullparty --fast · 엘름포드 3갈래에서 사냥 중 지도를 펴서 찍음 · 저장 끈 시험",
+ "decision": "적용 결정 (12/19) — 합치기 기다림"
 }
