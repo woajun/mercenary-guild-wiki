@@ -1,13 +1,33 @@
 {
  "title": "넉백 스크롤 → 돌풍 스크롤: 밀쳐냄 + 연막 걷어 냄",
- "status": "수정 중",
- "branch": "claude/gust-scroll (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/gust-scroll (2cffc949, claude/smoke-cloud c40cfad9 위)",
+ "ask": "넉백 스크롤이 '돌풍 스크롤'(바람 줄기 아이콘·그림)이 되어, 연막 중 쓰면 적을 밀쳐내며 연막을 바로 걷고 연기가 바람에 날려 흩어지는지",
+ "items": [
+  {
+   "name": "연막 중 돌풍",
+   "after": "gust.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "왼쪽: 황금 고블린 연막 0.5초. 오른쪽: 가장 가까운 용병이 돌풍을 쓴 0.15초 뒤 — 양옆으로 휘날리는 바람 줄기 넷(끝이 위로 말림), 고블린은 밀려나고 연막이 바로 끝나(받는 피해 −50%도 끝) 연기가 바람 쪽으로 밀리며 흩어짐 · 머리 위 '연막 걷힘!'."
+  },
+  {
+   "name": "가게 줄 (펼침)",
+   "after": "shop.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "이름 '돌풍' · 아이콘 바람 줄기 셋(청록 + 흰 줄) · 짧은 글 '둘레 적 밀쳐냄 · 연막 걷음' · 자세한 글 '쓰는 용병 둘레에 돌풍 — 적을 밀쳐냄 · 연막을 걷어 냄 · (등급 줄)'. 값·등급은 그대로."
+  }
+ ],
  "tags": [
   "소모품",
   "보스"
  ],
  "replaced": [],
- "no": 776
+ "no": 776,
+ "capture_note": "실제 싸움 --bounty=gold_goblin --skiproute --mercgod(저장 안 씀)에서 연막 0.5초에 스크립트가 돌풍(scroll_fx._knock)을 씀. 가게는 --fullparty --fast로 연 뒤 돌풍 줄 펼침(보유 2는 캡처용). 복사 폴더 + override.cfg no_focus로 뒤에서, 폭 630으로 줄임. 테스트 스크립트는 커밋 안 함",
+ "desc": "새 스크롤 없이 넉백 스크롤을 바꿈(id knock 그대로라 저장·가게 표 그대로): scroll_data 이름·색·글, scroll_slot_art 아이콘, scroll_fx_art 효과 그림. scroll_fx._knock: 밀쳐냄 그대로 + 맞은 적이 연막 중이면 smoke_cloud.blow — smoke_t를 0으로(연막 끝) · 연기가 바람 쪽으로 날려 흩어짐. 연막 속 적은 around()가 '숨은 적'으로 빼서 원래는 안 맞았음 → 돌풍은 연막 속 적도 맞게(땅속·모래 숨기는 그대로 못 맞음). 도감 '준비할 것'(codex_guide.prep): 연막 기술이 있는 보스(황금 고블린)에 돌풍 — 원래 추천 '없음'. 가게 약점 표(ShopData: 황금 고블린 = 슬로우)는 그대로.",
+ "updated": "2026-12-19"
 }
