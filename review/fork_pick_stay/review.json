@@ -1,0 +1,13 @@
+{
+ "title": "이정표 고른 뒤 같은 간이 지도에서 이동 모습 2~3초 → 닫힘 (따로 이동 지도 안 엶)",
+ "status": "수정 중",
+ "branch": "claude/fork-pick-stay (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "지도"
+ ],
+ "replaced": [],
+ "no": 771
+}
