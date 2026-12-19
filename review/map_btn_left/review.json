@@ -1,0 +1,13 @@
+{
+ "title": "지도 버튼: 마을·사냥 어디서나 맨 왼쪽 아래",
+ "status": "수정 중",
+ "branch": "claude/map-btn-left (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "지도"
+ ],
+ "replaced": [],
+ "no": 726
+}
