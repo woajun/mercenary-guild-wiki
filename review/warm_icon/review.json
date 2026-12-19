@@ -1,13 +1,36 @@
 {
  "title": "온기 아이콘: 걸린 동안 전투 화면 용병 머리 위에",
- "status": "수정 중",
- "branch": "claude/warm-icon (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/warm-icon (541dd641, claude/spring-effect-line 96d45793 위 — 아직 main에 안 합쳐져 있었음)",
+ "ask": "온기가 걸린 용병 체력 막대 바로 위 작은 김 아이콘 + 남은 싸움 수가 싸움 중엔 또렷, 걷는 중엔 흐리게 보이는지",
+ "items": [
+  {
+   "name": "싸움 중 (온천 바로 뒤 — 남은 5)",
+   "after": "fight.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "용병마다 체력 막대 바로 위: 카드 김 배지와 같은 바탕·김 세 줄기 + 남은 싸움 수 '5' (또렷). 스킬 표시는 그 위."
+  },
+  {
+   "name": "걷는 중 (한 번 싸운 뒤 — 남은 4)",
+   "after": "walk.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "같은 자리에 흐리게(45%). 맨 앞 용병 위 상자 표시(가는 길 아이콘)와는 겹침 — 그 아래로 가려짐."
+  }
+ ],
  "tags": [
   "온천",
   "UI"
  ],
  "replaced": [],
- "no": 732
+ "no": 732,
+ "short": "온기 아이콘",
+ "topic": "온천",
+ "updated": "2026-12-19",
+ "view_scale": 1,
+ "capture_note": "실제 사냥 --explore=even_wood --springtest --mercgod --fullparty(저장 안 씀). 복사 폴더 + override.cfg no_focus로 뒤에서. 전투 화면 부분을 2배 그대로 잘라 640×260. 테스트 스크립트는 커밋 안 함",
+ "desc": "spring_warm.gd: 온기가 남은 용병마다 전투 화면 체력 막대 바로 위(머리 위 가운데)에 작은 김 아이콘(13×9, 카드 배지와 같은 바탕·김) + 남은 싸움 수. 사냥 중에만(홈·다른 화면 없음): 싸움 중 또렷 · 걷는 중 흐리게. 기습 아이콘(ambush_mark)이 뜬 용병은 그동안 숨겨 겹치지 않음. 처음엔 체력 막대 오른쪽 옆이었는데 싸움에서 용병이 붙어 서면 옆 용병 체력 막대를 가려서 막대 바로 위로 옮김. 카드 배지는 그대로."
 }
