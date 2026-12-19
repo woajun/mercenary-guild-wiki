@@ -1,6 +1,6 @@
 {
  "title": "온기 아이콘: 걸린 동안 전투 화면 용병 머리 위에",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/warm-icon (541dd641, claude/spring-effect-line 96d45793 위 — 아직 main에 안 합쳐져 있었음)",
  "ask": "온기가 걸린 용병 체력 막대 바로 위 작은 김 아이콘 + 남은 싸움 수가 싸움 중엔 또렷, 걷는 중엔 흐리게 보이는지",
  "items": [
@@ -9,7 +9,7 @@
    "after": "fight.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "용병마다 체력 막대 바로 위: 카드 김 배지와 같은 바탕·김 세 줄기 + 남은 싸움 수 '5' (또렷). 스킬 표시는 그 위."
   },
   {
@@ -17,7 +17,7 @@
    "after": "walk.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "같은 자리에 흐리게(45%). 맨 앞 용병 위 상자 표시(가는 길 아이콘)와는 겹침 — 그 아래로 가려짐."
   }
  ],
