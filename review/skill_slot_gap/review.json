@@ -1,0 +1,13 @@
+{
+ "title": "용병 카드 스킬 칸 사이 틈 누름도 스킬로 (용병 정보로 안 감)",
+ "status": "수정 중",
+ "branch": "claude/skill-slot-gap (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI",
+  "용병 카드"
+ ],
+ "replaced": [],
+ "no": 762
+}
