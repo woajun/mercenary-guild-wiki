@@ -1,0 +1,12 @@
+{
+ "title": "스크롤 상대 랭크 등급 한도(넘으면 절반) 규칙 없앰",
+ "status": "수정 중",
+ "branch": "claude/no-tier-cap (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "소모품"
+ ],
+ "replaced": [],
+ "no": 801
+}
