@@ -21,5 +21,5 @@
  "view_scale": 1,
  "desc": "12/19 사용자 '떠돌이 상인 \"가방 2장\" 어색한데, 보유 2개인 건가?' → 맞음, 글 바꿈. main/road_merchant.gd 줄 아래 작은 글 '가방 %d장' → '보유 %d' (횃불에 '장'이 어색해 단위 뺌). 주석 몇 줄도 같은 말로. 다른 곳은 손대지 않음.",
  "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g로 뒤에 · 저장 안 씀. --explore=even_wood --merchanttest(테스트가 섬광 한 장 산 뒤) 판 부분 자름. headless --merchanttest 오류 0 (fork_map_peek 끝날 때 오류는 원래 있던 것).",
- "decision": "적용 결정 (12/19) — 합치기 기다림"
+ "decision": "적용 (12/19) — 설치 v0.1.336"
 }
