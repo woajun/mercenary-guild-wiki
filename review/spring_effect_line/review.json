@@ -1,24 +1,24 @@
 {
  "title": "온천 [다시 출발] 판에 온천 효과 보이기",
- "status": "수정 중",
- "branch": "claude/spring-effect-line (e1c077fd, claude/spring-soak-go 93635cdb 위 — 아직 main에 안 합쳐져 있었음)",
- "ask": "온천 [다시 출발] 판의 효과 두 줄('체력 모두 회복' · 김 아이콘 '온기: 다음 싸움 5번 동안 3초마다 체력 1%')과 들를까 판 [들른다] 아래 작은 한 줄이 맞는지",
+ "status": "검수 대기",
+ "branch": "claude/spring-effect-line (96d45793 고칠 점 · 앞 e1c077fd, claude/spring-soak-go 93635cdb 위)",
+ "ask": "두 온천 판이 위 정렬이고, 효과 줄이 하트·김 아이콘 + 짧은 말(들를까 '회복 · 온기 ×5' / 탕 속 '체력 모두 회복' · '온기: 싸움 5번 동안 3초마다 1%')인지",
  "items": [
   {
    "name": "들를까 판",
    "after": "ask.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
-   "desc": "[들른다] 줄 아래 작게(9) 한 줄: 김 아이콘 + '체력 모두 회복 · 온기: 다음 싸움 5번 동안 3초마다 체력 1%'."
+   "status": "검수 대기",
+   "desc": "제목 바로 아래부터 위 정렬. [들른다] 줄 아래 한 줄: 하트 '회복' · 김 '온기 ×5'."
   },
   {
    "name": "탕 속 [다시 출발] 판",
    "after": "soak.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
-   "desc": "제목 '온천' 아래 두 줄(12): '체력 모두 회복' · 김 아이콘(카드 배지와 같은 그림, 1.5배) + '온기: 다음 싸움 5번 동안 3초마다 체력 1%' → [다시 출발] 5·4·3·2·1. 판 높이 안에 다 들어감."
+   "status": "검수 대기",
+   "desc": "위 정렬: 제목 '온천' 아래 하트 '체력 모두 회복' · 김 '온기: 싸움 5번 동안 3초마다 1%' 두 줄 → [다시 출발] 5·4·3·2·1."
   }
  ],
  "tags": [
@@ -31,5 +31,5 @@
  "updated": "2026-12-19",
  "view_scale": 1,
  "capture_note": "실제 사냥 --explore=even_wood --springtest --mercgod --fullparty(저장 안 씀). 복사 폴더 + override.cfg no_focus로 뒤에서. 360×640로 줄임. 테스트 스크립트는 커밋 안 함",
- "desc": "온기 글은 spring_warm의 FIGHTS·EVERY·PCT에서 만듦(warm_text — 숫자 한 곳). 김 아이콘은 카드 배지 그림을 함께 쓰게 나눔(steam·steam_icon, 배지 모습은 그대로). 효과·수치·흐름은 안 바꿈."
+ "desc": "고칠 점(12/19): 두 판 위 정렬 · 효과 줄은 문장 대신 아이콘 + 짧은 말(하트 = 능력치 hp 아이콘, 김 = 카드 온기 배지 그림). 숫자는 spring_warm FIGHTS·EVERY·PCT 한 곳(warm_text · warm_short). 효과·수치·흐름은 안 바꿈."
 }
