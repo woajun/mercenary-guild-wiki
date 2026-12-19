@@ -1,13 +1,13 @@
 {
  "title": "스크롤 상대 랭크 등급 한도(넘으면 절반) 규칙 없앰",
  "status": "검수 대기",
- "branch": "claude/scroll-no-tier-cap (f99e3677, claude/imbue-by-damage aba2b9e1 위) — 이름 claude/no-tier-cap은 옛 다른 일(장비 단계 상한) 브랜치가 이미 있어 바꿈",
+ "branch": "claude/scroll-no-tier-cap (aa3cba84, claude/imbue-by-damage 1493287c 위로 다시 올림) — 이름 claude/no-tier-cap은 옛 다른 일(장비 단계 상한) 브랜치가 이미 있어 바꿈",
  "ask": "스크롤이 상대 랭크와 상관없이 등급대로 듣고, 글에서 '○랭크보다 센 적에겐 짧게'와 가게 '~E' 칩이 없어졌는지",
  "items": [
   {
    "name": "효과: 랭크 한도 절반 없앰",
    "status": "검수 대기",
-   "desc": "효과: 상대 랭크가 등급 한도(TIER_CAP)를 넘으면 걸리는 시간 절반(scroll_fx.tier_k) 없앰 — 등급 효과는 등급 배율 ×1·×1.3·×1.6·×2(TIER_POWER)와 속성 부여 피해량 100·250·600·1500(IMBUE_DMG)만, 보스 인원수 배율(PARTY_K)은 그대로"
+   "desc": "효과: 상대 랭크가 등급 한도(TIER_CAP)를 넘으면 걸리는 시간 절반(scroll_fx.tier_k) 없앰 — 등급 효과는 등급 배율 ×1·×1.3·×1.6·×2(TIER_POWER)와 속성 부여 싸우는 시간 8·12·18·30초(IMBUE_SEC)만, 보스 인원수 배율(PARTY_K)은 그대로"
   },
   {
    "name": "예: 트롤(D) 최하급 섬광",
@@ -17,7 +17,7 @@
   {
    "name": "글: 등급 줄",
    "status": "검수 대기",
-   "desc": "글 (등급 줄 — 짐 칸 작은 판·도감 소모품 상세 등급 칸): '적이 찰나간 기절한다 · E랭크보다 센 적에겐 짧게' → '적이 찰나간 기절한다' · 속성 부여 '무기에 찰나간 불이 깃든다 · 준 피해 100까지'"
+   "desc": "글 (등급 줄 — 짐 칸 작은 판·도감 소모품 상세 등급 칸): '적이 찰나간 기절한다 · E랭크보다 센 적에겐 짧게' → '적이 찰나간 기절한다' · 속성 부여 '무기에 찰나간 불이 깃든다 · 싸우는 동안 8초'"
   },
   {
    "name": "가게 랭크 칩",
@@ -36,6 +36,6 @@
  "replaced": [],
  "no": 801,
  "capture_note": "글로만 바뀐 줄 (그림 없음). 시험: --bounty=troll 싸움에서 ScrollData.line·tier_line 글과 섬광 눈부심 시간 확인(저장 안 씀)",
- "desc": "scroll_fx: tier_k·foe_rank·한도 로그 지움, apply 배율 = ScrollData.power(id), 속성 부여 양 = imbue_dmg(id). ScrollData: TIER_HALF·tier_cap_tag 지움, tier_line에서 랭크 말 지움, TIER_CAP 주석 바꿈. scroll_shop: 랭크 칩 지움. CLAUDE.md 줄 고침.",
+ "desc": "scroll_fx: tier_k·foe_rank·한도 로그 지움, apply 배율 = ScrollData.power(id), 속성 부여 양 = imbue_sec(id). ScrollData: TIER_HALF·tier_cap_tag 지움, tier_line에서 랭크 말 지움, TIER_CAP 주석 바꿈. scroll_shop: 랭크 칩 지움. CLAUDE.md 줄 고침.",
  "updated": "2026-12-20"
 }
