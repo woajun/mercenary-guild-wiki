@@ -1,13 +1,34 @@
 {
  "title": "불꽃 활 = 불 몬스터(불도마뱀 등)를 잡으면 드물게 나오는 전리품 · 금고 공짜 하나 없앰",
- "status": "수정 중",
- "branch": "claude/fire-bow-drop (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/fire-bow-drop",
+ "ask": "불꽃 활을 공짜로 주지 않고 불 몬스터가 가끔 떨구게 했어요 — 몬스터·확률 괜찮은지",
+ "items": [
+  {
+   "name": "얻는 알림 (드래곤 사냥 중 코볼트를 잡음)",
+   "after": "drop.png",
+   "status": "검수 대기",
+   "desc": "쓰러진 자리 위 '불꽃 활을 얻었다!' 한 줄(부산물·스크롤 떨굼과 같은 띠, 불색) + 로그 '불꽃 활 획득 (금고)'. 활은 주머니가 아니라 바로 금고로 (후퇴·전멸해도 안 잃음)."
+  },
+  {
+   "name": "떨구는 몬스터 · 확률 (임시, 표 ByproductData.FIRE_BOW 한 곳)",
+   "status": "검수 대기",
+   "desc": "불도마뱀 fire_salamander(몸이 불 · 화산 길) 0.2% · 용 숭배 코볼트 dragon_kobold(불씨 던지기 · 화산 길) 0.2% · 레드 드래곤 green_dragon(화염 브레스, 보스) 5%. 지금 게임에 불 속성 몬스터는 이 셋. (12/20 #806: 일반 1% → 0.2%, 500마리에 하나쯤)"
+  },
+  {
+   "name": "없앤 것 · 도감",
+   "status": "검수 대기",
+   "desc": "금고에 공짜 불꽃 활을 넣던 것(weapon_slot.seed_test_bow) 없앰 — 이미 가진 저장의 활은 그대로 남음. 테스트 인자 --firebow=1 = 불 몬스터가 늘 떨굼. 도감 일반 몬스터 상세(불도마뱀·코볼트) '떨구는 전리품' 칸에 '가끔: 불꽃 활' 한 줄 · 레드 드래곤은 보스 상세라 그 줄 없음 · 도감 소모품엔 안 넣음."
+  }
+ ],
  "tags": [
   "무기",
   "속성"
  ],
  "replaced": [],
- "no": 806
+ "no": 806,
+ "updated": "2026-12-20",
+ "view_scale": 1,
+ "desc": "12/20 사용자 '불꽃 활은 샐러맨더 같은 불 속성 몬스터 잡으면 가끔 나오는 아이템으로'.",
+ "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g · --fresh --bounty=green_dragon --skiproute(저장 안 씀) --firebow=1(테스트: 늘 떨굼). headless --fresh·--flowtest·도감 상세 오류 0."
 }
