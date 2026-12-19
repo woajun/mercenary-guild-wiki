@@ -1,7 +1,7 @@
 {
  "title": "결과 화면 덜어내기: 용병 줄은 경험치·레벨업만 · '보스별 기여' 설명 글 없앰·늘 펼침 · 'n판 후퇴' 글 없앰",
  "status": "검수 대기",
- "branch": "claude/result-merc-lean (1c0f5fa5 — main 85b3c169 위, 커밋 2개)",
+ "branch": "claude/result-merc-lean (9e8855d9 — main 85b3c169 위, 커밋 3개)",
  "ask": "결과 화면 용병 줄에 경험치·레벨업만 남았는지, 보스별 기여가 설명 글 없이 모든 보스가 늘 펼쳐져 보이는지",
  "items": [
   {
@@ -32,6 +32,10 @@
   },
   {
    "name": "⑥ 확인(저장 끈 시험 --fresh): --flowtest 결과 화면까지 · --explore=even_wood · --load · --bounty=troll 모두 오류 0",
+   "status": "검수 대기"
+  },
+  {
+   "name": "⑦ 적용 뒤 더함 (다시 검수 없음): 머리 '탐험 종료'만('n판 후퇴' 뺌) · 싸움이 아닐 때 돌아가기는 원래 규칙대로 흘림 없음(retreat_spill.fighting) — 글만 '돌아가기'·'돌아갈까요?', 싸우는 중만 '후퇴 (흘림)' · [길드로 ▶] → [마을로 ▶](마을 화면)",
    "status": "검수 대기"
   }
  ],
