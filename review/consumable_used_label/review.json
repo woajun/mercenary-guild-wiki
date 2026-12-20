@@ -1,0 +1,12 @@
+{
+ "title": "출발 뒤 소모품을 끼면 '씀'으로 뜨는 버그",
+ "status": "수정 중",
+ "branch": "claude/consumable-used-label (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그"
+ ],
+ "replaced": [],
+ "no": 819
+}
