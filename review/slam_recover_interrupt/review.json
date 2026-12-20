@@ -1,0 +1,13 @@
+{
+ "title": "내려찍기 뒤 거두기 전에 휘두르기가 바로 나가 모션이 끊김",
+ "status": "수정 중",
+ "branch": "claude/slam-recover (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "모션"
+ ],
+ "replaced": [],
+ "no": 833
+}
