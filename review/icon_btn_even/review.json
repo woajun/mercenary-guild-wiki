@@ -26,5 +26,5 @@
  "view_scale": 1,
  "desc": "12/20 사용자 '전투 화면 지도·소지품·도감 아이콘 폭 일정하게 해 주고, 홈 화면도 아이콘 폭 동일하게 해 줘. 그리고 순서도 지도·소지품·도감·마을 이렇게'.",
  "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g · --fresh(저장 안 씀) — 전은 main, 후는 이 브랜치 · 전투는 --explore=even_wood 걷는 중. 360폭에서 잘림 없음. --fresh·--flowtest·--explore 오류 0.",
- "decision": "적용 결정 (12/20) — 합치기 기다림"
+ "decision": "적용 (12/20) — 설치 v0.1.363"
 }

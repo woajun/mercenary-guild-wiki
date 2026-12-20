@@ -26,5 +26,5 @@
  "view_scale": 1,
  "desc": "12/20 사용자 '보스 몬스터 추천 소모품: 최하급 섬광 → 섬광 스크롤'.",
  "capture_note": "창: 캡처용 복사 폴더(override.cfg no_focus) · open -g · --fresh --demo=codex(저장 안 씀) — 전은 main, 후는 이 브랜치 · 캡처만 황금 고블린을 만난 것으로 + 하급 돌풍 1장. --fresh·--flowtest·도감 상세 오류 0.",
- "decision": "적용 결정 (12/20) — 합치기 기다림"
+ "decision": "적용 (12/20) — 설치 v0.1.363"
 }
