@@ -1,0 +1,14 @@
+{
+ "title": "기본 스킬 'ㅇㅇ의 진행' 글이 길어 화면 오른쪽이 잘림 (모든 직업)",
+ "status": "수정 중",
+ "branch": "claude/basic-progress-wrap (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "스킬",
+  "화면"
+ ],
+ "replaced": [],
+ "no": 832
+}
