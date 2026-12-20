@@ -1,11 +1,11 @@
 {
  "title": "처음 만난 몬스터 '○○ 발견!' + 도감에 추가 띠",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/ambush-found-banner",
  "ask": "처음 만난 몬스터마다 알림 띠 '○○ 발견! · 도감에 추가'(2초)가 뜨는 게 좋은가, 너무 잦거나 거슬리지 않나",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/ambush-found-banner",
    "name": "오크 수배지 첫 '!' — 오크 · 끈끈이 슬라임 처음 만남",
    "after": "ambush_found_1.png",
@@ -18,5 +18,5 @@
  ],
  "replaced": [],
  "no": 824,
- "decision": "적용 결정 (12/20) — '처음 발견 · 도감에 추가' 규칙 고침 끝나면 합침"
+ "decision": "적용 결정 (12/20) — #830 도감 아이콘 날아가기·#829 종류별 테 고친 뒤 함께 합침"
 }
