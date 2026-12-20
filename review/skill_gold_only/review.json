@@ -1,0 +1,13 @@
+{
+ "no": 835,
+ "title": "스킬은 골드로만 배우기 (숙련 문턱 없앰)",
+ "status": "수정 중",
+ "branch": "claude/skill-gold-only (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "스킬",
+  "골드"
+ ],
+ "replaced": []
+}
