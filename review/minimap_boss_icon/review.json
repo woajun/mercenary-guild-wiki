@@ -1,0 +1,13 @@
+{
+ "title": "간이지도에서 보스가 검은 빈칸으로 나옴 (큰 지도는 정상)",
+ "status": "수정 중",
+ "branch": "claude/minimap-boss-icon (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "지도"
+ ],
+ "replaced": [],
+ "no": 821
+}
