@@ -42,5 +42,5 @@
  "view_scale": 1,
  "desc": "12/20 사용자 '도감 내용을 노트와 1:1로 완전히 동일하게' + '적용 전 기획 줄은 금빛 칸으로 따로'.",
  "capture_note": "게임: --codexdump(창, 캡처용 복사 폴더 override.cfg no_focus · open -g · --fresh 저장 안 씀)가 뽑은 장 그림 · 노트: localhost:8766 미리보기. --fresh·--flowtest·--demo=codex 오류 0.",
- "decision": "적용 결정 (12/20) — 합치기 기다림"
+ "decision": "적용 (12/20) — 설치 v0.1.364"
 }
