@@ -1,5 +1,5 @@
 {
- "title": "도감 '?' 어떻게 보일지 (질문 답 기다림)",
+ "title": "도감: 가 본 지역 몬스터만 '?' + 지역별 수 (안 가 본 곳은 숨김)",
  "status": "수정 중",
  "branch": "claude/codex-hide-unknown (만드는 중)",
  "ask": "",
@@ -8,6 +8,5 @@
   "도감"
  ],
  "replaced": [],
- "no": 838,
- "later": true
+ "no": 838
 }
