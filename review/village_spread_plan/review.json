@@ -1,8 +1,8 @@
 {
- "title": "세계 지도: 사용자 AI 그림을 세계 보기로, 대륙 부분을 잘라 그물 지도로 (기획안)",
+ "title": "세계 지도 — 코드로 그린 픽셀 지도 (세계 보기 + 엘름 대륙 사냥 지도, 기획안)",
  "status": "수정 중",
  "plan": true,
- "branch": "claude/village-spread-plan (사용자 AI 그림 기다림 — 엘름 대륙 가까이 본 그림)",
+ "branch": "claude/village-spread-plan (만드는 중)",
  "ask": "이 구성(AI 그림 = 세계 보기, 엘름 대륙 잘라 = 그물 지도)으로 갈까요?",
  "items": [
   {
