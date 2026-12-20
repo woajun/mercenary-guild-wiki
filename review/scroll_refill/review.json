@@ -1,0 +1,12 @@
+{
+ "title": "카드 소모품 칸 — ×1 없앰 · 쓰면 흐려짐 · 싸움 끝나면 가방에서 날아와 다시 채움 (#862)",
+ "status": "수정 중",
+ "branch": "claude/scroll-refill (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI"
+ ],
+ "replaced": [],
+ "no": 863
+}
