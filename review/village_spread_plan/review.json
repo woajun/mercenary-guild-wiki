@@ -203,5 +203,5 @@
  "cost": "● 작음 (그림만 — 게임에 넣는 건 따로)",
  "capture_note": "tools/pixel_world_map.gd (브랜치 claude/pixel-world-map) `-- --view=world|elm|elm_nw|elm_ne|elm_sw|elm_se|under|elf|demon|sand|isles|frost|sky` — 하나의 세계 함수(세계 좌표)를 ① 320×180 · 확대 지도는 모두 세계 1 = 2.5칸으로 물어 그림, 정수 2배(nearest). 강은 세계 칸에서 한 번 찾아 모두 같이. 이름 글씨만 Galmuri9(안티에일리어싱 끔). 복사 폴더 + override.cfg no_focus 창 뒤에서.",
  "updated": "2026-12-20",
- "decision": "기획 확정 (12/21) — 노트 '세계 지도'로 옮김, 그 노트에서 계속 고침 (게임 적용은 아직)"
+ "decision": "기획 확정 (12/21) — 노트 가지 '탐험 › 새 세계 지도'로 옮김, 거기서 계속 고침 (게임 적용은 아직)"
 }
