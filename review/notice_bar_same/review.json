@@ -1,12 +1,12 @@
 {
  "no": 829,
  "title": "알림 띠 모양 하나로 (공략 알림 · 숨은 길 발견 · 처음 발견)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/notice-bar-same",
  "ask": "화면 위 한 줄 알림 셋(처음 발견·숨은 길·보스 공략)이 같은 알림 띠로 뜨는 게 좋은가",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/notice-bar-same",
    "name": "알림 띠 셋 — 위부터 처음 발견 · 숨은 길 발견 · 보스 공략",
    "after": "notice_bar_same_1.png",
@@ -16,5 +16,6 @@
  "tags": [
   "화면"
  ],
- "replaced": []
+ "replaced": [],
+ "decision": "적용 결정 (12/20) — 종류별 테 색·앞 아이콘(발견 = 청록 · 공략 = 금) 고친 뒤 #824·#830과 함께 합침"
 }
