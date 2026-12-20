@@ -1,11 +1,11 @@
 {
  "title": "기습 때 '우두머리 뿔토끼 발견!' 띠",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/ambush-found-banner",
  "ask": "보스·우두머리를 발견할 때 위에 '○○ 발견!' 띠(1.5초)가 뜨는 게 좋은가, 너무 잦거나 거슬리지 않나",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/ambush-found-banner",
    "name": "거대 뿔토끼 '!' 발견 순간",
    "after": "ambush_found_1.png",
@@ -17,5 +17,6 @@
   "연출"
  ],
  "replaced": [],
- "no": 824
+ "no": 824,
+ "decision": "적용 결정 (12/20) — '처음 발견 · 도감에 추가' 규칙 고침 끝나면 합침"
 }
