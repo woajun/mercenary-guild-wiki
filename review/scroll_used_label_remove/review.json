@@ -1,9 +1,20 @@
 {
  "title": "소모품 칸 '씀' 글자 코드 없앰 (쓰면 바로 빈칸이라 필요 없음)",
- "status": "수정 중",
- "branch": "claude/scroll-used-label-remove (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/scroll-used-label-remove",
+ "ask": "소모품 칸의 '씀' 글자를 없애고, 쓰면 빈칸이 되는 것만 남길까요?",
+ "items": [
+  {
+   "name": "지운 것",
+   "status": "검수 대기",
+   "desc": "소모품 칸의 '씀' 글자 그리기와 그 글자만 쓰던 값(used)을 지움 · '전투마다 한 번' 규칙과 기록은 그대로"
+  },
+  {
+   "name": "확인 (--fresh 실제 싸움)",
+   "status": "검수 대기",
+   "desc": "쓰면 칸이 바로 빈칸 · 같은 전투에서 다시 끼워도 못 씀 · 다음 전투에서는 다시 씀"
+  }
+ ],
  "tags": [
   "소모품"
  ],
