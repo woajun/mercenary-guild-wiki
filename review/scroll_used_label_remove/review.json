@@ -1,0 +1,12 @@
+{
+ "title": "소모품 칸 '씀' 글자 코드 없앰 (쓰면 바로 빈칸이라 필요 없음)",
+ "status": "수정 중",
+ "branch": "claude/scroll-used-label-remove (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "소모품"
+ ],
+ "replaced": [],
+ "no": 828
+}
