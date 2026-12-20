@@ -1,0 +1,13 @@
+{
+ "title": "스킬 목록이 화면 밖으로 넘침",
+ "status": "수정 중",
+ "branch": "claude/skill-list-overflow (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그",
+  "스킬"
+ ],
+ "replaced": [],
+ "no": 840
+}
