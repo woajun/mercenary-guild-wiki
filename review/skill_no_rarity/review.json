@@ -1,0 +1,13 @@
+{
+ "title": "스킬 등급 없앰 — 스킬마다 여는 Lv, 값은 Lv 비례",
+ "status": "수정 중",
+ "branch": "claude/skill-no-rarity (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "스킬",
+  "골드"
+ ],
+ "replaced": [],
+ "no": 841
+}
