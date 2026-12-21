@@ -1,0 +1,12 @@
+{
+ "title": "지도 말풍선이 왼쪽 위 구석에 뜸 (옮겨 간 변수 읽다 오류) — 버그",
+ "status": "수정 중",
+ "branch": "claude/map-bubble-fix (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그"
+ ],
+ "replaced": [],
+ "no": 885
+}
