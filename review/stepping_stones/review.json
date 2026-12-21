@@ -1,13 +1,13 @@
 {
  "title": "개울 건널 때 징검다리 — 용병들이 한 명씩 폴짝 뛰어 건넘",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/stepping-stones",
  "ask": "개울을 이렇게 돌 세 개 폴짝폴짝 건너면 될까요?",
  "items": [
   {
    "name": "건너는 모습",
    "after": "clip.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "산길 개울 — 앞 용병부터 둑→돌→돌→돌→둑, 내려앉을 때 작은 물결",
    "frames": 20,
    "fw": 400,
@@ -38,7 +38,7 @@
   {
    "name": "개울 장면",
    "after": "still.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "길을 비스듬히 가로지르는 개울과 디딤돌 셋"
   }
  ],
