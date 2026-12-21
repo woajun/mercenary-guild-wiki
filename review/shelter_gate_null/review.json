@@ -1,0 +1,12 @@
+{
+ "title": "쉼터 입구 그리기 null 오류 (shelter_gate.gd:158 _paint, 깊은 숲 둥지 길) — 버그",
+ "status": "수정 중",
+ "branch": "claude/shelter-gate-null (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "버그"
+ ],
+ "replaced": [],
+ "no": 898
+}
