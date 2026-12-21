@@ -1,0 +1,13 @@
+{
+ "title": "도감: 몬스터를 나오는 모든 작은 지역에 보이기 (지금은 처음 지역 하나에만)",
+ "status": "수정 중",
+ "branch": "claude/codex-multi-region (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "도감",
+  "버그"
+ ],
+ "replaced": [],
+ "no": 904
+}
