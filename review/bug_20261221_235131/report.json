@@ -1,0 +1,4123 @@
+{
+ "camera": {
+  "front_x": 170.0,
+  "ground_y": 250.0,
+  "scroll": 17809.1234868269,
+  "shake_left": 0.0,
+  "view_offset": [
+   0.0,
+   0.0
+  ],
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "world_pos": [
+   0.0,
+   0.0
+  ]
+ },
+ "darkness": {
+  "active": false,
+  "burning": true,
+  "cave": "",
+  "level": 1,
+  "ratio": 1.8,
+  "sight": 1.5,
+  "test_lv": 0,
+  "wide": 4.0
+ },
+ "dev_toggles": {
+  "bug_button": true,
+  "bug_record": true,
+  "can_save": true,
+  "dark_test_lv": 0,
+  "debug_speed": 1.0,
+  "dev_codex_all": true,
+  "dev_map_all": true,
+  "dev_peace_walk": true,
+  "dev_region_lines": true,
+  "speed_index": 0,
+  "test_auto": false,
+  "test_mode": false
+ },
+ "enemies": [],
+ "files": {
+  "clip": "clip/",
+  "clip_frames": 80,
+  "clip_ms": [
+   861992,
+   862116,
+   862233,
+   862358,
+   862471,
+   862592,
+   862733,
+   862854,
+   862966,
+   863108,
+   863225,
+   863358,
+   863471,
+   863604,
+   863733,
+   863850,
+   863983,
+   864117,
+   864225,
+   864358,
+   864499,
+   864633,
+   864753,
+   864875,
+   864996,
+   865117,
+   865238,
+   865354,
+   865509,
+   865642,
+   865775,
+   865871,
+   866000,
+   866134,
+   866259,
+   866388,
+   866517,
+   866613,
+   866742,
+   866867,
+   866975,
+   867087,
+   867225,
+   867342,
+   867459,
+   867593,
+   867712,
+   867850,
+   867970,
+   868102,
+   868220,
+   868353,
+   868470,
+   868609,
+   868726,
+   868842,
+   868976,
+   869092,
+   869225,
+   869335,
+   869470,
+   869602,
+   869711,
+   869842,
+   869952,
+   870083,
+   870209,
+   870342,
+   870467,
+   870595,
+   870722,
+   870853,
+   871042,
+   871104,
+   871220,
+   871343,
+   871463,
+   871600,
+   871721,
+   871837
+  ],
+  "note": "",
+  "shot": "shot.png",
+  "trail": "trail.json"
+ },
+ "hunt_checkpoint": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "cave": true,
+    "dark": true,
+    "edge": true,
+    "rock": true,
+    "tower": true
+   }
+  },
+  "boss_log": {
+   "big_slime": {
+    "first": "2026.12.21",
+    "n": 2
+   },
+   "chief_0_1": {
+    "first": "2026.12.21",
+    "n": 1
+   }
+  },
+  "boss_lost": {
+   "frost_giant": true
+  },
+  "bounty_done": {
+   "big_slime": 1,
+   "chief_0_1": 1
+  },
+  "codex": {
+   "done": {
+    "big_slime": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "kills": {
+    "big_slime": 2,
+    "brood_spider": 2,
+    "goblin": 6,
+    "goblin_slinger": 1,
+    "horn_rabbit": 4,
+    "mini_slime": 84,
+    "slime": 30,
+    "spiderling": 4
+   },
+   "loot": {
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "part:big_slime": true,
+    "part:chief_0_1": true,
+    "slime": true
+   },
+   "races": {
+    "beast": true,
+    "elf": true,
+    "human": true,
+    "ram": true
+   },
+   "seen": {
+    "big_slime": true,
+    "brood_spider": true,
+    "doppel_slime": true,
+    "frost_giant": true,
+    "goblin": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "king_slime": true,
+    "mini_slime": true,
+    "poison_slime": true,
+    "rock_eagle": true,
+    "slime": true,
+    "spider_queen": true,
+    "spiderling": true,
+    "sticky_slime": true
+   },
+   "weapons": {
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {
+   "frost_giant": true,
+   "mon:goblin_slinger": true,
+   "mon:poison_slime": true,
+   "mon:rock_eagle": true,
+   "mon:sticky_slime": true
+  },
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "fame": 15,
+   "rank": 0,
+   "rec": {}
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "departed": [],
+  "dev_codex_all": true,
+  "dev_map_all": true,
+  "dev_peace": true,
+  "dev_region_lines": true,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_tip_seen": false,
+  "gold": 318,
+  "guild_told": 2,
+  "hunt": {
+   "at": "frost_giant",
+   "bounty": "frost_giant",
+   "down": [],
+   "goal": "",
+   "goods": {},
+   "held": 0,
+   "hp": {
+    "1": 112.0
+   },
+   "items": [],
+   "loose": 0,
+   "picked": false,
+   "prev": "p18_7",
+   "route": [
+    "frost_giant",
+    "p47_1",
+    "s_iceend",
+    "p47_1",
+    "frost_giant"
+   ],
+   "run": {
+    "bounty_first": false,
+    "bounty_gold": 0,
+    "clear_gold": 0,
+    "kill_gold": 0,
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 0,
+      "uid": 1,
+      "xp": 0.0
+     }
+    ]
+   },
+   "tokens": [],
+   "trip": {
+    "bosses": [],
+    "gold": 0,
+    "lv0": {
+     "1": 6
+    },
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 0,
+      "uid": 1,
+      "xp": 0.0
+     }
+    ],
+    "xp": {}
+   },
+   "walked": [
+    "c8",
+    "p17_1",
+    "p17_2",
+    "griffon_rock",
+    "p17_2",
+    "p17_1",
+    "c8",
+    "p18_1",
+    "p18_2",
+    "p18_3",
+    "p18_4",
+    "p18_5",
+    "p18_6",
+    "p18_7",
+    "frost_giant"
+   ]
+  },
+  "intel": {
+   "big_slime": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 10,
+     "1": 5
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_1": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 12
+    },
+    "skills": {},
+    "tip": false
+   },
+   "doppel_slime": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "frost_giant": {
+    "fails": 0,
+    "new": true,
+    "sight": true,
+    "skills": {},
+    "tip": false
+   },
+   "spider_queen": {
+    "fails": 2,
+    "new": true,
+    "seen": {
+     "0": 1
+    },
+    "sight": true,
+    "skills": {
+     "0": true,
+     "2": true
+    },
+    "tip": true
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "look_tickets": -1,
+  "map_tip": 3,
+  "market": [
+   {
+    "merc": {
+     "accessory": "headband",
+     "bangs": true,
+     "body_type": "female",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "두리",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "bow": 1
+     },
+     "e_mast_base": {
+      "bow": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "bow": 0.0
+     },
+     "eye_color": "2a6ad0",
+     "eye_style": "dot",
+     "hair_color": "6a4e23",
+     "hair_style": "twin_tails",
+     "hat_on": true,
+     "job_lv": {
+      "bow": 1
+     },
+     "job_xp": {
+      "bow": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 양갈래 (앞머리) · 파란 눈 · 머리띠",
+     "origin_job": "bow",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "bow": {
+       "w_shot": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "f1c27d",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "bow",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 310,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "하늘",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 7
+     },
+     "e_mast_base": {
+      "blade": 7
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 4250.0
+     },
+     "eye_color": "c8841a",
+     "eye_style": "low",
+     "hair_color": "6a4e23",
+     "hair_style": "short",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 7
+     },
+     "job_xp": {
+      "blade": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 짧은 머리 · 호박색 눈",
+     "origin_job": "blade",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 1,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_cleave": 1,
+       "w_parry": 1,
+       "w_stab": 1,
+       "whirl": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 1360,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "마루",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "relic": 1
+     },
+     "e_mast_base": {
+      "relic": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "relic": 0.0
+     },
+     "eye_color": "2a6ad0",
+     "eye_style": "low",
+     "hair_color": "3b3b3b",
+     "hair_style": "knight_cut",
+     "hat_on": true,
+     "job_lv": {
+      "relic": 1
+     },
+     "job_xp": {
+      "relic": 0.0
+     },
+     "loadout": [],
+     "look_desc": "짙은 갈색 기사 상고머리 · 파란 눈",
+     "origin_job": "relic",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "relic": {
+       "w_holylight": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "8d5524",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "holy_book",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 290,
+    "town": "human"
+   }
+  ],
+  "market_at": "c8",
+  "mercs": [
+   {
+    "accessory": "flower",
+    "bangs": true,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "carry_item": "",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "모모",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 102,
+     "ambush": 19,
+     "big_hit": 23,
+     "big_taken": 2,
+     "boss_last": 3,
+     "crisis": 1,
+     "f:kill": 16,
+     "f:pkill": 16,
+     "f:use:w_stab": 10,
+     "first_touch": 15,
+     "hit_fast": 138,
+     "hit_hard": 7,
+     "kill": 129,
+     "kill_back": 14,
+     "kill_hard": 3,
+     "kill_one": 115,
+     "low_fight": 2,
+     "multi2": 7,
+     "parry_ok": 25,
+     "pkill": 133,
+     "pkill_mon:big_slime": 2,
+     "ranged_taken": 1,
+     "stun": 25,
+     "surround": 33,
+     "surround_fight": 13,
+     "trade": 39,
+     "use:w_stab": 101,
+     "wipe_crisis": 1
+    },
+    "e_mast": {
+     "blade": 6
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_counter": [
+      6,
+      515.8997
+     ],
+     "w_issen": [
+      1,
+      219
+     ],
+     "w_parry": [
+      16,
+      436.143
+     ],
+     "w_stab": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "blade": 3082.6626
+    },
+    "eye_color": "6a7078",
+    "eye_style": "tall",
+    "hair_color": "6e6e6e",
+    "hair_style": "twin_tails",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 6
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "loadout": [
+     "@blade",
+     "w_issen",
+     "w_counter"
+    ],
+    "look_desc": "잿빛 양갈래 (앞머리) · 회색 눈 · 머리꽃",
+    "origin_job": "blade",
+    "outfit_job": "",
+    "outfit_rank": -1,
+    "promo_trial": false,
+    "race": "beast",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_counter": 1,
+      "w_issen": 1,
+      "w_lightblade": 1,
+      "w_parry": 2,
+      "w_stab": 2
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c4a484",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "uid": 1,
+    "wanted_x": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "c8",
+  "net_seen": [
+   "v_human",
+   "p22_1",
+   "p22_2",
+   "p22_3",
+   "p22_4",
+   "slime_pool",
+   "p23_1",
+   "p23_2",
+   "p21_1",
+   "p21_2",
+   "p21_3",
+   "p37_2",
+   "v_port",
+   "q42",
+   "s42_2",
+   "slime_den",
+   "frost_giant",
+   "queen_nest",
+   "p37_3",
+   "p37_1",
+   "elder_wood",
+   "s_ocastle",
+   "p39_1",
+   "p39_2",
+   "p39_3",
+   "p39_4",
+   "s_ffork",
+   "p43_1",
+   "c4",
+   "p2_1",
+   "p2_2",
+   "venom_nest",
+   "p42_1",
+   "p40_1",
+   "s_nfork",
+   "p11_1",
+   "p11_2",
+   "p11_3",
+   "p11_4",
+   "p11_5",
+   "p11_6",
+   "troll_bridge",
+   "p9_1",
+   "s_epass",
+   "p50_1",
+   "v_beast",
+   "p68_2",
+   "v_isle",
+   "p62_1",
+   "e_web_gully",
+   "e_east_shore",
+   "e_cocoon",
+   "e_stone_fork",
+   "e_rock_gully",
+   "s_cave3",
+   "p84_1",
+   "p84_2",
+   "p84_3",
+   "p84_4",
+   "c13",
+   "v_dwarf",
+   "s_cave1",
+   "twin_pass",
+   "e_lakeside",
+   "wolf_pass",
+   "p32_5",
+   "p32_4",
+   "p32_3",
+   "p32_2",
+   "p32_1",
+   "even_wood",
+   "p18_7",
+   "p18_4",
+   "c8",
+   "p17_1",
+   "p17_2",
+   "griffon_rock",
+   "p18_1",
+   "p18_2",
+   "p18_3",
+   "p18_5",
+   "p18_6"
+  ],
+  "opened_chests": [
+   "p37_2"
+  ],
+  "party_slots": 3,
+  "peek": "new_strong",
+  "play_sec": 5792,
+  "promo_seen": [
+   "1:0:wait"
+  ],
+  "rank_rewards_got": [
+   0
+  ],
+  "roster_cap": 5,
+  "scrolls": {
+   "gravity": 1
+  },
+  "skill_names": false,
+  "sound": true,
+  "speed_index": 0,
+  "storage": [],
+  "test_mode": false,
+  "torch_tip": false,
+  "vibrate": true,
+  "visited": [
+   "edge",
+   "path"
+  ],
+  "warm": {
+   "1": 5
+  }
+ },
+ "location": {
+  "current_bounty": "frost_giant",
+  "kind": "boss",
+  "land": "서리 고원",
+  "land_index": 5,
+  "map_cam": [
+   504.0,
+   116.0
+  ],
+  "map_zoom": 2.0,
+  "name": "얼음 끝 가는 길",
+  "near_boss_point": "frost_giant",
+  "net_at": "frost_giant",
+  "net_goal": "",
+  "net_prev": "p18_7",
+  "route_base": 0,
+  "route_cur": 0,
+  "route_list": [
+   "frost_giant",
+   "p47_1",
+   "s_iceend",
+   "p47_1",
+   "frost_giant"
+  ],
+  "route_point": "frost_giant",
+  "route_progress": "0/5",
+  "route_stop_i": 0,
+  "scroll": 17809.1234868269,
+  "sub_index": 15,
+  "sub_name": "설원"
+ },
+ "log": {
+  "errors": [
+   {
+    "at": "servers/display/display_server.cpp:536 mouse_get_position()",
+    "kind": "ERROR",
+    "msg": "Mouse is not supported by this display server.",
+    "t": 4275,
+    "trace": ""
+   },
+   {
+    "at": "res://scripts/main/world_map_draw.gd:573 MainWorldMapDraw._glow()",
+    "kind": "SCRIPT ERROR",
+    "msg": "Out of bounds get index '2' (on base: 'Array')",
+    "t": 264640,
+    "trace": "GDScript backtrace (most recent call first):\n    [0] _glow (res://scripts/main/world_map_draw.gd:573)\n    [1] _draw_top (res://scripts/main/world_map_draw.gd:491)"
+   },
+   {
+    "at": "res://scripts/main/world_map_draw.gd:573 MainWorldMapDraw._glow()",
+    "kind": "SCRIPT ERROR",
+    "msg": "Out of bounds get index '2' (on base: 'Array')",
+    "t": 264663,
+    "trace": "GDScript backtrace (most recent call first):\n    [0] _glow (res://scripts/main/world_map_draw.gd:573)\n    [1] _draw_top (res://scripts/main/world_map_draw.gd:491)"
+   },
+   {
+    "at": "res://scripts/main/world_map_draw.gd:573 MainWorldMapDraw._glow()",
+    "kind": "SCRIPT ERROR",
+    "msg": "Out of bounds get index '4' (on base: 'Array')",
+    "t": 637413,
+    "trace": "GDScript backtrace (most recent call first):\n    [0] _glow (res://scripts/main/world_map_draw.gd:573)\n    [1] _draw_top (res://scripts/main/world_map_draw.gd:491)"
+   },
+   {
+    "at": "res://scripts/main/world_map_draw.gd:573 MainWorldMapDraw._glow()",
+    "kind": "SCRIPT ERROR",
+    "msg": "Out of bounds get index '4' (on base: 'Array')",
+    "t": 637449,
+    "trace": "GDScript backtrace (most recent call first):\n    [0] _glow (res://scripts/main/world_map_draw.gd:573)\n    [1] _draw_top (res://scripts/main/world_map_draw.gd:491)"
+   }
+  ],
+  "lines": [
+   "394.97 [peace] 대상 트윈헤드 오우거 지나감 (무리 3)",
+   "397.64 [net] 길 고개 지킴이 → 그리폰 바위 · 고개 지킴이 → 서쪽 고개 → 설원 전초기지 → 그리폰 바위",
+   "397.64 [net] 그물 길 자리 [106, 306, 435, 575, 792, 1040, 1279, 1506, 1745, 1940, 2136, 2331] (출발 장면 0)",
+   "397.64 [net] 갈래 4곳 · [\"산길(서쪽 고개,덤불 속 공터)\", \"서쪽 고개(설원 전초기지,수정 동굴,갈래길)\", \"설원 전초기지(서리 거인의 눈길,얼어붙은 개울,그리폰 바위)\", \"눈길(그리폰 바위,쓰러진 나무 밑)\"]",
+   "397.64 [hunt] 체크포인트 출발 · 고개 지킴이 (0번) · 남은 길 11점 · 주머니 0G",
+   "397.64 현상금 사냥 출발: 그리폰",
+   "397.64 [hunt] 체크포인트 휴식 · 고개 지킴이 (0번) · 남은 길 11점 · 주머니 0G",
+   "397.64 [auto] 이어 걷기 고개 지킴이 → 그리폰 바위 · 휴식 true",
+   "397.64 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "397.64 [net] 멈춤 이정표 고개 지킴이 · 갈래 서쪽 고개",
+   "398.50 [hunt] 체크포인트 휴식 끝 · 고개 지킴이 (0번) · 남은 길 11점 · 주머니 0G",
+   "403.45 [map] 전투 지도 · 지금 twin_pass · 목표  · 남은 [] · 반짝 []",
+   "411.83 [map] 사냥 중 목표 v_human · 남은 [\"p45_1\", \"s_wpass\", \"p0_1\", \"p0_2\", \"p0_3\", \"p0_4\", \"c8\", \"p17_1\", \"p17_2\", \"griffon_rock\"] · 반짝 []",
+   "411.85 [where] 말풍선 v_human (이름만)",
+   "413.54 엘름포드로 돌아갑니다.",
+   "414.73 [trail] 후퇴 고개 지킴이 → 서쪽 고개 → 수정 동굴 → 굴 입구 → 도토리 공터 → 쓰러진 고목 → 옛 성터 → 엘더숲 → 엘름포드",
+   "414.74 [map] 전투 지도 · 지금 twin_pass · 목표  · 남은 [] · 반짝 []",
+   "417.37 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "417.39 [peace] 카드 자리 간이 지도 끔 → 카드",
+   "417.39 [tab] 머무는 곳 v_human → 아이콘 village · 마을",
+   "428.96 [where] 말풍선 p13_1 (이름만)",
+   "429.88 [where] 말풍선 p13_2 (이름만)",
+   "430.92 [where] 말풍선 p24_1 (이름만)",
+   "433.92 [where] 말풍선 e_field_path (이름만)",
+   "434.82 [where] 말풍선 e_flower (이름만)",
+   "436.15 [where] 말풍선 q32 (이름만)",
+   "437.91 [where] 말풍선 e_millrace (이름만)",
+   "438.88 [where] 말풍선 e_lakeside (이름만)",
+   "439.60 [testgo] v_human → e_lakeside",
+   "439.60 사냥을 이어 갑니다: 갈대 호숫가",
+   "439.60 [hunt] 이어 가기 갈대 호숫가 · 걸어 들어옴 · 길 1점 · 주머니 0G",
+   "439.60 [net] 그물 길 자리 [306] (출발 장면 0)",
+   "439.60 [hunt] 체크포인트 출발 · 갈대 호숫가 (0번) · 남은 길 1점 · 주머니 0G",
+   "439.60 현상금 사냥 출발: 늑대 탄 고블린",
+   "439.60 [net] 목표 닿음 갈대 호숫가",
+   "439.60 [peace] 카드 자리 간이 지도 켬",
+   "442.01 [peace] 대상 늑대 탄 고블린 지나감 (무리 4)",
+   "444.72 [net] 길 늑대 고개 → 이븐숲 · 늑대 고개 → 이븐숲",
+   "444.72 [net] 그물 길 자리 [106, 306, 582, 873, 1162, 1446, 1723, 2019] (출발 장면 0)",
+   "444.72 [net] 갈래 2곳 · [\"늑대 고개(마른 개울,이븐숲,풍차 앞 갈림,돛대항)\", \"숲길(이븐숲,버려진 오두막)\"]",
+   "444.72 [hunt] 체크포인트 출발 · 늑대 고개 (0번) · 남은 길 7점 · 주머니 0G",
+   "444.72 현상금 사냥 출발: 거대 뿔토끼",
+   "444.72 [hunt] 체크포인트 휴식 · 늑대 고개 (0번) · 남은 길 7점 · 주머니 0G",
+   "444.72 [auto] 이어 걷기 늑대 고개 → 이븐숲 · 휴식 true",
+   "444.72 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "444.72 [net] 멈춤 이정표 늑대 고개 · 갈래 마른 개울 → 이븐숲 → 풍차 앞 갈림 → 돛대항",
+   "445.60 [hunt] 체크포인트 휴식 끝 · 늑대 고개 (0번) · 남은 길 7점 · 주머니 0G",
+   "448.06 [map] 전투 지도 · 지금 wolf_pass · 목표  · 남은 [] · 반짝 []",
+   "453.06 [map] 사냥 중 목표 p34_4 · 남은 [] · 반짝 [\"v_port\"]",
+   "453.07 [where] 말풍선 p34_4 (이름만)",
+   "456.37 [map] 못 고름 v_elf · 아직 가는 길을 몰라요 · 목표 그대로 p34_4",
+   "457.43 [map] 못 고름 p50_1 · 아직 가는 길을 몰라요 · 목표 그대로 p34_4",
+   "458.62 [map] 취소 · 목표 그대로",
+   "461.24 [net] 멈춤 이정표 고름 이븐숲 (깔아 둔 길)",
+   "461.30 [net] 목표 바뀜 · 남은 길 그대로",
+   "466.73 [peace] 무리 1/5 지나감 [\"goblin\", \"goblin\", \"goblin_slinger\", \"goblin_slinger\"]",
+   "469.96 [peace] 무리 2/5 지나감 [\"hunt_wolf\", \"goblin\", \"goblin\"]",
+   "473.17 [peace] 무리 3/5 지나감 [\"mini_slime\", \"mini_slime\", \"mini_slime\", \"mini_slime\", \"mini_slime\"]",
+   "475.42 [net] 고름 이븐숲 (깔아 둔 길 그대로)",
+   "475.42 [hunt] 체크포인트 이정표 · 숲길 (3번) · 남은 길 4점 · 주머니 0G",
+   "477.61 [peace] 무리 4/5 지나감 [\"horn_rabbit\", \"horn_rabbit\", \"horn_rabbit\", \"horn_rabbit\"]",
+   "480.68 [peace] 무리 5/5 지나감 [\"horn_rabbit\", \"horn_rabbit\", \"slime\"]",
+   "483.96 [peace] 대상 거대 뿔토끼 지나감 (무리 2)",
+   "485.62 [map] 전투 지도 · 지금 even_wood · 목표  · 남은 [] · 반짝 []",
+   "486.83 [net] 길 이븐숲 → 고블린 덤불 · 이븐숲 → 엘름포드 → 고블린 덤불",
+   "486.83 [net] 그물 길 자리 [106, 306, 619, 939, 1246, 1474, 1740, 1992, 2241] (출발 장면 0)",
+   "486.83 [net] 갈래 2곳 · [\"이븐숲(엘름포드,들판 샛길)\", \"엘름포드(엘더숲,슬라임 웅덩이,고블린 덤불)\"]",
+   "486.83 [hunt] 체크포인트 출발 · 이븐숲 (0번) · 남은 길 8점 · 주머니 0G",
+   "486.83 현상금 사냥 출발: 우두머리 고블린",
+   "486.83 [hunt] 체크포인트 휴식 · 이븐숲 (0번) · 남은 길 8점 · 주머니 0G",
+   "486.83 [auto] 이어 걷기 이븐숲 → 고블린 덤불 · 휴식 true",
+   "486.83 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "486.84 [net] 멈춤 이정표 이븐숲 · 갈래 엘름포드 → 늑대 고개 → 들판 샛길",
+   "488.01 [net] 멈춤 이정표 고름 엘름포드 (깔아 둔 길)",
+   "488.01 [net] 멈출 점 엘름포드 (목표 없음 · 보스 아님)",
+   "490.96 갈대 호숫가로 되돌아갑니다.",
+   "491.77 [trail] 후퇴 이븐숲 → 들판 샛길 → 들꽃 언덕 → 선돌 → 풍차 앞 갈림 → 물레방아 개울 → 갈대 호숫가",
+   "491.79 [map] 전투 지도 · 지금 even_wood · 목표  · 남은 [] · 반짝 []",
+   "493.92 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "493.93 [peace] 카드 자리 간이 지도 끔 → 카드",
+   "496.34 [map] 0.3배 누름 → 1배 확대 (708, 842)",
+   "500.52 [where] 말풍선 p18_7 (이름만)",
+   "501.16 [testgo] e_lakeside → p18_7",
+   "501.16 사냥을 이어 갑니다: 눈길",
+   "501.16 [hunt] 이어 가기 눈길 · 걸어 들어옴 · 길 1점 · 주머니 0G",
+   "501.16 [net] 그물 길 자리 [306] (출발 장면 0)",
+   "501.16 [hunt] 체크포인트 출발 · 눈길 (0번) · 남은 길 1점 · 주머니 0G",
+   "501.16 현상금 사냥 출발: 서리 거인",
+   "501.16 [net] 목표 닿음 눈길",
+   "501.17 [net] 작은 점 목표 닿음 서리 거인의 눈길 가는 길 · 일 끝낸 뒤 갈 곳 고르기",
+   "501.17 [net] 갈 곳 고르기 판 서리 거인의 눈길 가는 길 · 갈래 설원 전초기지 → 서리 거인의 눈길",
+   "501.17 [peace] 카드 자리 간이 지도 켬",
+   "505.54 [map] 전투 지도 · 지금 p18_7 · 목표  · 남은 [] · 반짝 []",
+   "506.46 [map] 사냥 중 목표 frost_giant · 남은 [] · 반짝 []",
+   "506.47 [where] 말풍선 frost_giant (frost_giant) · 만남",
+   "507.30 [map] 이 길로 출발 · 목표 frost_giant",
+   "507.40 [net] 멈춤 이정표 고름 서리 거인의 눈길 · 다시 깖 서리 거인의 눈길",
+   "512.34 [peace] 대상 서리 거인 지나감 (무리 2)",
+   "514.64 [net] 길 서리 거인의 눈길 → 서리 거인의 눈길 · 서리 거인의 눈길 → 얼음 끝 → 서리 거인의 눈길",
+   "514.64 [net] 그물 길 자리 [106, 306, 469, 620, 771, 934] (출발 장면 0)",
+   "514.64 [hunt] 체크포인트 출발 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G",
+   "514.64 현상금 사냥 출발: 서리 거인",
+   "514.64 [hunt] 체크포인트 휴식 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G",
+   "514.64 [auto] 이어 걷기 서리 거인의 눈길 → 서리 거인의 눈길 · 휴식 true",
+   "514.64 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "514.64 [net] 멈춤 이정표 서리 거인의 눈길 · 갈래 얼음 끝 → 설원 전초기지",
+   "515.64 [hunt] 체크포인트 휴식 끝 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G",
+   "516.41 [net] 멈춤 이정표 고름 얼음 끝 (깔아 둔 길)",
+   "516.41 [net] 멈출 점 얼음 끝 (목표 없음 · 보스 아님)",
+   "524.32 [map] 전투 지도 · 지금 frost_giant · 목표  · 남은 [] · 반짝 []",
+   "525.70 [map] 사냥 중 목표 p18_3 · 남은 [\"p47_1\", \"s_iceend\", \"p47_1\", \"frost_giant\"] · 반짝 []",
+   "525.72 [where] 말풍선 p18_3 (이름만)",
+   "526.59 [map] 이 길로 출발 · 목표 p18_3",
+   "526.62 [trail] 지나온 길 서리 거인의 눈길 → p18_7",
+   "528.28 [map] 전투 지도 · 지금 p18_7 · 목표  · 남은 [] · 반짝 []",
+   "528.40 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "528.41 [peace] 카드 자리 간이 지도 끔 → 카드",
+   "536.66 [where] ??? 판 griffon_rock (griffon) · A 랭크쯤 · 현상금 15000G",
+   "539.07 [where] 말풍선 p18_4 (이름만)",
+   "539.69 [testgo] p18_7 → p18_4",
+   "539.69 사냥을 이어 갑니다: 눈길",
+   "539.69 [hunt] 이어 가기 눈길 · 걸어 들어옴 · 길 1점 · 주머니 0G",
+   "539.69 [net] 그물 길 자리 [306] (출발 장면 0)",
+   "539.69 [hunt] 체크포인트 출발 · 눈길 (0번) · 남은 길 1점 · 주머니 0G",
+   "539.69 현상금 사냥 출발: 그리폰",
+   "539.69 [net] 목표 닿음 눈길",
+   "539.69 [net] 작은 점 목표 닿음 서리 거인의 눈길 가는 길 · 일 끝낸 뒤 갈 곳 고르기",
+   "539.69 [peace] 카드 자리 간이 지도 켬",
+   "540.91 [map] 전투 지도 · 지금 p18_4 · 목표  · 남은 [] · 반짝 []",
+   "543.17 [map] 사냥 중 목표 c8 · 남은 [] · 반짝 []",
+   "543.18 [where] 말풍선 c8 (이름만)",
+   "543.90 설원 전초기지로 돌아갑니다.",
+   "545.11 [trail] 후퇴 설원 전초기지",
+   "545.12 [map] 전투 지도 · 지금 p18_4 · 목표  · 남은 [] · 반짝 []",
+   "546.76 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "546.77 [peace] 카드 자리 간이 지도 끔 → 카드",
+   "546.77 [tab] 머무는 곳 c8 → 아이콘 camp · 기지",
+   "549.37 [where] ??? 판 griffon_rock (griffon) · A 랭크쯤 · 현상금 15000G",
+   "551.40 [where] 말풍선 p18_5 (이름만)",
+   "552.28 [where] 말풍선 p17_2 (이름만)",
+   "553.38 [net] 길 설원 전초기지 → 그리폰 바위 · 설원 전초기지 → 그리폰 바위",
+   "553.48 [net] 그물 길 자리 [666, 861, 1057, 1252] (출발 장면 360)",
+   "553.48 [net] 갈래 2곳 · [\"설원 전초기지(서리 거인의 눈길,얼어붙은 개울,그리폰 바위,서쪽 고개)\", \"눈길(그리폰 바위,쓰러진 나무 밑)\"]",
+   "553.48 [hunt] 체크포인트 출발 · 설원 전초기지 (0번) · 남은 길 4점 · 주머니 0G",
+   "553.48 현상금 사냥 출발: 그리폰",
+   "553.49 [peace] 카드 자리 간이 지도 켬",
+   "564.61 [net] 고름 그리폰 바위 (깔아 둔 길 그대로)",
+   "564.61 [hunt] 체크포인트 이정표 · 설원 전초기지 (0번) · 남은 길 4점 · 주머니 0G",
+   "565.92 [peace] 무리 1/2 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "622.27 [net] 고름 그리폰 바위 (깔아 둔 길 그대로)",
+   "622.27 [hunt] 체크포인트 이정표 · 눈길 (1번) · 남은 길 3점 · 주머니 0G",
+   "622.75 [peace] 무리 2/2 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "623.69 [net] 목표 닿음 눈길",
+   "623.69 [net] 작은 점 목표 닿음 그리폰 바위 가는 길 · 일 끝낸 뒤 갈 곳 고르기",
+   "623.69 [net] 갈 곳 고르기 판 그리폰 바위 가는 길 · 갈래 그리폰 바위",
+   "624.83 [net] 멈춤 이정표 고름 그리폰 바위 (깔아 둔 길)",
+   "625.97 [peace] 대상 그리폰 지나감 (무리 2)",
+   "628.23 [net] 길 그리폰 바위 → 그리폰 바위 · 그리폰 바위 → 서리 선돌 → 그리폰 바위",
+   "628.23 [net] 그물 길 자리 [106, 306, 890, 1474] (출발 장면 0)",
+   "628.24 [hunt] 체크포인트 출발 · 그리폰 바위 (0번) · 남은 길 3점 · 주머니 0G",
+   "628.24 현상금 사냥 출발: 그리폰",
+   "628.24 [hunt] 체크포인트 휴식 · 그리폰 바위 (0번) · 남은 길 3점 · 주머니 0G",
+   "628.24 [auto] 이어 걷기 그리폰 바위 → 그리폰 바위 · 휴식 true",
+   "628.24 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "628.25 [net] 멈춤 이정표 그리폰 바위 · 갈래 서리 선돌 → 설원 전초기지",
+   "629.22 [hunt] 체크포인트 휴식 끝 · 그리폰 바위 (0번) · 남은 길 3점 · 주머니 0G",
+   "637.37 [trail] 지나온 길 그리폰 바위 → 설원 전초기지 → c8 (목적지)",
+   "637.39 [map] 전투 지도 · 지금 griffon_rock · 목표  · 남은 [] · 반짝 []",
+   "637.41 SCRIPT ERROR: Out of bounds get index '4' (on base: 'Array') (res://scripts/main/world_map_draw.gd:573)",
+   "637.45 SCRIPT ERROR: Out of bounds get index '4' (on base: 'Array') (res://scripts/main/world_map_draw.gd:573)",
+   "638.91 [net] 길 설원 전초기지 → 서리 거인의 눈길 · 설원 전초기지 → 얼어붙은 개울 → 서리 거인의 눈길",
+   "638.91 [net] 그물 길 자리 [306, 997, 1561, 1785, 2024] (출발 장면 0)",
+   "638.91 [net] 갈래 1곳 · [\"설원 전초기지(서리 거인의 눈길,얼어붙은 개울,서쪽 고개)\"]",
+   "638.91 [hunt] 체크포인트 출발 · 설원 전초기지 (0번) · 남은 길 5점 · 주머니 0G",
+   "638.91 현상금 사냥 출발: 서리 거인",
+   "638.91 [trail] c8에서 걷기 · 다음 보스 점 frost_giant · 길 설원 전초기지 → 얼어붙은 개울 → 서리 거인의 눈길",
+   "638.92 [net] 멈춤 이정표 설원 전초기지 · 갈래 서리 거인의 눈길 → 얼어붙은 개울 → 그리폰 바위 → 서쪽 고개",
+   "642.03 [net] 멈춤 이정표 고름 서리 거인의 눈길 · 다시 깖 서리 거인의 눈길",
+   "646.63 [peace] 무리 1/6 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "649.16 [peace] 무리 2/6 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "651.60 [peace] 무리 3/6 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "667.77 온천에 몸을 담갔다 — 모두 체력이 다 찼다 · 싸움 5번 동안 몸이 따뜻함",
+   "701.48 버그 신고 저장: /var/mobile/Containers/Data/Application/6680552C-5B89-4664-8C1B-F4A0262DA703/Documents/bug_reports/20261221_234824",
+   "833.77 [hunt] 체크포인트 휴식 · 설원 전초기지 (0번) · 남은 길 9점 · 주머니 0G",
+   "833.79 [peace] 무리 4/6 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "836.15 [peace] 무리 5/6 지나감 [\"rock_eagle\", \"rock_eagle\", \"rock_eagle\"]",
+   "845.73 버그 신고 저장: /var/mobile/Containers/Data/Application/6680552C-5B89-4664-8C1B-F4A0262DA703/Documents/bug_reports/20261221_235049",
+   "864.45 [net] 고름 서리 거인의 눈길 (깔아 둔 길 그대로)",
+   "864.45 [hunt] 체크포인트 이정표 · 눈길 (6번) · 남은 길 3점 · 주머니 0G",
+   "865.96 [peace] 무리 6/6 지나감 [\"stone_spirit\", \"stone_spirit\", \"stone_spirit\"]",
+   "868.58 [peace] 대상 서리 거인 지나감 (무리 2)",
+   "870.87 [net] 길 서리 거인의 눈길 → 서리 거인의 눈길 · 서리 거인의 눈길 → 얼음 끝 → 서리 거인의 눈길",
+   "870.87 [net] 그물 길 자리 [106, 306, 469, 620, 771, 934] (출발 장면 0)",
+   "870.87 [hunt] 체크포인트 출발 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G",
+   "870.87 현상금 사냥 출발: 서리 거인",
+   "870.87 [hunt] 체크포인트 휴식 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G",
+   "870.87 [auto] 이어 걷기 서리 거인의 눈길 → 서리 거인의 눈길 · 휴식 true",
+   "870.87 [peace] 보스 점 지나감 → 이어 걷기 (상태 march)",
+   "870.87 [net] 멈춤 이정표 서리 거인의 눈길 · 갈래 얼음 끝 → 설원 전초기지",
+   "871.86 [hunt] 체크포인트 휴식 끝 · 서리 거인의 눈길 (0번) · 남은 길 5점 · 주머니 0G"
+  ]
+ },
+ "main_vars": {
+  "_ci": "Node2D:Main",
+  "_gray_cache": {},
+  "_sketch_mat": null,
+  "_stat_icons": {
+   "gold": "<ImageTexture>",
+   "hp": "<ImageTexture>"
+  },
+  "air_guard": "<RefCounted>",
+  "ambush": "<RefCounted>",
+  "ambush_ask": "<RefCounted>",
+  "ambush_cut": "<RefCounted>",
+  "ambush_found": "<RefCounted>",
+  "ambush_mark": "<RefCounted>",
+  "ambush_menu": "<RefCounted>",
+  "ambush_pick": {},
+  "aoe_gather": "<RefCounted>",
+  "at_home": false,
+  "auto_clear": "<RefCounted>",
+  "auto_depart": false,
+  "auto_go": "<RefCounted>",
+  "back_shot": "<RefCounted>",
+  "bag": "<RefCounted>",
+  "bag_pop": "<RefCounted>",
+  "band_h": 300.0,
+  "battle_flow": "<RefCounted>",
+  "battle_paused": false,
+  "blade_aura": "<RefCounted>",
+  "blast_arrow": "<RefCounted>",
+  "board": "<RefCounted>",
+  "boss_clues": {
+   "bands": "{Dictionary 5}"
+  },
+  "boss_codex": "<RefCounted>",
+  "boss_feat": "<RefCounted>",
+  "boss_kin": "<RefCounted>",
+  "boss_log": {
+   "big_slime": "{Dictionary 2}",
+   "chief_0_1": "{Dictionary 2}"
+  },
+  "boss_lost": {
+   "frost_giant": true
+  },
+  "boss_skills": "<RefCounted>",
+  "bounty_done": {
+   "big_slime": 1,
+   "chief_0_1": 1
+  },
+  "breakdown": "<RefCounted>",
+  "bug_report": "<RefCounted>",
+  "caltrop_arrow": "<RefCounted>",
+  "can_save": true,
+  "card_style": "<StyleBoxFlat>",
+  "card_style_hot": "<StyleBoxFlat>",
+  "carry_home": "<RefCounted>",
+  "chest_peek": "<RefCounted>",
+  "clear_flow": "<RefCounted>",
+  "codex": {
+   "done": "{Dictionary 3}",
+   "kills": "{Dictionary 8}",
+   "loot": "{Dictionary 5}",
+   "races": "{Dictionary 4}",
+   "seen": "{Dictionary 15}",
+   "weapons": "{Dictionary 1}"
+  },
+  "codex_boss_rows": "<RefCounted>",
+  "codex_dump": "<RefCounted>",
+  "codex_fresh": {
+   "frost_giant": true,
+   "mon:goblin_slinger": true,
+   "mon:poison_slime": true,
+   "mon:rock_eagle": true,
+   "mon:sticky_slime": true
+  },
+  "codex_guide": "<RefCounted>",
+  "codex_intel": {},
+  "codex_lists": "<RefCounted>",
+  "codex_more": "<RefCounted>",
+  "codex_new": true,
+  "codex_regions": "<RefCounted>",
+  "codex_tab": "Button:@Button@344",
+  "codex_where": "<RefCounted>",
+  "combat": "<RefCounted>",
+  "company": "<RefCounted>",
+  "company_badge": "<RefCounted>",
+  "company_promo": "<RefCounted>",
+  "company_rank": 0,
+  "cross_slash": "<RefCounted>",
+  "crystal_cave": "<RefCounted>",
+  "current_bounty": "frost_giant",
+  "cut_seen": {},
+  "dagger_dive": "<RefCounted>",
+  "dagger_lv5": "<RefCounted>",
+  "dagger_rain": "<RefCounted>",
+  "dark_cave": "<RefCounted>",
+  "debug_speed": 1.0,
+  "delayed": [],
+  "demo": "",
+  "depart_scene": "<RefCounted>",
+  "deploy_log": "<RefCounted>",
+  "detail": "<RefCounted>",
+  "detail_body": "VBoxContainer:@VBoxContainer@354",
+  "detail_pause": "Label:@Label@350",
+  "detail_screen": "PanelContainer:@PanelContainer@347",
+  "detail_unit": null,
+  "dev_codex_all": true,
+  "dev_map_all": true,
+  "dev_peace": "<RefCounted>",
+  "dev_peace_walk": true,
+  "dev_region_lines": true,
+  "dmg_stat": {},
+  "doppel": "<RefCounted>",
+  "doppel_skill": "<RefCounted>",
+  "dps_log": {},
+  "dps_panel": null,
+  "dps_time": 0.0,
+  "drag_merc": null,
+  "dungeon": "<RefCounted>",
+  "dungeon_deadend": "<RefCounted>",
+  "dungeon_fork": "<RefCounted>",
+  "dungeon_map": "<RefCounted>",
+  "dungeon_stairs": "<RefCounted>",
+  "e_reward": "<RefCounted>",
+  "empty_slot": "<RefCounted>",
+  "engaged": false,
+  "entrance_torch": "<RefCounted>",
+  "explore": "<RefCounted>",
+  "extra_skills": "<RefCounted>",
+  "fade_rect": "ColorRect:@ColorRect@497",
+  "fame": 15,
+  "field_tick": "<RefCounted>",
+  "finale_left": 0.0,
+  "finale_slow": 0.0,
+  "finale_wait": null,
+  "fire_element": "<RefCounted>",
+  "fire_light": "<RefCounted>",
+  "first_arrival": "<RefCounted>",
+  "first_contract": "<RefCounted>",
+  "first_ride": "<RefCounted>",
+  "first_start": "<RefCounted>",
+  "foe_interrupt": "<RefCounted>",
+  "fork_map_peek": "<RefCounted>",
+  "formation": "<RefCounted>",
+  "found_caves": [],
+  "frame_count": 38584,
+  "front_x": 170.0,
+  "frost_giant": "<RefCounted>",
+  "fx_layer": "Node2D:@Node2D@14",
+  "game_ms": 604753.815068418,
+  "gear_tip_seen": false,
+  "gold": 318,
+  "gold_label": "Label:@Label@22",
+  "groggy": "<RefCounted>",
+  "ground_y": 250.0,
+  "growth": "<RefCounted>",
+  "growth_e": "<RefCounted>",
+  "growth_e_learn": "<RefCounted>",
+  "guild_hall": "<RefCounted>",
+  "guild_known": "<RefCounted>",
+  "guild_told": 2,
+  "guild_vault": "<RefCounted>",
+  "hall_mood": "<RefCounted>",
+  "heavy_hit": "<RefCounted>",
+  "hidden_cave": "<RefCounted>",
+  "holy_brand": "<RefCounted>",
+  "holy_light": "<RefCounted>",
+  "home_btn": "Button:@Button@346",
+  "home_ui": "Control:@Control@329",
+  "hot_spring": "<RefCounted>",
+  "hud": "<RefCounted>",
+  "hunt_save": "<RefCounted>",
+  "icon_cache": {
+   "greatsword": "<ImageTexture>",
+   "rk:greatsword#1 x1": "<ImageTexture>",
+   "skill:p_blade": "<ImageTexture>",
+   "skill:w_counter": "<ImageTexture>",
+   "skill:w_issen": "<ImageTexture>",
+   "skill:w_stab": "<ImageTexture>"
+  },
+  "ildo": "<RefCounted>",
+  "inn": "<RefCounted>",
+  "intel": {
+   "big_slime": "{Dictionary 5}",
+   "chief_0_1": "{Dictionary 5}",
+   "doppel_slime": "{Dictionary 5}",
+   "frost_giant": "{Dictionary 5}",
+   "spider_queen": "{Dictionary 6}"
+  },
+  "intel_new_run": [],
+  "inventory": [],
+  "issen": "<RefCounted>",
+  "item_page": "<RefCounted>",
+  "job_arts": "<RefCounted>",
+  "knockdown": "<RefCounted>",
+  "lift": "<RefCounted>",
+  "light_blade": "<RefCounted>",
+  "light_orb": "<RefCounted>",
+  "look_ticket": "<RefCounted>",
+  "map_fog": "<RefCounted>",
+  "map_layer": "<RefCounted>",
+  "map_target": "<RefCounted>",
+  "map_test_go": "<RefCounted>",
+  "map_tip": 3,
+  "map_trials": "<RefCounted>",
+  "march_prep": "<RefCounted>",
+  "market_at": "c8",
+  "market_offers": [
+   "{Dictionary 3}",
+   "{Dictionary 3}",
+   "{Dictionary 3}"
+  ],
+  "market_ui": "<RefCounted>",
+  "mercs": [
+   "unit:모모#1"
+  ],
+  "modal_gate": "<RefCounted>",
+  "mon_range_cap": 100.0,
+  "monster_ai": "<RefCounted>",
+  "monsters": [],
+  "net_at": "frost_giant",
+  "net_goal": "",
+  "net_prev": "p18_7",
+  "net_seen": [
+   "v_human",
+   "p22_1",
+   "p22_2",
+   "p22_3",
+   "p22_4",
+   "slime_pool",
+   "p23_1",
+   "p23_2",
+   "p21_1",
+   "p21_2",
+   "p21_3",
+   "p37_2",
+   "v_port",
+   "q42",
+   "s42_2",
+   "slime_den",
+   "frost_giant",
+   "queen_nest",
+   "p37_3",
+   "p37_1",
+   "elder_wood",
+   "s_ocastle",
+   "p39_1",
+   "p39_2",
+   "p39_3",
+   "p39_4",
+   "s_ffork",
+   "p43_1",
+   "c4",
+   "p2_1",
+   "p2_2",
+   "venom_nest",
+   "p42_1",
+   "p40_1",
+   "s_nfork",
+   "p11_1",
+   "p11_2",
+   "p11_3",
+   "p11_4",
+   "p11_5",
+   "p11_6",
+   "troll_bridge",
+   "p9_1",
+   "s_epass",
+   "p50_1",
+   "v_beast",
+   "p68_2",
+   "v_isle",
+   "p62_1",
+   "e_web_gully",
+   "e_east_shore",
+   "e_cocoon",
+   "e_stone_fork",
+   "e_rock_gully",
+   "s_cave3",
+   "p84_1",
+   "p84_2",
+   "p84_3",
+   "p84_4",
+   "c13",
+   "v_dwarf",
+   "s_cave1",
+   "twin_pass",
+   "e_lakeside",
+   "wolf_pass",
+   "p32_5",
+   "p32_4",
+   "p32_3",
+   "p32_2",
+   "p32_1",
+   "even_wood",
+   "p18_7",
+   "p18_4",
+   "c8",
+   "p17_1",
+   "p17_2",
+   "griffon_rock",
+   "p18_1",
+   "p18_2",
+   "p18_3",
+   "p18_5",
+   "p18_6"
+  ],
+  "nimble_hands": "<RefCounted>",
+  "opened_chests": [
+   "p37_2"
+  ],
+  "oracle": "<RefCounted>",
+  "orc_knight": "<RefCounted>",
+  "parry_chain": "<RefCounted>",
+  "party_boxes": [
+   "{Dictionary 23}"
+  ],
+  "party_cards": "<RefCounted>",
+  "party_setup": "<RefCounted>",
+  "party_slots": 3,
+  "party_strip": "HBoxContainer:@HBoxContainer@304",
+  "passive_reveal": "<RefCounted>",
+  "passive_ui": "<RefCounted>",
+  "passives": "<RefCounted>",
+  "pause_button": "Button:@Button@37",
+  "peek_mode": "new_strong",
+  "pending_test_mission": [],
+  "perch": "<RefCounted>",
+  "perch_state": {},
+  "pics": "<RefCounted>",
+  "place_banner": "<RefCounted>",
+  "place_icon": "<RefCounted>",
+  "play_sec": 5792.47628500006,
+  "portrait": true,
+  "pouch_loot": "<RefCounted>",
+  "pouch_view": "<RefCounted>",
+  "priest_light": "<RefCounted>",
+  "projectiles": [],
+  "promo_pick": "<RefCounted>",
+  "promo_rec": {},
+  "promo_scene": "<RefCounted>",
+  "promo_seen": [
+   "1:0:wait"
+  ],
+  "promo_trial": "<RefCounted>",
+  "rank_rewards_got": [
+   0
+  ],
+  "rank_stamp": "<RefCounted>",
+  "recruit_lock": "<RefCounted>",
+  "region_lines": "<RefCounted>",
+  "rescue": "<RefCounted>",
+  "reserve_panel": null,
+  "reserve_pick_slot": -1,
+  "result": "<RefCounted>",
+  "result_body": "VBoxContainer:@VBoxContainer@362",
+  "result_ok": "Button:@Button@363",
+  "result_screen": "PanelContainer:@PanelContainer@355",
+  "retire": "<RefCounted>",
+  "retreat_spill": "<RefCounted>",
+  "retreat_view": "<RefCounted>",
+  "return_report": "<RefCounted>",
+  "reveal": "<RefCounted>",
+  "revive": "<RefCounted>",
+  "reward_dim": null,
+  "reward_panel": null,
+  "reward_queue": [],
+  "rewards": "<RefCounted>",
+  "rider_fall": "<RefCounted>",
+  "rng": "<RandomNumberGenerator>",
+  "road_merchant": "<RefCounted>",
+  "roster_body": "VBoxContainer:@VBoxContainer@494",
+  "roster_cap": 5,
+  "roster_screen": "PanelContainer:@PanelContainer@467",
+  "route_chest": "<RefCounted>",
+  "route_fork": "<RefCounted>",
+  "route_mark": "<RefCounted>",
+  "route_walk": "<RefCounted>",
+  "route_waves": "<RefCounted>",
+  "run": {
+   "bounty": "frost_giant",
+   "bounty_first": false,
+   "bounty_gold": 0,
+   "clear_gold": 0,
+   "kill_gold": 0,
+   "net": true,
+   "rank_rewards": "[Array 0]",
+   "result": "",
+   "team": "[Array 1]"
+  },
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "sandbox": false,
+  "save_load": "<RefCounted>",
+  "save_slots": "<RefCounted>",
+  "save_timer": 1.03968373015872,
+  "scenery": "<RefCounted>",
+  "scroll": 17809.1234868269,
+  "scroll_cast": "<RefCounted>",
+  "scroll_fx": "<RefCounted>",
+  "scroll_have": {
+   "gravity": 1
+  },
+  "scroll_menu": "<RefCounted>",
+  "scroll_shop": "<RefCounted>",
+  "scrolls": "<RefCounted>",
+  "settings": "<RefCounted>",
+  "settings_body": "VBoxContainer:@VBoxContainer@457",
+  "settings_button": "Button:@Button@303",
+  "settings_screen": "PanelContainer:@PanelContainer@448",
+  "settings_test_confirm": false,
+  "settle_pouch": "<RefCounted>",
+  "sfx": "Node:@Node@3",
+  "shake_left": 0.0,
+  "shake_px": 0.0,
+  "shelter_gate": "<RefCounted>",
+  "shield_charge": "<RefCounted>",
+  "shield_wall": "<RefCounted>",
+  "ship_ride": "<RefCounted>",
+  "skill_acquire": "<RefCounted>",
+  "skill_book": "<RefCounted>",
+  "skill_buttons": "<RefCounted>",
+  "skill_buy": "<RefCounted>",
+  "skill_element": "<RefCounted>",
+  "skill_hand": "<RefCounted>",
+  "skill_info": "<RefCounted>",
+  "skill_mode": "<RefCounted>",
+  "skill_page": "<RefCounted>",
+  "skill_pick": "<RefCounted>",
+  "skill_targets": "<RefCounted>",
+  "skill_try": "<RefCounted>",
+  "skill_use": "<RefCounted>",
+  "slot_fx": "<RefCounted>",
+  "slot_pick": "<RefCounted>",
+  "smoke_cloud": "<RefCounted>",
+  "sortie_pick": "<RefCounted>",
+  "sortie_tab": "Button:@Button@341",
+  "sound_on": true,
+  "speed_button": "HBoxContainer:@HBoxContainer@24",
+  "speed_index": 0,
+  "spring_warm": "<RefCounted>",
+  "stance_dy": {},
+  "stance_x": {},
+  "state": "march",
+  "state_timer": 1.5,
+  "storage": [],
+  "tab_bar": "HBoxContainer:@HBoxContainer@339",
+  "target_rule": "<RefCounted>",
+  "tavern_recruit": "<RefCounted>",
+  "test_args": "<RefCounted>",
+  "test_auto": false,
+  "test_bar": "HBoxContainer:@HBoxContainer@40",
+  "test_bounty": "",
+  "test_cells_force": false,
+  "test_cells_on": true,
+  "test_mode": false,
+  "test_pause": "<RefCounted>",
+  "test_runs": "<RefCounted>",
+  "test_setup": "<RefCounted>",
+  "test_summon_i": 0,
+  "test_table_open": {},
+  "test_time": 0.0,
+  "test_tools": "<RefCounted>",
+  "test_twin_solo": false,
+  "test_unit_god": true,
+  "top_label": "Label:@Label@20",
+  "torch_hand": "<RefCounted>",
+  "torch_tip": false,
+  "tornado": "<RefCounted>",
+  "touch_scroll": "<RefCounted>",
+  "town": "<RefCounted>",
+  "town_hub": "<RefCounted>",
+  "trail_jump": "<RefCounted>",
+  "trip": "<RefCounted>",
+  "try_arena": "<RefCounted>",
+  "ui_font": "<FontFile>",
+  "ui_kit": "<RefCounted>",
+  "ui_root": "Control:@Control@17",
+  "vibrate_on": true,
+  "view_pan": "<RefCounted>",
+  "visited": [
+   "edge",
+   "path"
+  ],
+  "wagon_ride": "<RefCounted>",
+  "walk_home": "<RefCounted>",
+  "wanted": "<RefCounted>",
+  "wanted_screen": "<RefCounted>",
+  "wanted_x": "<RefCounted>",
+  "wardrobe": "<RefCounted>",
+  "warm_left": {
+   "1": 5
+  },
+  "weak_trait": "<RefCounted>",
+  "weapon_buy": "<RefCounted>",
+  "weapon_slot": "<RefCounted>",
+  "won_time": 0.0,
+  "world": "Node2D:@Node2D@2",
+  "world_map": "<RefCounted>",
+  "world_map_draw": "<RefCounted>",
+  "world_walk": "<RefCounted>",
+  "wskills": "<RefCounted>"
+ },
+ "meta": {
+  "args": [],
+  "comment": "배경이 왜저러지? 저 회색 장벽?같은기 어색해",
+  "content_scale": [
+   360.0,
+   640.0
+  ],
+  "debug_build": true,
+  "engine": "4.7.2-stable (official)",
+  "frame_count": 38584,
+  "game_ms": 604753.815068418,
+  "model": "iPhone14,2",
+  "os": "iOS",
+  "play_sec": 5792.47628500006,
+  "portrait": true,
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "time": "2026-12-21 23:51:31",
+  "unix": 1797864691.05495,
+  "uptime_s": 887.475,
+  "user_dir": "/var/mobile/Containers/Data/Application/6680552C-5B89-4664-8C1B-F4A0262DA703/Documents",
+  "version": "0.1.399",
+  "window": [
+   1170.0,
+   2532.0
+  ]
+ },
+ "modules": {
+  "auto_clear": {
+   "_ask": null,
+   "_ask_goal": false,
+   "_ask_id": "c13",
+   "_ask_t": 8.64009433333328,
+   "_asked": {},
+   "_bar": "<freed>",
+   "_strip_mod": "#ffffff00",
+   "main": "Node2D:Main",
+   "skip": ""
+  },
+  "battle_flow": {
+   "main": "Node2D:Main"
+  },
+  "dark_cave": {
+   "_burn_ms": -1.0,
+   "_flash_until": 0.0,
+   "_jumped": false,
+   "_veil": null,
+   "main": "Node2D:Main",
+   "test_lv": 0
+  },
+  "dev_peace": {
+   "_cv": "Control:@Control@2175",
+   "_here": "Control:HereMark",
+   "_pics": {
+    "eagle_nest:false": "Control:@Control@2437",
+    "frost_giant:true": "Control:@Control@2189",
+    "griffon_rock:false": "Control:@Control@2186",
+    "twin_pass:false": "Control:@Control@2182"
+   },
+   "main": "Node2D:Main",
+   "map_panel": "PanelContainer:PeaceMap",
+   "props": [
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:stone_spirit#stone_spirit",
+    "unit:stone_spirit#stone_spirit",
+    "unit:stone_spirit#stone_spirit",
+    "unit:rock_eagle#rock_eagle",
+    "unit:rock_eagle#rock_eagle",
+    "unit:frost_giant#frost_giant"
+   ]
+  },
+  "dungeon": {
+   "_resuming": false,
+   "_test": false,
+   "_test_in": false,
+   "boss_done": false,
+   "cleared": [],
+   "floor_no": 0,
+   "gate": "",
+   "gate_prev": "",
+   "got": [],
+   "here": "",
+   "id": "",
+   "main": "Node2D:Main",
+   "path": [],
+   "seen": [],
+   "target": "",
+   "walked": []
+  },
+  "field_tick": {
+   "main": "Node2D:Main"
+  },
+  "hunt_save": {
+   "_pending": {},
+   "_res": {},
+   "cp": {
+    "ambush": "{Dictionary 0}",
+    "auto_depart": false,
+    "boss_clues": "{Dictionary 1}",
+    "boss_log": "{Dictionary 2}",
+    "boss_lost": "{Dictionary 1}",
+    "bounty_done": "{Dictionary 2}",
+    "codex": "{Dictionary 6}",
+    "codex_fresh": "{Dictionary 5}",
+    "codex_intel": "{Dictionary 0}",
+    "codex_new": true,
+    "company": "{Dictionary 3}",
+    "custom_order": true,
+    "cut_seen": "{Dictionary 0}",
+    "departed": "[Array 0]",
+    "dev_codex_all": true,
+    "dev_map_all": true,
+    "dev_peace": true,
+    "dev_region_lines": true,
+    "dragon_statue": "{Dictionary 0}",
+    "first_start": "{Dictionary 1}",
+    "found_caves": "[Array 0]",
+    "gear_tip_seen": false,
+    "gold": 318,
+    "guild_told": 2,
+    "hunt": "{Dictionary 16}",
+    "intel": "{Dictionary 5}",
+    "intel_v": 4,
+    "inventory": "[Array 0]",
+    "look_tickets": -1,
+    "map_tip": 3,
+    "market": "[Array 3]",
+    "market_at": "c8",
+    "mercs": "[Array 1]",
+    "net_at": "c8",
+    "net_seen": "[Array 82]",
+    "opened_chests": "[Array 1]",
+    "party_slots": 3,
+    "peek": "new_strong",
+    "play_sec": 5792,
+    "promo_seen": "[Array 1]",
+    "rank_rewards_got": "[Array 1]",
+    "roster_cap": 5,
+    "scrolls": "{Dictionary 1}",
+    "skill_names": false,
+    "sound": true,
+    "speed_index": 0,
+    "storage": "[Array 0]",
+    "test_mode": false,
+    "torch_tip": false,
+    "vibrate": true,
+    "visited": "[Array 2]",
+    "warm": "{Dictionary 1}"
+   },
+   "done": 0,
+   "main": "Node2D:Main",
+   "picked": false
+  },
+  "route_walk": {
+   "_alerted": -1,
+   "_fought": false,
+   "_hold_from": "-inf",
+   "_shown": 0,
+   "_spotted": false,
+   "main": "Node2D:Main",
+   "origin": 17809.1234868269,
+   "skip": false,
+   "strip": "<RefCounted>",
+   "walk_fast": 2.0,
+   "walking": true
+  },
+  "route_waves": {
+   "_count": "Label:@Label@967",
+   "_cross": "Control:@Control@968",
+   "_grace": 0.0,
+   "_log_t": 0.0,
+   "_rest_el": 1.01135221212123,
+   "_scroll0": 0.0,
+   "_sit_ms": 871916,
+   "_sleep_sat": false,
+   "_spark_ms": 872081,
+   "_wandered": false,
+   "in_wave": false,
+   "main": "Node2D:Main",
+   "marks": [
+    469.266647338867
+   ],
+   "next": 0,
+   "rest_on": false,
+   "tap_hold": false,
+   "waves": [
+    "{Dictionary 8}"
+   ]
+  },
+  "view_pan": {
+   "_amb": false,
+   "_cap": 3.0,
+   "_early": false,
+   "_fc_on": false,
+   "_fcam": false,
+   "_fl": 0.0,
+   "_flog": 0.0,
+   "_fn": 0,
+   "_fr": 0.0,
+   "_fx": 0.0,
+   "_hold_after": 0.0,
+   "_hold_all": 0.0,
+   "_hold_ours": [],
+   "_hold_pre": {},
+   "_hold_t": 0.0,
+   "_hold_u": null,
+   "_last_scroll": 17809.1234868269,
+   "_on": false,
+   "_peek": "",
+   "_peek_back": false,
+   "_peek_k": 1.0,
+   "_peek_t": 0.0,
+   "_peek_why": "",
+   "_to": 0.0,
+   "_v": 0.0,
+   "_walk_t": 0.0,
+   "_walking": false,
+   "_wlog": -561.655131729157,
+   "ahead": -1.0,
+   "main": "Node2D:Main",
+   "moves": 414,
+   "pinned": false,
+   "x": 0.0
+  },
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "walk_home": {
+   "_done": "<callable>",
+   "down": {},
+   "main": "Node2D:Main",
+   "mode": "",
+   "t": 1.21680066666667
+  },
+  "world_map": {
+   "_anim_t": "<Tween>",
+   "_bar": "HBoxContainer:@HBoxContainer@527",
+   "_close_btn": "Button:@Button@531",
+   "_drag": false,
+   "_glow": "Panel:@Panel@503",
+   "_goal0": "",
+   "_last_b": [
+    0.0,
+    0.0,
+    1600.0,
+    900.0
+   ],
+   "_map": "Control:@Control@519",
+   "_pick_row": "HBoxContainer:@HBoxContainer@532",
+   "_pinch0": 0.0,
+   "_press": [
+    185.85,
+    213.75
+   ],
+   "_tipping": false,
+   "_top": "Control:@Control@520",
+   "_touch": {},
+   "_trip": {},
+   "_unknown_lbl": "Label:@Label@1774",
+   "_vc": {
+    "academy": 2,
+    "ash_nest": 2,
+    "basilisk_pond": 2,
+    "bat_lord": 2,
+    "c1": 2,
+    "c11": 2,
+    "c14": 2,
+    "c15": 2,
+    "c16": 2,
+    "c17": 2,
+    "c2": 2,
+    "c3": 2,
+    "c4": 2,
+    "c5": 2,
+    "c6": 2,
+    "c7": 2,
+    "c8": 2,
+    "c9": 2,
+    "crystal_cave": 2,
+    "cyclops_cave": 2,
+    "demon_castle": 2,
+    "e_acorn": 2,
+    "e_beacon": 2,
+    "e_bigroot": 2,
+    "e_bramble": 2,
+    "e_canyon": 2,
+    "e_cape_end": 2,
+    "e_cape_fork": 2,
+    "e_cape_tower": 2,
+    "e_charcoal": 2,
+    "e_cliff_s": 2,
+    "e_cocoon": 2,
+    "e_crys_creek": 2,
+    "e_dry_cairn": 2,
+    "e_dry_creek": 2,
+    "e_dry_glade": 2,
+    "e_dry_well": 2,
+    "e_dune_end": 2,
+    "e_east_shore": 2,
+    "e_field_path": 2,
+    "e_flower": 2,
+    "e_frost_menhir": 2,
+    "e_grass_creek": 2,
+    "e_grass_fork": 2,
+    "e_ice_creek": 2,
+    "e_lakeside": 2,
+    "e_lighthouse": 2,
+    "e_logger": 2,
+    "e_menhir": 2,
+    "e_mill_fork": 2,
+    "e_millrace": 2,
+    "e_oak_fork": 2,
+    "e_old_log": 2,
+    "e_red_fork": 2,
+    "e_reed_end": 2,
+    "e_reeds": 2,
+    "e_rock_gully": 2,
+    "e_sandbar": 2,
+    "e_sea_cave": 2,
+    "e_stepstones": 2,
+    "e_stone_fork": 2,
+    "e_watchtower": 2,
+    "e_web_gully": 2,
+    "e_windcairn": 2,
+    "eagle_nest": 2,
+    "elder_wood": 2,
+    "elf_c": 2,
+    "elf_d": 2,
+    "even_wood": 2,
+    "forked_path": 2,
+    "frost_dragon": 2,
+    "frost_giant": 2,
+    "goblin_bush": 2,
+    "goblin_cave": 2,
+    "gold_den": 2,
+    "griffon_rock": 2,
+    "harpy_queen": 2,
+    "hydra_marsh": 2,
+    "isle_b": 2,
+    "kobold_king": 2,
+    "kraken": 2,
+    "manticore": 2,
+    "mirror_pool": 2,
+    "mist_marsh": 2,
+    "moss_giant": 2,
+    "ogre_wood": 2,
+    "old_castle": 2,
+    "old_shrine": 2,
+    "orc_camp": 2,
+    "orc_hill": 2,
+    "p0_1": 2,
+    "p0_2": 2,
+    "p0_3": 2,
+    "p0_4": 2,
+    "p10_1": 2,
+    "p10_2": 2,
+    "p10_3": 2,
+    "p10_4": 2,
+    "p10_5": 2,
+    "p10_6": 2,
+    "p10_7": 2,
+    "p11_1": 2,
+    "p11_2": 2,
+    "p11_3": 2,
+    "p11_4": 2,
+    "p11_5": 2,
+    "p11_6": 2,
+    "p12_1": 2,
+    "p12_2": 2,
+    "p12_3": 2,
+    "p12_4": 2,
+    "p12_5": 2,
+    "p13_1": 2,
+    "p13_2": 2,
+    "p13_3": 2,
+    "p13_4": 2,
+    "p13_5": 2,
+    "p14_1": 2,
+    "p14_2": 2,
+    "p14_3": 2,
+    "p14_4": 2,
+    "p14_5": 2,
+    "p15_1": 2,
+    "p15_2": 2,
+    "p15_3": 2,
+    "p15_4": 2,
+    "p15_5": 2,
+    "p16_1": 2,
+    "p16_2": 2,
+    "p16_3": 2,
+    "p17_1": 2,
+    "p17_2": 2,
+    "p18_1": 2,
+    "p18_2": 2,
+    "p18_3": 2,
+    "p18_4": 2,
+    "p18_5": 2,
+    "p18_6": 2,
+    "p18_7": 2,
+    "p19_1": 2,
+    "p19_2": 2,
+    "p1_1": 2,
+    "p20_1": 2,
+    "p20_2": 2,
+    "p20_3": 2,
+    "p21_1": 2,
+    "p21_2": 2,
+    "p21_3": 2,
+    "p22_1": 2,
+    "p22_2": 2,
+    "p22_3": 2,
+    "p22_4": 2,
+    "p23_1": 2,
+    "p23_2": 2,
+    "p24_1": 2,
+    "p24_2": 2,
+    "p25_1": 2,
+    "p25_2": 2,
+    "p26_1": 2,
+    "p26_2": 2,
+    "p26_3": 2,
+    "p26_4": 2,
+    "p27_1": 2,
+    "p27_2": 2,
+    "p27_3": 2,
+    "p27_4": 2,
+    "p28_1": 2,
+    "p28_2": 2,
+    "p28_3": 2,
+    "p29_1": 2,
+    "p29_2": 2,
+    "p29_3": 2,
+    "p29_4": 2,
+    "p29_5": 2,
+    "p29_6": 2,
+    "p2_1": 2,
+    "p2_2": 2,
+    "p30_1": 2,
+    "p30_2": 2,
+    "p30_3": 2,
+    "p31_1": 2,
+    "p31_2": 2,
+    "p31_3": 2,
+    "p32_1": 2,
+    "p32_2": 2,
+    "p32_3": 2,
+    "p32_4": 2,
+    "p32_5": 2,
+    "p33_1": 2,
+    "p33_2": 2,
+    "p33_3": 2,
+    "p33_4": 2,
+    "p34_1": 2,
+    "p34_2": 2,
+    "p34_3": 2,
+    "p34_4": 2,
+    "p35_1": 2,
+    "p35_2": 2,
+    "p36_1": 2,
+    "p3_1": 2,
+    "p3_2": 2,
+    "p3_3": 2,
+    "p3_4": 2,
+    "p3_5": 2,
+    "p4_1": 2,
+    "p4_2": 2,
+    "p4_3": 2,
+    "p4_4": 2,
+    "p4_5": 2,
+    "p4_6": 2,
+    "p4_7": 2,
+    "p4_8": 2,
+    "p4_9": 2,
+    "p5_1": 2,
+    "p5_2": 2,
+    "p5_3": 2,
+    "p5_4": 2,
+    "p5_5": 2,
+    "p5_6": 2,
+    "p5_7": 2,
+    "p5_8": 2,
+    "p6_1": 2,
+    "p6_2": 2,
+    "p6_3": 2,
+    "p6_4": 2,
+    "p6_5": 2,
+    "p7_1": 2,
+    "p7_2": 2,
+    "p7_3": 2,
+    "p7_4": 2,
+    "p7_5": 2,
+    "p8_1": 2,
+    "p9_1": 2,
+    "phoenix": 2,
+    "q1": 2,
+    "q10": 2,
+    "q17": 2,
+    "q21": 2,
+    "q22": 2,
+    "q23": 2,
+    "q27": 2,
+    "q30": 2,
+    "q31": 2,
+    "q32": 2,
+    "q8": 2,
+    "queen_nest": 2,
+    "s10_1": 2,
+    "s10_2": 2,
+    "s17_1": 2,
+    "s1_1": 2,
+    "s1_2": 2,
+    "s21_1": 2,
+    "s22_1": 2,
+    "s22_2": 2,
+    "s23_1": 2,
+    "s27_1": 2,
+    "s30_1": 2,
+    "s30_2": 2,
+    "s31_1": 2,
+    "s32_1": 2,
+    "s32_2": 2,
+    "s8_1": 2,
+    "s8_2": 2,
+    "s_apass": 2,
+    "s_bpass": 2,
+    "s_cave1": 2,
+    "s_cave3": 2,
+    "s_epass": 2,
+    "s_ffork": 2,
+    "s_iceend": 2,
+    "s_nfork": 2,
+    "s_ocastle": 2,
+    "s_rpass": 2,
+    "s_tbridge": 2,
+    "s_temple": 2,
+    "s_wpass": 2,
+    "salamander": 2,
+    "sand_d": 2,
+    "sand_e": 2,
+    "sand_e2": 2,
+    "sandworm": 2,
+    "shadow_wolf": 2,
+    "sky_castle": 2,
+    "slime_den": 2,
+    "slime_pool": 2,
+    "sunken_ruin": 2,
+    "troll_bridge": 2,
+    "twin_pass": 2,
+    "v_beast": 2,
+    "v_demon": 2,
+    "v_elf": 2,
+    "v_human": 2,
+    "v_isle": 2,
+    "v_port": 2,
+    "venom_nest": 2,
+    "vine_queen": 2,
+    "waste_nest": 2,
+    "web_wood": 2,
+    "wolf_pass": 2,
+    "wyvern_cliff": 2,
+    "…": "254 more"
+   },
+   "_zoom_lbl": "Label:@Label@518",
+   "cam": [
+    504.0,
+    116.0
+   ],
+   "go_btn": "Button:@Button@528",
+   "main": "Node2D:Main",
+   "screen": "PanelContainer:WorldMap",
+   "sel": "",
+   "ship_btn": "Button:@Button@529",
+   "trip_btn": "Button:TripMap",
+   "zoom": 2.0
+  },
+  "world_walk": {
+   "_P": [
+    106.0,
+    306.0,
+    469.266647338867,
+    620.051259994507,
+    770.835872650146,
+    934.102519989014
+   ],
+   "_arrive_at": -1,
+   "_base": 0,
+   "_cur": 0,
+   "_dead_at": -1,
+   "_fresh": false,
+   "_list": [
+    "frost_giant",
+    "p47_1",
+    "s_iceend",
+    "p47_1",
+    "frost_giant"
+   ],
+   "_next": 0,
+   "_prev0": "p18_7",
+   "_regoal": false,
+   "_stand": {
+    "at": 0,
+    "ends": "[Array 2]",
+    "laid": "p47_1",
+    "n": "frost_giant",
+    "opts": "[Array 2]",
+    "prev": "p18_7"
+   },
+   "arrive_next": false,
+   "first_step": "",
+   "forks": [],
+   "main": "Node2D:Main",
+   "nav": "<RefCounted>",
+   "stand_next": false,
+   "stop_i": 0,
+   "walked": [
+    "c8",
+    "p17_1",
+    "p17_2",
+    "griffon_rock",
+    "p17_2",
+    "p17_1",
+    "c8",
+    "p18_1",
+    "p18_2",
+    "p18_3",
+    "p18_4",
+    "p18_5",
+    "p18_6",
+    "p18_7",
+    "frost_giant"
+   ]
+  }
+ },
+ "party": [
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "",
+    "loadout": [
+     "@blade",
+     "w_issen",
+     "w_counter"
+    ],
+    "origin_job": "blade",
+    "skill_hand": "",
+    "weapon_id": "greatsword",
+    "weapon_item": ""
+   },
+   "global": [
+    171.36,
+    250.0
+   ],
+   "hp": 112.0,
+   "id": 1,
+   "is_boss": false,
+   "is_merc": true,
+   "job": "blade",
+   "job_level": 6,
+   "job_lv": {
+    "blade": 6
+   },
+   "lv": 0,
+   "max_hp": 112.0,
+   "metas": {
+    "home_pos": [
+     170.0,
+     250.0
+    ],
+    "idle_t": 3.44793501678467,
+    "pose_at": 633.479930269026,
+    "stroll_until": 0
+   },
+   "mp": null,
+   "name": "모모",
+   "pos": [
+    171.36,
+    250.0
+   ],
+   "race": "beast",
+   "rank": 0,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {},
+   "skill_st": {
+    "blade": {
+     "w_counter": 1,
+     "w_issen": 1,
+     "w_lightblade": 1,
+     "w_parry": 2,
+     "w_stab": 2
+    }
+   },
+   "skill_timers": {},
+   "slot": 0,
+   "state": "idle",
+   "target_guess": "",
+   "vars": {
+    "_cache_key": "greatsword/blade#0.0||0|true|false|false|false|false|0|c1",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     0.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -15.0
+     ],
+     [
+      2.0,
+      -14.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -7.0
+    ],
+    "_head_top": [
+     -0.5,
+     -21.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": -1000,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -5.0,
+      -7.0
+     ],
+     [
+      -4.0,
+      -6.0
+     ],
+     [
+      -4.0,
+      -8.0
+     ],
+     [
+      -6.0,
+      -8.0
+     ],
+     [
+      -5.0,
+      -9.0
+     ],
+     [
+      -7.0,
+      -9.0
+     ],
+     [
+      -5.0,
+      -10.0
+     ],
+     [
+      -7.0,
+      -10.0
+     ],
+     [
+      -6.0,
+      -11.0
+     ],
+     [
+      -4.0,
+      -11.0
+     ],
+     [
+      -7.0,
+      -15.0
+     ],
+     [
+      -6.0,
+      -16.0
+     ],
+     [
+      -7.0,
+      -14.0
+     ],
+     [
+      -4.0,
+      -13.0
+     ],
+     [
+      -7.0,
+      -13.0
+     ],
+     [
+      -4.0,
+      -12.0
+     ],
+     [
+      -7.0,
+      -12.0
+     ],
+     [
+      -5.0,
+      -17.0
+     ],
+     [
+      -3.0,
+      -4.0
+     ],
+     [
+      0.0,
+      -4.0
+     ],
+     [
+      3.0,
+      -4.0
+     ],
+     [
+      -3.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.0,
+      -3.0
+     ],
+     [
+      -3.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      5.0,
+      -1.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      4.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      -5.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      -3.0,
+      -11.0
+     ],
+     [
+      3.0,
+      -11.0
+     ],
+     [
+      2.0,
+      -12.0
+     ],
+     [
+      -4.0,
+      -10.0
+     ],
+     [
+      4.0,
+      -10.0
+     ],
+     [
+      -4.0,
+      -9.0
+     ],
+     [
+      -3.0,
+      -8.0
+     ],
+     [
+      4.0,
+      -9.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      -3.0,
+      -19.0
+     ],
+     [
+      -1.0,
+      -20.0
+     ],
+     [
+      0.0,
+      -20.0
+     ],
+     [
+      2.0,
+      -19.0
+     ],
+     [
+      -4.0,
+      -18.0
+     ],
+     [
+      3.0,
+      -18.0
+     ],
+     [
+      4.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      4.0,
+      -15.0
+     ],
+     [
+      4.0,
+      -14.0
+     ],
+     [
+      -3.0,
+      -12.0
+     ],
+     [
+      -4.0,
+      -20.0
+     ],
+     [
+      -2.0,
+      -21.0
+     ],
+     [
+      -4.0,
+      -21.0
+     ],
+     [
+      -3.0,
+      -22.0
+     ],
+     [
+      1.0,
+      -21.0
+     ],
+     [
+      3.0,
+      -21.0
+     ],
+     [
+      2.0,
+      -22.0
+     ],
+     [
+      3.0,
+      -20.0
+     ],
+     [
+      4.0,
+      -13.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      4.0,
+      -8.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#3a3026ff",
+     "(-1, -10)": "#8a7e68ff",
+     "(-1, -11)": "#8a7e68ff",
+     "(-1, -12)": "#c4a484ff",
+     "(-1, -13)": "#c4a484ff",
+     "(-1, -14)": "#c4a484ff",
+     "(-1, -15)": "#c4a484ff",
+     "(-1, -16)": "#6e6e6eff",
+     "(-1, -17)": "#f08ab0ff",
+     "(-1, -18)": "#ffe066ff",
+     "(-1, -19)": "#f08ab0ff",
+     "(-1, -2)": "#6e6452ff",
+     "(-1, -3)": "#6e6452ff",
+     "(-1, -4)": "#5e5444ff",
+     "(-1, -5)": "#8a7e68ff",
+     "(-1, -6)": "#8a7e68ff",
+     "(-1, -7)": "#4a3e30ff",
+     "(-1, -8)": "#8a7e68ff",
+     "(-1, -9)": "#6e6452ff",
+     "(-2, -1)": "#3a3026ff",
+     "(-2, -10)": "#8a7e68ff",
+     "(-2, -11)": "#848484ff",
+     "(-2, -12)": "#5e5e5eff",
+     "(-2, -13)": "#5e5e5eff",
+     "(-2, -14)": "#5e5e5eff",
+     "(-2, -15)": "#5e5e5eff",
+     "(-2, -16)": "#d8343aff",
+     "(-2, -17)": "#6e6e6eff",
+     "(-2, -18)": "#f08ab0ff",
+     "(-2, -19)": "#6e6e6eff",
+     "(-2, -2)": "#6e6452ff",
+     "(-2, -20)": "#6e6e6eff",
+     "(-2, -3)": "#6e6452ff",
+     "(-2, -4)": "#5e5444ff",
+     "(-2, -5)": "#8a7e68ff",
+     "(-2, -6)": "#8a7e68ff",
+     "(-2, -7)": "#4a3e30ff",
+     "(-2, -8)": "#8a7e68ff",
+     "(-2, -9)": "#8a7e68ff",
+     "(-3, -10)": "#8a7e68ff",
+     "(-3, -13)": "#6e6e6eff",
+     "(-3, -14)": "#6e6e6eff",
+     "(-3, -15)": "#6e6e6eff",
+     "(-3, -16)": "#6e6e6eff",
+     "(-3, -17)": "#6e6e6eff",
+     "(-3, -18)": "#6e6e6eff",
+     "(-3, -20)": "#6e6e6eff",
+     "(-3, -21)": "#6e6e6eff",
+     "(-3, -5)": "#8a7e68ff",
+     "(-3, -6)": "#8a7e68ff",
+     "(-3, -7)": "#4a3e30ff",
+     "(-3, -9)": "#8a7e68ff",
+     "(-4, -14)": "#6e6e6eff",
+     "(-4, -15)": "#6e6e6eff",
+     "(-4, -16)": "#6e6e6eff",
+     "(-4, -17)": "#6e6e6eff",
+     "(-4, -7)": "#6e6e6eff",
+     "(-5, -11)": "#848484ff",
+     "(-5, -12)": "#6e6e6eff",
+     "(-5, -13)": "#6e6e6eff",
+     "(-5, -14)": "#6e6e6eff",
+     "(-5, -15)": "#6e6e6eff",
+     "(-5, -16)": "#d8343aff",
+     "(-5, -8)": "#6e6e6eff",
+     "(-6, -10)": "#6e6e6eff",
+     "(-6, -12)": "#616161ff",
+     "(-6, -13)": "#616161ff",
+     "(-6, -14)": "#616161ff",
+     "(-6, -15)": "#616161ff",
+     "(-6, -9)": "#6e6e6eff",
+     "(0, -1)": "#3a3026ff",
+     "(0, -10)": "#8a7e68ff",
+     "(0, -11)": "#8a7e68ff",
+     "(0, -12)": "#c4a484ff",
+     "(0, -13)": "#c4a484ff",
+     "(0, -14)": "#c4a484ff",
+     "(0, -15)": "#c4a484ff",
+     "(0, -16)": "#6e6e6eff",
+     "(0, -17)": "#6e6e6eff",
+     "(0, -18)": "#f08ab0ff",
+     "(0, -19)": "#6e6e6eff",
+     "(0, -5)": "#8a7e68ff",
+     "(0, -6)": "#8a7e68ff",
+     "(0, -7)": "#9a8e78ff",
+     "(0, -8)": "#8a7e68ff",
+     "(0, -9)": "#8a7e68ff",
+     "(1, -10)": "#8a7e68ff",
+     "(1, -11)": "#8a7e68ff",
+     "(1, -12)": "#c4a484ff",
+     "(1, -13)": "#c4a484ff",
+     "(1, -14)": "#c4a484ff",
+     "(1, -15)": "#c4a484ff",
+     "(1, -16)": "#c4a484ff",
+     "(1, -17)": "#6e6e6eff",
+     "(1, -18)": "#6e6e6eff",
+     "(1, -19)": "#6e6e6eff",
+     "(1, -2)": "#6e6452ff",
+     "(1, -20)": "#6e6e6eff",
+     "(1, -3)": "#6e6452ff",
+     "(1, -4)": "#5e5444ff",
+     "(1, -5)": "#8a7e68ff",
+     "(1, -6)": "#8a7e68ff",
+     "(1, -7)": "#4a3e30ff",
+     "(1, -8)": "#8a7e68ff",
+     "(1, -9)": "#a78b70ff",
+     "(2, -1)": "#3a3026ff",
+     "(2, -10)": "#8a7e68ff",
+     "(2, -11)": "#8a7e68ff",
+     "(2, -13)": "#c4a484ff",
+     "(2, -14)": "#3a3e42ff",
+     "(2, -15)": "#6a7078ff",
+     "(2, -16)": "#2a1418ff",
+     "(2, -17)": "#6e6e6eff",
+     "(2, -18)": "#6e6e6eff",
+     "(2, -2)": "#6e6452ff",
+     "(2, -20)": "#f2a0a0ff",
+     "(2, -21)": "#6e6e6eff",
+     "(2, -3)": "#6e6452ff",
+     "(2, -4)": "#5e5444ff",
+     "(2, -5)": "#8a7e68ff",
+     "(2, -6)": "#8a7e68ff",
+     "(2, -7)": "#c4a484ff",
+     "(2, -8)": "#a78b70ff",
+     "(2, -9)": "#a78b70ff",
+     "(3, -1)": "#3a3026ff",
+     "(3, -10)": "#8a7e68ff",
+     "(3, -13)": "#c8706aff",
+     "(3, -14)": "#c4a484ff",
+     "(3, -15)": "#c4a484ff",
+     "(3, -16)": "#6e6e6eff",
+     "(3, -17)": "#6e6e6eff",
+     "(3, -5)": "#8a7e68ff",
+     "(3, -6)": "#8a7e68ff",
+     "(3, -7)": "#c4a484ff",
+     "(3, -8)": "#c4a484ff",
+     "(3, -9)": "#8a7e68ff",
+     "(4, -1)": "#3a3026ff"
+    },
+    "_pose": "",
+    "_rest_top": 0,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {
+     "a": -1.5707963267949,
+     "behind": true,
+     "o": [
+      -1.0,
+      -1.0
+     ]
+    },
+    "_st_name": "rest",
+    "_st_shown": {
+     "a": 2.35619449019234,
+     "crouch": 1,
+     "floor": -1,
+     "grip": "[Array 2]",
+     "o": [
+      2.0,
+      1.0
+     ]
+    },
+    "_st_t": 967.52460434929,
+    "_st_wkey": "greatsword/blade#0.0||0|true|false|false|false|false|0|c1|2.356|[]|",
+    "_st_wout": [
+     [
+      1.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      -2.0,
+      1.0
+     ],
+     [
+      -1.0,
+      2.0
+     ],
+     [
+      3.0,
+      1.0
+     ],
+     [
+      2.0,
+      2.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      0.0,
+      2.0
+     ],
+     [
+      -1.0,
+      3.0
+     ],
+     [
+      2.0,
+      3.0
+     ],
+     [
+      -1.0,
+      4.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      -1.0,
+      5.0
+     ],
+     [
+      2.0,
+      5.0
+     ],
+     [
+      -1.0,
+      6.0
+     ],
+     [
+      2.0,
+      6.0
+     ],
+     [
+      -1.0,
+      7.0
+     ],
+     [
+      3.0,
+      7.0
+     ],
+     [
+      2.0,
+      8.0
+     ],
+     [
+      -1.0,
+      8.0
+     ],
+     [
+      -1.0,
+      9.0
+     ],
+     [
+      2.0,
+      9.0
+     ],
+     [
+      -1.0,
+      10.0
+     ],
+     [
+      3.0,
+      10.0
+     ],
+     [
+      2.0,
+      11.0
+     ],
+     [
+      -1.0,
+      11.0
+     ],
+     [
+      -1.0,
+      12.0
+     ],
+     [
+      2.0,
+      12.0
+     ],
+     [
+      -1.0,
+      13.0
+     ],
+     [
+      2.0,
+      13.0
+     ],
+     [
+      1.0,
+      14.0
+     ],
+     [
+      -1.0,
+      14.0
+     ],
+     [
+      0.0,
+      15.0
+     ]
+    ],
+    "_st_wpix": {
+     "(-1, 1)": "#7a5a38ff",
+     "(0, -1)": "#4a3420ff",
+     "(0, -2)": "#4a3420ff",
+     "(0, 0)": "#4a3420ff",
+     "(0, 10)": "#c8bca0ff",
+     "(0, 11)": "#c8bca0ff",
+     "(0, 12)": "#c8bca0ff",
+     "(0, 13)": "#c8bca0ff",
+     "(0, 14)": "#c8bca0ff",
+     "(0, 3)": "#c8bca0ff",
+     "(0, 4)": "#c8bca0ff",
+     "(0, 5)": "#c8bca0ff",
+     "(0, 6)": "#c8bca0ff",
+     "(0, 7)": "#c8bca0ff",
+     "(0, 8)": "#c8bca0ff",
+     "(0, 9)": "#c8bca0ff",
+     "(1, 1)": "#7a5a38ff",
+     "(1, 10)": "#c8bca0ff",
+     "(1, 11)": "#c8bca0ff",
+     "(1, 12)": "#c8bca0ff",
+     "(1, 13)": "#c8bca0ff",
+     "(1, 2)": "#c8bca0ff",
+     "(1, 3)": "#c8bca0ff",
+     "(1, 4)": "#c8bca0ff",
+     "(1, 5)": "#c8bca0ff",
+     "(1, 6)": "#c8bca0ff",
+     "(1, 7)": "#c8bca0ff",
+     "(1, 8)": "#c8bca0ff",
+     "(1, 9)": "#c8bca0ff",
+     "(2, 1)": "#7a5a38ff",
+     "(2, 10)": "#c8bca0ff",
+     "(2, 7)": "#c8bca0ff"
+    },
+    "_stance_pose": {
+     "a": 2.35619449019234,
+     "crouch": 1,
+     "floor": -1,
+     "grip": "[Array 2]",
+     "o": [
+      2.0,
+      1.0
+     ]
+    },
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      -2.0,
+      1.0
+     ],
+     [
+      -1.0,
+      2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      3.0,
+      -6.0
+     ],
+     [
+      6.0,
+      -5.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      7.0,
+      -6.0
+     ],
+     [
+      5.0,
+      -8.0
+     ],
+     [
+      8.0,
+      -7.0
+     ],
+     [
+      6.0,
+      -9.0
+     ],
+     [
+      9.0,
+      -8.0
+     ],
+     [
+      7.0,
+      -10.0
+     ],
+     [
+      10.0,
+      -9.0
+     ],
+     [
+      8.0,
+      -11.0
+     ],
+     [
+      9.0,
+      -11.0
+     ],
+     [
+      11.0,
+      -10.0
+     ],
+     [
+      10.0,
+      -11.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -2)": "#7a5a38ff",
+     "(-1, 1)": "#4a3420ff",
+     "(0, -1)": "#7a5a38ff",
+     "(0, 0)": "#4a3420ff",
+     "(1, -2)": "#c8bca0ff",
+     "(1, -3)": "#c8bca0ff",
+     "(1, 0)": "#7a5a38ff",
+     "(10, -10)": "#c8bca0ff",
+     "(2, -2)": "#c8bca0ff",
+     "(2, -3)": "#c8bca0ff",
+     "(2, -4)": "#c8bca0ff",
+     "(3, -3)": "#c8bca0ff",
+     "(3, -4)": "#c8bca0ff",
+     "(3, -5)": "#c8bca0ff",
+     "(4, -4)": "#c8bca0ff",
+     "(4, -5)": "#c8bca0ff",
+     "(4, -6)": "#c8bca0ff",
+     "(5, -5)": "#c8bca0ff",
+     "(5, -6)": "#c8bca0ff",
+     "(5, -7)": "#c8bca0ff",
+     "(6, -6)": "#c8bca0ff",
+     "(6, -7)": "#c8bca0ff",
+     "(6, -8)": "#c8bca0ff",
+     "(7, -7)": "#c8bca0ff",
+     "(7, -8)": "#c8bca0ff",
+     "(7, -9)": "#c8bca0ff",
+     "(8, -10)": "#c8bca0ff",
+     "(8, -8)": "#c8bca0ff",
+     "(8, -9)": "#c8bca0ff",
+     "(9, -10)": "#c8bca0ff",
+     "(9, -9)": "#c8bca0ff"
+    },
+    "accessory": "flower",
+    "alive": true,
+    "anim_time": 968.577509349289,
+    "asleep": false,
+    "atk": 4.0,
+    "attack_anim": 0.0,
+    "attack_cd": 1.2,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.6,
+    "bangs": true,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     20.0
+    ],
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "모모",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {
+     "after_hurt": 102,
+     "ambush": 19,
+     "big_hit": 23,
+     "big_taken": 2,
+     "boss_last": 3,
+     "crisis": 1,
+     "f:kill": 16,
+     "f:pkill": 16,
+     "f:use:w_stab": 10,
+     "first_touch": 15,
+     "hit_fast": 138,
+     "hit_hard": 7,
+     "kill": 129,
+     "kill_back": 14,
+     "kill_hard": 3,
+     "kill_one": 115,
+     "low_fight": 2,
+     "multi2": 7,
+     "parry_ok": 25,
+     "pkill": 133,
+     "pkill_mon:big_slime": 2,
+     "ranged_taken": 1,
+     "stun": 25,
+     "surround": 33,
+     "surround_fight": 13,
+     "trade": 39,
+     "use:w_stab": 101,
+     "wipe_crisis": 1
+    },
+    "e_mast": {
+     "blade": 6
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_counter": "[Array 2]",
+     "w_issen": "[Array 2]",
+     "w_parry": "[Array 2]",
+     "w_stab": "[Array 2]"
+    },
+    "e_xp": {
+     "blade": 3082.6626
+    },
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#6a7078ff",
+    "eye_style": "tall",
+    "flap_t": 0.0,
+    "flash_k": 0.6,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 1,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 0.0,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#6e6e6eff",
+    "hair_style": "twin_tails",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 170.0,
+    "hp": 112.0,
+    "humanoid": false,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": true,
+    "job_lv": {
+     "blade": 6
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [
+     "@blade",
+     "w_issen",
+     "w_counter"
+    ],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "잿빛 양갈래 (앞머리) · 회색 눈 · 머리꽃",
+    "max_hp": 112.0,
+    "mon_id": "",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": true,
+    "origin_job": "blade",
+    "outfit_job": "",
+    "outfit_locked": false,
+    "outfit_override": {},
+    "outfit_rank": -1,
+    "pack_dy": 0,
+    "palette": "",
+    "party_hp_k": 1.0,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "beast",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 0.0,
+    "sit_k": 0.44,
+    "skill_cd_total": {},
+    "skill_crit": 0.0,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": "{Dictionary 5}"
+    },
+    "skill_stop": {},
+    "skill_timers": {},
+    "skin_color": "#c4a484ff",
+    "sky_left": [],
+    "slot": 0,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 30.0,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 0.0,
+    "target_rules": {},
+    "trials": [],
+    "uid": 1,
+    "wake_t": 0.0,
+    "walking": false,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  }
+ ],
+ "perf": {
+  "draw_calls": 552.0,
+  "fps": 60.0,
+  "frame_ms_recent": [
+   19.44,
+   19.44,
+   19.05,
+   17.86,
+   19.44,
+   19.05,
+   19.05,
+   19.05,
+   19.05,
+   18.25,
+   19.05,
+   19.05,
+   19.05,
+   17.42,
+   17.32,
+   19.05,
+   19.05,
+   19.05,
+   20.42,
+   19.05,
+   18.37,
+   16.77,
+   17.45,
+   19.05,
+   19.05,
+   18.75,
+   17.58,
+   17.37,
+   17.17,
+   19.4,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.33,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.33,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.33,
+   18.33,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.18,
+   18.33,
+   18.33,
+   18.18,
+   18.79,
+   116.67,
+   33.33,
+   21.14,
+   18.29,
+   23.22,
+   17.8,
+   20.83,
+   20.65,
+   20.0,
+   20.79,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.37,
+   20.37,
+   19.87,
+   20.37,
+   20.0,
+   20.0,
+   20.0,
+   19.63,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   19.23,
+   20.0,
+   20.34,
+   20.0,
+   20.0
+  ],
+  "nodes": 879.0,
+  "objects": 4452.0,
+  "orphans": 0.0,
+  "process_ms": 6.52,
+  "recorder": {
+   "clip_frames": 80,
+   "clip_kb": 725.7,
+   "clip_size": [
+    148,
+    320
+   ],
+   "enc_ms_avg_worker": 0.433,
+   "frames": 38584,
+   "main_ms_per_frame": 0.237,
+   "read_ms_avg": 1.364,
+   "read_ms_max": 6.598,
+   "reads": 6525,
+   "rec_fps": 8.0,
+   "rec_on": true,
+   "trail_ms_per_frame": 0.0025
+  },
+  "static_mem_mb": 517.786440849304
+ },
+ "projectiles": {
+  "delayed": 0,
+  "n": 0
+ },
+ "save": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "cave": true,
+    "dark": true,
+    "edge": true,
+    "rock": true,
+    "tower": true
+   }
+  },
+  "boss_log": {
+   "big_slime": {
+    "first": "2026.12.21",
+    "n": 2
+   },
+   "chief_0_1": {
+    "first": "2026.12.21",
+    "n": 1
+   }
+  },
+  "boss_lost": {
+   "frost_giant": true
+  },
+  "bounty_done": {
+   "big_slime": 1,
+   "chief_0_1": 1
+  },
+  "codex": {
+   "done": {
+    "big_slime": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "kills": {
+    "big_slime": 2,
+    "brood_spider": 2,
+    "goblin": 6,
+    "goblin_slinger": 1,
+    "horn_rabbit": 4,
+    "mini_slime": 84,
+    "slime": 30,
+    "spiderling": 4
+   },
+   "loot": {
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "part:big_slime": true,
+    "part:chief_0_1": true,
+    "slime": true
+   },
+   "races": {
+    "beast": true,
+    "elf": true,
+    "human": true,
+    "ram": true
+   },
+   "seen": {
+    "big_slime": true,
+    "brood_spider": true,
+    "doppel_slime": true,
+    "frost_giant": true,
+    "goblin": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "king_slime": true,
+    "mini_slime": true,
+    "poison_slime": true,
+    "rock_eagle": true,
+    "slime": true,
+    "spider_queen": true,
+    "spiderling": true,
+    "sticky_slime": true
+   },
+   "weapons": {
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {
+   "frost_giant": true,
+   "mon:goblin_slinger": true,
+   "mon:poison_slime": true,
+   "mon:rock_eagle": true,
+   "mon:sticky_slime": true
+  },
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "fame": 15,
+   "rank": 0,
+   "rec": {}
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "departed": [],
+  "dev_codex_all": true,
+  "dev_map_all": true,
+  "dev_peace": true,
+  "dev_region_lines": true,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_tip_seen": false,
+  "gold": 318,
+  "guild_told": 2,
+  "intel": {
+   "big_slime": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 10,
+     "1": 5
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_1": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 12
+    },
+    "skills": {},
+    "tip": false
+   },
+   "doppel_slime": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "frost_giant": {
+    "fails": 0,
+    "new": true,
+    "sight": true,
+    "skills": {},
+    "tip": false
+   },
+   "spider_queen": {
+    "fails": 2,
+    "new": true,
+    "seen": {
+     "0": 1
+    },
+    "sight": true,
+    "skills": {
+     "0": true,
+     "2": true
+    },
+    "tip": true
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "look_tickets": -1,
+  "map_tip": 3,
+  "market": [
+   {
+    "merc": {
+     "accessory": "headband",
+     "bangs": true,
+     "body_type": "female",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "두리",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "bow": 1
+     },
+     "e_mast_base": {
+      "bow": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "bow": 0.0
+     },
+     "eye_color": "2a6ad0",
+     "eye_style": "dot",
+     "hair_color": "6a4e23",
+     "hair_style": "twin_tails",
+     "hat_on": true,
+     "job_lv": {
+      "bow": 1
+     },
+     "job_xp": {
+      "bow": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 양갈래 (앞머리) · 파란 눈 · 머리띠",
+     "origin_job": "bow",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "bow": {
+       "w_shot": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "f1c27d",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "bow",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 310,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "하늘",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 7
+     },
+     "e_mast_base": {
+      "blade": 7
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 4250.0
+     },
+     "eye_color": "c8841a",
+     "eye_style": "low",
+     "hair_color": "6a4e23",
+     "hair_style": "short",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 7
+     },
+     "job_xp": {
+      "blade": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 짧은 머리 · 호박색 눈",
+     "origin_job": "blade",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 1,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_cleave": 1,
+       "w_parry": 1,
+       "w_stab": 1,
+       "whirl": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 1360,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "마루",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "relic": 1
+     },
+     "e_mast_base": {
+      "relic": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "relic": 0.0
+     },
+     "eye_color": "2a6ad0",
+     "eye_style": "low",
+     "hair_color": "3b3b3b",
+     "hair_style": "knight_cut",
+     "hat_on": true,
+     "job_lv": {
+      "relic": 1
+     },
+     "job_xp": {
+      "relic": 0.0
+     },
+     "loadout": [],
+     "look_desc": "짙은 갈색 기사 상고머리 · 파란 눈",
+     "origin_job": "relic",
+     "outfit_job": "",
+     "outfit_rank": -1,
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "relic": {
+       "w_holylight": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "8d5524",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "holy_book",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 290,
+    "town": "human"
+   }
+  ],
+  "market_at": "c8",
+  "mercs": [
+   {
+    "accessory": "flower",
+    "bangs": true,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "carry_item": "",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "모모",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 102,
+     "ambush": 19,
+     "big_hit": 23,
+     "big_taken": 2,
+     "boss_last": 3,
+     "crisis": 1,
+     "f:kill": 16,
+     "f:pkill": 16,
+     "f:use:w_stab": 10,
+     "first_touch": 15,
+     "hit_fast": 138,
+     "hit_hard": 7,
+     "kill": 129,
+     "kill_back": 14,
+     "kill_hard": 3,
+     "kill_one": 115,
+     "low_fight": 2,
+     "multi2": 7,
+     "parry_ok": 25,
+     "pkill": 133,
+     "pkill_mon:big_slime": 2,
+     "ranged_taken": 1,
+     "stun": 25,
+     "surround": 33,
+     "surround_fight": 13,
+     "trade": 39,
+     "use:w_stab": 101,
+     "wipe_crisis": 1
+    },
+    "e_mast": {
+     "blade": 6
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_counter": [
+      6,
+      515.8997
+     ],
+     "w_issen": [
+      1,
+      219
+     ],
+     "w_parry": [
+      16,
+      436.143
+     ],
+     "w_stab": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "blade": 3082.6626
+    },
+    "eye_color": "6a7078",
+    "eye_style": "tall",
+    "hair_color": "6e6e6e",
+    "hair_style": "twin_tails",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 6
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "loadout": [
+     "@blade",
+     "w_issen",
+     "w_counter"
+    ],
+    "look_desc": "잿빛 양갈래 (앞머리) · 회색 눈 · 머리꽃",
+    "origin_job": "blade",
+    "outfit_job": "",
+    "outfit_rank": -1,
+    "promo_trial": false,
+    "race": "beast",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_counter": 1,
+      "w_issen": 1,
+      "w_lightblade": 1,
+      "w_parry": 2,
+      "w_stab": 2
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c4a484",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "uid": 1,
+    "wanted_x": [
+     "chief_0_1",
+     "big_slime"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "frost_giant",
+  "net_seen": [
+   "v_human",
+   "p22_1",
+   "p22_2",
+   "p22_3",
+   "p22_4",
+   "slime_pool",
+   "p23_1",
+   "p23_2",
+   "p21_1",
+   "p21_2",
+   "p21_3",
+   "p37_2",
+   "v_port",
+   "q42",
+   "s42_2",
+   "slime_den",
+   "frost_giant",
+   "queen_nest",
+   "p37_3",
+   "p37_1",
+   "elder_wood",
+   "s_ocastle",
+   "p39_1",
+   "p39_2",
+   "p39_3",
+   "p39_4",
+   "s_ffork",
+   "p43_1",
+   "c4",
+   "p2_1",
+   "p2_2",
+   "venom_nest",
+   "p42_1",
+   "p40_1",
+   "s_nfork",
+   "p11_1",
+   "p11_2",
+   "p11_3",
+   "p11_4",
+   "p11_5",
+   "p11_6",
+   "troll_bridge",
+   "p9_1",
+   "s_epass",
+   "p50_1",
+   "v_beast",
+   "p68_2",
+   "v_isle",
+   "p62_1",
+   "e_web_gully",
+   "e_east_shore",
+   "e_cocoon",
+   "e_stone_fork",
+   "e_rock_gully",
+   "s_cave3",
+   "p84_1",
+   "p84_2",
+   "p84_3",
+   "p84_4",
+   "c13",
+   "v_dwarf",
+   "s_cave1",
+   "twin_pass",
+   "e_lakeside",
+   "wolf_pass",
+   "p32_5",
+   "p32_4",
+   "p32_3",
+   "p32_2",
+   "p32_1",
+   "even_wood",
+   "p18_7",
+   "p18_4",
+   "c8",
+   "p17_1",
+   "p17_2",
+   "griffon_rock",
+   "p18_1",
+   "p18_2",
+   "p18_3",
+   "p18_5",
+   "p18_6"
+  ],
+  "opened_chests": [
+   "p37_2"
+  ],
+  "party_slots": 3,
+  "peek": "new_strong",
+  "play_sec": 5792,
+  "promo_seen": [
+   "1:0:wait"
+  ],
+  "rank_rewards_got": [
+   0
+  ],
+  "roster_cap": 5,
+  "scrolls": {
+   "gravity": 1
+  },
+  "skill_names": false,
+  "sound": true,
+  "speed_index": 0,
+  "storage": [],
+  "test_mode": false,
+  "torch_tip": false,
+  "vibrate": true,
+  "visited": [
+   "edge",
+   "path"
+  ],
+  "warm": {
+   "1": 5
+  }
+ },
+ "screen": {
+  "at_home": false,
+  "battle_paused": false,
+  "codex_hunt": false,
+  "codex_open": false,
+  "debug_speed": 1.0,
+  "demo": "",
+  "detail_open": false,
+  "first_start_pending": false,
+  "scene": "res://main.tscn",
+  "settings_open": false,
+  "speed_index": 0,
+  "state": "march",
+  "ui_root_visible": [
+   "ColorRect:@ColorRect@18 [0.0, 300.0, 360.0, 479.0]",
+   "HBoxContainer:@HBoxContainer@19 [8.0, 47.3803329467773, 1.0, 11.0]",
+   "HBoxContainer:@HBoxContainer@23 [240.0, 45.3803329467773, 112.0, 18.0]",
+   "HBoxContainer:@HBoxContainer@24 [278.0, 65.0, 78.0, 18.0]",
+   "HBoxContainer:BattleBar [8.0, 689.618469238281, 344.0, 52.0]",
+   "Button:@Button@303 [252.0, 63.0, 24.0, 24.0]",
+   "HBoxContainer:@HBoxContainer@304 [6.0, 306.0, 348.0, 375.618469238281]",
+   "Control:WarmIcon [58.0, 276.0, 32.0, 20.0]",
+   "Button:@Button@710 [8.0, 252.0, 44.0, 44.0]",
+   "PanelContainer:PeaceMap [6.0, 306.0, 348.0, 375.618469238281]",
+   "PanelContainer:RouteFork [6.0, 306.0, 348.0, 375.618469238281]"
+  ],
+  "world_map_open": false
+ }
+}
