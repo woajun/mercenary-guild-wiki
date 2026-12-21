@@ -1,17 +1,25 @@
 {
- "title": "빙룡 가는 길 바다 안 건너게 — 얼음 끝에서 오른쪽 얼음 턱을 따라 간 뒤 빙산 덩이를 밟고 북쪽 얼음으로",
- "status": "수정 중",
- "branch": "claude/map-ice-road-pond 6d35ad3c",
- "ask": "빙룡 길을 남쪽 얼음 끝 → 오른쪽 → 빙산 덩이 → 북쪽 얼음으로 바꾼 이 모양으로 정할까요?",
+ "title": "빙룡 가는 길 바다 안 건너게 — 서리 거인에서 눈벌을 동쪽으로 건너 북쪽 바닷가(얼음 끝) → 빙산 덩이 → 빙룡",
+ "status": "검수 대기",
+ "branch": "claude/map-ice-road-pond 8f1a1b31",
+ "ask": "서리 거인 → 눈벌 동쪽 → 얼음 끝(바닷가) → 빙산 덩이 → 빙룡, 그린 대로 이어졌는지 보고 정할까요?",
  "items": [
+  {
+   "name": "요청 — 사용자가 그린 줄 ('이쪽으로 이으라는 말이었어')",
+   "after": "user_line.png",
+   "scale": 1,
+   "view_scale": 0.5,
+   "status": "검수 대기",
+   "desc": "오른쪽(옛 고친 뒤) 그림 위 붉은 줄: 서리 거인 점에서 눈벌을 동쪽으로."
+  },
   {
    "name": "지도 1배 — 왼쪽 지금 · 오른쪽 고친 뒤",
    "before": "ice1_before.png",
    "after": "ice1_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
-   "desc": "얼음 끝(얼음 끝 말뚝)에서 남쪽 얼음 끝을 따라 오른쪽으로 → 서로 닿은 빙산 덩이를 밟고 북쪽 얼음 → 왼쪽으로 빙룡. 길 아래 바다 칸 333/341 → 0. 들르는 점(서리 거인 · 얼음 끝 · 작은 길 점 9개 · 빙룡)과 차례 그대로, 자리만 길 따라 옮김."
+   "status": "검수 대기",
+   "desc": "서리 거인 점에서 눈벌을 동쪽으로(쉬쌍 산맥 북쪽, 그린 줄대로) → 북쪽으로 꺾어 바닷가 얼음 끝 → 바다가 가장 좁은 곳을 빙산 덩이로 → 북쪽 얼음 → 빙룡. 얼음 끝은 새 길이 바다에 닿는 곳으로 옮김. 길 아래 바다 칸 333/341 → 0."
   },
   {
    "name": "지도 2배 — 왼쪽 지금 · 오른쪽 고친 뒤",
@@ -19,21 +27,21 @@
    "after": "ice2_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "수정 중",
-   "desc": "땅 그림에 얼음 턱(얼음 끝 아래)·크기가 들쭉날쭉한 빙산 덩이 줄·둘레 작은 얼음 조각 · 얼음 둘레는 다른 해안처럼 얕은 물 띠."
+   "status": "검수 대기",
+   "desc": "들르는 점·차례 그대로: 서리 거인 → 상자 점(눈벌) → 얼음 끝 → 작은 길 점 9개(빙산 위) → 빙룡. 옛 얼음 턱(얼음 끝 아래) 그림은 지움."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 서리 고원 · 설원 · 얼음 끝 가는 길 (frost_giant) · 길 2/5 s_iceend · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x171 idle · FPS 60 · 프레임 최대 24.6ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
   },
   {
    "name": "누르기 전 9.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
   }
  ],
