@@ -1,0 +1,29 @@
+{
+ "title": "버벅버벅거리며 걷다가 갑자기 부드럽게걸어",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 가시나무 숲 · 검은 실숲 · 북쪽 숲 갈림 가는 길 (c4) · 길 1/6 p2_1 · 상태 march · 수배 spider_queen · 용병: 모모(blade Lv6) 112/112 x170 walk · FPS 60 · 프레임 최대 137.2ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 11.4초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 920
+}
