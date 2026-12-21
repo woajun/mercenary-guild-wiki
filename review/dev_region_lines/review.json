@@ -1,9 +1,26 @@
 {
  "title": "개발자 설정: 작은 지역 경계(흰 점선) 켬/끔",
- "status": "수정 중",
- "branch": "claude/dev-region-lines (만드는 중)",
- "ask": "",
- "items": [],
+ "status": "검수 대기",
+ "branch": "claude/dev-region-lines (claude/sub-regions #900 위)",
+ "ask": "개발자 설정 [지역 경계]를 켜면 지도에 23곳 경계 점선이 이렇게 나오면 될까요?",
+ "items": [
+  {
+   "name": "① 지도 1배 — [지역 경계] 켬 (엘름 들판)",
+   "after": "map_elm.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "#897 기획 그림의 흰 점선 그대로(선 24개 — 지역 사이·땅 사이). 이름(#900)은 그대로. 큰 지도·사냥 지도·이정표 간이 지도가 같은 그리기라 모두 같이 나옴. 0.3배 멀리 보기에도 나옴."
+  },
+  {
+   "name": "② 설정 — 테스트(개발용) 줄 [지역 경계]",
+   "after": "settings.png",
+   "scale": 1,
+   "view_scale": 1,
+   "status": "검수 대기",
+   "desc": "'지도 전체 열기' 아래. 기본 끔, 누르면 켬/끔 · 저장됨(다른 개발자 줄과 같음)."
+  }
+ ],
  "tags": [
   "지도",
   "개발자"
