@@ -1,22 +1,28 @@
 {
- "title": "설원 길 배경의 회색 벽 없애기 — 하늘 왼쪽 위 네모 판 (신고)",
- "status": "수정 중",
- "branch": "",
- "ask": "",
+ "title": "설원 길 바위 절벽 오른쪽 끝을 비탈로 — 하늘의 회색 벽 없앰 (신고)",
+ "status": "검수 대기",
+ "branch": "claude/frost-backdrop-fix",
+ "ask": "설원 길을 지나갈 때 절벽이 이렇게 비탈로 끝나면 되는지",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 서리 고원 · 설원 · 얼음 끝 가는 길 (frost_giant) · 길 0/5 frost_giant · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x171 idle · FPS 60 · 프레임 최대 116.7ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
   },
   {
    "name": "누르기 전 9.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
+  },
+  {
+   "name": "전 → 후 (설산 눈길 배경, 길을 따라 화면이 지나감)",
+   "after": "fix_cliff.png",
+   "status": "검수 대기",
+   "desc": "왼쪽 = 전 · 오른쪽 = 후 · 위에서부터 절벽이 처음 보일 때 → 절벽을 지나는 중 → 신고 장면(잘린 끝이 하늘 왼쪽 위에 회색 벽). 후엔 절벽이 비탈로 끝나고 뒤 설산이 보임."
   }
  ],
  "tags": [
@@ -25,5 +31,7 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 931
+ "no": 931,
+ "updated": "2026-12-22",
+ "desc": "원인: 설산 눈길 배경의 '눈 쌓인 바위 절벽'(terrain_snow _cliff)은 한 번만 그리는 큰 바위인데 오른쪽이 화면 밖 400px까지 뻗다가 곧게 잘려 있었음 — 길을 따라 화면이 지나가면 잘린 끝과 평평한 바위 면·가로 결이 하늘 왼쪽 위에 회색 벽처럼 드러남. 고침: 절벽 오른쪽을 위에서 아래로 내려오는 비탈(그늘 면 + 턱마다 쌓인 눈)로 끝내고 바위 결도 비탈에서 멈춤. 처음 보이는 절벽 모양·색·다른 배경은 그대로."
 }
