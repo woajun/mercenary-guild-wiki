@@ -1,6 +1,6 @@
 {
  "title": "빙룡 가는 길 바다 안 건너게 — 얼음 끝에서 오른쪽 얼음 턱을 따라 간 뒤 빙산 덩이를 밟고 북쪽 얼음으로",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/map-ice-road-pond 6d35ad3c",
  "ask": "빙룡 길을 남쪽 얼음 끝 → 오른쪽 → 빙산 덩이 → 북쪽 얼음으로 바꾼 이 모양으로 정할까요?",
  "items": [
@@ -10,7 +10,7 @@
    "after": "ice1_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "얼음 끝(얼음 끝 말뚝)에서 남쪽 얼음 끝을 따라 오른쪽으로 → 서로 닿은 빙산 덩이를 밟고 북쪽 얼음 → 왼쪽으로 빙룡. 길 아래 바다 칸 333/341 → 0. 들르는 점(서리 거인 · 얼음 끝 · 작은 길 점 9개 · 빙룡)과 차례 그대로, 자리만 길 따라 옮김."
   },
   {
@@ -19,21 +19,21 @@
    "after": "ice2_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "땅 그림에 얼음 턱(얼음 끝 아래)·크기가 들쭉날쭉한 빙산 덩이 줄·둘레 작은 얼음 조각 · 얼음 둘레는 다른 해안처럼 얕은 물 띠."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "자리: 서리 고원 · 설원 · 얼음 끝 가는 길 (frost_giant) · 길 2/5 s_iceend · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x171 idle · FPS 60 · 프레임 최대 24.6ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
   },
   {
    "name": "누르기 전 9.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
   }
  ],
