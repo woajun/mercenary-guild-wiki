@@ -1,6 +1,6 @@
 {
  "title": "물빛 습지 웅덩이 하나로 — 슬라임 웅덩이 옆 하나만 조금 작게, 습지 느낌은 갈대·젖은 흙으로",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/map-ice-road-pond 6d35ad3c",
  "ask": "웅덩이를 슬라임 웅덩이 옆 하나(12×6)만 남기고 갈대·젖은 흙으로 습지를 보이게 한 이 모양으로 정할까요?",
  "items": [
@@ -10,7 +10,7 @@
    "after": "pond1_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "하늘색 웅덩이 9개 → 슬라임 웅덩이 점 바로 옆 하나(14×7 → 12×6). 나머지 자리는 둘레 습지 땅으로 메움."
   },
   {
@@ -19,21 +19,21 @@
    "after": "pond2_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "습지 빛 칸(물빛 습지 푸른 풀) 안에만 작은 갈대 포기(갈색·누런 이삭)와 어두운 젖은 흙 자국을 흩뿌림 — 물 웅덩이를 더 그리지 않음."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 물빛 습지 · 슬라임 웅덩이 가는 길 (p22_4) · 길 0/1 p22_4 · 상태 march · 수배 chief_0_1 · 용병: 모모(blade Lv6) 112/112 x169 idle · FPS 61 · 프레임 최대 16.7ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
   },
   {
    "name": "누르기 전 9.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
   }
  ],
@@ -43,5 +43,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 934
+ "no": 934,
+ "decision": "적용 결정 (12/22) — 설치 기다림 (한 번에 설치)"
 }
