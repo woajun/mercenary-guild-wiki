@@ -1,0 +1,29 @@
+{
+ "title": "나무꾼 야영지 뒤 엉뚱한 곳으로 가지 않게 — 갑자기 외눈 동굴 길로 (신고)",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 가시나무 숲 · 숲지기 골짜기 · 외눈 동굴 가는 길 (troll_bridge) · 길 0/9 troll_bridge · 상태 march · 수배 cyclops · 용병: 모모(blade Lv6) 112/112 x169 idle · FPS 60 · 프레임 최대 143.1ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "115장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 35장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 937
+}
