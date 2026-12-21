@@ -1,0 +1,29 @@
+{
+ "title": "트롤 싸움 중 체력바가 늦게 줄어요 (시험 신고)",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 마른풀 비탈 · 이븐숲 가는 길 (v_human) · 상태 fight · 수배 troll · 용병: 돌쇠(blade Lv1) 1/102 x193 idle 쿨 w_stab 1.1s / 하늘(blade Lv1) 78/102 x180 idle 쿨 w_stab 1.2s / 마루(blunt Lv1) 102/102 x170 motion:swing 스킬 w_swing 쿨 w_swing 2.4s / 누리(staff Lv1) 102/102 x98 idle 쿨 w_bolt 0.8s · 적 1/1: troll_whelp 136/150 x209 idle · FPS 60 · 프레임 최대 33.3ms · 오류 없음"
+  },
+  {
+   "name": "누르기 전 9.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.5,
+   "status": "수정 중",
+   "desc": "80장 · 180×320 · 끝 장 = 누른 순간"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 911
+}
