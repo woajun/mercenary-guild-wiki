@@ -1,0 +1,29 @@
+{
+ "title": "길 위 몬스터·이름표 어색함 — 몬스터가 같이 움직이고 이정표·온천 글과 겹침 (신고)",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 서리 고원 · 설원 · 그리폰 바위 가는 길 (c8) · 길 4/9 p18_4 · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x367 walk · FPS 60 · 프레임 최대 26.4ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
+  },
+  {
+   "name": "누르기 전 9.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 922
+}

@@ -1,0 +1,30 @@
+{
+ "title": "지금도 버벅버벅걸어",
+ "status": "검수 완료",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "자리: 서리 고원 · 설원 · 그리폰 바위 가는 길 (c8) · 길 6/9 p18_6 · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x239 idle · FPS 61 · 프레임 최대 25.8ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
+  },
+  {
+   "name": "누르기 전 9.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "검수 완료",
+   "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": "",
+ "decision": "#920에 합침 (12/21) — 서리 고원 길에서도 버벅임, 같은 원인으로 봄"
+}
