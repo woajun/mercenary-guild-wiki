@@ -1,6 +1,6 @@
 {
  "title": "빙룡 가는 길 바다 안 건너게 — 빙룡을 서리 거인 동쪽 눈벌로 옮김 (그린 줄 끝)",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/map-ice-road-pond 903c575d",
  "ask": "빙룡을 서리 거인 동쪽 눈벌(그린 줄 끝)로 옮기고 바다 건너는 길을 없앤 이 모양으로 정할까요?",
  "items": [
@@ -9,7 +9,7 @@
    "after": "user_line.png",
    "scale": 1,
    "view_scale": 0.5,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "오른쪽(옛 고친 뒤) 그림 위 붉은 줄: 서리 거인 점에서 눈벌을 동쪽으로."
   },
   {
@@ -18,7 +18,7 @@
    "after": "ice1_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "빙룡 점을 바다 건너 북쪽 얼음에서 서리 거인 동쪽 눈벌·쇠뿔 산맥 북쪽(그린 줄 끝)으로 옮김. 길 = 서리 거인 → 얼음 끝 → 빙룡, 눈 위로만 — 바다 건너는 길·빙산 덩이 그림 없음. 땅 이름 '북쪽 얼음 (빙룡)' → '북쪽 얼음'(빙룡이 없으니), 빙룡의 작은 지역 이름 '북쪽 얼음' → '빙룡 눈벌'(빙룡 곁)."
   },
   {
@@ -27,21 +27,21 @@
    "after": "ice2_after.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "얼음 끝은 새 길 가운데 그대로 둠(길 번호를 바꾸지 않으려고 — 점 이름만). 작은 길 점: 서리 거인–얼음 끝 2(상자, 원래 길 성격) · 얼음 끝–빙룡 2(빙룡이 아직 없어 빗장). 옛 10점 → 4점."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "자리: 서리 고원 · 설원 · 얼음 끝 가는 길 (frost_giant) · 길 2/5 s_iceend · 상태 march · 수배 frost_giant · 용병: 모모(blade Lv6) 112/112 x171 idle · FPS 60 · 프레임 최대 24.6ms · 오류: SCRIPT ERROR Out of bounds get index '2' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array') / SCRIPT ERROR Out of bounds get index '4' (on base: 'Array')"
   },
   {
    "name": "누르기 전 9.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "80장 · 148×320 · 끝 장 = 누른 순간"
   }
  ],
