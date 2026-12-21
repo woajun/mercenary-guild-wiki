@@ -1,23 +1,23 @@
 {
  "title": "쉼터 입구 그리기 null 오류 (shelter_gate.gd:158 _paint, 깊은 숲 둥지 길) — 버그",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/shelter-gate-null",
  "ask": "쉼터(마을·전초기지) 입구를 지나갈 때 오류 없이 그대로 보이고 사라지나",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/shelter-gate-null",
    "name": "원인",
    "desc": "입구가 화면 왼쪽 밖으로 지나가면 그 프레임에 지우는데, 이미 부탁해 둔 그리기가 한 번 더 돌면서 비워진 입구(null)를 그리려다 오류 — 지나가는 모든 쉼터에서 났음 (깊은 숲 둥지 길만이 아님)"
   },
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/shelter-gate-null",
    "name": "고침 · 쉼터 22곳 확인",
    "desc": "| | 깔고·그리고·지움 | 오류 |\n|---|---|---|\n| 고치기 전 | 22곳 (전초기지 15 · 마을 7) | 22번 |\n| 고친 뒤 | 22곳 | 0번 |\n그리는 판을 함께 넘겨 그 판에 그림 · 지워지는 중이면 건너뜀. 입구 모습은 그대로"
   },
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/shelter-gate-null",
    "name": "고친 뒤 입구 (엘름포드 성문)",
    "after": "gate.png",
@@ -28,5 +28,6 @@
   "버그"
  ],
  "replaced": [],
- "no": 898
+ "no": 898,
+ "decision": "적용 결정 (12/21) — 설치 기다림 (한 번에 설치)"
 }
