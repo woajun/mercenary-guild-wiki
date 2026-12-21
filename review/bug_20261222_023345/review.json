@@ -1,0 +1,29 @@
+{
+ "title": "목표 가시덩굴 여왕인데 보물상자로 감 — 목표 쪽으로 가게 (신고)",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 참나무 숲 · 엘더숲 가는 길 (p21_2) · 길 2/12 q21 · 상태 march · 수배 chief_0_1 · 용병: 모모(blade Lv6) 112/112 x221 idle 쿨 w_counter 1.5s,w_issen 9.2s · FPS 60 · 프레임 최대 147.7ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.5초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 945
+}

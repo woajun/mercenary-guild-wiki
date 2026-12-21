@@ -1,0 +1,29 @@
+{
+ "title": "엘더숲 배경을 깊은 곳과 이어지게 — 지금 그림은 서쪽 엘프 대륙용으로 (신고 아이디어)",
+ "status": "수정 중",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 마른풀 비탈 · 이븐숲 가는 길 (v_human) · 길 3/5 p21_3 · 상태 fight · 수배 big_slime · 용병: 모모(blade Lv6) 86/112 x221 idle 쿨 w_counter 7.2s,w_issen 4.2s,w_stab 0.5s · 적 3/3: mini_slime 3/3 x226 attack / mini_slime 3/3 x238 attack / slime 13/13 x244 idle · FPS 60 · 프레임 최대 41.5ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 944
+}
