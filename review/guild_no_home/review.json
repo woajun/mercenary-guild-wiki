@@ -1,0 +1,12 @@
+{
+ "title": "모험가 길드 첫 화면 없앰 · 승급 심사는 내려가지 않고 카메라 그대로 열림",
+ "status": "수정 중",
+ "branch": "claude/guild-no-home (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "UI"
+ ],
+ "replaced": [],
+ "no": 883
+}
