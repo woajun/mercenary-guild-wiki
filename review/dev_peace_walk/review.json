@@ -1,25 +1,25 @@
 {
  "title": "개발자 기능: 설정 [몬스터 무시: 켬/끔] — 몬스터 멈춤, 용병은 싸우지 않고 지나감 (지형·구성 보기)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/dev-peace-walk",
  "ask": "[몬스터 무시]를 켜면 무리·보스는 서 있고 용병은 지나가며, 카드 자리엔 늘 간이 지도가 뜨나 — 지형·구성 보기에 충분한가",
  "items": [
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dev-peace-walk",
    "name": "가는 길 무리를 그냥 지나감",
    "after": "1_pass_pack.png",
    "desc": "설정 테스트 줄 '지도 전체 열기' 아래 [몬스터 무시] 켬 · 무리는 원래 자리에 서 있고('!'·기습·공격·이동 없음) 용병은 빠른 걸음 그대로 지나감 · 체력 막대 없음 · 도감·발견 띠·잡은 수·전리품 없음 (--fresh --explore=even_wood)"
   },
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dev-peace-walk",
    "name": "보스 점도 그냥 지나감",
    "after": "2_pass_boss.png",
    "desc": "보스 점: 보스 묻기·싸움·현상금 없이 잠깐 섰다가 지금 자리만 옮겨 이어 걷기 · 던전도 방·계단·맨 아래 보스 뒤 [나가기]까지 그대로 · 끄면 다음 무리부터 원래대로, 이미 세워 둔 소품은 지나갈 때까지 그대로"
   },
   {
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/dev-peace-walk",
    "name": "켬인 동안 카드 자리 = 간이 지도",
    "after": "3_minimap.png",
@@ -30,5 +30,6 @@
   "개발 기능"
  ],
  "replaced": [],
- "no": 893
+ "no": 893,
+ "decision": "적용 결정 (12/21) — 설치 기다림 (한 번에 설치)"
 }
