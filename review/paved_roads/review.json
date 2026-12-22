@@ -10,7 +10,7 @@
    "after": "elm.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "왼쪽: 전(지도 위에 덧그린 넓은 회색 선) · 오른쪽: 후(땅 위 그림 층 돌길 — 이름·아이콘 아래). 엘름포드 → 아르덴 큰길은 옛 길을 포장한 것이라 흙길 선을 덧그리지 않고 돌길만 보임."
   },
   {
@@ -18,7 +18,7 @@
    "after": "sand.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "같은 순서. 사냥 길(갈색 줄)은 그대로, 마을 사이 포장도로만 돌길 그림으로."
   },
   {
@@ -26,15 +26,16 @@
    "after": "near.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "왼쪽 2배(아르덴 북쪽): 양쪽 짙은 가장자리 · 돌 · 가운데 밝게 닳은 줄 · 돌 조각 점 · 엘름 큰 강 위 널다리. 오른쪽 1배 확대(오아시스 도시 둘레): 부드러운 굽이, 마을 들어가는 곳 조금 넓게. 개발 노트 지도에도 같은 층(roads.png)을 S3에 넘김."
   }
  ],
  "ask": "포장도로를 땅 위 그림 층(map/world_roads.png)으로 그렸어요 — 돌길 굵기와 색이 이 정도면 될까요?",
  "rec": "이대로 둠: 1배에서 3칸쯤 돌길 · 사냥 길보다 밝은 돌색이라 구분됨 · 길이 바뀌면 도구로 다시 구움",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/nations-villages b3eaebde (claude/royal-river #996 위 5개 — #995·#996 먼저 합침)",
  "replaced": [],
  "updated": null,
- "no": 1002
+ "no": 1002,
+ "decision": "적용 결정 (12/22) — 설치 기다림 (한 번에 설치) · claude/nations-villages 644f6f73 (지도 스택)"
 }
