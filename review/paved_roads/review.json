@@ -33,7 +33,7 @@
  "ask": "포장도로를 땅 위 그림 층(map/world_roads.png)으로 그렸어요 — 돌길 굵기와 색이 이 정도면 될까요?",
  "rec": "이대로 둠: 1배에서 3칸쯤 돌길 · 사냥 길보다 밝은 돌색이라 구분됨 · 길이 바뀌면 도구로 다시 구움",
  "status": "검수 대기",
- "branch": "claude/nations-villages 5b8b3fb7 (claude/royal-river #996 위 5개 — #995·#996 먼저 합침)",
+ "branch": "claude/nations-villages 644f6f73 (claude/royal-river #996 위 5개 — #995·#996 먼저 합침)",
  "replaced": [],
  "updated": null,
  "no": 1002
