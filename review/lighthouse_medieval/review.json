@@ -1,12 +1,51 @@
 {
- "title": "등대를 중세 돌 등대로 — 흰 몸·붉은 줄 현대식 없앰",
- "status": "수정 중",
- "branch": "claude/lighthouse-medieval (만드는 중)",
- "ask": "",
- "items": [],
+ "title": "등대를 중세 돌 봉화탑으로 — 흰 몸·붉은 줄·유리 등실 없앰",
+ "status": "검수 대기",
+ "branch": "claude/skull-lighthouse 0def9970",
+ "ask": "등대를 거친 돌 탑 + 톱니 난간 + 쇠 불바구니 불로 바꾼 이 모습으로 정할까요?",
+ "items": [
+  {
+   "name": "큰 지도 2배 — 등대 (3배 확대)",
+   "before": "map_lighthouse_before.png",
+   "after": "map_lighthouse_after.png",
+   "status": "검수 대기",
+   "desc": "흰 몸·붉은 줄·노란 등·빛줄기 → 회색 돌 탑 · 줄눈 · 쐐기 창 · 나무 문 · 톱니 난간 · 쇠 불바구니 불"
+  },
+  {
+   "name": "돛대 만 배경 (게임 크기)",
+   "before": "mast_bay_before.png",
+   "after": "mast_bay_after.png",
+   "status": "검수 대기",
+   "desc": "곶 끝 등대"
+  },
+  {
+   "name": "돛대 만 등대 (3배 확대)",
+   "before": "mast_bay_zoom_before.png",
+   "after": "mast_bay_zoom_after.png",
+   "status": "검수 대기",
+   "desc": "거친 돌 블록(밝고 어두운 돌 섞임) · 아랫단 이끼 · 내민 난간 · 불바구니 불은 일렁이고 불티가 오름 · 둘레 은은한 불빛"
+  },
+  {
+   "name": "가시 곶 무너진 등대 터 (게임 크기)",
+   "before": "thorn_cape_before.png",
+   "after": "thorn_cape_after.png",
+   "status": "검수 대기",
+   "desc": ""
+  },
+  {
+   "name": "가시 곶 무너진 등대 터 (3배 확대)",
+   "before": "thorn_cape_zoom_before.png",
+   "after": "thorn_cape_zoom_after.png",
+   "status": "검수 대기",
+   "desc": "같은 돌 탑이 위가 들쭉날쭉 깨져 아래만 · 무너진 돌 · 쓰러진 녹슨 불바구니 · 이끼"
+  }
+ ],
  "tags": [
   "그림",
   "지도"
  ],
- "replaced": []
+ "replaced": [],
+ "no": 967,
+ "rec": "적용 — 돌 블록과 화톳불이 중세 판타지 바닷가에 맞고, 무너진 등대 터도 같은 돌이라 이어짐",
+ "note": "왼쪽 지금 · 오른쪽 고친 뒤 · 지도 표지·돛대 만·가시 곶(무너진 등대 터) 세 곳 모두"
 }
