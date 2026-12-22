@@ -1391,6 +1391,11 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-view img[hidden] { display: none; }
 .wm-ly { position: absolute; left: 0; top: 0; width: 3200px; height: 1800px; transform-origin: 0 0; pointer-events: none; } .wm-ly[hidden] { display: none; }
 .wm-ly img { transform: none; }
+.wm-ly.ed-place img.place, .wm-ly.ed-boss img.boss { pointer-events: auto; cursor: move; outline: 1px dashed rgba(255,216,77,.55); } .wm-ly.ed-place img.place:hover, .wm-ly.ed-boss img.boss:hover { outline: 1px solid #ffd84d; }
+.wm-lb.ed .l { pointer-events: auto; cursor: move; } .wm-lb.ed .l:hover { outline: 1px dashed #ffd84d; }
+.wm-view.ly-add { cursor: crosshair; } .wm-lyed { display: inline-flex; gap: 4px; align-items: center; flex-wrap: wrap; } .wm-lyed[hidden] { display: none; } .wm-b[data-lyed][aria-pressed="true"] { background: #5a4a2a; color: #fff4d8; }
+.wm-lpop { position: absolute; z-index: 6; width: 200px; padding: 6px; background: rgba(20,18,16,.97); border: 1px solid #ffd84d; border-radius: 6px; font-size: 12px; display: grid; gap: 4px; }
+.wm-lpop .lp-h { display: flex; gap: 6px; align-items: baseline; } .wm-lpop .lp-h span { color: var(--muted, #b9b6ad); font-size: 11px; } .wm-lpop input, .wm-lpop select { font: inherit; width: 100%; box-sizing: border-box; } .wm-lpop .lp-b { display: flex; gap: 4px; }
 .wm-lyr { margin-top: -2px; } .wm-lyl { color: var(--muted, #b9b6ad); font-size: 12px; } .wm-b[data-ly][aria-pressed="false"], .wm-b[data-roads][aria-pressed="false"] { opacity: .55; text-decoration: line-through; }
 .wm-ed { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .wm-ed .rd { fill: none; stroke: #fff4d8; opacity: .55; stroke-linejoin: round; stroke-linecap: round; } .wm-ed .rd.ch { stroke: #ffd84d; opacity: .95; } .wm-ed .rd.sel { stroke: #7fe0ff; opacity: 1; }
@@ -1478,7 +1483,8 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
     <button type="button" class="wm-b" data-fit>맞춤</button><button type="button" class="wm-b" data-full aria-pressed="false" title="Esc로 끝">전체 화면</button><span class="wm-hint" title="휠·두 손가락 = 확대 · 끌기 = 이동 · 두 번 누름 = 확대"></span>
     <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 마을·보스 같은 점을 끌어 옮김 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-paint aria-pressed="false" title="땅 칠하기 — 땅 종류를 칠해 PNG로 내보내기 (웹에서만)">칠</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
-  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·랜드마크·굴·작은 장소 그림">자리</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 액자">보스</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><button type="button" class="wm-b sm" data-roads aria-pressed="true" title="포장도로 (#1002·#1018 — 지금은 roads.png 그림, 다음에 선으로)">길</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-ly="old" aria-pressed="false" title="예전처럼 게임에서 찍은 한 장(world.png)으로 보기 — 비교용">옛 그림</button></div>
+  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·랜드마크·굴·작은 장소 그림">자리</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 액자">보스</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><button type="button" class="wm-b sm" data-roads aria-pressed="true" title="포장도로 (#1002·#1018 — 지금은 roads.png 그림, 다음에 선으로)">길</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-ly="old" aria-pressed="false" title="예전처럼 게임에서 찍은 한 장(world.png)으로 보기 — 비교용">옛 그림</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-lyed aria-pressed="false" title="레이어 고치기: 끌어 옮기기 · 누르면 이름 바꾸기·지우기 · [넣기…]로 고른 것을 지도에 (브라우저에 저장 — [복사]로 보내기)">고치기</button>
+    <span class="wm-lyed" hidden><span class="wm-seg"><button type="button" class="wm-b sm" data-lyt="place" aria-pressed="true">자리</button><button type="button" class="wm-b sm" data-lyt="boss" aria-pressed="false">보스</button><button type="button" class="wm-b sm" data-lyt="label" aria-pressed="false">이름</button></span><select class="wm-b sm" data-lyadd aria-label="넣기"></select><button type="button" class="wm-b sm" data-lyc title="바뀐 것만 JSON으로 복사 (layers.json에 넣을 것)">복사 <b>0</b></button><button type="button" class="wm-b sm" data-lyall title="layers.json 전체를 복사">전체 복사</button><button type="button" class="wm-b sm" data-lyx>모두 되돌리기</button></span></div>
   <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797950054" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797950054" alt="전체 지도 — 땅속" draggable="false" hidden><img data-l="sky" src="img/map/sky.png?v=1797950054" alt="전체 지도 — 천공성" draggable="false" hidden>
     <div class="wm-list" hidden><div class="wm-lh"><b>바뀐 것</b><span>게임 id · 원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
       <div class="wm-lf"><button type="button" class="wm-b" data-copy>복사</button><button type="button" class="wm-b" data-clear>모두 지우기</button></div></div>
@@ -2051,15 +2057,16 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     LAY.places.forEach(p => {
       if (p.layer || !p.lab || !lyOn[lyG(p)]) return;
       const q = I2(p.x, p.y);
-      w.push([q[0] + p.lab[0], q[1] + p.lab[1], p.name, p.lab[2], p.lab[3], p.lab[4]]);
-      if (p.tag && p.tlab) w.push([q[0] + p.tlab[0], q[1] + p.tlab[1], p.tag, 'd8ccb0', 7, 'tag']);  // 종족 꼬리표는 그 마을 바로 뒤 (마을 이름이 보일 때만)
+      w.push([q[0] + p.lab[0], q[1] + p.lab[1], p.name, p.lab[2], p.lab[3], p.lab[4], { t: 'p', id: p.id }]);
+      if (p.tag && p.tlab) w.push([q[0] + p.tlab[0], q[1] + p.tlab[1], p.tag, 'd8ccb0', 7, 'tag', { t: 'pt', id: p.id }]);  // 종족 꼬리표는 그 마을 바로 뒤 (마을 이름이 보일 때만)
     });
     LAY.labels.forEach(l => {
       const q = I2(l.x, l.y);
-      if (l.kind === 'continent') ct.push([q[0], q[1], l.text]);
-      else if (l.kind === 'region') rg.push([q[0], q[1], l.text]);
-      else if (l.kind === 'nation') w.push([q[0], q[1] + (l.dy || 0) * 2, l.text, l.col || 'fff2d0', 9, 'nation']);
-      else w.push([q[0], q[1], l.text, l.col || 'd6c7eb', l.size || 8, 'sub']);
+      const rf = { t: 'l', id: l.id };
+      if (l.kind === 'continent') ct.push([q[0], q[1], l.text, rf]);
+      else if (l.kind === 'region') rg.push([q[0], q[1], l.text, rf]);
+      else if (l.kind === 'nation') w.push([q[0], q[1] + (l.dy || 0) * 2, l.text, l.col || 'fff2d0', 9, 'nation', rf]);
+      else w.push([q[0], q[1], l.text, l.col || 'd6c7eb', l.size || 8, 'sub', rf]);
     });
     LBL.world = w; LBL.regions = rg; LBL.continents = ct;
   }
@@ -2076,14 +2083,14 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const lbBuild = L => {
       const list = (LBL[L] || []).map(a => ({ a, c: cls(a) }));
       if (L === 'world') {
-        (LBL.regions || []).forEach(a => list.push({ a: [a[0], a[1], a[2], 'fff2d0', 8, 'region'], c: 'rg' }));
-        (LBL.continents || []).forEach(a => list.push({ a: [a[0], a[1], a[2], 'ffe9b0', 12, 'continent'], c: 'ct' }));
+        (LBL.regions || []).forEach(a => list.push({ a: [a[0], a[1], a[2], 'fff2d0', 8, 'region', a[3]], c: 'rg' }));
+        (LBL.continents || []).forEach(a => list.push({ a: [a[0], a[1], a[2], 'ffe9b0', 12, 'continent', a[3]], c: 'ct' }));
       }
       lbIn.innerHTML = ''; let prev = null;
       lbEls = list.map(({ a, c }) => {
         const d = document.createElement('div'); d.className = 'l ' + c + ' k-' + a[5]; d.textContent = a[2];
         d.style.color = '#' + a[3]; d.style.fontSize = Math.round(a[4] * 1.5) + 'px'; lbIn.appendChild(d);
-        const e = { d, a, c, w: 0, h: 0, own: c === 'tg' ? prev : null }; if (c !== 'tg') prev = e; return e;
+        const e = { d, a, c, w: 0, h: 0, own: c === 'tg' ? prev : null }; d._e = e; if (c !== 'tg') prev = e; return e;
       });
       capDot = null;
       const ca = (LBL[L] || []).find(a => a[5] === 'village' && a[2] === CAPN);
@@ -2112,8 +2119,145 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     });
     const roadBtn = sec.querySelector('[data-roads]'); roadBtn.setAttribute('aria-pressed', String(roadOn));
     roadBtn.addEventListener('click', () => { roadOn = lyOn.road = !roadOn; try { localStorage.setItem('devMapLy', JSON.stringify(lyOn)); } catch (e) {} roadBtn.setAttribute('aria-pressed', String(roadOn)); if (roadOn && !roadImg.src) roadImg.src = 'img/map/roads.png?v=' + DGV; lbPos(); });
+    // ---- 레이어 고치기 (12/22 notes_map_layers B): [고치기] → 자리·보스 끌기·누르면 이름/지우기 · 이름 끌기·고치기 · [넣기]로 고른 것 → 지도 누른 곳에 · 브라우저에 저장, [복사] = 바뀐 것만 (layers.json에 넣을 것)
+    const LKEY = 'devMapLay', BASE = JSON.parse(JSON.stringify({ places: LAY.places || [], labels: LAY.labels || [] }));
+    const NET0 = new Map(NET.points.map(p => [p[0], [p[1], p[2]]]));
+    let led = { p: {}, l: {} }; try { const v = JSON.parse(localStorage.getItem(LKEY) || '{}'); led = { p: v.p || {}, l: v.l || {} }; } catch (e) {}
+    const S2 = LG[2] * 2, K2 = LG[3] * LG[2] * 2, r1 = v => Math.round(v * 10) / 10;
+    const applyEd = () => {
+      [['p', 'places'], ['l', 'labels']].forEach(([t, arr]) => {
+        const m = new Map(BASE[arr].map(o => [o.id, JSON.parse(JSON.stringify(o))]));
+        Object.entries(led[t]).forEach(([id, o]) => { if (o === null) m.delete(id); else m.set(id, JSON.parse(JSON.stringify(o))); });
+        LAY[arr] = [...m.values()];
+      });
+      NET.points.forEach(p => { const o = NET0.get(p[0]); p[1] = o[0]; p[2] = o[1]; });
+      LAY.places.forEach(p => { const n = P[p.id]; if (n) { n[1] = p.x; n[2] = p.y; } });  // 루트·입구 꼬리표도 따라감
+    };
+    if (LAY.places) applyEd();
+    const edBar = sec.querySelector('.wm-lyed'), edBtn = sec.querySelector('[data-lyed]'), edAdd = sec.querySelector('[data-lyadd]'); let edCnt = sec.querySelector('[data-lyc] b');
+    let edOn = false, edT = 'place', addKey = '', pop = null;
+    const nCount = () => Object.keys(led.p).length + Object.keys(led.l).length;
+    const lySave = () => { try { localStorage.setItem(LKEY, JSON.stringify(led)); } catch (e) {} edCnt.textContent = nCount(); };
+    const findP = id => LAY.places.find(p => p.id === id), findL = id => LAY.labels.find(l => l.id === id);
+    const lyAll = () => { layLabels(); lyBuild(); lbL = null; lbK = -1; lbPos(); try { redraw(); } catch (e) {} edMode(); };
+    const toImg = e => { const r = view.getBoundingClientRect(); return [(e.clientX - r.left - x) / k, (e.clientY - r.top - y) / k]; };
+    const LKIND = { continent: '대륙', nation: '나라', region: '땅', sub: '작은 땅' };
+    const addOpts = () => {
+      const sp = Object.keys(LAY.sprites || {}).sort();
+      const grp = edT === 'label' ? [['이름', Object.keys(LKIND).map(k2 => ['lab:' + k2, LKIND[k2] + ' 이름'])]]
+        : edT === 'boss' ? [['보스 액자', sp.filter(s => s.startsWith('boss_')).map(s => [s, s.slice(5)])]]
+        : [['마을', sp.filter(s => s.startsWith('town_')).map(s => [s, s.slice(5)])], ['전초기지', sp.filter(s => s.startsWith('camp_')).map(s => [s, s.slice(5)])],
+           ['랜드마크', sp.filter(s => s.startsWith('lm_')).map(s => [s, s.slice(3)])], ['건물', sp.filter(s => s.startsWith('bld_')).map(s => [s, s.slice(4)])], ['그 밖', [['gate', '던전 입구'], ['spot', '작은 장소']]]];
+      edAdd.innerHTML = '<option value="">넣기…</option>' + grp.map(([g, os]) => `<optgroup label="${g}">${os.map(o => `<option value="${o[0]}">${esc(o[1])}</option>`).join('')}</optgroup>`).join('');
+      addKey = ''; view.classList.remove('ly-add');
+    };
+    function edMode() {
+      ly.classList.toggle('ed-place', edOn && edT === 'place'); ly.classList.toggle('ed-boss', edOn && edT === 'boss');
+      lb.classList.toggle('ed', edOn && edT === 'label');
+      if (edOn && edT === 'label') lb.hidden = false;
+    }
+    edBtn.addEventListener('click', () => {
+      edOn = !edOn; edBtn.setAttribute('aria-pressed', String(edOn)); edBar.hidden = !edOn; if (!edOn) { closePop(); addKey = ''; view.classList.remove('ly-add'); }
+      if (edOn && lyOn.old) { lyOn.old = false; sec.querySelector('[data-ly="old"]').setAttribute('aria-pressed', 'false'); lyRe(); }
+      edMode();
+    });
+    sec.querySelectorAll('[data-lyt]').forEach(b => b.addEventListener('click', () => {
+      edT = b.dataset.lyt; sec.querySelectorAll('[data-lyt]').forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+      if (edT !== 'label' && !lyOn[edT]) { lyOn[edT] = true; sec.querySelector(`[data-ly="${edT}"]`).setAttribute('aria-pressed', 'true'); lyRe(); }
+      closePop(); addOpts(); edMode();
+    }));
+    edAdd.addEventListener('change', () => { addKey = edAdd.value; view.classList.toggle('ly-add', !!addKey); });
+    // 누르면 고치기 창 (이름 · 종류 · 지우기)
+    function closePop() { if (pop) { pop.remove(); pop = null; } }
+    function openPop(ev, ref) {
+      closePop();
+      const p = ref.t === 'l' ? null : findP(ref.id), l = ref.t === 'l' ? findL(ref.id) : null; if (!p && !l) return;
+      const txt = ref.t === 'pt' ? p.tag : p ? p.name : l.text;
+      pop = document.createElement('div'); pop.className = 'wm-lpop';
+      pop.innerHTML = `<div class="lp-h"><b>${esc(p ? p.id : l.id)}</b><span>${esc(p ? (ref.t === 'pt' ? '종족 꼬리표' : p.kind) : LKIND[l.kind] || l.kind)}</span></div>
+        <input type="text" value="${esc(txt || '')}" aria-label="이름">${l ? `<select aria-label="종류">${Object.keys(LKIND).map(k2 => `<option value="${k2}"${k2 === l.kind ? ' selected' : ''}>${LKIND[k2]}</option>`).join('')}</select>` : ''}
+        <div class="lp-b"><button type="button" class="wm-b sm" data-ok>바꾸기</button><button type="button" class="wm-b sm" data-del>${ref.t === 'pt' ? '꼬리표 지우기' : '지우기'}</button><button type="button" class="wm-b sm" data-no>닫기</button></div>`;
+      view.appendChild(pop);
+      const r = view.getBoundingClientRect(); pop.style.left = Math.min(r.width - 210, Math.max(4, ev.clientX - r.left + 10)) + 'px'; pop.style.top = Math.min(r.height - 120, Math.max(4, ev.clientY - r.top + 10)) + 'px';
+      ['pointerdown', 'wheel', 'dblclick', 'pointerup'].forEach(t2 => pop.addEventListener(t2, e2 => e2.stopPropagation()));
+      const inp = pop.querySelector('input'), sl = pop.querySelector('select');
+      const ok = () => {
+        const v = inp.value.trim();
+        if (p) { if (ref.t === 'pt') p.tag = v || undefined; else p.name = v || p.name; led.p[p.id] = p; }
+        else { l.text = v || l.text; if (sl) l.kind = sl.value; led.l[l.id] = l; }
+        lySave(); closePop(); lyAll();
+      };
+      pop.querySelector('[data-ok]').addEventListener('click', ok);
+      inp.addEventListener('keydown', e2 => { if (e2.key === 'Enter') ok(); if (e2.key === 'Escape') closePop(); });
+      pop.querySelector('[data-no]').addEventListener('click', closePop);
+      pop.querySelector('[data-del]').addEventListener('click', () => {
+        if (ref.t === 'pt') { delete p.tag; delete p.tlab; led.p[p.id] = p; }
+        else if (p) led.p[p.id] = BASE.places.some(o => o.id === p.id) ? null : undefined;
+        else led.l[l.id] = BASE.labels.some(o => o.id === l.id) ? null : undefined;
+        Object.keys(led.p).forEach(i => led.p[i] === undefined && delete led.p[i]); Object.keys(led.l).forEach(i => led.l[i] === undefined && delete led.l[i]);
+        lySave(); closePop(); applyEd(); lyAll();
+      });
+      inp.focus(); inp.select();
+    }
+    // 끌기 (자리·보스 그림 · 이름)
+    let dg = null;
+    const dragStart = (e, el, ref, sx0, sy0) => { e.stopPropagation(); e.preventDefault(); try { el.setPointerCapture(e.pointerId); } catch (er) {} closePop(); dg = { el, ref, cx: e.clientX, cy: e.clientY, sx0, sy0, moved: false }; };
+    const dragMove = e => {
+      if (!dg) return; const dx = e.clientX - dg.cx, dy = e.clientY - dg.cy;
+      if (!dg.moved && Math.hypot(dx, dy) < 4) return; dg.moved = true;
+      if (dg.ref.t === 'sp') { dg.el.style.left = Math.round(dg.sx0 + dx / k) + 'px'; dg.el.style.top = Math.round(dg.sy0 + dy / k) + 'px'; }
+      else { dg.el.style.left = Math.round(dg.sx0 + dx) + 'px'; dg.el.style.top = Math.round(dg.sy0 + dy) + 'px'; }
+    };
+    const dragEnd = e => {
+      if (!dg) return; const d0 = dg; dg = null;
+      const dx = (e.clientX - d0.cx) / k, dy = (e.clientY - d0.cy) / k, ref = d0.ref;
+      if (!d0.moved) { openPop(e, ref.t === 'sp' ? { t: 'p', id: ref.id } : ref); return; }
+      if (ref.t === 'sp') { const p = findP(ref.id); p.x = r1(p.x + dx / S2); p.y = r1(p.y + dy / K2); led.p[p.id] = p; const n = P[p.id]; if (n) { n[1] = p.x; n[2] = p.y; } }
+      else if (ref.t === 'p' || ref.t === 'pt') { const p = findP(ref.id), f = ref.t === 'p' ? 'lab' : 'tlab'; p[f] = [r1(p[f][0] + dx), r1(p[f][1] + dy)].concat(p[f].slice(2)); led.p[p.id] = p; }
+      else { const l = findL(ref.id); l.x = r1(l.x + dx / S2); l.y = r1(l.y + dy / K2); led.l[l.id] = l; }
+      lySave(); lyAll();
+    };
+    ly.addEventListener('pointerdown', e => {
+      const im = e.target.closest('img'); if (!im || !edOn || !im.classList.contains(edT) || addKey) return;
+      dragStart(e, im, { t: 'sp', id: im.dataset.id }, parseFloat(im.style.left), parseFloat(im.style.top));
+    });
+    lbIn.addEventListener('pointerdown', e => {
+      const d = e.target.closest('.l'); if (!d || !edOn || edT !== 'label' || addKey || !d._e || !d._e.a[6]) return;
+      dragStart(e, d, d._e.a[6], parseFloat(d.style.left), parseFloat(d.style.top));
+    });
+    [ly, lbIn].forEach(el => { el.addEventListener('pointermove', dragMove); el.addEventListener('pointerup', dragEnd); el.addEventListener('pointercancel', () => { dg = null; lyAll(); }); });
+    // 넣기: 고른 것을 지도 누른 곳에
+    let addDown = null;
+    view.addEventListener('pointerdown', e => { if (edOn && addKey && e.button === 0) addDown = [e.clientX, e.clientY]; }, true);
+    view.addEventListener('pointerup', e => {
+      if (!addDown) return; const a0 = addDown; addDown = null; if (Math.hypot(e.clientX - a0[0], e.clientY - a0[1]) > 5 || !addKey) return;
+      const [ix, iy] = toImg(e), ox = r1(ix / S2 - LG[0]), oy = r1(iy / K2 - LG[1]), nid = 'new_' + Date.now().toString(36);
+      let ref;
+      if (addKey.startsWith('lab:')) { const l = { id: nid, kind: addKey.slice(4), x: ox, y: oy, text: '새 이름' }; LAY.labels.push(l); led.l[nid] = l; ref = { t: 'l', id: nid }; }
+      else {
+        const m = LAY.sprites[addKey], src = addKey.startsWith('town_') ? findP(addKey.slice(5)) : null;
+        const kind = addKey.startsWith('town_') ? 'village' : addKey.startsWith('camp_') ? 'camp' : addKey.startsWith('lm_') ? 'landmark' : addKey.startsWith('bld_') ? 'lair' : addKey === 'gate' ? 'dungeon' : addKey === 'spot' ? 'spot' : 'boss';
+        const p = { id: nid, kind, x: ox, y: oy, name: '새 장소', sprite: addKey, lab: [0, r1(m[3] - m[1] + 2), kind === 'village' ? 'fff4d8' : 'e8d8b8', 8, kind === 'landmark' ? 'landmark' : kind === 'dungeon' ? 'dungeon' : kind === 'lair' ? 'lair' : kind] };
+        if (src) { p.race = src.race; p.size = src.size; }
+        if (kind === 'landmark') p.lm = addKey.slice(3); if (kind === 'lair') p.art = addKey.slice(4); if (kind === 'boss') p.group = 'boss';
+        LAY.places.push(p); led.p[nid] = p; ref = { t: 'p', id: nid };
+      }
+      lySave(); lyAll(); openPop(e, ref);
+    });
+    sec.querySelector('[data-lyc]').addEventListener('click', async ev => {
+      const t = JSON.stringify({ _: 'layers.json 바뀐 것 (12/22 notes_map_layers) — places·labels: id → 새 값 (null = 지움, 새 id = 새로 넣음)', places: led.p, labels: led.l }, null, 1);
+      try { await navigator.clipboard.writeText(t); } catch (er) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+      const b = ev.currentTarget, o = b.innerHTML; b.textContent = '복사했어요'; setTimeout(() => { b.innerHTML = o; edCnt = b.querySelector('b'); lySave(); }, 1200);
+    });
+    sec.querySelector('[data-lyall]').addEventListener('click', async ev => {
+      const t = JSON.stringify(Object.assign({}, LAY, { places: LAY.places, labels: LAY.labels }));
+      try { await navigator.clipboard.writeText(t); } catch (er) {}
+      const b = ev.currentTarget; b.textContent = '복사했어요'; setTimeout(() => { b.textContent = '전체 복사'; }, 1200);
+    });
+    sec.querySelector('[data-lyx]').addEventListener('click', () => { if (!nCount() || !confirm('레이어에서 바꾼 것 ' + nCount() + '개를 모두 되돌릴까요?')) return; led = { p: {}, l: {} }; lySave(); applyEd(); lyAll(); });
+    addOpts(); lySave(); layLabels(); lyBuild();  // lbPos는 아래에서 정의 → 첫 그리기 때 부름
     var lbPos = () => {
-      const L = dgOn ? '' : img.dataset.l; lb.hidden = !L || (L === 'world' && !lyOn.old && !lyOn.label);  // 마을·길 모드는 마을 표지에 이름이 있어 덮개 숨김
+      const L = dgOn ? '' : img.dataset.l; lb.hidden = !L || (L === 'world' && !lyOn.old && !lyOn.label && !lb.classList.contains('ed'));  // 마을·길 모드는 마을 표지에 이름이 있어 덮개 숨김
       const far0 = L === 'world' && k * 200 <= 50 && !on && !paintOn, far = far0;  // 편집·칠 중엔 다 보임
       const lay = L === 'world' && !lyOn.old;  // 레이어 보기: 바탕은 늘 land.png
       if ((far || lay) && !landImg.src) landImg.src = 'img/map/land.png?v=' + DGV;
