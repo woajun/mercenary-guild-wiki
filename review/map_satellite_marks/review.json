@@ -65,6 +65,18 @@
    "status": "검수 완료",
    "desc": "빈터·말뚝 울·천막 셋·모닥불 불빛 (보스 액자는 누르는 UI라 그대로)",
    "before": "camp_2x_before.png"
+  },
+  {
+   "name": "바닷가 자리를 뭍으로 (덧, claude/sky-castle 7f00cdc4)",
+   "before": "coast_fix_1x_before.png",
+   "after": "coast_fix_1x_after.png",
+   "desc": "바다 위에 떠 있던 돛대항·등대·갯바위 동굴·흡혈 박쥐 왕 굴·숲길·곶 끝·무너진 등대 터·해안 보스 자리 둘·등대 표지 둘·해골 바위를 가장 가까운 바닷가 뭍으로 (포장도로 다시 구움) · 오크 주둔지 보스 점·돛대 만 사냥 길 점은 S2 루트 일이라 그대로"
+  },
+  {
+   "name": "바닷가 자리 (2배)",
+   "before": "coast_fix_2x_before.png",
+   "after": "coast_fix_2x_after.png",
+   "desc": ""
   }
  ],
  "tags": [
