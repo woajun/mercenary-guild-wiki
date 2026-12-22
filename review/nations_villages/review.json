@@ -1,7 +1,7 @@
 {
  "title": "마을 늘리기 — 안전한 전초기지 3곳 작은 마을로, 나라마다 새 마을 11곳",
  "status": "검수 대기",
- "branch": "claude/village-looks 1bfd1daa (claude/nations-villages c417484b 위 1개 — 마을 모습만)",
+ "branch": "claude/nations-villages ca9fa086 (claude/royal-river #996 3aea66bf 위 1개 — #995·#996 먼저 합침 · 강 다시 그린 #996 위로 다시 얹음)",
  "ask": "작은 마을 3곳·새 마을 11곳 모습이 저마다 다르게 보이나요?",
  "rec": "적용 — 나라 색·재료는 그대로, 마을마다 상징 하나(강·노점, 갱도, 목책·망루, 언덕 성소 …)와 다른 배치. 더 바꿀 마을은 이름만 알려 주기",
  "items": [
