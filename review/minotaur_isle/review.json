@@ -36,5 +36,5 @@
  "desc": "fbb9c667 (main 위 1개)\n지도 (world_net_data.gd): 125줄 미노타우로스 점 → [747.7, -153.6] 보스 점 · 205줄 LAIRS ready true·sil minotaur·땅 동쪽 군도 (open 뺌) · 304줄 랜드마크 isle → maze_isle · 419줄 길 더함 [c17, minotaur, sea] · 430줄 [u_deep, minotaur]·[minotaur, v_dwarf] 둘 → [u_deep, v_dwarf] 하나. world_shapes.gd: 9줄 UNDER에서 minotaur 뺌 · 93줄 c17>minotaur · 102줄 u_deep>v_dwarf (옛 두 줄 대신). 지도 검사 문제 없음.\n섬 고름: 두 외딴 섬 중 북동 섬(747.7, -163.6) — 항구 물새 나루(배 첫 항해 c1→c17)에서 가깝고 크라켄 뱃길과 같은 방식. 남쪽 섬은 떠다니는 섬 구름 쉼터 옆이라 뺌.\n보스: 도끼 휘두르기 · 뿔 돌진(맨 앞 밀쳐냄) · 땅 내려찍기(앞 셋 + 기절 0.8초) · 혼자 · C · 세기 임시 (체력 2600 · 공격 34 — 오크 흑기사 칸) · 약점 가게 슬로우 스크롤 · 부산물 뿔 / 희귀 금 코뚜레 · 스킬북 크게 휘두르기·내려찍기·돌진 · 도감 땅 '동쪽 군도'. 그로기 없음.\n확인 (headless): 기술 · 쓰러짐 → 클리어 · --flowtest · 도감 · --bookcheck · --explore=minotaur 오류 0.",
  "capture_note": "표는 headless로 그림 픽셀을 바로 찍음 · 싸움 장면은 --bounty=minotaur --skiproute --mercgod --fresh · 지도는 지도 전체 열기로 물새 나루–섬 가운데 (캡처 스크립트, 커밋 안 함)",
  "updated": "2026-12-22",
- "decision": "적용 결정 (12/22) — 설치 기다림 (한 번에 설치)"
+ "decision": "적용 (12/22) — 설치 v0.1.404"
 }
