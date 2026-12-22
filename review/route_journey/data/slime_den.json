@@ -1,0 +1,285 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "king_slime",
+ "fog_image": "slime_den_journey_beacon.png",
+ "image": "slime_den_journey.png",
+ "labels": [
+  [
+   "징검돌",
+   [
+    218,
+    458
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "슬라임 웅덩이",
+   [
+    84,
+    414
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "갈대밭 끝",
+   [
+    290,
+    332
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "숨은 길",
+   [
+    114,
+    288
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "이끼 낀 상자",
+   [
+    76,
+    222
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "달빛 웅덩이",
+   [
+    180,
+    46
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "엘름포드",
+   [
+    180,
+    634
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "물빛 습지",
+   [
+    290,
+    560
+   ],
+   true,
+   "c8d8f0ff",
+   false
+  ]
+ ],
+ "life": [
+  "달빛이 웅덩이에 비침",
+  "반딧불이 떠다님",
+  "슬라임 방울이 퐁퐁",
+  "갈대가 흔들림"
+ ],
+ "links": [
+  [
+   "v_human",
+   "r_slime_den_p1"
+  ],
+  [
+   "r_slime_den_p1",
+   "r_slime_den_f1"
+  ],
+  [
+   "r_slime_den_f1",
+   "r_slime_den_a1",
+   {
+    "via": [
+     [
+      150.0,
+      430.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_slime_den_a1",
+   "r_slime_den_f2",
+   {
+    "via": [
+     [
+      130.0,
+      340.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_slime_den_f1",
+   "r_slime_den_a2",
+   {
+    "via": [
+     [
+      230.0,
+      430.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_slime_den_a2",
+   "r_slime_den_r1"
+  ],
+  [
+   "r_slime_den_r1",
+   "r_slime_den_f2",
+   {
+    "via": [
+     [
+      220.0,
+      290.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_slime_den_f2",
+   "r_slime_den_c1"
+  ],
+  [
+   "r_slime_den_f2",
+   "r_slime_den_a3",
+   {
+    "hidden": true,
+    "via": [
+     [
+      164.0,
+      236.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_slime_den_a3",
+   "slime_den",
+   {
+    "hidden": true,
+    "via": [
+     [
+      180.0,
+      140.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "r_slime_den_a1": {
+   "kind": "pack",
+   "mon": "slime",
+   "name": "슬라임 웅덩이",
+   "pos": [
+    118,
+    394
+   ]
+  },
+  "r_slime_den_a2": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    262,
+    394
+   ]
+  },
+  "r_slime_den_a3": {
+   "kind": "hidden",
+   "mon": "poison_slime",
+   "pos": [
+    186,
+    180
+   ],
+   "reward": ""
+  },
+  "r_slime_den_c1": {
+   "kind": "chest",
+   "name": "이끼 낀 상자",
+   "pos": [
+    60,
+    206
+   ]
+  },
+  "r_slime_den_f1": {
+   "kind": "fork",
+   "name": "징검돌",
+   "pos": [
+    190,
+    454
+   ]
+  },
+  "r_slime_den_f2": {
+   "kind": "fork",
+   "name": "숨은 길",
+   "pos": [
+    140,
+    284
+   ]
+  },
+  "r_slime_den_p1": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    170,
+    524
+   ]
+  },
+  "r_slime_den_r1": {
+   "kind": "rest",
+   "name": "갈대밭 끝",
+   "pos": [
+    290,
+    316
+   ]
+  },
+  "slime_den": {
+   "kind": "hidden",
+   "name": "달빛 웅덩이",
+   "pos": [
+    180,
+    94
+   ],
+   "reward": ""
+  },
+  "v_human": {
+   "kind": "start",
+   "pos": [
+    180,
+    592
+   ]
+  }
+ },
+ "road": "swamp",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "v_human",
+  "r_slime_den_p1",
+  "r_slime_den_f1",
+  "r_slime_den_a1",
+  "r_slime_den_f2",
+  "r_slime_den_a3",
+  "slime_den"
+ ]
+}

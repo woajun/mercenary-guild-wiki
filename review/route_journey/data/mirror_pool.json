@@ -1,0 +1,279 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "doppel_slime",
+ "fog_image": "mirror_pool_journey_beacon.png",
+ "image": "mirror_pool_journey.png",
+ "labels": [
+  [
+   "갈대 둑 갈림",
+   [
+    132,
+    456
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "물가 갈대 숲",
+   [
+    52,
+    328
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "부서진 나룻배",
+   [
+    312,
+    328
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "버드나무 쉼터",
+   [
+    246,
+    298
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "갈대 끝",
+   [
+    230,
+    220
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "거울 웅덩이",
+   [
+    78,
+    74
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "왕도 아르덴",
+   [
+    196,
+    634
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "아르덴 강",
+   [
+    300,
+    540
+   ],
+   true,
+   "c8e0f0ff",
+   false
+  ]
+ ],
+ "life": [
+  "강물이 굽이쳐 흐름",
+  "거울 웅덩이에 하늘이 비침",
+  "갈대가 흔들림",
+  "물새 한 마리"
+ ],
+ "links": [
+  [
+   "v_royal",
+   "r_mirror_pool_p1"
+  ],
+  [
+   "r_mirror_pool_p1",
+   "r_mirror_pool_f1"
+  ],
+  [
+   "r_mirror_pool_f1",
+   "r_mirror_pool_a1",
+   {
+    "via": [
+     [
+      130.0,
+      420.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_a1",
+   "r_mirror_pool_c2"
+  ],
+  [
+   "r_mirror_pool_f1",
+   "r_mirror_pool_b1",
+   {
+    "via": [
+     [
+      230.0,
+      440.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_b1",
+   "r_mirror_pool_c1"
+  ],
+  [
+   "r_mirror_pool_b1",
+   "r_mirror_pool_r1"
+  ],
+  [
+   "r_mirror_pool_r1",
+   "r_mirror_pool_a2",
+   {
+    "via": [
+     [
+      236.0,
+      240.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_a1",
+   "r_mirror_pool_a2",
+   {
+    "via": [
+     [
+      130.0,
+      300.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_a2",
+   "mirror_pool",
+   {
+    "hidden": true,
+    "via": [
+     [
+      160.0,
+      180.0
+     ],
+     [
+      118.0,
+      150.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "mirror_pool": {
+   "kind": "hidden",
+   "name": "거울 웅덩이",
+   "pos": [
+    78,
+    124
+   ],
+   "reward": ""
+  },
+  "r_mirror_pool_a1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    100,
+    384
+   ]
+  },
+  "r_mirror_pool_a2": {
+   "kind": "pack",
+   "mon": "slime",
+   "name": "갈대 끝",
+   "pos": [
+    206,
+    206
+   ]
+  },
+  "r_mirror_pool_b1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    280,
+    412
+   ]
+  },
+  "r_mirror_pool_c1": {
+   "kind": "chest",
+   "name": "부서진 나룻배",
+   "pos": [
+    318,
+    312
+   ]
+  },
+  "r_mirror_pool_c2": {
+   "kind": "chest",
+   "name": "물가 갈대 숲",
+   "pos": [
+    40,
+    312
+   ]
+  },
+  "r_mirror_pool_f1": {
+   "kind": "fork",
+   "name": "갈대 둑 갈림",
+   "pos": [
+    168,
+    452
+   ]
+  },
+  "r_mirror_pool_p1": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    186,
+    522
+   ]
+  },
+  "r_mirror_pool_r1": {
+   "kind": "rest",
+   "name": "버드나무 쉼터",
+   "pos": [
+    246,
+    282
+   ]
+  },
+  "v_royal": {
+   "kind": "start",
+   "pos": [
+    196,
+    592
+   ]
+  }
+ },
+ "road": "swamp",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "v_royal",
+  "r_mirror_pool_p1",
+  "r_mirror_pool_f1",
+  "r_mirror_pool_b1",
+  "r_mirror_pool_r1",
+  "r_mirror_pool_a2",
+  "mirror_pool"
+ ]
+}

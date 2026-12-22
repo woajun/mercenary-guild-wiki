@@ -1,0 +1,317 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "forest_wolf",
+ "fog_image": "forked_path_journey_beacon.png",
+ "image": "forked_path_journey.png",
+ "labels": [
+  [
+   "첫 갈래",
+   [
+    150,
+    460
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "부러진 이정표 밑",
+   [
+    54,
+    346
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "둘째 갈래",
+   [
+    282,
+    404
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "언덕 위 쉼터",
+   [
+    128,
+    286
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "늑대 굴 앞",
+   [
+    328,
+    236
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "갈래길 늑대 굴",
+   [
+    284,
+    98
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "바람목",
+   [
+    170,
+    632
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "바람 벌판",
+   [
+    80,
+    560
+   ],
+   true,
+   "e8dcc0ff",
+   false
+  ]
+ ],
+ "life": [
+  "누런 풀벌이 바람에 쓸림",
+  "늑대 울음 — 먼 언덕 위 실루엣",
+  "부러진 이정표가 삐걱",
+  "매 한 마리가 맴돎"
+ ],
+ "links": [
+  [
+   "c11",
+   "r_forked_path_p1"
+  ],
+  [
+   "r_forked_path_p1",
+   "r_forked_path_f1"
+  ],
+  [
+   "r_forked_path_f1",
+   "r_forked_path_a1",
+   {
+    "via": [
+     [
+      130.0,
+      430.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_a1",
+   "r_forked_path_c1"
+  ],
+  [
+   "r_forked_path_a1",
+   "r_forked_path_r1",
+   {
+    "via": [
+     [
+      100.0,
+      330.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f1",
+   "r_forked_path_f2",
+   {
+    "via": [
+     [
+      214.0,
+      440.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f2",
+   "r_forked_path_a2"
+  ],
+  [
+   "r_forked_path_f2",
+   "r_forked_path_a3"
+  ],
+  [
+   "r_forked_path_a3",
+   "r_forked_path_r1"
+  ],
+  [
+   "r_forked_path_a2",
+   "r_forked_path_a4",
+   {
+    "via": [
+     [
+      290.0,
+      260.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_r1",
+   "r_forked_path_a4",
+   {
+    "via": [
+     [
+      180.0,
+      236.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_a4",
+   "forked_path",
+   {
+    "via": [
+     [
+      256.0,
+      180.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_a4",
+   "r_forked_path_c2",
+   {
+    "via": [
+     [
+      300.0,
+      226.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "c11": {
+   "kind": "start",
+   "pos": [
+    170,
+    590
+   ]
+  },
+  "forked_path": {
+   "kind": "boss",
+   "name": "갈래길 늑대 굴",
+   "pos": [
+    284,
+    128
+   ]
+  },
+  "r_forked_path_a1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    96,
+    400
+   ]
+  },
+  "r_forked_path_a2": {
+   "kind": "pack",
+   "mon": "orc_warrior",
+   "pos": [
+    306,
+    326
+   ]
+  },
+  "r_forked_path_a3": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    200,
+    320
+   ]
+  },
+  "r_forked_path_a4": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    226,
+    216
+   ]
+  },
+  "r_forked_path_c1": {
+   "kind": "chest",
+   "name": "부러진 이정표 밑",
+   "pos": [
+    40,
+    330
+   ]
+  },
+  "r_forked_path_c2": {
+   "kind": "chest",
+   "name": "늑대 굴 앞",
+   "pos": [
+    340,
+    220
+   ]
+  },
+  "r_forked_path_f1": {
+   "kind": "fork",
+   "name": "첫 갈래",
+   "pos": [
+    176,
+    456
+   ]
+  },
+  "r_forked_path_f2": {
+   "kind": "fork",
+   "name": "둘째 갈래",
+   "pos": [
+    252,
+    400
+   ]
+  },
+  "r_forked_path_p1": {
+   "kind": "pack",
+   "mon": "forest_wolf",
+   "pos": [
+    178,
+    522
+   ]
+  },
+  "r_forked_path_r1": {
+   "kind": "rest",
+   "name": "언덕 위 쉼터",
+   "pos": [
+    128,
+    270
+   ]
+  }
+ },
+ "road": "forest",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "c11",
+  "r_forked_path_p1",
+  "r_forked_path_f1",
+  "r_forked_path_f2",
+  "r_forked_path_a3",
+  "r_forked_path_r1",
+  "r_forked_path_a4",
+  "forked_path"
+ ]
+}

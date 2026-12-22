@@ -1,0 +1,274 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "orc",
+ "fog_image": "orc_hill_journey_beacon.png",
+ "image": "orc_hill_journey.png",
+ "labels": [
+  [
+   "언덕 아래 갈림",
+   [
+    120,
+    460
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "오크 약탈품 더미",
+   [
+    56,
+    338
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "바위 그늘 쉼터",
+   [
+    300,
+    346
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "무너진 망루",
+   [
+    304,
+    72
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "오크 언덕",
+   [
+    236,
+    108
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "바람목",
+   [
+    160,
+    634
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "쇠뿔 산자락",
+   [
+    290,
+    560
+   ],
+   true,
+   "e8dcc0ff",
+   false
+  ]
+ ],
+ "life": [
+  "언덕 위 오크 모닥불 연기",
+  "누런 풀이 바람에 물결",
+  "까마귀가 약탈품 더미를 쪼음",
+  "북소리 — 깃발 펄럭임"
+ ],
+ "links": [
+  [
+   "c11",
+   "r_orc_hill_p1"
+  ],
+  [
+   "r_orc_hill_p1",
+   "r_orc_hill_f1"
+  ],
+  [
+   "r_orc_hill_f1",
+   "r_orc_hill_a1",
+   {
+    "via": [
+     [
+      122.0,
+      430.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a1",
+   "r_orc_hill_c1"
+  ],
+  [
+   "r_orc_hill_a1",
+   "r_orc_hill_a3"
+  ],
+  [
+   "r_orc_hill_f1",
+   "r_orc_hill_a2",
+   {
+    "via": [
+     [
+      208.0,
+      436.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a2",
+   "r_orc_hill_r1"
+  ],
+  [
+   "r_orc_hill_r1",
+   "r_orc_hill_a4",
+   {
+    "via": [
+     [
+      250.0,
+      262.0
+     ],
+     [
+      180.0,
+      248.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a3",
+   "r_orc_hill_a4"
+  ],
+  [
+   "r_orc_hill_a4",
+   "orc_hill",
+   {
+    "via": [
+     [
+      168.0,
+      170.0
+     ],
+     [
+      200.0,
+      150.0
+     ]
+    ]
+   }
+  ],
+  [
+   "orc_hill",
+   "r_orc_hill_c2"
+  ]
+ ],
+ "points": {
+  "c11": {
+   "kind": "start",
+   "pos": [
+    160,
+    592
+   ]
+  },
+  "orc_hill": {
+   "kind": "boss",
+   "name": "오크 언덕",
+   "pos": [
+    236,
+    132
+   ]
+  },
+  "r_orc_hill_a1": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    92,
+    392
+   ]
+  },
+  "r_orc_hill_a2": {
+   "kind": "pack",
+   "mon": "orc_warrior",
+   "pos": [
+    252,
+    402
+   ]
+  },
+  "r_orc_hill_a3": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    104,
+    284
+   ]
+  },
+  "r_orc_hill_a4": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    142,
+    212
+   ]
+  },
+  "r_orc_hill_c1": {
+   "kind": "chest",
+   "name": "오크 약탈품 더미",
+   "pos": [
+    40,
+    322
+   ]
+  },
+  "r_orc_hill_c2": {
+   "kind": "chest",
+   "name": "무너진 망루",
+   "pos": [
+    304,
+    86
+   ]
+  },
+  "r_orc_hill_f1": {
+   "kind": "fork",
+   "name": "언덕 아래 갈림",
+   "pos": [
+    160,
+    456
+   ]
+  },
+  "r_orc_hill_p1": {
+   "kind": "pack",
+   "mon": "forest_wolf",
+   "pos": [
+    168,
+    524
+   ]
+  },
+  "r_orc_hill_r1": {
+   "kind": "rest",
+   "name": "바위 그늘 쉼터",
+   "pos": [
+    306,
+    330
+   ]
+  }
+ },
+ "road": "mount",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "c11",
+  "r_orc_hill_p1",
+  "r_orc_hill_f1",
+  "r_orc_hill_a1",
+  "r_orc_hill_a3",
+  "r_orc_hill_a4",
+  "orc_hill"
+ ]
+}

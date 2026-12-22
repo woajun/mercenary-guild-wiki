@@ -1,0 +1,268 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "horn_rabbit",
+ "fog_image": "even_wood_journey_beacon.png",
+ "image": "even_wood_journey.png",
+ "labels": [
+  [
+   "이븐숲 들머리",
+   [
+    142,
+    448
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "쓰러진 참나무",
+   [
+    58,
+    320
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "샘터 쉼터",
+   [
+    124,
+    302
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "냇가 바위 틈",
+   [
+    310,
+    308
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "이븐숲",
+   [
+    266,
+    88
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "엘름포드",
+   [
+    180,
+    632
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "이븐숲",
+   [
+    70,
+    120
+   ],
+   true,
+   "d8e8c0ff",
+   false
+  ],
+  [
+   "엘름 들판",
+   [
+    290,
+    560
+   ],
+   true,
+   "d8e8c0ff",
+   false
+  ]
+ ],
+ "life": [
+  "풀숲에서 뿔토끼 귀가 쫑긋",
+  "슬라임이 풀밭에서 출렁",
+  "냇물이 반짝이며 흐름",
+  "나비 몇 마리"
+ ],
+ "links": [
+  [
+   "v_human",
+   "r_even_wood_p1"
+  ],
+  [
+   "r_even_wood_p1",
+   "r_even_wood_f1"
+  ],
+  [
+   "r_even_wood_f1",
+   "r_even_wood_a1",
+   {
+    "via": [
+     [
+      140.0,
+      410.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_even_wood_a1",
+   "r_even_wood_c1"
+  ],
+  [
+   "r_even_wood_a1",
+   "r_even_wood_r1"
+  ],
+  [
+   "r_even_wood_r1",
+   "r_even_wood_a2",
+   {
+    "via": [
+     [
+      160.0,
+      232.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_even_wood_f1",
+   "r_even_wood_b1",
+   {
+    "via": [
+     [
+      230.0,
+      410.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_even_wood_b1",
+   "r_even_wood_c2"
+  ],
+  [
+   "r_even_wood_b1",
+   "r_even_wood_a2",
+   {
+    "via": [
+     [
+      250.0,
+      290.0
+     ],
+     [
+      226.0,
+      226.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_even_wood_a2",
+   "even_wood"
+  ]
+ ],
+ "points": {
+  "even_wood": {
+   "kind": "boss",
+   "name": "이븐숲",
+   "pos": [
+    266,
+    112
+   ]
+  },
+  "r_even_wood_a1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    100,
+    372
+   ]
+  },
+  "r_even_wood_a2": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    206,
+    186
+   ]
+  },
+  "r_even_wood_b1": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    268,
+    374
+   ]
+  },
+  "r_even_wood_c1": {
+   "kind": "chest",
+   "name": "쓰러진 참나무",
+   "pos": [
+    50,
+    304
+   ]
+  },
+  "r_even_wood_c2": {
+   "kind": "chest",
+   "name": "냇가 바위 틈",
+   "pos": [
+    320,
+    292
+   ]
+  },
+  "r_even_wood_f1": {
+   "kind": "fork",
+   "name": "이븐숲 들머리",
+   "pos": [
+    178,
+    444
+   ]
+  },
+  "r_even_wood_p1": {
+   "kind": "pack",
+   "mon": "horn_rabbit",
+   "pos": [
+    196,
+    514
+   ]
+  },
+  "r_even_wood_r1": {
+   "kind": "rest",
+   "name": "샘터 쉼터",
+   "pos": [
+    130,
+    286
+   ]
+  },
+  "v_human": {
+   "kind": "start",
+   "pos": [
+    180,
+    590
+   ]
+  }
+ },
+ "road": "forest",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "v_human",
+  "r_even_wood_p1",
+  "r_even_wood_f1",
+  "r_even_wood_a1",
+  "r_even_wood_r1",
+  "r_even_wood_a2",
+  "even_wood"
+ ]
+}

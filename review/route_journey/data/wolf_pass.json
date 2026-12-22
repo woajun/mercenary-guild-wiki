@@ -1,0 +1,268 @@
+{
+ "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+ "boss_mon": "wolf_rider",
+ "fog_image": "wolf_pass_journey_beacon.png",
+ "image": "wolf_pass_journey.png",
+ "labels": [
+  [
+   "늑대 언덕 갈림",
+   [
+    242,
+    456
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "난파선 궤짝",
+   [
+    112,
+    328
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "곶 위 쉼터",
+   [
+    200,
+    300
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "바위 굴",
+   [
+    322,
+    284
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "늑대 고개",
+   [
+    222,
+    84
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ],
+  [
+   "돛대항",
+   [
+    206,
+    636
+   ],
+   true,
+   "fff4d8ff",
+   true
+  ],
+  [
+   "돛대 만",
+   [
+    40,
+    470
+   ],
+   true,
+   "c8e0f0ff",
+   false
+  ],
+  [
+   "바람목 언덕",
+   [
+    296,
+    520
+   ],
+   true,
+   "e8dcc0ff",
+   false
+  ]
+ ],
+ "life": [
+  "만에 파도가 밀려옴",
+  "돛대항 배가 흔들림",
+  "갈매기 두 마리",
+  "고개 위 늑대 실루엣"
+ ],
+ "links": [
+  [
+   "v_port",
+   "r_wolf_pass_p1"
+  ],
+  [
+   "r_wolf_pass_p1",
+   "r_wolf_pass_f1"
+  ],
+  [
+   "r_wolf_pass_f1",
+   "r_wolf_pass_a1",
+   {
+    "via": [
+     [
+      170.0,
+      420.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_a1",
+   "r_wolf_pass_c1"
+  ],
+  [
+   "r_wolf_pass_a1",
+   "r_wolf_pass_r1"
+  ],
+  [
+   "r_wolf_pass_r1",
+   "r_wolf_pass_a3"
+  ],
+  [
+   "r_wolf_pass_f1",
+   "r_wolf_pass_a2",
+   {
+    "via": [
+     [
+      250.0,
+      420.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_a2",
+   "r_wolf_pass_c2"
+  ],
+  [
+   "r_wolf_pass_a2",
+   "r_wolf_pass_a3"
+  ],
+  [
+   "r_wolf_pass_a3",
+   "wolf_pass",
+   {
+    "via": [
+     [
+      268.0,
+      236.0
+     ],
+     [
+      196.0,
+      212.0
+     ],
+     [
+      250.0,
+      180.0
+     ],
+     [
+      206.0,
+      150.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "r_wolf_pass_a1": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    150,
+    382
+   ]
+  },
+  "r_wolf_pass_a2": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    282,
+    376
+   ]
+  },
+  "r_wolf_pass_a3": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    236,
+    272
+   ]
+  },
+  "r_wolf_pass_c1": {
+   "kind": "chest",
+   "name": "난파선 궤짝",
+   "pos": [
+    116,
+    312
+   ]
+  },
+  "r_wolf_pass_c2": {
+   "kind": "chest",
+   "name": "바위 굴",
+   "pos": [
+    322,
+    300
+   ]
+  },
+  "r_wolf_pass_f1": {
+   "kind": "fork",
+   "name": "늑대 언덕 갈림",
+   "pos": [
+    204,
+    452
+   ]
+  },
+  "r_wolf_pass_p1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    214,
+    522
+   ]
+  },
+  "r_wolf_pass_r1": {
+   "kind": "rest",
+   "name": "곶 위 쉼터",
+   "pos": [
+    176,
+    296
+   ]
+  },
+  "v_port": {
+   "kind": "start",
+   "pos": [
+    206,
+    594
+   ]
+  },
+  "wolf_pass": {
+   "kind": "boss",
+   "name": "늑대 고개",
+   "pos": [
+    222,
+    108
+   ]
+  }
+ },
+ "road": "coast",
+ "size": [
+  360,
+  640
+ ],
+ "space": "journey",
+ "walk": [
+  "v_port",
+  "r_wolf_pass_p1",
+  "r_wolf_pass_f1",
+  "r_wolf_pass_a1",
+  "r_wolf_pass_r1",
+  "r_wolf_pass_a3",
+  "wolf_pass"
+ ]
+}
