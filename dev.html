@@ -1953,7 +1953,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     paintOn = v; paintBtn.setAttribute('aria-pressed', String(v)); view.classList.toggle('painting', v); pal.hidden = !v;
     if (v && on) sec.querySelector('[data-edit]').click();
     if (!v) { panKey = false; view.classList.remove('pan-key'); }
-    palSync(); paintPos();
+    palSync(); paintPos(); if (typeof lbPos === 'function') lbPos();
   }
   paintBtn.addEventListener('click', () => setPaint(!paintOn));
   const cellOf = e => { const q = toImg(e); return [Math.floor(q[0] / CELL), Math.floor(q[1] / CELL)]; };
@@ -2008,13 +2008,19 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     };
     const showAt = (c, pct) => c === 'ct' ? pct <= 50 : pct <= 50 ? false : c === 'rg' ? pct < 200 : (c === 'cap' || c === 'mj') ? true
       : (c === 'dg' || c === 'md' || c === 'tg') ? pct > 100 : pct >= 150;
+    const wImg = imgs.find(im => im.dataset.l === 'world'), landImg = document.createElement('img');  // 50% 이하: 땅만 (12/22 사용자 '저 굴이랑 입구도 그렇고')
+    landImg.className = 'wm-land'; landImg.alt = ''; landImg.draggable = false; landImg.hidden = true; wImg.after(landImg);
     var lbPos = () => {
       const L = dgOn ? '' : img.dataset.l; lb.hidden = !L;
+      const far = L === 'world' && k * 200 <= 50 && !on && !paintOn;  // 편집·칠 중엔 다 보임
+      if (far && !landImg.src) landImg.src = 'img/map/land.png?v=' + DGV;
+      landImg.hidden = !far; landImg.style.transform = wImg.style.transform; wImg.style.visibility = far ? 'hidden' : '';
+      svg.style.visibility = far ? 'hidden' : '';
       if (!L) return;
       if (L !== lbL) { lbL = L; lbK = -1; lbBuild(L); }
       lbIn.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
       if (Math.abs(k - lbK) < 1e-9) return; lbK = k;
-      const pct = k * 200; view.classList.toggle('wm-far', pct <= 75); view.classList.toggle('wm-far0', pct < 50);  // 75% 이하 꼬리표 글 숨김 · 50% 아래 입구·던전 고리도 숨김
+      const pct = k * 200; view.classList.toggle('wm-far', pct <= 75); view.classList.toggle('wm-far0', pct <= 50);  // 75% 이하 꼬리표 글 숨김 · 50% 아래 입구·던전 고리도 숨김
       const names = new Set(), boxes = [], hit = b => boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
       lbEls.forEach(e => { e.on = false; if (!e.w) { e.d.style.display = ''; e.w = e.d.offsetWidth; e.h = e.d.offsetHeight; } });  // 크기 (숨은 탭에서 만들면 0 → 보일 때 잼)
       lbEls.filter(e => e.c !== 'tg' && showAt(e.c, pct)).sort((p, q) => PRI[p.c] - PRI[q.c]).forEach(e => {
