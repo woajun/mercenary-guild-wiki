@@ -1,0 +1,81 @@
+{
+ "_": "루트 지도 (#1009 12/22): 그림 = 세계 지도 자리 cam(왼쪽 위 세계 px)·zoom(세계 1px → 그림 zoom px)에 깖 · beacon = 안개 위 그림(같은 크기, 투명) · points = 세계 그물 점 id → 종류(start·fork·pack·chest·rest·hidden·boss) · links = 걷는 길 [점, 점] · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "boss": "waste_nest",
+ "image": "waste_nest.png",
+ "beacon": "waste_nest_beacon.png",
+ "cam": [
+  833.0,
+  530.0
+ ],
+ "zoom": 2.5,
+ "size": [
+  360.0,
+  640.0
+ ],
+ "points": {
+  "c2": "start",
+  "j_c2": "fork",
+  "p15_1": "pack",
+  "p15_2": "pack",
+  "p15_3": "pack",
+  "p15_4": "pack",
+  "waste_nest": "boss",
+  "e_red_fork": "fork"
+ },
+ "links": [
+  [
+   "c2",
+   "j_c2"
+  ],
+  [
+   "j_c2",
+   "p15_1"
+  ],
+  [
+   "p15_1",
+   "p15_2"
+  ],
+  [
+   "p15_2",
+   "p15_3"
+  ],
+  [
+   "p15_3",
+   "p15_4"
+  ],
+  [
+   "p15_4",
+   "waste_nest"
+  ],
+  [
+   "j_c2",
+   "e_red_fork"
+  ],
+  [
+   "e_red_fork",
+   "waste_nest"
+  ]
+ ],
+ "labels": [
+  [
+   "붉은 바위 갈림",
+   [
+    930.0,
+    630.4
+   ],
+   true,
+   "f3e2c0",
+   false
+  ],
+  [
+   "황무지 새 둥지",
+   [
+    853.9,
+    649.2
+   ],
+   true,
+   "ffd8b0",
+   true
+  ]
+ ]
+}

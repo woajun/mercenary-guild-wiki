@@ -1,5 +1,5 @@
 {
- "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/orc_camp.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/orc_camp.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · road = 판 점의 길 종류(ROADS) · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
  "beacon": "orc_camp_beacon.png",
  "boss": "orc_camp",
  "boss_mon": "orc_chief",
@@ -259,6 +259,7 @@
    ]
   }
  },
+ "road": "forest",
  "size": [
   360,
   640
