@@ -32,5 +32,11 @@
  ],
  "replaced": [],
  "no": 1021,
- "rec": "넓히기 추천: 막대 하나 바꾸면 0.1~0.2초 안에 게임과 똑같은 그림으로 다시 그려지고, [복사] 글을 data/art/bear.json에 붙이면 게임에 그대로 들어감. 다음 몬스터는 자세 좌표까지 데이터로 빼야 하는 것(일어선·쓰러진 자세)을 같이 정하면 좋아요."
+ "rec": "넓히기 추천: 막대 하나 바꾸면 0.1~0.2초 안에 게임과 똑같은 그림으로 다시 그려지고, [복사] 글을 data/art/bear.json에 붙이면 게임에 그대로 들어감. 다음 몬스터는 자세 좌표까지 데이터로 빼야 하는 것(일어선·쓰러진 자세)을 같이 정하면 좋아요.",
+ "todo": [
+  "됨 (S4, claude/web-monster-editor 277c1c7e · 모든 몬스터 84 × 8자세 그림 해시 같음): bear · basilisk · butcher · cyclops · doppel · dragon · dry_grass · ent · frost_giant · griffon · humanoid_boss · king_slime · kin · kobold → data/art/<파일>.json (맨 위 색·수·자리 상수 — 함수 안에 바로 쓴 색·좌표는 코드에 남음)",
+  "그대로 둠: bagrak (게임에 아직 안 붙은 미리보기 그림 — 해시 검사 밖) · kin_art_b (맨 위 상수 없음, 색이 모두 함수 안)",
+  "S9 몫 진행 중 (claude/web-monster-editor-s9): lair_kin · lich · mini_golem · minotaur · normal · ogre · orc · orc_black_knight · orc_knight · skeleton · troll · twin_ogre · werewolf · wolf_rider · wyvern",
+  "편집기에 붙이기: 범용 로더 ArtData.set_live(id, d) — 노트 패널·그림 칸은 S10 (claude/web-viewer-1008d4)"
+ ]
 }
