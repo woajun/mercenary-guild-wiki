@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>그림 편집기 — 곰</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #1e2026; color: #e6e1d6; font: 13px/1.4 -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  #stage { position: relative; height: 240px; background: #2a2e36; }
+  #stage iframe { width: 100%; height: 100%; border: 0; display: block; }
+  #wait { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #9aa; text-align: center; padding: 0 12px; }
+  #bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 6px 8px; background: #262931; border-bottom: 1px solid #333; }
+  #bar button { background: #353a45; color: #e6e1d6; border: 1px solid #4a505c; border-radius: 4px; padding: 3px 8px; font: inherit; cursor: pointer; }
+  #bar button.on { background: #6a5a2a; border-color: #c8a848; }
+  #bar .sp { flex: 1; }
+  #bar .info { color: #9aa; font-size: 12px; }
+  #ctl { columns: 3 230px; column-gap: 12px; padding: 8px; }
+  fieldset { border: 1px solid #383c46; border-radius: 6px; margin: 0 0 8px; padding: 4px 8px 6px; min-width: 0; break-inside: avoid; }
+  legend { color: #c8a848; padding: 0 4px; }
+  .row { display: flex; align-items: center; gap: 6px; margin: 2px 0; }
+  .row label { flex: 0 0 86px; color: #bbb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row input[type=range] { flex: 1; min-width: 0; }
+  .row .v { flex: 0 0 34px; text-align: right; color: #ddd; font-variant-numeric: tabular-nums; }
+  .row.changed label { color: #f0d070; }
+  input[type=color] { width: 40px; height: 20px; border: 0; padding: 0; background: none; }
+  #out { display: none; width: calc(100% - 16px); margin: 0 8px 8px; height: 140px; background: #15171b; color: #cde; border: 1px solid #333; font: 11px monospace; }
+</style>
+</head>
+<body>
+<!-- 이 파일이 맡는 것: 웹 그림 편집기 (#1021) — 위 칸(../../tools/art_viewer/ = 게임 웹 판, 게임 그림 코드 BearArt 그대로, 로컬 전용)이 곰을 그리고, 이 페이지가 data/art/bear.json 칸마다 막대·색·켬끔을 저절로 만들어 바꾸면 바로 다시 그림 · [초기화] · [복사] = 바뀐 데이터 전체(게임 data/art/bear.json에 그대로 붙여 넣을 글)
+     그림 칸 다시 만들기: mercenary-proto에서 /opt/homebrew/bin/python3 tools/export_art_viewer.py -->
+<div id="stage"><div id="wait">게임 그림 불러오는 중…</div><iframe id="view" title="곰 그림"></iframe></div>
+<div id="bar">
+  <span>자세</span>
+  <button data-pose="loop" class="on">돌려 보기</button><button data-pose="idle">서 있기</button><button data-pose="walk">걷기</button><button data-pose="swipe">후려치기</button><button data-pose="slam">덮치기</button><button data-pose="fall">쓰러짐</button>
+  <button id="pause" title="멈춤">❚❚</button>
+  <span class="sp"></span>
+  <span class="info" id="info"></span>
+  <button id="reset">초기화</button><button id="copy">복사</button>
+</div>
+<div id="ctl"></div>
+<textarea id="out" readonly></textarea>
+<script>
+(() => {
+  const t0 = performance.now();
+  const view = document.getElementById('view');
+  const ctl = document.getElementById('ctl');
+  const info = document.getElementById('info');
+  const out = document.getElementById('out');
+  let base = null, cur = null, ver = 0;
+  // 칸 이름 (없으면 키 그대로)
+  const NAME = { fur: '털 색', bear: '곰', frost_bear: '서리 곰', body: '몸', shade: '그늘', back: '등 밝은 털', muzzle: '주둥이', nose: '코·발바닥', eye: '눈',
+    claw: '발톱', mouth: '입', hip: '엉덩이', torso: '몸통', hump: '어깨 혹', back_fur: '등 털 줄', belly_shade: '배 그늘', tail: '꼬리',
+    head: '머리', at: '자리', size: '크기', ears: '귀', brow: '눈썹 그늘', leg: '다리', width: '굵기', claws: '발톱', arm: '앞발', thick: '굵기', raise: '치켜든 발',
+    ice: '서리 곰 얼음', color: '얼음 색', hi: '밝은 얼음', dark: '어두운 얼음', count: '결정 수', crystals: '결정', spots: '서리 얼룩',
+    swipe: '후려치기 호', center: '가운데', outer: '바깥 반지름', inner: '안 반지름', from: '시작 각도', to: '끝 각도' };
+  const PARTS = { 4: ['x', 'y', '가로', '세로'], 3: ['x', 'y', '높이'], 2: ['x', 'y'] };  // 수 배열 칸 이름 (길이로)
+  const SIZE2 = ['size', 'muzzle'];  // 2칸인데 x·y가 아니라 가로·세로
+  // 막대 범위 [최소, 최대, 칸] — 없으면 값 둘레로
+  const RANGE = { 'leg.width': [1, 6, 1], 'ice.count': [0, 3, 1], 'arm.thick': [0.5, 4, 0.5], 'swipe.from': [-180, 180, 1], 'swipe.to': [-180, 180, 1], 'swipe.outer': [2, 20, 0.5], 'swipe.inner': [1, 16, 0.5] };
+  const nm = k => NAME[k] || k;
+  const get = (o, path) => path.reduce((a, k) => a[k], o);
+  const set = (o, path, v) => { const p = path.slice(0, -1).reduce((a, k) => a[k], o); p[path[path.length - 1]] = v; };
+  function range(path, v, isSize) {
+    const key = path.filter(k => typeof k === 'string').join('.');
+    if (RANGE[key]) return RANGE[key];
+    if (isSize) return [0.5, Math.max(12, v * 3), 0.5];
+    if (Number.isInteger(v)) return [v - 12, v + 12, 1];
+    return [Math.round((v - 8) * 2) / 2, Math.round((v + 8) * 2) / 2, 0.5];
+  }
+  function countChanged() {
+    let n = 0;
+    const walk = (a, b) => { if (a !== null && typeof a === 'object') { for (const k in a) walk(a[k], b[k]); } else if (a !== b) n++; };
+    walk(cur, base);
+    return n;
+  }
+  function send() {
+    ver += 1;
+    const w = view.contentWindow;
+    w.artJson = JSON.stringify(cur);
+    w.artVer = ver;
+    const n = countChanged();
+    info.textContent = n ? `바뀐 칸 ${n}` : '';
+  }
+  function row(parent, label, path, v, isSize) {
+    const r = document.createElement('div');
+    r.className = 'row';
+    const l = document.createElement('label');
+    l.textContent = label; l.title = path.join('.');
+    r.append(l);
+    const mark = () => r.classList.toggle('changed', JSON.stringify(get(cur, path)) !== JSON.stringify(get(base, path)));
+    let inp;
+    if (typeof v === 'boolean') {
+      inp = document.createElement('input'); inp.type = 'checkbox'; inp.checked = v;
+      inp.oninput = () => { set(cur, path, inp.checked); mark(); send(); };
+      r.append(inp);
+    } else if (typeof v === 'string' && v.startsWith('#')) {
+      inp = document.createElement('input'); inp.type = 'color'; inp.value = v;
+      inp.oninput = () => { set(cur, path, inp.value); mark(); send(); };
+      r.append(inp);
+    } else if (typeof v === 'number') {
+      const [lo, hi, st] = range(path, v, isSize);
+      inp = document.createElement('input'); inp.type = 'range'; inp.min = lo; inp.max = hi; inp.step = st; inp.value = v;
+      const val = document.createElement('span'); val.className = 'v'; val.textContent = v;
+      inp.oninput = () => { const x = Number(inp.value); set(cur, path, x); val.textContent = x; mark(); send(); };
+      r.append(inp, val);
+    } else {
+      return;
+    }
+    inp.dataset.path = JSON.stringify(path);
+    parent.append(r);
+  }
+  // 맨 위 키 하나 = 한 칸 (색·수·켬끔·수 배열·배열의 배열을 줄로) · 맨 위의 낱 색은 '색' 칸에 모음
+  function build() {
+    ctl.innerHTML = '';
+    const loose = document.createElement('fieldset');
+    loose.innerHTML = '<legend>색</legend>';
+    for (const k of Object.keys(base)) {
+      const v = base[k];
+      if (typeof v !== 'object') { row(loose, nm(k), [k], v); continue; }
+      const fs = document.createElement('fieldset');
+      fs.innerHTML = `<legend>${nm(k)}</legend>`;
+      add(fs, [k], v, '');
+      ctl.append(fs);
+    }
+    if (loose.children.length > 1) ctl.prepend(loose);
+  }
+  function add(fs, path, v, prefix) {
+    for (const k of Object.keys(v)) {
+      const x = v[k], p = path.concat([Array.isArray(v) ? Number(k) : k]);
+      const label = (prefix ? prefix + ' ' : '') + (Array.isArray(v) ? String(Number(k) + 1) : nm(k));
+      if (Array.isArray(x) && x.every(n => typeof n === 'number')) {
+        const parts = SIZE2.includes(k) ? ['가로', '세로'] : (PARTS[x.length] || x.map((_, i) => String(i + 1)));
+        x.forEach((n, i) => row(fs, `${label} ${parts[i]}`, p.concat([i]), n, SIZE2.includes(k) || (x.length === 4 && i >= 2)));
+      } else if (x !== null && typeof x === 'object') {
+        add(fs, p, x, Array.isArray(v) ? label : (path.length > 1 ? label : nm(k)));
+      } else {
+        row(fs, label, p, x);
+      }
+    }
+  }
+  window.artViewerReady = () => {
+    if (base) return;
+    base = JSON.parse(JSON.stringify(view.contentWindow.artDefault));
+    cur = JSON.parse(JSON.stringify(base));
+    document.getElementById('wait').remove();
+    build();
+    window.artLoadSec = (performance.now() - t0) / 1000;
+    info.textContent = `불러옴 ${window.artLoadSec.toFixed(1)}초`;
+  };
+  document.querySelectorAll('[data-pose]').forEach(b => b.onclick = () => {
+    document.querySelectorAll('[data-pose]').forEach(x => x.classList.toggle('on', x === b));
+    view.contentWindow.artPose = b.dataset.pose;
+  });
+  document.getElementById('pause').onclick = e => {
+    const w = view.contentWindow; w.artPaused = !w.artPaused; e.currentTarget.classList.toggle('on', w.artPaused);
+  };
+  document.getElementById('reset').onclick = () => { if (!base) return; cur = JSON.parse(JSON.stringify(base)); build(); send(); out.style.display = 'none'; };
+  document.getElementById('copy').onclick = async () => {
+    if (!cur) return;
+    const txt = JSON.stringify(cur, null, 1) + '\n';
+    out.value = txt; out.style.display = 'block'; out.select();
+    let ok = false;
+    try { await navigator.clipboard.writeText(txt); ok = true; } catch (e) { try { ok = document.execCommand('copy'); } catch (e2) {} }
+    info.textContent = ok ? '복사함 — data/art/bear.json에 붙여 넣기' : '아래 글을 골라 복사하세요';
+  };
+  view.onerror = () => { document.getElementById('wait').textContent = '그림 칸이 없어요 — mercenary-proto에서 tools/export_art_viewer.py를 한 번 돌리세요 (로컬 전용)'; };
+  fetch('../../tools/art_viewer/index.pck', { method: 'HEAD' }).then(r => { if (!r.ok) view.onerror(); else view.src = '../../tools/art_viewer/index.html'; }).catch(() => view.onerror());
+})();
+</script>
+</body>
+</html>
