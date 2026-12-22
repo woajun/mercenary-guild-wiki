@@ -1429,7 +1429,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .dg-pic text { font-size: 7px; fill: #fff3d8; stroke: #000; stroke-width: 1.5px; paint-order: stroke; pointer-events: none; } .dg-pic .dl, .dg-pic .gl { stroke: #ffd84d; stroke-width: 1.2; stroke-dasharray: 3 2; } .dg-pic .gh { fill: none; stroke: rgba(255,216,77,.8); stroke-dasharray: 2 2; }
 .dg-i { font-size: 12px; color: #e8e4da; } .dg-i ul { margin: 2px 0 6px; padding-left: 18px; } .dg-k { margin: 6px 0 0; color: #e0b85a; font-weight: 600; font-size: 11px; } .dg-b { margin: 2px 0; } .dg-b span { color: var(--muted, #b9b6ad); font-size: 11px; }
 .wm-list { z-index: 4; }
-@font-face { font-family: "GalmuriMap"; src: url("img/map/galmuri9-map.ttf?v=1797949766") format("truetype"); font-display: swap; }
+@font-face { font-family: "GalmuriMap"; src: url("img/map/galmuri9-map.ttf?v=1797950054") format("truetype"); font-display: swap; }
 .wm-far .wm-ed .lk rect, .wm-far .wm-ed .lk text { display: none; } .wm-far0 .wm-ed .lk { display: none; }
 .wm-lb .capdot { position: absolute; width: 7px; height: 7px; margin-left: -4px; background: #ffd84d; border: 2px solid #1a120a; transform: rotate(45deg); } .wm-lb .l.ct { opacity: .9; }
 .wm-lb { position: absolute; inset: 0; overflow: hidden; pointer-events: none; } .wm-lb[hidden] { display: none; } .wm-lbi { position: absolute; left: 0; top: 0; }
@@ -1475,7 +1475,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
     <button type="button" class="wm-b" data-fit>맞춤</button><button type="button" class="wm-b" data-full aria-pressed="false" title="Esc로 끝">전체 화면</button><span class="wm-hint" title="휠·두 손가락 = 확대 · 끌기 = 이동 · 두 번 누름 = 확대"></span>
     <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 마을·보스 같은 점을 끌어 옮김 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-paint aria-pressed="false" title="땅 칠하기 — 땅 종류를 칠해 PNG로 내보내기 (웹에서만)">칠</button><button type="button" class="wm-b" data-roads aria-pressed="false" title="포장도로 꺼풀 (#1002·#1018 · 노트에만 — claude/map-satellite-marks)">포장</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
-  <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797949766" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797949766" alt="전체 지도 — 땅속" draggable="false" hidden><img data-l="sky" src="img/map/sky.png?v=1797949766" alt="전체 지도 — 천공성" draggable="false" hidden>
+  <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797950054" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797950054" alt="전체 지도 — 땅속" draggable="false" hidden><img data-l="sky" src="img/map/sky.png?v=1797950054" alt="전체 지도 — 천공성" draggable="false" hidden>
     <div class="wm-list" hidden><div class="wm-lh"><b>바뀐 것</b><span>게임 id · 원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
       <div class="wm-lf"><button type="button" class="wm-b" data-copy>복사</button><button type="button" class="wm-b" data-clear>모두 지우기</button></div></div>
     <div class="wm-road" hidden></div>
@@ -1858,7 +1858,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   [box, rp, leg].forEach(el => ['pointerdown', 'wheel', 'dblclick'].forEach(t => el.addEventListener(t, e => e.stopPropagation())));
   list();
   // ---- 땅속 입구 · 던전 (12/22 사용자 '땅 속이나 던전들도 볼수있게'): 입구(두 층을 잇는 점)·던전 점 = 늘 누를 수 있는 꼬리표 · [던전] = 층마다 게임 그림 + 방 끌기 ([편집])
-  const DG = NET.dungeons || {}, DGV = '1797949766', GATES = new Set(NET.gates || []);
+  const DG = NET.dungeons || {}, DGV = '1797950054', GATES = new Set(NET.gates || []);
   const KN = { entry: '들어온 곳', group: '무리 방', chest: '상자 방', stair: '계단', boss: '우두머리 방' };
   const dgBtn = sec.querySelector('button[data-l="dg"]'), dgBox = sec.querySelector('.wm-dg');
   let dgOn = false, lkDown = null;
