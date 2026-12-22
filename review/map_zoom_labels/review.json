@@ -1,0 +1,13 @@
+{
+ "title": "게임 지도 멀리 보면 큰 이름만 — 축소 때 대륙·마을·큰 지역 이름만, 작은 장소 이름 숨김",
+ "status": "수정 중",
+ "branch": "claude/map-zoom-labels (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "지도",
+  "UI"
+ ],
+ "replaced": [],
+ "no": 993
+}
