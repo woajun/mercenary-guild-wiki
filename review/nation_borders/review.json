@@ -36,7 +36,7 @@
  "ask": "국경이 땅 이음매(산등성이·강·마족 땅 끝)를 따라가도록 셈했는데, 엘름-드워프 국경은 쉬쁠 산맥 남쪽 기슭을 탑니다 — 산맥 꼭대기 줄을 따라야 할까요, 이대로 기슭일까요?",
  "rec": "이대로 기슭: 산맥은 드워프 땅으로 보이는 게 자연스럽고, 엘름 마을들이 기슭 아래에 몰려 있어 줄이 마을 사이를 가르지 않음",
  "status": "검수 완료",
- "branch": "claude/nations-villages 68342abd (claude/royal-river #996 위 4개 — #993 두 커밋 가져옴 · #995·#996 먼저 합침)",
+ "branch": "claude/nations-villages 36fe0f84 — 그 위 sortie-flow·trail-rebuild·route-maps-elm-r·map-fog·map-satellite-marks(d0ecc1f5) 다시 올림",
  "replaced": [],
  "updated": null,
  "no": 1001,
