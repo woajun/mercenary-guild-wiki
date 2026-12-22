@@ -36,6 +36,6 @@
  "todo": [
   "됨 29 (claude/web-monster-editor b5bd83ff · 모든 몬스터 84 × 8자세 그림 해시 같음 · flowtest 통과): bear · basilisk · butcher · cyclops · doppel · dragon · dry_grass · ent · frost_giant · griffon · humanoid_boss · king_slime · kin · kobold (S4) · lair_kin · lich · mini_golem · minotaur · normal · ogre · orc · orc_black_knight · orc_knight · skeleton · troll · twin_ogre · werewolf · wolf_rider · wyvern (S9) → data/art/<파일>.json — 맨 위 색·수·자리 상수만, 함수 안에 바로 쓴 색·좌표는 코드에 남음",
   "그대로 둠: bagrak (게임에 아직 안 붙은 미리보기 그림 — 해시 검사 밖) · kin_art_b (맨 위 상수 없음, 색이 모두 함수 안) · unit_monster_art 안 몬스터(늑대·뿔토끼·슬라임·거미 등 — *_art.gd 파일 밖)",
-  "편집기에 붙이기: 범용 로더 ArtData.set_live(id, d) (id = 그림 파일 이름) — 노트 패널·그림 칸은 S10 (claude/web-viewer-1008d4)"
+  "됨 (claude/web-viewer-1008d4 98599b10): 범용 그림 칸 scenes/tools/art_host + 몬스터 꽂개 plugs/monster(mon=·art= — 그림 숫자 파일이 있는 몬스터 아무거나, ArtData.set_live) · 노트 '그림·소리 > 그림 고치기' 탭(JSON 키로 막대·색·켬끔 저절로, [초기화]·[복사], 없으면 '로컬에서만') · 첫 로드 3.6초 · 막대 → 그림 칸이 읽기까지 평균 70~90ms"
  ]
 }
