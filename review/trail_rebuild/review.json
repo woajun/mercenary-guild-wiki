@@ -1,0 +1,15 @@
+{
+ "title": "길 재구성 — 월드 지도 노란 사냥 길 없앰, 사냥은 보스별 손그림 루트 지도 안에서만",
+ "status": "수정 중",
+ "branch": "claude/trail-rebuild (만드는 중)",
+ "ask": "",
+ "items": [],
+ "tags": [
+  "지도",
+  "흐름"
+ ],
+ "replaced": [
+  "route_map"
+ ],
+ "no": 1009
+}
