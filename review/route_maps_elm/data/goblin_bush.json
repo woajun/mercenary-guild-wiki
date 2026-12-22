@@ -1,398 +1,312 @@
 {
-	"boss": "goblin_bush",
-	"boss_mon": "goblin",
-	"cam": [
-		681.6,
-		369.0
-	],
-	"life": [
-		"고블린 덤불 모닥불 연기 한 줄기",
-		"마른풀이 바람에 물결침",
-		"개울가 뿔토끼가 풀숲을 들락날락",
-		"까마귀 두 마리가 덤불 위를 맴돎"
-	],
-	"links": [
-		{
-			"a": "s",
-			"b": "p1",
-			"look": "main",
-			"via": [
-				[
-					262.0,
-					316.0
-				]
-			],
-			"via_world": [
-				[
-					752.0,
-					453.9
-				]
-			]
-		},
-		{
-			"a": "p1",
-			"b": "f1",
-			"look": "main",
-			"via": [
-				[
-					220.0,
-					286.0
-				]
-			],
-			"via_world": [
-				[
-					740.8,
-					445.9
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "a1",
-			"look": "main",
-			"via": [
-				[
-					184.0,
-					276.0
-				]
-			],
-			"via_world": [
-				[
-					731.1,
-					443.2
-				]
-			]
-		},
-		{
-			"a": "a1",
-			"b": "a2",
-			"look": "main",
-			"via": [
-				[
-					136.0,
-					300.0
-				]
-			],
-			"via_world": [
-				[
-					718.2,
-					449.6
-				]
-			]
-		},
-		{
-			"a": "a2",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					90.0,
-					312.0
-				]
-			],
-			"via_world": [
-				[
-					705.8,
-					452.8
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "b1",
-			"look": "main",
-			"via": [
-				[
-					200.0,
-					226.0
-				],
-				[
-					184.0,
-					198.0
-				]
-			],
-			"via_world": [
-				[
-					735.4,
-					429.7
-				],
-				[
-					731.1,
-					422.2
-				]
-			]
-		},
-		{
-			"a": "b1",
-			"b": "c",
-			"look": "main",
-			"via": [
-				[
-					144.0,
-					140.0
-				]
-			],
-			"via_world": [
-				[
-					720.3,
-					406.6
-				]
-			]
-		},
-		{
-			"a": "c",
-			"b": "b2",
-			"look": "main",
-			"via": [
-				[
-					96.0,
-					120.0
-				]
-			],
-			"via_world": [
-				[
-					707.4,
-					401.2
-				]
-			]
-		},
-		{
-			"a": "b2",
-			"b": "r",
-			"look": "main",
-			"via": [
-				[
-					52.0,
-					170.0
-				]
-			],
-			"via_world": [
-				[
-					695.6,
-					414.7
-				]
-			]
-		},
-		{
-			"a": "r",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					48.0,
-					240.0
-				],
-				[
-					58.0,
-					272.0
-				]
-			],
-			"via_world": [
-				[
-					694.5,
-					433.5
-				],
-				[
-					697.2,
-					442.1
-				]
-			]
-		},
-		{
-			"a": "a2",
-			"b": "h",
-			"look": "hidden",
-			"via": [
-				[
-					118.0,
-					340.0
-				],
-				[
-					110.0,
-					392.0
-				],
-				[
-					98.0,
-					424.0
-				]
-			],
-			"via_world": [
-				[
-					713.3,
-					460.4
-				],
-				[
-					711.2,
-					474.4
-				],
-				[
-					708.0,
-					483.0
-				]
-			]
-		}
-	],
-	"nodes": [
-		{
-			"at": [
-				278,
-				333
-			],
-			"id": "s",
-			"kind": "start",
-			"place": "v_human",
-			"world": [
-				756.2,
-				458.4
-			]
-		},
-		{
-			"at": [
-				240,
-				298
-			],
-			"id": "p1",
-			"kind": "pack",
-			"mon": "horn_rabbit",
-			"world": [
-				746.1,
-				449.1
-			]
-		},
-		{
-			"at": [
-				204,
-				266
-			],
-			"id": "f1",
-			"kind": "fork",
-			"name": "마른 개울 갈림",
-			"world": [
-				736.5,
-				440.5
-			]
-		},
-		{
-			"at": [
-				160,
-				284
-			],
-			"id": "a1",
-			"kind": "pack",
-			"mon": "goblin",
-			"world": [
-				724.6,
-				445.3
-			]
-		},
-		{
-			"at": [
-				114,
-				304
-			],
-			"id": "a2",
-			"kind": "pack",
-			"mon": "goblin_slinger",
-			"world": [
-				712.3,
-				450.7
-			]
-		},
-		{
-			"at": [
-				168,
-				176
-			],
-			"id": "b1",
-			"kind": "pack",
-			"mon": "goblin",
-			"world": [
-				726.8,
-				416.3
-			]
-		},
-		{
-			"at": [
-				122,
-				118
-			],
-			"id": "c",
-			"kind": "chest",
-			"name": "버려진 수레",
-			"world": [
-				714.4,
-				400.7
-			]
-		},
-		{
-			"at": [
-				74,
-				140
-			],
-			"id": "b2",
-			"kind": "pack",
-			"mon": "goblin_slinger",
-			"world": [
-				701.5,
-				406.6
-			]
-		},
-		{
-			"at": [
-				46,
-				200
-			],
-			"id": "r",
-			"kind": "rest",
-			"name": "덤불 그늘 쉼터",
-			"world": [
-				694.0,
-				422.7
-			]
-		},
-		{
-			"at": [
-				92,
-				452
-			],
-			"id": "h",
-			"kind": "chest",
-			"name": "마른 개울 바닥",
-			"note": "숨은 길 끝 — 마른 개울을 따라 내려가야 보임",
-			"world": [
-				706.3,
-				490.5
-			]
-		},
-		{
-			"at": [
-				68,
-				301
-			],
-			"id": "b",
-			"kind": "boss",
-			"mon": "goblin",
-			"name": "고블린 덤불",
-			"place": "goblin_bush",
-			"world": [
-				700.0,
-				450.0
-			]
-		}
-	],
-	"note": "at = 360×640 길 지도 화면 칸 · world = 세계 지도 자리(WorldNet.world와 같은 칸) · look main 또렷 / side 옆길 / hidden 숨은 길",
-	"size": [
-		360,
-		640
-	],
-	"start": "v_human",
-	"walk": [
-		"s",
-		"p1",
-		"f1",
-		"a1",
-		"a2",
-		"b"
-	],
-	"zoom": 3.72
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/goblin_bush.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "goblin_bush_beacon.png",
+ "boss": "goblin_bush",
+ "boss_mon": "goblin",
+ "cam": [
+  681.6,
+  369.0
+ ],
+ "image": "goblin_bush.png",
+ "labels": [
+  [
+   "마른 개울 갈림",
+   [
+    742.9,
+    441.6
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "버려진 수레",
+   [
+    714.4,
+    398.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "덤불 그늘 쉼터",
+   [
+    694.0,
+    427.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "마른 개울 바닥",
+   [
+    706.3,
+    494.2
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "고블린 덤불",
+   [
+    700.0,
+    444.1
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "고블린 덤불 모닥불 연기 한 줄기",
+  "마른풀이 바람에 물결침",
+  "개울가 뿔토끼가 풀숲을 들락날락",
+  "까마귀 두 마리가 덤불 위를 맴돎"
+ ],
+ "links": [
+  [
+   "v_human",
+   "r_goblin_bush_p1",
+   {
+    "via": [
+     [
+      752.0,
+      453.9
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_p1",
+   "r_goblin_bush_f1",
+   {
+    "via": [
+     [
+      740.8,
+      445.9
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_f1",
+   "r_goblin_bush_a1",
+   {
+    "via": [
+     [
+      731.1,
+      443.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_a1",
+   "r_goblin_bush_a2",
+   {
+    "via": [
+     [
+      718.2,
+      449.6
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_a2",
+   "goblin_bush",
+   {
+    "via": [
+     [
+      705.8,
+      452.8
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_f1",
+   "r_goblin_bush_b1",
+   {
+    "via": [
+     [
+      735.4,
+      429.7
+     ],
+     [
+      731.1,
+      422.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_b1",
+   "r_goblin_bush_c",
+   {
+    "via": [
+     [
+      720.3,
+      406.6
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_c",
+   "r_goblin_bush_b2",
+   {
+    "via": [
+     [
+      707.4,
+      401.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_b2",
+   "r_goblin_bush_r",
+   {
+    "via": [
+     [
+      695.6,
+      414.7
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_r",
+   "goblin_bush",
+   {
+    "via": [
+     [
+      694.5,
+      433.5
+     ],
+     [
+      697.2,
+      442.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_goblin_bush_a2",
+   "r_goblin_bush_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      713.3,
+      460.4
+     ],
+     [
+      711.2,
+      474.4
+     ],
+     [
+      708.0,
+      483.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "goblin_bush": "boss",
+  "r_goblin_bush_a1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    724.6,
+    445.3
+   ]
+  },
+  "r_goblin_bush_a2": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    712.3,
+    450.7
+   ]
+  },
+  "r_goblin_bush_b1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    726.8,
+    416.3
+   ]
+  },
+  "r_goblin_bush_b2": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    701.5,
+    406.6
+   ]
+  },
+  "r_goblin_bush_c": {
+   "kind": "chest",
+   "name": "버려진 수레",
+   "pos": [
+    714.4,
+    400.7
+   ]
+  },
+  "r_goblin_bush_f1": {
+   "kind": "fork",
+   "name": "마른 개울 갈림",
+   "pos": [
+    736.5,
+    440.5
+   ]
+  },
+  "r_goblin_bush_h": {
+   "kind": "hidden",
+   "name": "마른 개울 바닥",
+   "note": "숨은 길 끝 — 마른 개울을 따라 내려가야 보임",
+   "pos": [
+    706.3,
+    490.5
+   ],
+   "reward": "chest"
+  },
+  "r_goblin_bush_p1": {
+   "kind": "pack",
+   "mon": "horn_rabbit",
+   "pos": [
+    746.1,
+    449.1
+   ]
+  },
+  "r_goblin_bush_r": {
+   "kind": "rest",
+   "name": "덤불 그늘 쉼터",
+   "pos": [
+    694.0,
+    422.7
+   ]
+  },
+  "v_human": "start"
+ },
+ "size": [
+  360,
+  640
+ ],
+ "start": "v_human",
+ "walk": [
+  "v_human",
+  "r_goblin_bush_p1",
+  "r_goblin_bush_f1",
+  "r_goblin_bush_a1",
+  "r_goblin_bush_a2",
+  "goblin_bush"
+ ],
+ "zoom": 3.72
 }

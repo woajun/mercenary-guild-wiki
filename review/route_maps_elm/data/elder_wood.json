@@ -1,313 +1,247 @@
 {
-	"boss": "elder_wood",
-	"boss_mon": "big_slime",
-	"cam": [
-		735.5,
-		330.3
-	],
-	"life": [
-		"개울 물결과 징검돌",
-		"고목 사이 이끼 위에서 꼬마 슬라임이 통통",
-		"잎 사이로 내리는 빛줄기",
-		"다람쥐가 가지를 건넘"
-	],
-	"links": [
-		{
-			"a": "s",
-			"b": "p1",
-			"look": "main",
-			"via": [
-				[
-					98.0,
-					342.0
-				]
-			],
-			"via_world": [
-				[
-					770.6,
-					452.9
-				]
-			]
-		},
-		{
-			"a": "p1",
-			"b": "f1",
-			"look": "main",
-			"via": [
-				[
-					150.0,
-					312.0
-				],
-				[
-					168.0,
-					302.0
-				]
-			],
-			"via_world": [
-				[
-					789.2,
-					442.1
-				],
-				[
-					795.7,
-					438.5
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "a1",
-			"look": "main",
-			"via": [
-				[
-					204.0,
-					318.0
-				]
-			],
-			"via_world": [
-				[
-					808.6,
-					444.3
-				]
-			]
-		},
-		{
-			"a": "a1",
-			"b": "a2",
-			"look": "main",
-			"via": [
-				[
-					240.0,
-					318.0
-				]
-			],
-			"via_world": [
-				[
-					821.5,
-					444.3
-				]
-			]
-		},
-		{
-			"a": "a2",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					274.0,
-					292.0
-				]
-			],
-			"via_world": [
-				[
-					833.7,
-					435.0
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "b1",
-			"look": "main",
-			"via": [
-				[
-					198.0,
-					250.0
-				]
-			],
-			"via_world": [
-				[
-					806.5,
-					419.9
-				]
-			]
-		},
-		{
-			"a": "b1",
-			"b": "c",
-			"look": "main",
-			"via": [
-				[
-					246.0,
-					184.0
-				]
-			],
-			"via_world": [
-				[
-					823.7,
-					396.3
-				]
-			]
-		},
-		{
-			"a": "c",
-			"b": "r",
-			"look": "main",
-			"via": [
-				[
-					296.0,
-					180.0
-				]
-			],
-			"via_world": [
-				[
-					841.6,
-					394.8
-				]
-			]
-		},
-		{
-			"a": "r",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					306.0,
-					240.0
-				]
-			],
-			"via_world": [
-				[
-					845.2,
-					416.3
-				]
-			]
-		}
-	],
-	"nodes": [
-		{
-			"at": [
-				82,
-				354
-			],
-			"id": "s",
-			"kind": "start",
-			"place": "v_human",
-			"world": [
-				765.0,
-				457.1
-			]
-		},
-		{
-			"at": [
-				118,
-				330
-			],
-			"id": "p1",
-			"kind": "pack",
-			"mon": "slime",
-			"world": [
-				777.8,
-				448.6
-			]
-		},
-		{
-			"at": [
-				186,
-				300
-			],
-			"id": "f1",
-			"kind": "fork",
-			"name": "개울 건너 갈림",
-			"world": [
-				802.2,
-				437.8
-			]
-		},
-		{
-			"at": [
-				222,
-				322
-			],
-			"id": "a1",
-			"kind": "pack",
-			"mon": "goblin",
-			"world": [
-				815.1,
-				445.7
-			]
-		},
-		{
-			"at": [
-				256,
-				304
-			],
-			"id": "a2",
-			"kind": "pack",
-			"mon": "goblin_slinger",
-			"world": [
-				827.2,
-				439.3
-			]
-		},
-		{
-			"at": [
-				226,
-				208
-			],
-			"id": "b1",
-			"kind": "pack",
-			"mon": "mini_slime",
-			"world": [
-				816.5,
-				404.9
-			]
-		},
-		{
-			"at": [
-				268,
-				170
-			],
-			"id": "c",
-			"kind": "chest",
-			"name": "엘더 고목 밑동",
-			"world": [
-				831.5,
-				391.2
-			]
-		},
-		{
-			"at": [
-				316,
-				206
-			],
-			"id": "r",
-			"kind": "rest",
-			"name": "고목 쉼터",
-			"world": [
-				848.7,
-				404.1
-			]
-		},
-		{
-			"at": [
-				292,
-				278
-			],
-			"id": "b",
-			"kind": "boss",
-			"mon": "big_slime",
-			"name": "엘더숲",
-			"place": "elder_wood",
-			"world": [
-				840.0,
-				430.0
-			]
-		}
-	],
-	"note": "at = 360×640 길 지도 화면 칸 · world = 세계 지도 자리(WorldNet.world와 같은 칸) · look main 또렷 / side 옆길 / hidden 숨은 길",
-	"size": [
-		360,
-		640
-	],
-	"start": "v_human",
-	"walk": [
-		"s",
-		"p1",
-		"f1",
-		"a1",
-		"a2",
-		"b"
-	],
-	"zoom": 2.79
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/elder_wood.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "elder_wood_beacon.png",
+ "boss": "elder_wood",
+ "boss_mon": "big_slime",
+ "cam": [
+  735.5,
+  330.3
+ ],
+ "image": "elder_wood.png",
+ "labels": [
+  [
+   "개울 건너 갈림",
+   [
+    802.2,
+    442.8
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "엘더 고목 밑동",
+   [
+    831.5,
+    396.3
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "고목 쉼터",
+   [
+    848.7,
+    409.2
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "엘더숲",
+   [
+    840.0,
+    422.1
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "개울 물결과 징검돌",
+  "고목 사이 이끼 위에서 꼬마 슬라임이 통통",
+  "잎 사이로 내리는 빛줄기",
+  "다람쥐가 가지를 건넘"
+ ],
+ "links": [
+  [
+   "v_human",
+   "r_elder_wood_p1",
+   {
+    "via": [
+     [
+      770.6,
+      452.9
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_p1",
+   "r_elder_wood_f1",
+   {
+    "via": [
+     [
+      789.2,
+      442.1
+     ],
+     [
+      795.7,
+      438.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_f1",
+   "r_elder_wood_a1",
+   {
+    "via": [
+     [
+      808.6,
+      444.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_a1",
+   "r_elder_wood_a2",
+   {
+    "via": [
+     [
+      821.5,
+      444.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_a2",
+   "elder_wood",
+   {
+    "via": [
+     [
+      833.7,
+      435.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_f1",
+   "r_elder_wood_b1",
+   {
+    "via": [
+     [
+      806.5,
+      419.9
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_b1",
+   "r_elder_wood_c",
+   {
+    "via": [
+     [
+      823.7,
+      396.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_c",
+   "r_elder_wood_r",
+   {
+    "via": [
+     [
+      841.6,
+      394.8
+     ]
+    ]
+   }
+  ],
+  [
+   "r_elder_wood_r",
+   "elder_wood",
+   {
+    "via": [
+     [
+      845.2,
+      416.3
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "elder_wood": "boss",
+  "r_elder_wood_a1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    815.1,
+    445.7
+   ]
+  },
+  "r_elder_wood_a2": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    827.2,
+    439.3
+   ]
+  },
+  "r_elder_wood_b1": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    816.5,
+    404.9
+   ]
+  },
+  "r_elder_wood_c": {
+   "kind": "chest",
+   "name": "엘더 고목 밑동",
+   "pos": [
+    831.5,
+    391.2
+   ]
+  },
+  "r_elder_wood_f1": {
+   "kind": "fork",
+   "name": "개울 건너 갈림",
+   "pos": [
+    802.2,
+    437.8
+   ]
+  },
+  "r_elder_wood_p1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    777.8,
+    448.6
+   ]
+  },
+  "r_elder_wood_r": {
+   "kind": "rest",
+   "name": "고목 쉼터",
+   "pos": [
+    848.7,
+    404.1
+   ]
+  },
+  "v_human": "start"
+ },
+ "size": [
+  360,
+  640
+ ],
+ "start": "v_human",
+ "walk": [
+  "v_human",
+  "r_elder_wood_p1",
+  "r_elder_wood_f1",
+  "r_elder_wood_a1",
+  "r_elder_wood_a2",
+  "elder_wood"
+ ],
+ "zoom": 2.79
 }

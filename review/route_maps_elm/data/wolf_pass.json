@@ -1,360 +1,288 @@
 {
-	"boss": "wolf_pass",
-	"boss_mon": "wolf_rider",
-	"cam": [
-		525.5,
-		500.3
-	],
-	"life": [
-		"만에 파도가 밀려옴",
-		"돛대항 배가 흔들림",
-		"갈매기 두 마리",
-		"고개 위 늑대 실루엣"
-	],
-	"links": [
-		{
-			"a": "s",
-			"b": "p1",
-			"look": "main",
-			"via": [
-				[
-					112.0,
-					382.0
-				],
-				[
-					130.0,
-					380.0
-				],
-				[
-					142.0,
-					390.0
-				]
-			],
-			"via_world": [
-				[
-					565.6,
-					637.2
-				],
-				[
-					572.1,
-					636.5
-				],
-				[
-					576.4,
-					640.1
-				]
-			]
-		},
-		{
-			"a": "p1",
-			"b": "f1",
-			"look": "main",
-			"via": [
-				[
-					176.0,
-					394.0
-				]
-			],
-			"via_world": [
-				[
-					588.6,
-					641.5
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "a1",
-			"look": "main",
-			"via": [
-				[
-					220.0,
-					364.0
-				]
-			],
-			"via_world": [
-				[
-					604.3,
-					630.8
-				]
-			]
-		},
-		{
-			"a": "a1",
-			"b": "a2",
-			"look": "main",
-			"via": [
-				[
-					256.0,
-					324.0
-				]
-			],
-			"via_world": [
-				[
-					617.2,
-					616.4
-				]
-			]
-		},
-		{
-			"a": "a2",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					280.0,
-					274.0
-				]
-			],
-			"via_world": [
-				[
-					625.8,
-					598.5
-				]
-			]
-		},
-		{
-			"a": "f1",
-			"b": "b1",
-			"look": "main",
-			"via": [
-				[
-					232.0,
-					416.0
-				]
-			],
-			"via_world": [
-				[
-					608.6,
-					649.4
-				]
-			]
-		},
-		{
-			"a": "b1",
-			"b": "c",
-			"look": "main",
-			"via": [
-				[
-					290.0,
-					428.0
-				]
-			],
-			"via_world": [
-				[
-					629.4,
-					653.7
-				]
-			]
-		},
-		{
-			"a": "c",
-			"b": "r",
-			"look": "main",
-			"via": [
-				[
-					328.0,
-					374.0
-				]
-			],
-			"via_world": [
-				[
-					643.0,
-					634.4
-				]
-			]
-		},
-		{
-			"a": "r",
-			"b": "b",
-			"look": "main",
-			"via": [
-				[
-					316.0,
-					286.0
-				]
-			],
-			"via_world": [
-				[
-					638.7,
-					602.8
-				]
-			]
-		},
-		{
-			"a": "b",
-			"b": "h",
-			"look": "hidden",
-			"via": [
-				[
-					270.0,
-					214.0
-				],
-				[
-					240.0,
-					196.0
-				]
-			],
-			"via_world": [
-				[
-					622.3,
-					577.0
-				],
-				[
-					611.5,
-					570.6
-				]
-			]
-		}
-	],
-	"nodes": [
-		{
-			"at": [
-				88,
-				386
-			],
-			"id": "s",
-			"kind": "start",
-			"place": "v_port",
-			"world": [
-				557.2,
-				638.6
-			]
-		},
-		{
-			"at": [
-				156,
-				404
-			],
-			"id": "p1",
-			"kind": "pack",
-			"mon": "goblin",
-			"world": [
-				581.4,
-				645.1
-			]
-		},
-		{
-			"at": [
-				200,
-				380
-			],
-			"id": "f1",
-			"kind": "fork",
-			"name": "늑대 언덕 갈림",
-			"world": [
-				597.2,
-				636.5
-			]
-		},
-		{
-			"at": [
-				238,
-				346
-			],
-			"id": "a1",
-			"kind": "pack",
-			"mon": "hunt_wolf",
-			"world": [
-				610.8,
-				624.3
-			]
-		},
-		{
-			"at": [
-				268,
-				300
-			],
-			"id": "a2",
-			"kind": "pack",
-			"mon": "goblin_slinger",
-			"world": [
-				621.5,
-				607.8
-			]
-		},
-		{
-			"at": [
-				262,
-				428
-			],
-			"id": "b1",
-			"kind": "pack",
-			"mon": "hunt_wolf",
-			"world": [
-				619.4,
-				653.7
-			]
-		},
-		{
-			"at": [
-				316,
-				410
-			],
-			"id": "c",
-			"kind": "chest",
-			"name": "난파선 궤짝",
-			"world": [
-				638.7,
-				647.3
-			]
-		},
-		{
-			"at": [
-				326,
-				334
-			],
-			"id": "r",
-			"kind": "rest",
-			"name": "곶 위 쉼터",
-			"world": [
-				642.3,
-				620.0
-			]
-		},
-		{
-			"at": [
-				214,
-				184
-			],
-			"id": "h",
-			"kind": "chest",
-			"name": "바위 굴",
-			"note": "숨은 길 — 고개 북쪽 바위 무더기 속 늑대 굴",
-			"world": [
-				602.2,
-				566.3
-			]
-		},
-		{
-			"at": [
-				292,
-				250
-			],
-			"id": "b",
-			"kind": "boss",
-			"mon": "wolf_rider",
-			"name": "늑대 고개",
-			"place": "wolf_pass",
-			"world": [
-				630.0,
-				590.0
-			]
-		}
-	],
-	"note": "at = 360×640 길 지도 화면 칸 · world = 세계 지도 자리(WorldNet.world와 같은 칸) · look main 또렷 / side 옆길 / hidden 숨은 길",
-	"size": [
-		360,
-		640
-	],
-	"start": "v_port",
-	"walk": [
-		"s",
-		"p1",
-		"f1",
-		"a1",
-		"a2",
-		"b"
-	],
-	"zoom": 2.79
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/wolf_pass.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "wolf_pass_beacon.png",
+ "boss": "wolf_pass",
+ "boss_mon": "wolf_rider",
+ "cam": [
+  525.5,
+  500.3
+ ],
+ "image": "wolf_pass.png",
+ "labels": [
+  [
+   "늑대 언덕 갈림",
+   [
+    602.2,
+    642.2
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "난파선 궤짝",
+   [
+    638.7,
+    652.3
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "곶 위 쉼터",
+   [
+    642.3,
+    625.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "바위 굴",
+   [
+    602.2,
+    571.3
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "늑대 고개",
+   [
+    630.0,
+    582.1
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "만에 파도가 밀려옴",
+  "돛대항 배가 흔들림",
+  "갈매기 두 마리",
+  "고개 위 늑대 실루엣"
+ ],
+ "links": [
+  [
+   "v_port",
+   "r_wolf_pass_p1",
+   {
+    "via": [
+     [
+      565.6,
+      637.2
+     ],
+     [
+      572.1,
+      636.5
+     ],
+     [
+      576.4,
+      640.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_p1",
+   "r_wolf_pass_f1",
+   {
+    "via": [
+     [
+      588.6,
+      641.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_f1",
+   "r_wolf_pass_a1",
+   {
+    "via": [
+     [
+      604.3,
+      630.8
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_a1",
+   "r_wolf_pass_a2",
+   {
+    "via": [
+     [
+      617.2,
+      616.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_a2",
+   "wolf_pass",
+   {
+    "via": [
+     [
+      625.8,
+      598.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_f1",
+   "r_wolf_pass_b1",
+   {
+    "via": [
+     [
+      608.6,
+      649.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_b1",
+   "r_wolf_pass_c",
+   {
+    "via": [
+     [
+      629.4,
+      653.7
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_c",
+   "r_wolf_pass_r",
+   {
+    "via": [
+     [
+      643.0,
+      634.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_wolf_pass_r",
+   "wolf_pass",
+   {
+    "via": [
+     [
+      638.7,
+      602.8
+     ]
+    ]
+   }
+  ],
+  [
+   "wolf_pass",
+   "r_wolf_pass_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      622.3,
+      577.0
+     ],
+     [
+      611.5,
+      570.6
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "r_wolf_pass_a1": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    610.8,
+    624.3
+   ]
+  },
+  "r_wolf_pass_a2": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    621.5,
+    607.8
+   ]
+  },
+  "r_wolf_pass_b1": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    619.4,
+    653.7
+   ]
+  },
+  "r_wolf_pass_c": {
+   "kind": "chest",
+   "name": "난파선 궤짝",
+   "pos": [
+    638.7,
+    647.3
+   ]
+  },
+  "r_wolf_pass_f1": {
+   "kind": "fork",
+   "name": "늑대 언덕 갈림",
+   "pos": [
+    597.2,
+    636.5
+   ]
+  },
+  "r_wolf_pass_h": {
+   "kind": "hidden",
+   "name": "바위 굴",
+   "note": "숨은 길 — 고개 북쪽 바위 무더기 속 늑대 굴",
+   "pos": [
+    602.2,
+    566.3
+   ],
+   "reward": "chest"
+  },
+  "r_wolf_pass_p1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    581.4,
+    645.1
+   ]
+  },
+  "r_wolf_pass_r": {
+   "kind": "rest",
+   "name": "곶 위 쉼터",
+   "pos": [
+    642.3,
+    620.0
+   ]
+  },
+  "v_port": "start",
+  "wolf_pass": "boss"
+ },
+ "size": [
+  360,
+  640
+ ],
+ "start": "v_port",
+ "walk": [
+  "v_port",
+  "r_wolf_pass_p1",
+  "r_wolf_pass_f1",
+  "r_wolf_pass_a1",
+  "r_wolf_pass_a2",
+  "wolf_pass"
+ ],
+ "zoom": 2.79
 }
