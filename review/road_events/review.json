@@ -33,7 +33,7 @@
  "ask": "포장도로 길 사건을 판 없이 걷기 장면 안에서 만나게 했어요 — 산적은 사람 그림이 없어 그 땅 몬스터 무리로 싸우는데, 이대로 둘까요?",
  "rec": "이대로 둠: 싸움·돈은 진짜로 되고, 산적 그림(사람 적)은 나중에 따로",
  "status": "검수 대기",
- "branch": "claude/sortie-flow 62ef3306 (#999 e14afbab 위 1개)",
+ "branch": "claude/sortie-flow 2c5e3369 (#999 1c084e4e 위 1개)",
  "replaced": [],
  "updated": null,
  "no": 1003

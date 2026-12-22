@@ -1,7 +1,7 @@
 {
  "title": "출정 — [출정]으로 수배지 고르기 · 출발지 · 잡은 보스는 [소탕] 곧장",
  "status": "수정 중",
- "branch": "claude/sortie-flow a4e82f53 (claude/nations-villages 위 3개 — #995·#996·#998 먼저 합침)",
+ "branch": "claude/sortie-flow d646d808 (claude/nations-villages 위 3개 — #995·#996·#998 먼저 합침)",
  "ask": "출발지를 '그 보스에서 길로 가장 가까운 마을·전초기지'로 셈했어요(표는 비어 있음) — 보스마다 손으로 정할까요, 이대로 둘까요?",
  "rec": "이대로 둠: 엘름 F·E 9곳이 엘름포드·바람목·아르덴·돛대항으로 자연스럽게 나뉨 — 어색한 보스만 SortieData.START에 한 줄씩",
  "items": [
