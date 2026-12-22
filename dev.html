@@ -1386,12 +1386,37 @@ var b=d.querySelector('.stab[data-p="'+a.dataset.p+'"]');if(b)b.click();
 .wm-view.drag { cursor: grabbing; }
 .wm-view img { position: absolute; left: 0; top: 0; transform-origin: 0 0; image-rendering: pixelated; max-width: none; pointer-events: none; }
 .wm-view img[hidden] { display: none; }
+.wm-ov { position: absolute; inset: 0; pointer-events: none; }
+.wm-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; } .wm-lines line { stroke: #ffd84d; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.wm-sq, .wm-ghost { position: absolute; left: 0; top: 0; }
+.wm-sq[hidden], .wm-ghost[hidden] { display: none; }
+.wm-sq i { position: absolute; left: -7px; top: -7px; width: 12px; height: 12px; border: 2px solid #ffd84d; background: rgba(184,50,42,.55); box-shadow: 0 0 0 1px #1a120a; }
+.wm-sq.lair i { background: rgba(60,60,70,.6); border-color: #e8dcc0; }
+.wm-sq.moved i { background: #b8322a; }
+.wm-sq span { position: absolute; left: 10px; top: -9px; font-size: 11px; white-space: nowrap; color: #fff3d8; text-shadow: 0 0 2px #000, 0 0 2px #000; display: none; }
+.wm-sq.grab { pointer-events: auto; cursor: move; } .wm-sq.grab:hover span, .wm-sq.on span, .wm-sq.moved span { display: block; }
+.wm-sq.grab::before { content: ''; position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; }
+.wm-ghost { left: -7px; top: -7px; width: 12px; height: 12px; border: 2px dashed rgba(255,216,77,.6); opacity: .7; }
+.wm-view.moving { cursor: default; }
+.wm-list { position: absolute; right: 8px; top: 8px; width: 330px; max-height: 60%; display: flex; flex-direction: column; background: rgba(20,18,16,.94); border: 1px solid var(--line); border-radius: 6px; font-size: 12px; cursor: default; z-index: 2; }
+.wm-list[hidden] { display: none; }
+.wm-lh { display: flex; gap: 8px; align-items: baseline; padding: 6px 8px; border-bottom: 1px solid var(--line); } .wm-lh span { color: var(--muted, #b9b6ad); font-size: 11px; }
+.wm-rows { overflow-y: auto; padding: 4px 8px; }
+.wm-row { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+.wm-row .nm { cursor: pointer; color: #fff3d8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .wm-row .xy { font-variant-numeric: tabular-nums; color: #c8c4b8; font-size: 11px; }
+.wm-b.sm { font-size: 11px; padding: 0 6px; line-height: 18px; }
+.wm-empty { margin: 6px 0; color: var(--muted, #b9b6ad); }
+.wm-lf { display: flex; gap: 6px; justify-content: flex-end; padding: 6px 8px; border-top: 1px solid var(--line); }
+.wm-b:disabled { opacity: .45; cursor: default; }
 </style>
 <section class="group" id="t-전체 지도" aria-labelledby="h-전체 지도">
   <div class="wm-bar"><h2 id="h-전체 지도">전체 지도</h2><span class="wm-seg" role="group" aria-label="층"><button type="button" class="wm-b" data-l="world" aria-pressed="true">땅 위</button><button type="button" class="wm-b" data-l="under" aria-pressed="false">땅속</button></span>
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
-    <button type="button" class="wm-b" data-fit>맞춤</button><span class="wm-hint">휠·두 손가락 확대 · 끌어서 이동 · 게임 큰 지도 2배 그림(지도 전체 열기)</span></div>
-  <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797914635" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797914635" alt="전체 지도 — 땅속" draggable="false" hidden></div>
+    <button type="button" class="wm-b" data-fit>맞춤</button><span class="wm-hint">휠 확대 · 끌어 이동</span>
+    <button type="button" class="wm-b" data-move aria-pressed="false" title="켜면 보스 네모를 끌어 새 자리로 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">보스 옮기기</button><button type="button" class="wm-b" data-list aria-pressed="false">옮김 <b>0</b> ▾</button></div>
+  <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797914635" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797914635" alt="전체 지도 — 땅속" draggable="false" hidden>
+    <div class="wm-list" hidden><div class="wm-lh"><b>옮긴 보스</b><span>원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
+      <div class="wm-lf"><button type="button" class="wm-b" data-copy>복사</button><button type="button" class="wm-b" data-clear>모두 지우기</button></div></div></div>
 </section>
 <script>(() => {
   const sec = document.getElementById('t-전체 지도'), view = sec.querySelector('.wm-view'), zl = sec.querySelector('.wm-z');
@@ -1409,6 +1434,7 @@ var b=d.querySelector('.stab[data-p="'+a.dataset.p+'"]');if(b)b.click();
     clamp();
     imgs.forEach(im => im.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px) scale(${k})`);
     zl.textContent = Math.round(k * 200) + '%';  // 100% = 게임 1배 (그림은 2배로 뽑음)
+    if (typeof bossDraw === 'function') bossDraw();
   };
   const zoomAt = (nk, px, py) => {
     nk = Math.max(kMin(), Math.min(KMAX, nk)); touched = true;
@@ -1445,7 +1471,7 @@ var b=d.querySelector('.stab[data-p="'+a.dataset.p+'"]');if(b)b.click();
   const pts = new Map(); let last = null, pinch = 0;
   const mid = () => { const a = [...pts.values()], r = view.getBoundingClientRect(); return [(a[0].x + a[1].x) / 2 - r.left, (a[0].y + a[1].y) / 2 - r.top]; };
   const dist = () => { const a = [...pts.values()]; return Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); };
-  view.addEventListener('pointerdown', e => { view.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); last = { x: e.clientX, y: e.clientY }; if (pts.size === 2) pinch = dist(); view.classList.add('drag'); });
+  view.addEventListener('pointerdown', e => { try { view.setPointerCapture(e.pointerId); } catch (er) {} pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); last = { x: e.clientX, y: e.clientY }; if (pts.size === 2) pinch = dist(); view.classList.add('drag'); });
   view.addEventListener('pointermove', e => {
     if (!pts.has(e.pointerId)) return;
     pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -1461,6 +1487,75 @@ var b=d.querySelector('.stab[data-p="'+a.dataset.p+'"]');if(b)b.click();
     sec.querySelectorAll('button[data-l]').forEach(o => o.setAttribute('aria-pressed', String(o === b)));
     imgs.forEach(im => im.hidden = im.dataset.l !== b.dataset.l); img = imgs.find(im => !im.hidden) || imgs[0]; draw();
   }));
+
+  // ---- 보스 네모 옮기기 (12/22): 지도 위 HTML 네모 · [보스 옮기기]를 켜면 끌어서 새 자리 · 옛 자리 흐린 네모 + 줄 · 목록은 localStorage · [복사] = 'id: x,y → x,y' (원래 좌표 — world_net_data.gd NODES 값)
+  const PTS = [["even_wood", 401.5, 246.9, "이븐숲", "boss", false], ["slime_pool", 478.5, 246.9, "슬라임 웅덩이", "boss", false], ["goblin_bush", 378.5, 169.3, "고블린 덤불", "boss", false], ["elder_wood", 486.2, 147.1, "엘더숲", "boss", false], ["mirror_pool", 447.7, 291.3, "거울 웅덩이", "boss", false], ["slime_den", 516.9, 224.7, "달빛 웅덩이", "boss", false], ["vine_queen", 447.7, 113.8, "가시덩굴 여왕", "lair", false], ["forked_path", 316.9, 169.3, "갈래길", "boss", false], ["orc_hill", 263.1, 136.0, "오크 언덕", "boss", false], ["wolf_pass", 324.6, 324.6, "늑대 고개", "boss", false], ["orc_camp", 240.0, 280.2, "오크 주둔지", "boss", false], ["gold_den", 278.5, 202.5, "황금 굴", "boss", false], ["bat_lord", 286.2, 346.8, "흡혈 박쥐 왕", "lair", false], ["web_wood", 524.6, 191.4, "거미줄 숲", "boss", false], ["queen_nest", 647.7, 63.9, "깊은 숲 둥지", "boss", false], ["moss_giant", 670.8, 158.2, "이끼 거상", "lair", false], ["troll_bridge", 547.7, -63.7, "트롤 고개", "boss", false], ["eagle_nest", 416.9, -41.5, "바위 독수리 둥지", "lair", false], ["cyclops_cave", 616.9, -13.8, "외눈 동굴", "boss", false], ["venom_nest", 624.6, 97.1, "독거미 둥지", "lair", false], ["ogre_wood", 594.0, 254.0, "오우거 숲", "boss", false], ["twin_pass", 357.3, 22.3, "고개 지킴이", "boss", false], ["wyvern_cliff", 593.8, 380.1, "와이번 둥지", "boss", false], ["waste_nest", 501.5, 402.2, "황무지 새 둥지", "lair", false], ["old_castle", 640.0, 424.4, "잊혀진 유적지", "boss", false], ["griffon_rock", 301.5, -85.9, "그리폰 바위", "boss", false], ["frost_giant", 370.8, -97.0, "서리 거인의 눈길", "boss", false], ["frost_dragon", 441.9, -79.3, "빙룡", "lair", false], ["academy", 109.2, 513.2, "마법 아카데미", "lair", false], ["old_shrine", -86.9, 302.4, "고목 성소", "boss", false], ["mist_marsh", -60.0, 391.2, "안개 늪", "boss", false], ["elf_d", 86.2, 435.5, "은잎 숲 새 보스 자리", "lair", false], ["elf_c", -44.6, 202.5, "은잎 숲 깊은 둥지", "lair", false], ["shadow_wolf", -44.6, 69.4, "그림자 늑대 왕", "lair", false], ["basilisk_pond", -67.7, -130.3, "바실리스크 못", "boss", false], ["hydra_marsh", -75.4, 25.0, "히드라 늪", "boss", false], ["sunken_ruin", 1.5, -174.7, "가라앉은 유적", "boss", false], ["demon_castle", 140.0, -52.6, "마왕성", "lair", false], ["ash_nest", 193.8, -74.8, "잿빛 둥지", "boss", false], ["kobold_king", 116.9, -163.6, "코볼트 왕의 굴", "boss", false], ["sand_e", 770.8, 346.8, "해안 새 보스 자리", "lair", false], ["sand_e2", 870.8, 302.4, "모래 언덕 새 보스 자리", "lair", false], ["sand_d", 755.4, 413.3, "해안 바위 새 보스 자리", "lair", false], ["manticore", 763.1, 502.1, "만티코어", "lair", false], ["sandworm", 840.0, 535.4, "모래 벌레 왕", "lair", false], ["salamander", 940.0, 402.2, "불도마뱀 왕", "lair", false], ["phoenix", 947.7, 280.2, "불사조", "lair", false], ["kraken", 924.6, -97.0, "크라켄", "lair", false], ["isle_b", 940.0, 80.5, "군도 새 보스 자리", "lair", false], ["sky_castle", 424.6, 613.0, "천공성", "lair", false], ["harpy_queen", 347.7, 590.9, "하피 여왕", "lair", false], ["u_mine", 370.8, -19.3, "버려진 광산 굴", "lair", true], ["u_shaft", 386.2, -97.0, "무너진 갱도", "lair", true], ["u_deep", 609.2, 2.8, "깊은 광산 굴", "lair", true], ["minotaur", 747.7, -153.6, "미노타우로스의 미궁", "boss", false], ["lich", 286.2, -85.9, "리치의 무덤", "boss", true], ["deep_dwarf", 516.9, -146.9, "지하 성문", "lair", true], ["bagrak", 524.6, 36.1, "바그락", "lair", true]], GEO = {"X0": 160.0, "Y0": 330.0, "S": 1.3, "K": 0.6933333333333334}, KEY = 'devMapMoves';
+  const toPx = (ox, oy) => [Math.round((ox + GEO.X0) * GEO.S) * 2, Math.round((oy + GEO.Y0) * GEO.K * GEO.S) * 2];  // 그림 = 세계 × 2
+  const toO = (px, py) => [px / 2 / GEO.S - GEO.X0, py / 2 / (GEO.K * GEO.S) - GEO.Y0];
+  const r1 = v => String(Math.round(v * 10) / 10);
+  let moves = {}; try { moves = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (er) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(moves)); } catch (er) {} };
+  let moveOn = false;
+  const ov = document.createElement('div'); ov.className = 'wm-ov'; view.appendChild(ov);
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.setAttribute('class', 'wm-lines'); ov.appendChild(svg);
+  const sq = {};
+  PTS.forEach(p => {
+    const d = document.createElement('div'); d.className = 'wm-sq' + (p[4] === 'lair' ? ' lair' : ''); d.dataset.id = p[0];
+    d.innerHTML = '<i></i><span></span>'; d.querySelector('span').textContent = p[3]; d.title = p[3] + ' (' + p[0] + ')';
+    const g = document.createElement('div'); g.className = 'wm-ghost';
+    ov.appendChild(g); ov.appendChild(d); sq[p[0]] = { p, d, g };
+    d.addEventListener('pointerdown', e => {
+      if (!moveOn) return;
+      e.stopPropagation(); e.preventDefault(); try { d.setPointerCapture(e.pointerId); } catch (er) {} d.classList.add('on');
+      const mv = ev => {
+        const r = view.getBoundingClientRect(), o = toO((ev.clientX - r.left - x) / k, (ev.clientY - r.top - y) / k);
+        moves[p[0]] = [Math.round(o[0] * 10) / 10, Math.round(o[1] * 10) / 10]; bossDraw();
+      };
+      const end = () => { d.classList.remove('on'); d.removeEventListener('pointermove', mv); d.removeEventListener('pointerup', end); d.removeEventListener('pointercancel', end); save(); list(); };
+      d.addEventListener('pointermove', mv); d.addEventListener('pointerup', end); d.addEventListener('pointercancel', end);
+    });
+  });
+  function bossDraw() {
+    const lay = img.dataset.l === 'under', ln = [];
+    PTS.forEach(p => {
+      const s = sq[p[0]], mvd = moves[p[0]], on = p[5] === lay && (moveOn || !!mvd);
+      const at = mvd ? toPx(mvd[0], mvd[1]) : toPx(p[1], p[2]), o = toPx(p[1], p[2]);
+      s.d.hidden = !on; s.g.hidden = !on || !mvd; s.d.classList.toggle('moved', !!mvd); s.d.classList.toggle('grab', moveOn);
+      if (!on) return;
+      s.d.style.transform = `translate(${Math.round(x + at[0] * k)}px, ${Math.round(y + at[1] * k)}px)`;
+      if (mvd) { s.g.style.transform = `translate(${Math.round(x + o[0] * k)}px, ${Math.round(y + o[1] * k)}px)`; ln.push(`<line x1="${x + o[0] * k}" y1="${y + o[1] * k}" x2="${x + at[0] * k}" y2="${y + at[1] * k}"/>`); }
+    });
+    svg.innerHTML = ln.join('');
+  }
+  const lb = sec.querySelector('[data-list]'), box = sec.querySelector('.wm-list'), rows = box.querySelector('.wm-rows');
+  const line = id => { const p = sq[id].p, m = moves[id]; return `${id}: ${r1(p[1])},${r1(p[2])} → ${r1(m[0])},${r1(m[1])}`; };
+  function list() {
+    const ids = Object.keys(moves).filter(id => sq[id]);
+    lb.querySelector('b').textContent = ids.length;
+    rows.innerHTML = ids.length ? '' : '<p class="wm-empty">[보스 옮기기]를 켜고 네모를 끌어 보세요</p>';
+    ids.forEach(id => {
+      const p = sq[id].p, m = moves[id], r = document.createElement('div'); r.className = 'wm-row';
+      r.innerHTML = '<span class="nm"></span><span class="xy"></span><button type="button" class="wm-b sm">되돌리기</button>';
+      r.querySelector('.nm').textContent = p[3] + (p[5] ? ' (땅속)' : '');
+      r.querySelector('.xy').textContent = `(${r1(p[1])},${r1(p[2])}) → (${r1(m[0])},${r1(m[1])})`;
+      r.querySelector('.nm').addEventListener('click', () => { if (p[5] !== (img.dataset.l === 'under')) sec.querySelector(`button[data-l="${p[5] ? 'under' : 'world'}"]`)?.click(); const a = toPx(m[0], m[1]); zoomAt(Math.max(k, 1), view.clientWidth / 2, view.clientHeight / 2); x = view.clientWidth / 2 - a[0] * k; y = view.clientHeight / 2 - a[1] * k; draw(); });
+      r.querySelector('button').addEventListener('click', () => { delete moves[id]; save(); list(); bossDraw(); });
+      rows.appendChild(r);
+    });
+    box.querySelector('[data-copy]').disabled = box.querySelector('[data-clear]').disabled = !ids.length;
+  }
+  sec.querySelector('[data-move]').addEventListener('click', e => { moveOn = !moveOn; e.currentTarget.setAttribute('aria-pressed', String(moveOn)); view.classList.toggle('moving', moveOn); bossDraw(); });
+  lb.addEventListener('click', () => { box.hidden = !box.hidden; lb.setAttribute('aria-pressed', String(!box.hidden)); });
+  box.querySelector('[data-clear]').addEventListener('click', () => { if (!confirm('옮긴 목록을 모두 지울까요?')) return; moves = {}; save(); list(); bossDraw(); });
+  box.querySelector('[data-copy]').addEventListener('click', async ev => {
+    const t = Object.keys(moves).filter(id => sq[id]).map(line).join('\n'), b = ev.currentTarget;
+    try { await navigator.clipboard.writeText(t); } catch (er) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+    b.textContent = '복사됨 ✓'; setTimeout(() => b.textContent = '복사', 1200);
+  });
+  ['pointerdown', 'wheel', 'dblclick'].forEach(t => box.addEventListener(t, e => e.stopPropagation()));
+  list();
+
+  draw();
 })();</script><style>
 .mm-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 8px; }
 .mm-grid.one { margin: 0 0 6px; }
