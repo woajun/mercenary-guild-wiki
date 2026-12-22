@@ -1,25 +1,25 @@
 {
  "title": "여관·가게를 마을마다 다르게 — 여관 안은 그 마을 겉·주점과 같은 재료로, 가게 화면 위에 그 종족 주인·특색 물건 그림 띠",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/village-inn-shop (ec711949, claude/beast-villages-split 위)",
  "ask": "여관 안(마을마다)과 가게 위 그림 띠(그 종족 주인·특색 물건), 이대로 괜찮을까요?",
  "items": [
   {
    "name": "여관 안 — 마을마다",
    "after": "inns.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "위에서부터 인간 · 묘인족(그대로) · 산양족 · 드워프 · 엘프 · 마족 (쉬는 용병은 그 사이에 그대로 섬)"
   },
   {
    "name": "가게 위 그림 띠 — 마을마다",
    "after": "shops.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "게임 화면에서 잘라 냄 · 그 종족 주인이 계산대 뒤"
   },
   {
    "name": "게임 안 가게 화면 (타르샤, 360×640)",
    "after": "shop_game.png",
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "그림 띠 아래 사기 목록·맡기기 칸은 그대로"
   }
  ],
