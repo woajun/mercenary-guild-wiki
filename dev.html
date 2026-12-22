@@ -1457,6 +1457,12 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const fill = () => {
     if (!view.offsetParent) { shown = false; return false; }
     let h;
+    const wrap = sec.parentElement, cw = document.documentElement.clientWidth;  // 넓은 창: 지도 탭만 페이지 폭(980) 밖으로 창 폭 - 40까지 넓힘
+    sec.style.width = ''; sec.style.marginLeft = '';
+    if (!full()) {
+      const wl = wrap.getBoundingClientRect().left + (parseFloat(getComputedStyle(wrap).paddingLeft) || 0), ww = sec.getBoundingClientRect().width;
+      if (cw - 40 > ww + 1) { sec.style.width = (cw - 40) + 'px'; sec.style.marginLeft = (20 - wl) + 'px'; }
+    }
     if (full()) h = sec.clientHeight - bar.offsetHeight - 16;
     else {
       const tabsH = (document.querySelector('.tabs') || { offsetHeight: 0 }).offsetHeight;
@@ -1483,6 +1489,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const setFull = on => {
     sec.classList.toggle('wm-full', on); fsb.setAttribute('aria-pressed', String(on)); fsb.textContent = on ? '전체 화면 끝' : '전체 화면';
     document.documentElement.classList.toggle('wm-lock', on); requestAnimationFrame(ready);
+    if (!on) setTimeout(() => { shown = false; fill(); }, 80);  // 끝나면 도구 줄 자리로 다시 내림
   };
   fsb.addEventListener('click', () => {
     if (full()) { if (document.fullscreenElement) document.exitFullscreen(); else setFull(false); return; }
