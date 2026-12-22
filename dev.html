@@ -1394,6 +1394,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-ed .rh { fill: none; stroke: transparent; pointer-events: stroke; cursor: pointer; stroke-linecap: round; } .wm-ed .rh:hover { stroke: rgba(127,224,255,.25); }
 .wm-ed .pk { fill: #e05a4a; stroke: #1a120a; stroke-width: .5; } .wm-ed .pk.k1 { fill: #ffd23a; } .wm-ed .pk.k2 { fill: #8cd2f2; } .wm-ed .pk.k3 { fill: #b88ae0; } .wm-ed .pk.mv { stroke: #fff; }
 .wm-ed .pk.sp { pointer-events: auto; cursor: grab; stroke: #fff; }
+.rp-cnt { display: flex; gap: 6px; align-items: center; margin: 4px 0; } .rp-cnt span { width: 74px; color: #fff3d8; } .rp-cnt b { min-width: 22px; text-align: center; font-variant-numeric: tabular-nums; } .rp-cnt em { font-style: normal; color: #c8c4b8; font-size: 11px; } .rp-cnt [data-cu] { margin-left: auto; } .rp-cnt.mv b, .rp-cnt.mv span { color: #ffd84d; }
 .rp-sl { display: grid !important; grid-template-columns: 74px 1fr 34px auto; gap: 6px; align-items: center; margin: 4px 0 !important; } .rp-sl span { color: #fff3d8; } .rp-sl em { font-style: normal; font-variant-numeric: tabular-nums; color: #c8c4b8; text-align: right; }
 .rp-sl.mv span, .rp-sl.mv em { color: #ffd84d; } .rp-sl input { width: 100%; min-width: 0; } .wm-ed .pk.ch { fill: #ff7ad0; }
 .wm-ed .pt { pointer-events: auto; cursor: move; } .wm-ed .pt circle, .wm-ed .pt path, .wm-ed .pt rect { stroke: #1a120a; }
@@ -1570,7 +1571,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const W2 = (ox, oy) => [(ox + GEO.X0) * GEO.S * 2, (oy + GEO.Y0) * GEO.K * GEO.S * 2];  // 원래 좌표 → 그림 px (세계 × 2)
   const O2 = (px, py) => [px / 2 / GEO.S - GEO.X0, py / 2 / (GEO.K * GEO.S) - GEO.Y0];
   const r1 = v => Math.round(v * 10) / 10, f1 = v => String(r1(v));
-  let ed = { pts: {}, bends: {}, packs: {}, spots: {}, rooms: {} };
+  let ed = { pts: {}, bends: {}, packs: {}, spots: {}, rooms: {}, counts: {} };
   try {
     const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o) ed = Object.assign(ed, o);
     const old = JSON.parse(localStorage.getItem('devMapMoves') || 'null'); if (old) { Object.assign(ed.pts, old); localStorage.removeItem('devMapMoves'); localStorage.setItem(KEY, JSON.stringify(ed)); }  // 옛 보스 옮기기 목록
@@ -1633,15 +1634,18 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const s = 1 / k, L = img.dataset.l === 'under', out = [], dash = `stroke-dasharray:${4 * s} ${3 * s}`;
     NET.roads.forEach(r => {
       if (!!r[8] !== L) return;
-      const key = rk(r), ch = changed(r), pk = !!ed.packs[key], isSel = key === sel;
+      const key = rk(r), ch = changed(r), pk = !!ed.packs[key] || (ed.counts || {})[key] != null, isSel = key === sel;  // pk: 무리 종류·수를 바꾼 길
       if (!on && !ch && !pk) return;
       const sh = shapeOf(r).map(q => W2(q[0], q[1])), d = 'M' + sh.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L');
       out.push(`<path class="rd${ch ? ' ch' : ''}${isSel ? ' sel' : ''}" d="${d}" style="stroke-width:${(isSel ? 3.5 : ch ? 2.5 : 1.6) * s}px"/>`);
       if (on) out.push(`<path class="rh" data-r="${key}" d="${d}" style="stroke-width:${12 * s}px"><title>${esc(nm(r[0]) + ' → ' + nm(r[1]))}</title></path>`);
       if (on || pk) {
         const sp = ed.spots[key] || {};
-        const dots = (ch ? along(sh, r[6].length).map((q, j) => [q[0], q[1], r[6][j][2]]) : r[6].map(q => W2(q[0], q[1]).concat(q[2]))).map((q, j) => sp[j] != null ? atT(sh, sp[j]).concat(q[2]) : q);
-        dots.forEach((q, j) => {
+        let dots = (ch ? along(sh, r[6].length).map((q, j) => [q[0], q[1], r[6][j][2]]) : r[6].map(q => W2(q[0], q[1]).concat(q[2]))).map((q, j) => (sp[j] != null ? atT(sh, sp[j]).concat(q[2]) : q).concat(j));
+        const cn = (ed.counts || {})[key];  // 무리 수 바꿈: 무리 점만 길 위에 고르게 다시 (상자·쉼터·상인은 제자리)
+        if (cn != null) dots = dots.filter(q => q[2] !== 0).concat(Array.from({ length: cn }, (_, i) => atT(sh, (i + 1) / (cn + 1)).concat(0, -1)));
+        dots.forEach(q => {
+          const j = q[3];
           const mv = sp[j] != null, big = isSel && on && SP[q[2]];  // 고른 길의 상자·쉼터 = 길 따라 끌기
           out.push(`<circle class="pk k${q[2]}${pk ? ' ch' : ''}${mv ? ' mv' : ''}${big ? ' sp' : ''}"${big ? ` data-r="${key}" data-s="${j}"` : ''} cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${(big ? 5 : mv ? 3.5 : pk ? 3 : 2.3) * s}" style="stroke-width:${(big ? 1.5 : .6) * s}px">${big ? `<title>${SP[q[2]][1]} 자리 — 길 따라 끌기</title>` : ''}</circle>`);
         });
@@ -1717,14 +1721,24 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     sel = key; redraw();
     if (!key) { rp.hidden = true; return; }
     const r = R[key], cur = ed.packs[key] || '', nF = r[6].filter(q => q[2] === 0).length;
+    ed.counts = ed.counts || {};
     rp.innerHTML = `<div class="wm-lh"><b></b><button type="button" class="wm-b sm" data-x>닫기</button></div><div class="wm-rb"><p class="rp-k"></p><p class="rp-now"></p>
-      <label>무리 <select></select></label><div class="rp-sp"></div><p class="rp-h">길 위를 누르면 굽이 추가 · 네모를 끌면 굽이 옮김</p><div class="wm-lf"><button type="button" class="wm-b sm" data-ub>굽이 되돌리기</button></div></div>`;
+      <label>무리 <select></select></label><div class="rp-cnt"><span>무리 수</span><button type="button" class="wm-b sm" data-cm aria-label="무리 하나 빼기">−</button><b></b><button type="button" class="wm-b sm" data-cp aria-label="무리 하나 더하기">＋</button><em></em><button type="button" class="wm-b sm" data-cu title="되돌리기">↺</button></div><div class="rp-sp"></div><p class="rp-h">길 위를 누르면 굽이 추가 · 네모를 끌면 굽이 옮김</p><div class="wm-lf"><button type="button" class="wm-b sm" data-ub>굽이 되돌리기</button></div></div>`;
     rp.querySelector('b').textContent = nm(r[0]) + ' → ' + nm(r[1]);
     rp.querySelector('.rp-k').textContent = `${key} · ${r[2]}${r[9] ? ' · ' + r[9] : ''} · 무리 점 ${nF}개${r[6].length > nF ? ' (그 밖 ' + (r[6].length - nF) + ')' : ''}`;
     rp.querySelector('.rp-now').textContent = '지금: ' + (r[7] ? grpTxt(r[7]) : '무리 없음');
     const se = rp.querySelector('select');
     se.innerHTML = `<option value="">그대로 (가까운 보스: ${esc(r[7] ? nm(r[7]) : '없음')})</option>` + opts.map(pid => `<option value="${pid}"${pid === cur ? ' selected' : ''}>${esc(grpTxt(pid))}</option>`).join('');
     se.addEventListener('change', () => { if (se.value) ed.packs[key] = se.value; else delete ed.packs[key]; save(); list(); redraw(); });
+    const cnSync = () => {
+      const n = ed.counts[key] != null ? ed.counts[key] : nF, mv = ed.counts[key] != null;
+      rp.querySelector('.rp-cnt b').textContent = n; rp.querySelector('.rp-cnt em').textContent = mv ? `(원래 ${nF})` : (n ? '' : '싸움 없음');
+      rp.querySelector('.rp-cnt').classList.toggle('mv', mv); rp.querySelector('[data-cm]').disabled = n <= 0; rp.querySelector('[data-cu]').disabled = !mv;
+    };
+    const cnSet = n => { n = Math.max(0, Math.min(30, n)); if (n === nF) delete ed.counts[key]; else ed.counts[key] = n; save(); list(); redraw(); cnSync(); };
+    rp.querySelector('[data-cm]').addEventListener('click', () => cnSet((ed.counts[key] != null ? ed.counts[key] : nF) - 1));
+    rp.querySelector('[data-cp]').addEventListener('click', () => cnSet((ed.counts[key] != null ? ed.counts[key] : nF) + 1));
+    rp.querySelector('[data-cu]').addEventListener('click', () => cnSet(nF)); cnSync();
     const spb = rp.querySelector('.rp-sp'), ks = {};  // 상자·쉼터 자리 막대
     r[6].forEach((q, j) => {
       if (!SP[q[2]]) return; ks[q[2]] = (ks[q[2]] || 0) + 1;
@@ -1756,6 +1770,10 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     Object.keys(ed.pts).filter(id => P[id]).forEach(id => a.push(['점', id, `${id}: ${xy([P[id][1], P[id][2]])} → ${xy(ed.pts[id])}`, nm(id) + (P[id][5] ? ' (땅속)' : ''), () => delete ed.pts[id], ed.pts[id], P[id][5]]));
     Object.keys(ed.bends).filter(k2 => R[k2]).forEach(k2 => a.push(['길 굽이', k2, `${k2}: ${ed.bends[k2].map(xy).join('; ')}`, nm(R[k2][0]) + ' → ' + nm(R[k2][1]), () => delete ed.bends[k2], null, R[k2][8], k2]));
     Object.keys(ed.packs).filter(k2 => R[k2]).forEach(k2 => a.push(['무리', k2, `road ${k2}: pack = ${ed.packs[k2]} (${NET.groups[ed.packs[k2]] ? NET.groups[ed.packs[k2]][0] : ''})`, nm(R[k2][0]) + ' → ' + nm(R[k2][1]) + ': ' + (NET.groups[ed.packs[k2]] ? NET.groups[ed.packs[k2]][0] : ed.packs[k2]), () => delete ed.packs[k2], null, R[k2][8], k2]));
+    Object.keys(ed.counts || {}).filter(k2 => R[k2]).forEach(k2 => {
+      const n0 = R[k2][6].filter(q => q[2] === 0).length;
+      a.push(['무리', 'n:' + k2, `road ${k2}: count ${n0} → ${ed.counts[k2]}`, nm(R[k2][0]) + ' → ' + nm(R[k2][1]) + `: 무리 수 ${n0} → ${ed.counts[k2]}`, () => delete ed.counts[k2], null, R[k2][8], k2]);
+    });
     Object.keys(ed.spots).filter(k2 => R[k2]).forEach(k2 => Object.keys(ed.spots[k2]).forEach(j => {
       const r = R[k2], kd = SP[(r[6][j] || [])[2]]; if (!kd) return;
       const same = r[6].map((q, i) => [q, i]).filter(z => z[0][2] === r[6][j][2]), no = same.findIndex(z => z[1] === +j) + 1, tag = kd[0] + (same.length > 1 ? '#' + no : '');
@@ -1799,7 +1817,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     if (!on) pickRoad(''); else redraw();
   });
   lb.addEventListener('click', () => { box.hidden = !box.hidden; lb.setAttribute('aria-pressed', String(!box.hidden)); });
-  box.querySelector('[data-clear]').addEventListener('click', () => { if (!confirm('바뀐 것을 모두 지울까요?')) return; ed = { pts: {}, bends: {}, packs: {}, spots: {}, rooms: {} }; save(); list(); if (sel) pickRoad(sel); else redraw(); });
+  box.querySelector('[data-clear]').addEventListener('click', () => { if (!confirm('바뀐 것을 모두 지울까요?')) return; ed = { pts: {}, bends: {}, packs: {}, spots: {}, rooms: {}, counts: {} }; save(); list(); if (sel) pickRoad(sel); else redraw(); });
   box.querySelector('[data-copy]').addEventListener('click', async ev => {
     const a = items(), b = ev.currentTarget, out = [];
     ['점', '길 굽이', '무리', '상자·쉼터', '던전', '땅 칠'].forEach(t => { const xs = a.filter(it => it[0] === t); if (xs.length) out.push('[' + t + ']', ...xs.map(it => it[2])); });
