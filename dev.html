@@ -1450,7 +1450,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-trs path { fill: none; stroke-linecap: round; stroke-linejoin: round; } .wm-trs .tr0 { stroke: #2e1c0e; } .wm-trs .tr1 { stroke: #a8743e; } .wm-trs .tr.sel .tr0 { stroke: #ffd84d; }
 .wm-trs .tdr { stroke: #e8b070; } .wm-trs .tpk { fill: #e05a4a; stroke: #2a120c; } .wm-trs .tfk { fill: #a8743e; stroke: #ffd84d; } .wm-trs .bh { fill: #7fe0ff; stroke: #1a120a; }
 .wm-trs text { fill: #ffd8a0; stroke: #1a120a; paint-order: stroke; } .wm-trs text.no { fill: #c8c0b0; } .wm-ed .rd.old { stroke: #e8dcc0; opacity: .35; }
-.wm-view.trailing { cursor: crosshair; } .tr-old { display: inline-flex; align-items: center; gap: 4px; margin-right: auto; color: #e8e4da; font-size: 12px; } .tr-n { min-width: 1.4em; text-align: center; }
+.wm-view.trailing { cursor: crosshair; } .tr-old:last-of-type { margin-right: auto; } .tr-old { display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; color: #e8e4da; font-size: 12px; } .tr-n { min-width: 1.4em; text-align: center; }
 .wm-gh { margin: 6px 0 2px; font-size: 11px; color: #e0b85a; font-weight: 600; }
 .wm-list { position: absolute; right: 8px; top: 8px; width: 330px; max-height: 60%; display: flex; flex-direction: column; background: rgba(20,18,16,.94); border: 1px solid var(--line); border-radius: 6px; font-size: 12px; cursor: default; z-index: 2; }
 .wm-list[hidden] { display: none; }
@@ -1671,13 +1671,14 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
       if (isSel && on) sh.forEach((q, j) => { if (j && j < sh.length - 1) out.push(`<rect class="bh" data-r="${key}" data-j="${j}" x="${q[0] - 4 * s}" y="${q[1] - 4 * s}" width="${8 * s}" height="${8 * s}" style="stroke-width:${1.5 * s}px"/>`); });
     });
     Object.keys(ed.pts).forEach(id => {
-      const p = P[id]; if (!p || !onL(p, L)) return;
+      const p = P[id]; if (!p || !onL(p, L) || trOn) return;
       const o = W2(p[1], p[2]), n = W2(...ed.pts[id]);
       out.push(`<line class="gl" x1="${o[0]}" y1="${o[1]}" x2="${n[0]}" y2="${n[1]}" style="stroke-width:${1.5 * s}px;${dash}"/><rect class="gh" x="${o[0] - 5 * s}" y="${o[1] - 5 * s}" width="${10 * s}" height="${10 * s}" style="stroke-width:${1.5 * s}px;${dash}"/>`);
     });
     NET.points.forEach(p => {
       if (!onL(p, L)) return; const mv = !!ed.pts[p[0]], q = W2(...ptAt(p[0]));
-      if (on || mv || (trOn && BOSSK(p))) out.push(mark(p, q, s, mv));
+      if (trOn ? BOSSK(p) : (on || mv)) out.push(mark(p, q, trOn ? s * 1.25 : s, mv && !trOn));  // 새 길 판 = 보스만 (12/22 '보스만 냅둬')
+      if (trOn) return;
       const gate = GATES.has(p[0]), dg = p[7] && DG[p[7]];  // 입구·던전 꼬리표 (늘 누를 수 있음)
       if (gate || dg) {
         const t = dg ? '던전 ▸' : (L ? '⇧ 땅 위로' : '⇩ 땅속으로'), w = (t.length * 9 + 10) * s, hx = q[0] + 9 * s, hy = q[1] - 22 * s;
@@ -2114,7 +2115,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   }
   var twPos = () => {
     const far = img.dataset.l === 'world' && k * 200 <= 50 && !twOn && !on && !paintOn && !trOn;
-    twSvg.style.visibility = far || dgOn ? 'hidden' : '';
+    twSvg.style.visibility = far || dgOn || (trOn && !townOn) ? 'hidden' : '';
     if (twDirty || Math.abs(k - twK) > 1e-9 || twSvg.dataset.l !== img.dataset.l) { twSvg.dataset.l = img.dataset.l; twRender(); }
     twG.setAttribute('transform', `translate(${Math.round(x)} ${Math.round(y)}) scale(${k})`);
   };
@@ -2247,7 +2248,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   if (ed.propV !== PROPV) setTimeout(seedProp, 50);
   // ---- 새 길 판 (12/22 사용자 '노트에서 길 다시 그릴거야 … 무리와 보스 길 싹 다 지워'): 길 없는 땅 + 마을·포장도로 위에 출발지 → 굽이 → 보스 사냥 길을 새로 그림
   ed.trails = ed.trails || []; ed.trailN = ed.trailN || 0;
-  var trOn = false, oldOn = false; let trSel = 0, trDraw = null, trMouse = null, trK = -1;
+  var trOn = false, oldOn = false, townOn = false; let trSel = 0, trDraw = null, trMouse = null, trK = -1;
   const trSvg = document.createElementNS(NS, 'svg'); trSvg.setAttribute('class', 'wm-trs'); view.insertBefore(trSvg, svg.nextSibling);
   const trG = document.createElementNS(NS, 'g'); trSvg.appendChild(trG);
   const BOSSK = p => p[3] === 'boss' || p[3] === 'lair' || (p[7] && DG[p[7]]);
@@ -2275,7 +2276,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     // 보스마다 이어진 출발지
     const link = {}; ed.trails.forEach(t => { if (t.boss) (link[t.boss] = link[t.boss] || new Set()).add(twName(depOf(t))); });
     if (trOn) NET.points.forEach(p => {
-      if (!BOSSK(p) || !!p[5]) return; const w = W2(...ptAt(p[0])), ln = link[p[0]];
+      if (!BOSSK(p) || !!p[5]) return; const w = W2(...ptAt(p[0])), ln = link[p[0]]; if (!ln) return;  // 이어진 보스만 출발지 글
       out.push(`<text class="${ln ? 'bl' : 'bl no'}" x="${w[0] + 8 * s}" y="${w[1] + 13 * s}" style="font-size:${9.5 * s}px;stroke-width:${2.5 * s}px">${esc(p[4])}${ln ? ' ← ' + esc([...ln].join('·')) : ''}</text>`);
     });
     trG.innerHTML = out.join('');
@@ -2292,10 +2293,11 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   function trPanel() {
     const t = trById(trSel);
     tp.innerHTML = `<div class="wm-lh"><b>새 길 판</b><span>옛 사냥 길 ${NET.roads.length}개 숨김</span></div>
-      <p class="tw-k">${trDraw ? `그리는 중 — 땅을 눌러 굽이, <b>보스</b>를 눌러 끝 · Backspace 굽이 하나 빼기 · Esc 그만` : `마을·전초기지 누름 → 땅 눌러 굽이 → 보스 눌러 끝<br>길을 눌러 고르고, 고른 길을 다시 누르면 거기서 갈림`}</p>
+      <p class="tw-k">${trDraw ? `그리는 중 — 땅을 눌러 굽이, <b>보스</b>를 눌러 끝 · Backspace 굽이 하나 빼기 · Esc 그만` : `${townOn ? '' : '<b>마을·길 보기</b>를 켜고 '}마을·전초기지 누름 → 땅 눌러 굽이 → 보스 눌러 끝<br>길을 눌러 고르고, 고른 길을 다시 누르면 거기서 갈림`}</p>
       <div class="tw-road"></div>
-      <div class="wm-lf"><label class="tr-old"><input type="checkbox" data-old${oldOn ? ' checked' : ''}> 옛 길 보기</label>${trDraw ? '<button type="button" class="wm-b sm" data-stop>그만</button>' : ''}</div>`;
+      <div class="wm-lf"><label class="tr-old"><input type="checkbox" data-town2${townOn ? ' checked' : ''}> 마을·길 보기</label><label class="tr-old"><input type="checkbox" data-old${oldOn ? ' checked' : ''}> 옛 길 보기</label>${trDraw ? '<button type="button" class="wm-b sm" data-stop>그만</button>' : ''}</div>`;
     tp.querySelector('[data-old]').addEventListener('change', e => { oldOn = e.target.checked; redraw(); });
+    tp.querySelector('[data-town2]').addEventListener('change', e => { townOn = e.target.checked; trPanel(); twRedraw(); });
     tp.querySelector('[data-stop]')?.addEventListener('click', () => { trDraw = null; trPanel(); trRedraw(); });
     const rb = tp.querySelector('.tw-road');
     if (t && !trDraw) {
@@ -2329,7 +2331,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     if (Math.hypot(e.clientX - d.x0, e.clientY - d.y0) > 4) return;  // 끌기 = 지도 이동
     const vr = view.getBoundingClientRect(); if (e.clientX < vr.left || e.clientX > vr.right || e.clientY < vr.top || e.clientY > vr.bottom) return;
     const q = toImg(e), R0 = 11 / k, A = twAll(), o = O2(...q).map(r1);
-    const town = near(q, Object.keys(A).filter(id => !A[id].under).map(id => [id, W2(...twAt(id))]), R0);
+    const town = townOn && near(q, Object.keys(A).filter(id => !A[id].under).map(id => [id, W2(...twAt(id))]), R0);
     const boss = near(q, NET.points.filter(p => BOSSK(p) && !p[5]).map(p => [p[0], W2(...ptAt(p[0]))]), R0);
     if (trDraw) {
       if (boss) { const id = ++ed.trailN; ed.trails.push({ id, from: trDraw.from, pts: trDraw.pts, boss, count: 3 }); trDraw = null; trMouse = null; trSel = id; trChanged(); }
