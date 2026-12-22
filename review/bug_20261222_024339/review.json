@@ -1,6 +1,6 @@
 {
  "title": "세 길 만나는 곳 갈림길로 — 엘더숲·거미줄 숲·옛 폐허 (신고, #938과 함께)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/road-cross-junction 5ac02dec (#935 위에 쌓음 · 3커밋)",
  "ask": "엘더숲 동쪽에 세 길이 만나는 갈림길을 둔 이 모양으로 정할까요?",
  "items": [
@@ -9,21 +9,21 @@
    "after": "elder_pair.png",
    "scale": 1,
    "view_scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "세 길(엘더숲·거미줄 숲·옛 폐허)이 엘더숲 동쪽 갈림길(이정표)에서 만남. 다른 모든 길도 같은 규칙(#938): 엇갈리거나 포개진 곳은 갈림길이나 비킴, 표 검사로 막음. 엘더숲 앞 상자 점은 옆으로 갈라진 상자 길로."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 가시나무 숲 · 검은 실숲 · 북쪽 숲 갈림 가는 길 (c4) · 길 7/12 s_ocastle · 상태 march · 수배 big_slime · 용병: 모모(blade Lv8) 116/116 x171 idle · FPS 60 · 프레임 최대 36.3ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "46장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 33장)"
   }
  ],
@@ -33,5 +33,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 947
+ "no": 947,
+ "decision": "적용 결정 (12/22) — 설치 기다림 (같은 브랜치 #935·#938 적용 때 같이 합침)"
 }
