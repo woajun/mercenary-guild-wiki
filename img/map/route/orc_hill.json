@@ -1,0 +1,322 @@
+{
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/orc_hill.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · road = 판 점의 길 종류(ROADS) · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "orc_hill_beacon.png",
+ "boss": "orc_hill",
+ "boss_mon": "orc",
+ "cam": [
+  519.6,
+  389.4
+ ],
+ "image": "orc_hill.png",
+ "labels": [
+  [
+   "언덕 아래 갈림",
+   [
+    568.0,
+    492.7
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "오크 약탈품 더미",
+   [
+    588.7,
+    455.9
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "바위 그늘 쉼터",
+   [
+    571.0,
+    425.6
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "무너진 망루",
+   [
+    533.2,
+    464.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "오크 언덕",
+   [
+    550.0,
+    414.5
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "언덕 위 오크 모닥불 연기",
+  "누런 풀이 바람에 물결",
+  "까마귀가 약탈품 더미를 쪼음",
+  "북소리 — 깃발 펄럭임"
+ ],
+ "links": [
+  [
+   "c11",
+   "r_orc_hill_p1",
+   {
+    "via": [
+     [
+      573.6,
+      509.8
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_p1",
+   "r_orc_hill_f1",
+   {
+    "via": [
+     [
+      568.5,
+      496.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_f1",
+   "r_orc_hill_a1",
+   {
+    "via": [
+     [
+      563.5,
+      481.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a1",
+   "r_orc_hill_a2",
+   {
+    "via": [
+     [
+      556.9,
+      462.9
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a2",
+   "r_orc_hill_a3",
+   {
+    "via": [
+     [
+      553.9,
+      444.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a3",
+   "orc_hill",
+   {
+    "via": [
+     [
+      550.9,
+      427.7
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_f1",
+   "r_orc_hill_b1",
+   {
+    "via": [
+     [
+      579.1,
+      483.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_b1",
+   "r_orc_hill_c",
+   {
+    "via": [
+     [
+      589.2,
+      464.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_c",
+   "r_orc_hill_b2",
+   {
+    "via": [
+     [
+      585.7,
+      443.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_b2",
+   "r_orc_hill_r",
+   {
+    "via": [
+     [
+      576.1,
+      427.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_r",
+   "orc_hill",
+   {
+    "via": [
+     [
+      561.0,
+      419.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_hill_a1",
+   "r_orc_hill_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      547.9,
+      470.0
+     ],
+     [
+      538.8,
+      465.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "c11": "start",
+  "orc_hill": "boss",
+  "r_orc_hill_a1": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    560.0,
+    473.5
+   ]
+  },
+  "r_orc_hill_a2": {
+   "kind": "pack",
+   "mon": "orc_warrior",
+   "pos": [
+    555.4,
+    452.9
+   ]
+  },
+  "r_orc_hill_a3": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    551.9,
+    436.2
+   ]
+  },
+  "r_orc_hill_b1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    585.7,
+    475.0
+   ]
+  },
+  "r_orc_hill_b2": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    581.1,
+    436.2
+   ]
+  },
+  "r_orc_hill_c": {
+   "kind": "chest",
+   "name": "오크 약탈품 더미",
+   "pos": [
+    588.7,
+    452.4
+   ]
+  },
+  "r_orc_hill_f1": {
+   "kind": "fork",
+   "name": "언덕 아래 갈림",
+   "pos": [
+    568.0,
+    489.2
+   ]
+  },
+  "r_orc_hill_h": {
+   "kind": "hidden",
+   "name": "무너진 망루",
+   "note": "숨은 길 — 서쪽 덤불 너머",
+   "pos": [
+    533.2,
+    460.9
+   ],
+   "reward": "chest"
+  },
+  "r_orc_hill_p1": {
+   "kind": "pack",
+   "mon": "forest_wolf",
+   "pos": [
+    570.5,
+    503.3
+   ]
+  },
+  "r_orc_hill_r": {
+   "kind": "rest",
+   "name": "바위 그늘 쉼터",
+   "pos": [
+    571.0,
+    422.1
+   ]
+  }
+ },
+ "road": "mount",
+ "size": [
+  360,
+  640
+ ],
+ "start": "c11",
+ "walk": [
+  "c11",
+  "r_orc_hill_p1",
+  "r_orc_hill_f1",
+  "r_orc_hill_a1",
+  "r_orc_hill_a2",
+  "r_orc_hill_a3",
+  "orc_hill"
+ ],
+ "zoom": 3.968
+}

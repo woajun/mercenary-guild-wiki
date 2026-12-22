@@ -1,0 +1,256 @@
+{
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/mirror_pool.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · road = 판 점의 길 종류(ROADS) · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "mirror_pool_beacon.png",
+ "boss": "mirror_pool",
+ "boss_mon": "doppel_slime",
+ "cam": [
+  730.0,
+  496.0
+ ],
+ "image": "mirror_pool.png",
+ "labels": [
+  [
+   "갈대 둑 갈림",
+   [
+    781.0,
+    581.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "부서진 나룻배",
+   [
+    809.5,
+    571.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "버드나무 쉼터",
+   [
+    805.0,
+    552.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "물가 갈대 숲",
+   [
+    772.5,
+    545.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "거울 웅덩이",
+   [
+    790.0,
+    554.5
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "강물이 굽이쳐 흐름",
+  "거울 웅덩이에 하늘이 비침",
+  "갈대가 흔들림",
+  "물새 한 마리"
+ ],
+ "links": [
+  [
+   "v_royal",
+   "r_mirror_pool_p1",
+   {
+    "via": [
+     [
+      767.5,
+      589.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_p1",
+   "r_mirror_pool_f1",
+   {
+    "via": [
+     [
+      777.0,
+      582.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_f1",
+   "r_mirror_pool_a1",
+   {
+    "via": [
+     [
+      784.5,
+      572.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_a1",
+   "mirror_pool",
+   {
+    "via": [
+     [
+      788.5,
+      564.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_f1",
+   "r_mirror_pool_b1",
+   {
+    "via": [
+     [
+      791.0,
+      581.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_b1",
+   "r_mirror_pool_c",
+   {
+    "via": [
+     [
+      806.0,
+      576.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_c",
+   "r_mirror_pool_r",
+   {
+    "via": [
+     [
+      809.0,
+      557.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_mirror_pool_r",
+   "mirror_pool",
+   {
+    "via": [
+     [
+      797.5,
+      553.0
+     ]
+    ]
+   }
+  ],
+  [
+   "mirror_pool",
+   "r_mirror_pool_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      781.5,
+      555.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "mirror_pool": "boss",
+  "r_mirror_pool_a1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    786.5,
+    569.0
+   ]
+  },
+  "r_mirror_pool_b1": {
+   "kind": "pack",
+   "mon": "slime",
+   "pos": [
+    799.0,
+    581.0
+   ]
+  },
+  "r_mirror_pool_c": {
+   "kind": "chest",
+   "name": "부서진 나룻배",
+   "pos": [
+    809.5,
+    568.0
+   ]
+  },
+  "r_mirror_pool_f1": {
+   "kind": "fork",
+   "name": "갈대 둑 갈림",
+   "pos": [
+    781.0,
+    577.5
+   ]
+  },
+  "r_mirror_pool_h": {
+   "kind": "hidden",
+   "name": "물가 갈대 숲",
+   "note": "숨은 길 — 강둑 갈대 사이",
+   "pos": [
+    774.0,
+    547.5
+   ],
+   "reward": "chest"
+  },
+  "r_mirror_pool_p1": {
+   "kind": "pack",
+   "mon": "mini_slime",
+   "pos": [
+    772.5,
+    585.0
+   ]
+  },
+  "r_mirror_pool_r": {
+   "kind": "rest",
+   "name": "버드나무 쉼터",
+   "pos": [
+    805.0,
+    548.5
+   ]
+  },
+  "v_royal": "start"
+ },
+ "road": "swamp",
+ "size": [
+  360,
+  640
+ ],
+ "start": "v_royal",
+ "walk": [
+  "v_royal",
+  "r_mirror_pool_p1",
+  "r_mirror_pool_f1",
+  "r_mirror_pool_a1",
+  "mirror_pool"
+ ],
+ "zoom": 4.0
+}

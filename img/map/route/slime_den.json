@@ -1,0 +1,96 @@
+{
+ "_": "루트 지도 (#1009 12/22): 그림 = 세계 지도 자리 cam(왼쪽 위 세계 px)·zoom(세계 1px → 그림 zoom px)에 깖 · beacon = 안개 위 그림(같은 크기, 투명) · points = 세계 그물 점 id → 종류(start·fork·pack·chest·rest·hidden·boss) · links = 걷는 길 [점, 점] · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "boss": "slime_den",
+ "image": "slime_den.png",
+ "beacon": "slime_den_beacon.png",
+ "cam": [
+  776.0,
+  440.0
+ ],
+ "zoom": 3.0,
+ "size": [
+  360.0,
+  640.0
+ ],
+ "points": {
+  "v_human": "start",
+  "j_v_human": "fork",
+  "p22_1": "pack",
+  "p22_2": "fork",
+  "p22_3": "pack",
+  "slime_pool": "fork",
+  "p24_1": "rest",
+  "p24_2": "pack",
+  "slime_den": "boss"
+ },
+ "links": [
+  [
+   "v_human",
+   "j_v_human"
+  ],
+  [
+   "j_v_human",
+   "p22_1"
+  ],
+  [
+   "p22_1",
+   "p22_2"
+  ],
+  [
+   "p22_1",
+   "p22_2"
+  ],
+  [
+   "p22_2",
+   "p22_3"
+  ],
+  [
+   "p22_3",
+   "slime_pool"
+  ],
+  [
+   "slime_pool",
+   "p24_1"
+  ],
+  [
+   "p24_1",
+   "p24_2"
+  ],
+  [
+   "p24_2",
+   "slime_den"
+  ]
+ ],
+ "labels": [
+  [
+   "슬라임 웅덩이",
+   [
+    830.0,
+    516.0
+   ],
+   true,
+   "e0f8d0",
+   false
+  ],
+  [
+   "달빛 웅덩이",
+   [
+    880.0,
+    492.0
+   ],
+   true,
+   "d8e8ff",
+   true
+  ],
+  [
+   "숨은 길",
+   [
+    854.5,
+    515.2
+   ],
+   true,
+   "a8c0a0",
+   false
+  ]
+ ]
+}

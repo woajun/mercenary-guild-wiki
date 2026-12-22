@@ -1,0 +1,277 @@
+{
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/orc_camp.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · road = 판 점의 길 종류(ROADS) · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "orc_camp_beacon.png",
+ "boss": "orc_camp",
+ "boss_mon": "orc_chief",
+ "cam": [
+  501.6,
+  449.0
+ ],
+ "image": "orc_camp.png",
+ "labels": [
+  [
+   "주둔지 갈림",
+   [
+    556.5,
+    539.3
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "보급 마차 잔해",
+   [
+    538.2,
+    513.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "해안 절벽 쉼터",
+   [
+    528.5,
+    520.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "해안 동굴",
+   [
+    548.9,
+    574.2
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "오크 주둔지",
+   [
+    536.7,
+    541.4
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "주둔지 모닥불 연기 기둥",
+  "해안 파도",
+  "엄니 깃발 펄럭임",
+  "갈매기"
+ ],
+ "links": [
+  [
+   "c11",
+   "r_orc_camp_p1",
+   {
+    "via": [
+     [
+      572.0,
+      525.3
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_p1",
+   "r_orc_camp_f1",
+   {
+    "via": [
+     [
+      561.3,
+      533.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_f1",
+   "r_orc_camp_a1",
+   {
+    "via": [
+     [
+      552.7,
+      538.8
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_a1",
+   "r_orc_camp_a2",
+   {
+    "via": [
+     [
+      544.6,
+      548.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_a2",
+   "orc_camp",
+   {
+    "via": [
+     [
+      539.2,
+      552.2
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_f1",
+   "r_orc_camp_b1",
+   {
+    "via": [
+     [
+      554.8,
+      526.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_b1",
+   "r_orc_camp_c",
+   {
+    "via": [
+     [
+      544.1,
+      512.4
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_c",
+   "r_orc_camp_r",
+   {
+    "via": [
+     [
+      529.6,
+      515.1
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_r",
+   "orc_camp",
+   {
+    "via": [
+     [
+      530.6,
+      535.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_orc_camp_a2",
+   "r_orc_camp_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      544.1,
+      561.9
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "c11": "start",
+  "orc_camp": "boss",
+  "r_orc_camp_a1": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    548.9,
+    542.5
+   ]
+  },
+  "r_orc_camp_a2": {
+   "kind": "pack",
+   "mon": "orc_warrior",
+   "pos": [
+    541.9,
+    553.3
+   ]
+  },
+  "r_orc_camp_b1": {
+   "kind": "pack",
+   "mon": "orc",
+   "pos": [
+    551.1,
+    519.4
+   ]
+  },
+  "r_orc_camp_c": {
+   "kind": "chest",
+   "name": "보급 마차 잔해",
+   "pos": [
+    538.2,
+    509.2
+   ]
+  },
+  "r_orc_camp_f1": {
+   "kind": "fork",
+   "name": "주둔지 갈림",
+   "pos": [
+    556.5,
+    535.5
+   ]
+  },
+  "r_orc_camp_h": {
+   "kind": "hidden",
+   "name": "해안 동굴",
+   "note": "숨은 길 — 남쪽 바닷가로 내려감",
+   "pos": [
+    548.9,
+    570.5
+   ],
+   "reward": "chest"
+  },
+  "r_orc_camp_p1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    566.1,
+    530.2
+   ]
+  },
+  "r_orc_camp_r": {
+   "kind": "rest",
+   "name": "해안 절벽 쉼터",
+   "pos": [
+    528.5,
+    523.2
+   ]
+  }
+ },
+ "road": "forest",
+ "size": [
+  360,
+  640
+ ],
+ "start": "c11",
+ "walk": [
+  "c11",
+  "r_orc_camp_p1",
+  "r_orc_camp_f1",
+  "r_orc_camp_a1",
+  "r_orc_camp_a2",
+  "orc_camp"
+ ],
+ "zoom": 3.72
+}

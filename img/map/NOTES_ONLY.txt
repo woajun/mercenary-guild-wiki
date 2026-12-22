@@ -1,3 +1,3 @@
-노트에만: claude/royal-river 7883a884 (#996 강 다시 그림, 사용자 "노트에만 적용")
+노트에만: claude/route-maps-elm-r d4db7cba (royal-river → nations-villages → sortie-flow → trail-rebuild 위)
+#996 강 · #998 마을 · #1001 나라 · #1002 포장도로(roads.png) · #1009 노란 사냥 길 뺌 · #1010 엘름 루트 지도 9장(route/)
 이 파일이 있으면 build_dev_page.py가 land.png를 게임 map/world_land.png로 덮지 않음 — 게임에 합쳐지면 지울 것
-포장도로 roads.png: claude/nations-villages 5b8b3fb7 (#1002, 노트에만)

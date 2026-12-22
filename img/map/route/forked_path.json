@@ -1,0 +1,332 @@
+{
+ "_": "루트 지도 (#1010 엘름 F·E, 설계 tools/route_maps/forked_path.json): points = 출발지·보스는 세계 그물 id → 종류 · 그 밖은 이 판만의 점 r_<보스>_<이름> → {kind, pos 세계 px, mon·name·note} · road = 판 점의 길 종류(ROADS) · links = [점, 점, {via 세계 px 굽이, hidden}] — 굽이·hidden은 없어도 됨 · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
+ "beacon": "forked_path_beacon.png",
+ "boss": "forked_path",
+ "boss_mon": "forest_wolf",
+ "cam": [
+  555.0,
+  405.0
+ ],
+ "image": "forked_path.png",
+ "labels": [
+  [
+   "첫 갈래",
+   [
+    593.0,
+    496.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "둘째 갈래",
+   [
+    610.5,
+    475.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "부러진 이정표 밑",
+   [
+    583.0,
+    462.0
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "언덕 위 쉼터",
+   [
+    606.0,
+    445.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "늑대 굴 앞",
+   [
+    634.5,
+    483.5
+   ],
+   true,
+   "f3e2c0ff",
+   false
+  ],
+  [
+   "갈래길",
+   [
+    620.0,
+    444.5
+   ],
+   true,
+   "f3e2c0ff",
+   true
+  ]
+ ],
+ "life": [
+  "누런 풀벌이 바람에 쓸림",
+  "늑대 울음 — 먼 언덕 위 실루엣",
+  "부러진 이정표가 삐걱",
+  "매 한 마리가 맴돎"
+ ],
+ "links": [
+  [
+   "c11",
+   "r_forked_path_p1",
+   {
+    "via": [
+     [
+      586.5,
+      512.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_p1",
+   "r_forked_path_f1",
+   {
+    "via": [
+     [
+      592.5,
+      500.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f1",
+   "r_forked_path_a1",
+   {
+    "via": [
+     [
+      599.0,
+      487.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_a1",
+   "r_forked_path_f2",
+   {
+    "via": [
+     [
+      608.5,
+      478.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f2",
+   "r_forked_path_a2",
+   {
+    "via": [
+     [
+      614.0,
+      466.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_a2",
+   "forked_path",
+   {
+    "via": [
+     [
+      618.5,
+      456.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f1",
+   "r_forked_path_b1",
+   {
+    "via": [
+     [
+      585.5,
+      486.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_b1",
+   "r_forked_path_c",
+   {
+    "via": [
+     [
+      579.0,
+      468.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_c",
+   "r_forked_path_b2",
+   {
+    "via": [
+     [
+      586.5,
+      451.5
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_b2",
+   "r_forked_path_r",
+   {
+    "via": [
+     [
+      599.5,
+      443.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_r",
+   "forked_path",
+   {
+    "via": [
+     [
+      614.0,
+      445.0
+     ]
+    ]
+   }
+  ],
+  [
+   "r_forked_path_f2",
+   "r_forked_path_h",
+   {
+    "hidden": true,
+    "via": [
+     [
+      620.5,
+      474.0
+     ],
+     [
+      628.0,
+      478.0
+     ]
+    ]
+   }
+  ]
+ ],
+ "points": {
+  "c11": "start",
+  "forked_path": "boss",
+  "r_forked_path_a1": {
+   "kind": "pack",
+   "mon": "goblin",
+   "pos": [
+    604.5,
+    484.5
+   ]
+  },
+  "r_forked_path_a2": {
+   "kind": "pack",
+   "mon": "orc_warrior",
+   "pos": [
+    616.5,
+    461.5
+   ]
+  },
+  "r_forked_path_b1": {
+   "kind": "pack",
+   "mon": "goblin_slinger",
+   "pos": [
+    581.0,
+    478.0
+   ]
+  },
+  "r_forked_path_b2": {
+   "kind": "pack",
+   "mon": "hunt_wolf",
+   "pos": [
+    592.5,
+    447.0
+   ]
+  },
+  "r_forked_path_c": {
+   "kind": "chest",
+   "name": "부러진 이정표 밑",
+   "pos": [
+    583.0,
+    458.5
+   ]
+  },
+  "r_forked_path_f1": {
+   "kind": "fork",
+   "name": "첫 갈래",
+   "pos": [
+    593.0,
+    493.0
+   ]
+  },
+  "r_forked_path_f2": {
+   "kind": "fork",
+   "name": "둘째 갈래",
+   "pos": [
+    610.5,
+    472.0
+   ]
+  },
+  "r_forked_path_h": {
+   "kind": "hidden",
+   "name": "늑대 굴 앞",
+   "note": "숨은 길 — 둘째 갈래에서 동쪽 풀숲",
+   "pos": [
+    634.5,
+    480.0
+   ],
+   "reward": "chest"
+  },
+  "r_forked_path_p1": {
+   "kind": "pack",
+   "mon": "forest_wolf",
+   "pos": [
+    590.0,
+    506.0
+   ]
+  },
+  "r_forked_path_r": {
+   "kind": "rest",
+   "name": "언덕 위 쉼터",
+   "pos": [
+    606.0,
+    442.0
+   ]
+  }
+ },
+ "road": "forest",
+ "size": [
+  360,
+  640
+ ],
+ "start": "c11",
+ "walk": [
+  "c11",
+  "r_forked_path_p1",
+  "r_forked_path_f1",
+  "r_forked_path_a1",
+  "r_forked_path_f2",
+  "r_forked_path_a2",
+  "forked_path"
+ ],
+ "zoom": 4.0
+}
