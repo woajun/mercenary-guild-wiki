@@ -1,27 +1,304 @@
 {
  "_": "루트 지도 (#1009 12/22): 그림 = 세계 지도 자리 cam(왼쪽 위 세계 px)·zoom(세계 1px → 그림 zoom px)에 깖 · beacon = 안개 위 그림(같은 크기, 투명) · points = 세계 그물 점 id → 종류(start·fork·pack·chest·rest·hidden·boss) · links = 걷는 길 [점, 점] · labels = [글, 세계 자리, 가운데?, 색, 안개 위?]",
- "boss": "waste_nest",
- "image": "waste_nest.png",
  "beacon": "waste_nest_beacon.png",
+ "boss": "waste_nest",
  "cam": [
   833.0,
   530.0
  ],
- "zoom": 2.5,
- "size": [
-  360.0,
-  640.0
- ],
- "points": {
-  "c2": "start",
-  "j_c2": "fork",
-  "p15_1": "pack",
-  "p15_2": "pack",
-  "p15_3": "pack",
-  "p15_4": "pack",
-  "waste_nest": "boss",
-  "e_red_fork": "fork"
+ "image": "waste_nest.png",
+ "journey": {
+  "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+  "boss_mon": "",
+  "fog_image": "waste_nest_journey_beacon.png",
+  "image": "waste_nest_journey.png",
+  "labels": [
+   [
+    "붉은 바위 갈림",
+    [
+     220,
+     482
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "마른 우물",
+    [
+     76,
+     388
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "협곡 그늘",
+    [
+     116,
+     278
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "황무지 새 둥지",
+    [
+     272,
+     102
+    ],
+    true,
+    "f3e2c0ff",
+    true
+   ],
+   [
+    "황무지 전초기지",
+    [
+     180,
+     630
+    ],
+    true,
+    "fff4d8ff",
+    true
+   ],
+   [
+    "해골 바위 협곡",
+    [
+     316,
+     330
+    ],
+    true,
+    "f0d8c0ff",
+    false
+   ],
+   [
+    "붉은 황무지",
+    [
+     80,
+     560
+    ],
+    true,
+    "f0d8c0ff",
+    false
+   ]
+  ],
+  "life": [
+   "독수리가 바위 기둥 위를 맴돎",
+   "모래 바람",
+   "둥지에서 깃털이 날림",
+   "협곡 바닥 뼈"
+  ],
+  "links": [
+   [
+    "c2",
+    "r_waste_nest_p1"
+   ],
+   [
+    "r_waste_nest_p1",
+    "r_waste_nest_f1"
+   ],
+   [
+    "r_waste_nest_f1",
+    "r_waste_nest_p2",
+    {
+     "via": [
+      [
+       140.0,
+       462.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_waste_nest_p2",
+    "r_waste_nest_w"
+   ],
+   [
+    "r_waste_nest_p2",
+    "r_waste_nest_r1",
+    {
+     "via": [
+      [
+       90.0,
+       330.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_waste_nest_r1",
+    "r_waste_nest_p5",
+    {
+     "via": [
+      [
+       150.0,
+       210.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_waste_nest_f1",
+    "r_waste_nest_p3",
+    {
+     "via": [
+      [
+       220.0,
+       450.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_waste_nest_p3",
+    "r_waste_nest_p4",
+    {
+     "via": [
+      [
+       244.0,
+       320.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_waste_nest_p4",
+    "r_waste_nest_p5"
+   ],
+   [
+    "r_waste_nest_p5",
+    "waste_nest",
+    {
+     "via": [
+      [
+       230.0,
+       160.0
+      ]
+     ]
+    }
+   ]
+  ],
+  "points": {
+   "c2": {
+    "kind": "start",
+    "pos": [
+     180,
+     588
+    ]
+   },
+   "r_waste_nest_f1": {
+    "kind": "fork",
+    "name": "붉은 바위 갈림",
+    "pos": [
+     182,
+     478
+    ]
+   },
+   "r_waste_nest_p1": {
+    "kind": "pack",
+    "mon": "shadow_wolf",
+    "pos": [
+     186,
+     530
+    ]
+   },
+   "r_waste_nest_p2": {
+    "kind": "pack",
+    "mon": "wyvern_hatchling",
+    "pos": [
+     106,
+     430
+    ]
+   },
+   "r_waste_nest_p3": {
+    "kind": "pack",
+    "mon": "shadow_wolf",
+    "pos": [
+     236,
+     400
+    ]
+   },
+   "r_waste_nest_p4": {
+    "kind": "pack",
+    "mon": "sand_golem",
+    "pos": [
+     226,
+     250
+    ]
+   },
+   "r_waste_nest_p5": {
+    "kind": "pack",
+    "mon": "wyvern_hatchling",
+    "pos": [
+     196,
+     186
+    ]
+   },
+   "r_waste_nest_r1": {
+    "kind": "rest",
+    "name": "협곡 그늘",
+    "pos": [
+     116,
+     262
+    ]
+   },
+   "r_waste_nest_w": {
+    "kind": "chest",
+    "name": "마른 우물",
+    "pos": [
+     76,
+     372
+    ]
+   },
+   "waste_nest": {
+    "kind": "boss",
+    "name": "황무지 새 둥지",
+    "pos": [
+     272,
+     128
+    ]
+   }
+  },
+  "road": "sand",
+  "size": [
+   360,
+   640
+  ],
+  "space": "journey",
+  "walk": [
+   "c2",
+   "r_waste_nest_p1",
+   "r_waste_nest_f1",
+   "r_waste_nest_p3",
+   "r_waste_nest_p4",
+   "r_waste_nest_p5",
+   "waste_nest"
+  ]
  },
+ "labels": [
+  [
+   "붉은 바위 갈림",
+   [
+    930.0,
+    630.4
+   ],
+   true,
+   "f3e2c0",
+   false
+  ],
+  [
+   "황무지 새 둥지",
+   [
+    853.9,
+    649.2
+   ],
+   true,
+   "ffd8b0",
+   true
+  ]
+ ],
  "links": [
   [
    "c2",
@@ -56,26 +333,19 @@
    "waste_nest"
   ]
  ],
- "labels": [
-  [
-   "붉은 바위 갈림",
-   [
-    930.0,
-    630.4
-   ],
-   true,
-   "f3e2c0",
-   false
-  ],
-  [
-   "황무지 새 둥지",
-   [
-    853.9,
-    649.2
-   ],
-   true,
-   "ffd8b0",
-   true
-  ]
- ]
+ "points": {
+  "c2": "start",
+  "e_red_fork": "fork",
+  "j_c2": "fork",
+  "p15_1": "pack",
+  "p15_2": "pack",
+  "p15_3": "pack",
+  "p15_4": "pack",
+  "waste_nest": "boss"
+ },
+ "size": [
+  360.0,
+  640.0
+ ],
+ "zoom": 2.5
 }

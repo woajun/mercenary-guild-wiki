@@ -8,6 +8,303 @@
   369.0
  ],
  "image": "goblin_bush.png",
+ "journey": {
+  "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+  "boss_mon": "goblin",
+  "fog_image": "goblin_bush_journey_beacon.png",
+  "image": "goblin_bush_journey.png",
+  "labels": [
+   [
+    "마른 개울 갈림",
+    [
+     220,
+     456
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "마른 개울 바닥",
+    [
+     48,
+     376
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "버려진 수레",
+    [
+     312,
+     304
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "덤불 그늘 쉼터",
+    [
+     150,
+     268
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "고블린 덤불",
+    [
+     92,
+     126
+    ],
+    true,
+    "f3e2c0ff",
+    true
+   ],
+   [
+    "엘름포드",
+    [
+     182,
+     630
+    ],
+    true,
+    "fff4d8ff",
+    true
+   ],
+   [
+    "엘름 들판",
+    [
+     286,
+     560
+    ],
+    true,
+    "d8e8c0ff",
+    false
+   ],
+   [
+    "마른풀 비탈",
+    [
+     62,
+     470
+    ],
+    true,
+    "e8dcc0ff",
+    false
+   ]
+  ],
+  "life": [
+   "고블린 덤불 모닥불 연기 한 줄기",
+   "마른풀이 바람에 물결침",
+   "개울가 뿔토끼가 풀숲을 들락날락",
+   "까마귀 두 마리가 덤불 위를 맴돎"
+  ],
+  "links": [
+   [
+    "v_human",
+    "r_goblin_bush_p1"
+   ],
+   [
+    "r_goblin_bush_p1",
+    "r_goblin_bush_f1"
+   ],
+   [
+    "r_goblin_bush_f1",
+    "r_goblin_bush_a1",
+    {
+     "via": [
+      [
+       150.0,
+       430.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_goblin_bush_a1",
+    "r_goblin_bush_c1"
+   ],
+   [
+    "r_goblin_bush_a1",
+    "r_goblin_bush_a2"
+   ],
+   [
+    "r_goblin_bush_a2",
+    "r_goblin_bush_r1",
+    {
+     "via": [
+      [
+       118.0,
+       270.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_goblin_bush_f1",
+    "r_goblin_bush_b1",
+    {
+     "via": [
+      [
+       230.0,
+       430.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_goblin_bush_b1",
+    "r_goblin_bush_c2"
+   ],
+   [
+    "r_goblin_bush_b1",
+    "r_goblin_bush_b2",
+    {
+     "via": [
+      [
+       262.0,
+       310.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_goblin_bush_b2",
+    "r_goblin_bush_r1",
+    {
+     "via": [
+      [
+       200.0,
+       236.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_goblin_bush_r1",
+    "r_goblin_bush_g1"
+   ],
+   [
+    "r_goblin_bush_g1",
+    "goblin_bush"
+   ]
+  ],
+  "points": {
+   "goblin_bush": {
+    "kind": "boss",
+    "name": "고블린 덤불",
+    "pos": [
+     92,
+     150
+    ]
+   },
+   "r_goblin_bush_a1": {
+    "kind": "pack",
+    "mon": "goblin",
+    "pos": [
+     118,
+     398
+    ]
+   },
+   "r_goblin_bush_a2": {
+    "kind": "pack",
+    "mon": "goblin_slinger",
+    "pos": [
+     92,
+     300
+    ]
+   },
+   "r_goblin_bush_b1": {
+    "kind": "pack",
+    "mon": "goblin",
+    "pos": [
+     262,
+     388
+    ]
+   },
+   "r_goblin_bush_b2": {
+    "kind": "pack",
+    "mon": "goblin_slinger",
+    "pos": [
+     244,
+     244
+    ]
+   },
+   "r_goblin_bush_c1": {
+    "kind": "chest",
+    "name": "마른 개울 바닥",
+    "pos": [
+     40,
+     360
+    ]
+   },
+   "r_goblin_bush_c2": {
+    "kind": "chest",
+    "name": "버려진 수레",
+    "pos": [
+     312,
+     318
+    ]
+   },
+   "r_goblin_bush_f1": {
+    "kind": "fork",
+    "name": "마른 개울 갈림",
+    "pos": [
+     186,
+     452
+    ]
+   },
+   "r_goblin_bush_g1": {
+    "kind": "pack",
+    "mon": "goblin",
+    "pos": [
+     128,
+     196
+    ]
+   },
+   "r_goblin_bush_p1": {
+    "kind": "pack",
+    "mon": "horn_rabbit",
+    "pos": [
+     176,
+     522
+    ]
+   },
+   "r_goblin_bush_r1": {
+    "kind": "rest",
+    "name": "덤불 그늘 쉼터",
+    "pos": [
+     150,
+     252
+    ]
+   },
+   "v_human": {
+    "kind": "start",
+    "pos": [
+     182,
+     588
+    ]
+   }
+  },
+  "road": "forest",
+  "size": [
+   360,
+   640
+  ],
+  "space": "journey",
+  "walk": [
+   "v_human",
+   "r_goblin_bush_p1",
+   "r_goblin_bush_f1",
+   "r_goblin_bush_a1",
+   "r_goblin_bush_a2",
+   "r_goblin_bush_r1",
+   "r_goblin_bush_g1",
+   "goblin_bush"
+  ]
+ },
  "labels": [
   [
    "마른 개울 갈림",
@@ -297,8 +594,8 @@
  },
  "road": "forest",
  "size": [
-  360,
-  640
+  360.0,
+  640.0
  ],
  "start": "v_human",
  "walk": [

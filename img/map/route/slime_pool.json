@@ -8,6 +8,274 @@
   389.6
  ],
  "image": "slime_pool.png",
+ "journey": {
+  "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+  "boss_mon": "slime",
+  "fog_image": "slime_pool_journey_beacon.png",
+  "image": "slime_pool_journey.png",
+  "labels": [
+   [
+    "여울 건너 갈림",
+    [
+     228,
+     458
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "이끼 덮인 상자",
+    [
+     52,
+     338
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "숲 그늘 쉼터",
+    [
+     122,
+     306
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "달빛 웅덩이로 ▶",
+    [
+     72,
+     82
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "슬라임 웅덩이",
+    [
+     252,
+     92
+    ],
+    true,
+    "f3e2c0ff",
+    true
+   ],
+   [
+    "엘름포드",
+    [
+     180,
+     634
+    ],
+    true,
+    "fff4d8ff",
+    true
+   ],
+   [
+    "물빛 습지",
+    [
+     84,
+     560
+    ],
+    true,
+    "c8e0e8ff",
+    false
+   ]
+  ],
+  "life": [
+   "여울 물결과 널빤지 다리",
+   "웅덩이 위로 슬라임 방울이 퐁퐁",
+   "숲 그늘 반딧불 몇",
+   "잠자리가 물가를 스침"
+  ],
+  "links": [
+   [
+    "v_human",
+    "r_slime_pool_p1"
+   ],
+   [
+    "r_slime_pool_p1",
+    "r_slime_pool_f1"
+   ],
+   [
+    "r_slime_pool_f1",
+    "r_slime_pool_a1",
+    {
+     "via": [
+      [
+       140.0,
+       420.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_slime_pool_a1",
+    "r_slime_pool_c1"
+   ],
+   [
+    "r_slime_pool_a1",
+    "r_slime_pool_r1"
+   ],
+   [
+    "r_slime_pool_r1",
+    "r_slime_pool_a2",
+    {
+     "via": [
+      [
+       180.0,
+       280.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_slime_pool_f1",
+    "r_slime_pool_b1",
+    {
+     "via": [
+      [
+       236.0,
+       420.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_slime_pool_b1",
+    "r_slime_pool_a2"
+   ],
+   [
+    "r_slime_pool_a2",
+    "slime_pool",
+    {
+     "via": [
+      [
+       244.0,
+       200.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_slime_pool_r1",
+    "r_slime_pool_x",
+    {
+     "hidden": true,
+     "via": [
+      [
+       90.0,
+       220.0
+      ],
+      [
+       70.0,
+       150.0
+      ]
+     ]
+    }
+   ]
+  ],
+  "points": {
+   "r_slime_pool_a1": {
+    "kind": "pack",
+    "mon": "mini_slime",
+    "pos": [
+     100,
+     392
+    ]
+   },
+   "r_slime_pool_a2": {
+    "kind": "pack",
+    "mon": "slime",
+    "pos": [
+     232,
+     262
+    ]
+   },
+   "r_slime_pool_b1": {
+    "kind": "pack",
+    "mon": "slime",
+    "pos": [
+     272,
+     382
+    ]
+   },
+   "r_slime_pool_c1": {
+    "kind": "chest",
+    "name": "이끼 덮인 상자",
+    "pos": [
+     42,
+     322
+    ]
+   },
+   "r_slime_pool_f1": {
+    "kind": "fork",
+    "name": "여울 건너 갈림",
+    "pos": [
+     190,
+     454
+    ]
+   },
+   "r_slime_pool_p1": {
+    "kind": "pack",
+    "mon": "mini_slime",
+    "pos": [
+     172,
+     524
+    ]
+   },
+   "r_slime_pool_r1": {
+    "kind": "rest",
+    "name": "숲 그늘 쉼터",
+    "pos": [
+     122,
+     290
+    ]
+   },
+   "r_slime_pool_x": {
+    "kind": "hidden",
+    "name": "달빛 웅덩이로 ▶",
+    "pos": [
+     56,
+     92
+    ],
+    "reward": "",
+    "to": "slime_den"
+   },
+   "slime_pool": {
+    "kind": "boss",
+    "name": "슬라임 웅덩이",
+    "pos": [
+     252,
+     148
+    ]
+   },
+   "v_human": {
+    "kind": "start",
+    "pos": [
+     180,
+     592
+    ]
+   }
+  },
+  "road": "swamp",
+  "size": [
+   360,
+   640
+  ],
+  "space": "journey",
+  "walk": [
+   "v_human",
+   "r_slime_pool_p1",
+   "r_slime_pool_f1",
+   "r_slime_pool_b1",
+   "r_slime_pool_a2",
+   "slime_pool"
+  ]
+ },
  "labels": [
   [
    "여울 건너 갈림",
@@ -266,8 +534,8 @@
  },
  "road": "swamp",
  "size": [
-  360,
-  640
+  360.0,
+  640.0
  ],
  "start": "v_human",
  "walk": [

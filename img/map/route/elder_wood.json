@@ -8,6 +8,255 @@
   330.3
  ],
  "image": "elder_wood.png",
+ "journey": {
+  "_": "#1015 세로 여정 판: pos·via·labels = 그림 칸 px (360×640, 왼쪽 위 0,0) · 출발지·보스는 세계 그물 id, 그 밖은 판만의 점 r_<보스>_<이름> · hidden = 숨은 길 끝 (reward 그 자리 것) · walk = 기본 걸음 차례 · 확대해 들어갈 때만 바깥 cam·zoom(세계 지도)",
+  "boss_mon": "big_slime",
+  "fog_image": "elder_wood_journey_beacon.png",
+  "image": "elder_wood_journey.png",
+  "labels": [
+   [
+    "개울 건너 갈림",
+    [
+     224,
+     452
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "고목 쉼터",
+    [
+     250,
+     342
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "엘더 고목 밑동",
+    [
+     58,
+     206
+    ],
+    true,
+    "f3e2c0ff",
+    false
+   ],
+   [
+    "엘더숲",
+    [
+     112,
+     100
+    ],
+    true,
+    "f3e2c0ff",
+    true
+   ],
+   [
+    "엘름포드",
+    [
+     176,
+     634
+    ],
+    true,
+    "fff4d8ff",
+    true
+   ],
+   [
+    "엘름 들판",
+    [
+     290,
+     600
+    ],
+    true,
+    "d8e8c0ff",
+    false
+   ]
+  ],
+  "life": [
+   "개울 물결과 징검돌",
+   "고목 사이 이끼 위에서 꼬마 슬라임이 통통",
+   "잎 사이로 내리는 빛줄기",
+   "다람쥐가 가지를 건넘"
+  ],
+  "links": [
+   [
+    "v_human",
+    "r_elder_wood_p1"
+   ],
+   [
+    "r_elder_wood_p1",
+    "r_elder_wood_f1"
+   ],
+   [
+    "r_elder_wood_f1",
+    "r_elder_wood_a1",
+    {
+     "via": [
+      [
+       150.0,
+       418.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_elder_wood_a1",
+    "r_elder_wood_a2",
+    {
+     "via": [
+      [
+       110.0,
+       320.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_elder_wood_f1",
+    "r_elder_wood_b1",
+    {
+     "via": [
+      [
+       232.0,
+       428.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_elder_wood_b1",
+    "r_elder_wood_r1"
+   ],
+   [
+    "r_elder_wood_r1",
+    "r_elder_wood_a2",
+    {
+     "via": [
+      [
+       200.0,
+       280.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_elder_wood_a2",
+    "elder_wood",
+    {
+     "via": [
+      [
+       138.0,
+       196.0
+      ]
+     ]
+    }
+   ],
+   [
+    "r_elder_wood_a2",
+    "r_elder_wood_c1",
+    {
+     "hidden": true,
+     "via": [
+      [
+       90.0,
+       240.0
+      ]
+     ]
+    }
+   ]
+  ],
+  "points": {
+   "elder_wood": {
+    "kind": "boss",
+    "name": "엘더숲",
+    "pos": [
+     112,
+     124
+    ]
+   },
+   "r_elder_wood_a1": {
+    "kind": "pack",
+    "mon": "goblin",
+    "pos": [
+     110,
+     382
+    ]
+   },
+   "r_elder_wood_a2": {
+    "kind": "pack",
+    "mon": "goblin_slinger",
+    "pos": [
+     150,
+     262
+    ]
+   },
+   "r_elder_wood_b1": {
+    "kind": "pack",
+    "mon": "mini_slime",
+    "pos": [
+     268,
+     404
+    ]
+   },
+   "r_elder_wood_c1": {
+    "kind": "hidden",
+    "name": "엘더 고목 밑동",
+    "pos": [
+     44,
+     190
+    ],
+    "reward": "chest"
+   },
+   "r_elder_wood_f1": {
+    "kind": "fork",
+    "name": "개울 건너 갈림",
+    "pos": [
+     186,
+     448
+    ]
+   },
+   "r_elder_wood_p1": {
+    "kind": "pack",
+    "mon": "slime",
+    "pos": [
+     172,
+     524
+    ]
+   },
+   "r_elder_wood_r1": {
+    "kind": "rest",
+    "name": "고목 쉼터",
+    "pos": [
+     250,
+     326
+    ]
+   },
+   "v_human": {
+    "kind": "start",
+    "pos": [
+     176,
+     592
+    ]
+   }
+  },
+  "road": "forest",
+  "size": [
+   360,
+   640
+  ],
+  "space": "journey",
+  "walk": [
+   "v_human",
+   "r_elder_wood_p1",
+   "r_elder_wood_f1",
+   "r_elder_wood_a1",
+   "r_elder_wood_a2",
+   "elder_wood"
+  ]
+ },
  "labels": [
   [
    "개울 건너 갈림",
@@ -232,8 +481,8 @@
  },
  "road": "forest",
  "size": [
-  360,
-  640
+  360.0,
+  640.0
  ],
  "start": "v_human",
  "walk": [
