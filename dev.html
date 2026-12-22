@@ -1408,6 +1408,15 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-rb label { display: flex; gap: 6px; align-items: center; margin: 6px 0; } .wm-rb select { flex: 1; min-width: 0; font: inherit; font-size: 12px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; padding: 2px; }
 .wm-leg { position: absolute; right: 8px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 10px; max-width: 360px; padding: 5px 8px; background: rgba(20,18,16,.9); border: 1px solid var(--line); border-radius: 6px; font-size: 11px; color: #e8e4da; z-index: 1; }
 .wm-leg i { display: inline-block; width: 9px; height: 9px; margin-right: 3px; vertical-align: -1px; border: 1px solid #1a120a; }
+.wm-pc { position: absolute; left: 0; top: 0; width: 320px; height: 180px; transform-origin: 0 0; image-rendering: pixelated; pointer-events: none; } .wm-pc[hidden] { display: none; }
+.wm-view.painting .wm-pc { pointer-events: auto; cursor: crosshair; } .wm-view.painting.pan-key .wm-pc { pointer-events: none; } .wm-view.painting.pan-key { cursor: grab; }
+.wm-pal { position: absolute; right: 8px; bottom: 8px; width: 372px; max-width: calc(100% - 16px); padding: 6px 8px; background: rgba(20,18,16,.95); border: 1px solid var(--line); border-radius: 6px; font-size: 11px; color: #e8e4da; cursor: default; z-index: 2; }
+.wm-pal[hidden] { display: none; }
+.wm-sw { display: flex; flex-wrap: wrap; gap: 3px; } .wm-sw button { font: inherit; font-size: 11px; color: #e8e4da; background: none; border: 1px solid transparent; border-radius: 4px; padding: 1px 4px; cursor: pointer; }
+.wm-sw button[aria-pressed="true"] { border-color: #ffd84d; background: rgba(255,216,77,.12); } .wm-sw i { display: inline-block; width: 10px; height: 10px; margin-right: 3px; vertical-align: -1px; border: 1px solid #1a120a; }
+.wm-sw i.er { background: repeating-linear-gradient(45deg, #fff 0 2px, #c33 2px 4px); }
+.wm-pr { display: flex; gap: 5px; align-items: center; margin-top: 5px; } .wm-pr label { display: flex; gap: 3px; align-items: center; margin-left: auto; } .wm-pn { margin-left: auto; color: #ffd84d; font-variant-numeric: tabular-nums; }
+.wm-b.sm[aria-pressed="true"] { border-color: #ffd84d; color: #ffd84d; } .wm-ph { margin: 5px 0 0; color: var(--muted, #b9b6ad); }
 .wm-gh { margin: 6px 0 2px; font-size: 11px; color: #e0b85a; font-weight: 600; }
 .wm-list { position: absolute; right: 8px; top: 8px; width: 330px; max-height: 60%; display: flex; flex-direction: column; background: rgba(20,18,16,.94); border: 1px solid var(--line); border-radius: 6px; font-size: 12px; cursor: default; z-index: 2; }
 .wm-list[hidden] { display: none; }
@@ -1424,7 +1433,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   <div class="wm-bar"><h2 id="h-전체 지도">전체 지도</h2><span class="wm-seg" role="group" aria-label="층"><button type="button" class="wm-b" data-l="world" aria-pressed="true">땅 위</button><button type="button" class="wm-b" data-l="under" aria-pressed="false">땅속</button></span>
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
     <button type="button" class="wm-b" data-fit>맞춤</button><button type="button" class="wm-b" data-full aria-pressed="false" title="Esc로 끝">전체 화면</button><span class="wm-hint" title="휠·두 손가락 = 확대 · 끌기 = 이동 · 두 번 누름 = 확대"></span>
-    <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 점을 끌고, 길을 눌러 굽이·무리를 바꿈 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
+    <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 점을 끌고, 길을 눌러 굽이·무리를 바꿈 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-paint aria-pressed="false" title="땅 칠하기 — 땅 종류를 칠해 PNG로 내보내기 (웹에서만)">칠</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
   <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797918543" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797918543" alt="전체 지도 — 땅속" draggable="false" hidden>
     <div class="wm-list" hidden><div class="wm-lh"><b>바뀐 것</b><span>게임 id · 원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
       <div class="wm-lf"><button type="button" class="wm-b" data-copy>복사</button><button type="button" class="wm-b" data-clear>모두 지우기</button></div></div>
@@ -1630,6 +1639,8 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     g.innerHTML = out.join('');
   }
   function bossDraw() {  // draw()가 부름: 배율·층이 바뀌었거나 바뀐 게 있으면 다시 그리고, 이동은 묶음 transform만
+    if (!edReady) return;  // 편집 코드가 다 만들어지기 전에 지도가 먼저 부르면 건너뜀 (끝의 draw()가 그림)
+    paintPos();
     if (dirty || Math.abs(k - kR) > 1e-9 || lR !== img.dataset.l) render();
     g.setAttribute('transform', `translate(${Math.round(x)} ${Math.round(y)}) scale(${k})`);
   }
@@ -1725,6 +1736,8 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
       a.push(['상자·쉼터', k2 + ':' + j, `road ${k2}: ${tag} at ${ed.spots[k2][j].toFixed(2)}`, nm(r[0]) + ' → ' + nm(r[1]) + ': ' + kd[1] + (same.length > 1 ? ' ' + no : '') + ' ' + Math.round(ed.spots[k2][j] * 100) + '%',
         () => { delete ed.spots[k2][j]; if (!Object.keys(ed.spots[k2]).length) delete ed.spots[k2]; }, null, r[8], k2]);
     }));
+    try { const n = paintCells(); if (n) { const nm2 = `land_paint_${today()}.png`, ks = new Set(); grid.forEach(v => v && ks.add(LANDK[v - 1][1]));
+      a.push(['땅 칠', 'paint', `${nm2} — ${n * CELL * CELL} px`, `${n}칸 (${[...ks].join('·')}) — [칠 내보내기]로 PNG`, () => { if (confirm('칠한 것을 모두 지울까요?')) { strokes = []; savePaint(); paintRender(); palSync(); } }, null, false, null]); } } catch (er) {}
     return a;
   };
   function list() {
@@ -1751,19 +1764,101 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const leg = sec.querySelector('.wm-leg');
   sec.querySelector('[data-edit]').addEventListener('click', e => {
     on = !on; e.currentTarget.setAttribute('aria-pressed', String(on)); view.classList.toggle('editing', on); leg.hidden = !on;
+    if (on && paintOn) setPaint(false);
     if (!on) pickRoad(''); else redraw();
   });
   lb.addEventListener('click', () => { box.hidden = !box.hidden; lb.setAttribute('aria-pressed', String(!box.hidden)); });
   box.querySelector('[data-clear]').addEventListener('click', () => { if (!confirm('바뀐 것을 모두 지울까요?')) return; ed = { pts: {}, bends: {}, packs: {}, spots: {} }; save(); list(); if (sel) pickRoad(sel); else redraw(); });
   box.querySelector('[data-copy]').addEventListener('click', async ev => {
     const a = items(), b = ev.currentTarget, out = [];
-    ['점', '길 굽이', '무리', '상자·쉼터'].forEach(t => { const xs = a.filter(it => it[0] === t); if (xs.length) out.push('[' + t + ']', ...xs.map(it => it[2])); });
+    ['점', '길 굽이', '무리', '상자·쉼터', '땅 칠'].forEach(t => { const xs = a.filter(it => it[0] === t); if (xs.length) out.push('[' + t + ']', ...xs.map(it => it[2])); });
     const t = out.join('\n');
     try { await navigator.clipboard.writeText(t); } catch (er) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
     b.textContent = '복사됨 ✓'; setTimeout(() => b.textContent = '복사', 1200);
   });
   [box, rp, leg].forEach(el => ['pointerdown', 'wheel', 'dblclick'].forEach(t => el.addEventListener(t, e => e.stopPropagation())));
   list();
+  // ---- 땅 칠하기 (12/22): 땅 그림(world_land.png 3200×1800)의 땅 칸(10px = 그림 도구 1칸) 위에 칠 · localStorage · 내보내기 = 같은 크기 PNG 마스크 (칠 안 한 곳 투명)
+  const LANDK = [['forest', '숲', '#3e6a38'], ['forest2', '짙은 숲', '#2a4e2e'], ['grass', '풀밭', '#7a9a48'], ['grass2', '짙은 풀밭', '#6a8a40'], ['savanna', '마른풀', '#a8a050'], ['hill', '언덕', '#8a8a60'],
+    ['sand', '모래', '#d8c080'], ['desert', '사막', '#c8a060'], ['bad', '황무지', '#a85a38'], ['snow', '눈', '#e8eef2'], ['mount', '바위산', '#7a7068'], ['ash', '잿빛 땅', '#4a3e48'], ['volcano', '화산', '#6a2a22'], ['sea', '바다·물', '#2a5a80']];  // tools/pixel_world_map.gd 팔레트 P (땅 종류 = biome)
+  const GW = 320, GH = 180, CELL = 10, PKEY = 'devMapPaint', SIZES = [0.5, 1.5, 3.5];
+  let strokes = []; try { strokes = JSON.parse(localStorage.getItem(PKEY) || '[]') || []; } catch (er) {}
+  const savePaint = () => { try { localStorage.setItem(PKEY, JSON.stringify(strokes)); } catch (er) {} };
+  const grid = new Uint8Array(GW * GH);  // 0 = 칠 없음 · n = LANDK[n-1]
+  const pc = document.createElement('canvas'); pc.width = GW; pc.height = GH; pc.className = 'wm-pc'; view.insertBefore(pc, svg);
+  const pctx = pc.getContext('2d'), pimg = pctx.createImageData(GW, GH);
+  const RGB = LANDK.map(q => [1, 3, 5].map(i => parseInt(q[2].substr(i, 2), 16)));
+  const dab = (cx, cy, s, v) => { const r = SIZES[s], ri = Math.ceil(r); for (let yy = -ri; yy <= ri; yy++) for (let xx = -ri; xx <= ri; xx++) { if (xx * xx + yy * yy > r * r) continue; const X = cx + xx, Y = cy + yy; if (X >= 0 && Y >= 0 && X < GW && Y < GH) grid[Y * GW + X] = v; } };
+  const seg = (x0, y0, x1, y1, s, v) => { const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1); for (let i = 0; i <= n; i++) dab(Math.round(x0 + (x1 - x0) * i / n), Math.round(y0 + (y1 - y0) * i / n), s, v); };
+  const play = st => { const p = st.p, v = st.k < 0 ? 0 : st.k + 1; if (p.length === 2) dab(p[0], p[1], st.s, v); for (let i = 2; i < p.length; i += 2) seg(p[i - 2], p[i - 1], p[i], p[i + 1], st.s, v); };
+  function paintRender() {
+    grid.fill(0); strokes.forEach(play);
+    const d = pimg.data; for (let i = 0; i < grid.length; i++) { const v = grid[i]; if (v) { const c = RGB[v - 1]; d[i * 4] = c[0]; d[i * 4 + 1] = c[1]; d[i * 4 + 2] = c[2]; d[i * 4 + 3] = 255; } else d[i * 4 + 3] = 0; }
+    pctx.putImageData(pimg, 0, 0); paintPos();
+  }
+  const paintCells = () => { let n = 0; for (let i = 0; i < grid.length; i++) if (grid[i]) n++; return n; };
+  const today = () => { const t = new Date(), z = v => String(v).padStart(2, '0'); return `${t.getFullYear()}-${z(t.getMonth() + 1)}-${z(t.getDate())}`; };
+  let paintOn = false, pk = 0, psz = 1, strong = false, cur = null, panKey = false;
+  function paintPos() {
+    pc.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px) scale(${k * CELL})`;
+    pc.hidden = img.dataset.l === 'under' || !(paintOn || strokes.length);
+    pc.style.opacity = strong ? .92 : .55;
+  }
+  // 칠 판
+  const pal = document.createElement('div'); pal.className = 'wm-pal'; pal.hidden = true;
+  pal.innerHTML = `<div class="wm-sw">${LANDK.map((q, i) => `<button type="button" data-k="${i}" title="${q[0]}"><i style="background:${q[2]}"></i>${q[1]}</button>`).join('')}<button type="button" data-k="-1" title="칠만 지움 (밑 지도는 그대로)"><i class="er"></i>지우개</button></div>
+    <div class="wm-pr"><span>굵기</span><button type="button" class="wm-b sm" data-s="0">작게</button><button type="button" class="wm-b sm" data-s="1">중간</button><button type="button" class="wm-b sm" data-s="2">크게</button><label><input type="checkbox" data-op> 진하게</label></div>
+    <div class="wm-pr"><button type="button" class="wm-b sm" data-undo title="Ctrl+Z">↶ 되돌리기</button><button type="button" class="wm-b sm" data-pclear>칠 지우기</button><button type="button" class="wm-b sm" data-pexp>칠 내보내기</button><span class="wm-pn"></span></div>
+    <p class="wm-ph">끌어서 칠 · 스페이스를 누른 채 끌기·가운데 버튼 = 지도 이동 · 땅 위 층에서만</p>`;
+  view.appendChild(pal);
+  ['pointerdown', 'wheel', 'dblclick'].forEach(t => pal.addEventListener(t, e => e.stopPropagation()));
+  const palSync = () => {
+    pal.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.k === pk)));
+    pal.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === psz)));
+    const n = paintCells(); pal.querySelector('.wm-pn').textContent = n ? n * CELL * CELL + ' px' : '';
+    pal.querySelector('[data-undo]').disabled = !strokes.length; pal.querySelector('[data-pclear]').disabled = pal.querySelector('[data-pexp]').disabled = !n;
+  };
+  pal.querySelectorAll('[data-k]').forEach(b => b.addEventListener('click', () => { pk = +b.dataset.k; palSync(); }));
+  pal.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { psz = +b.dataset.s; palSync(); }));
+  pal.querySelector('[data-op]').addEventListener('change', e => { strong = e.target.checked; paintPos(); });
+  const paintChanged = () => { savePaint(); paintRender(); palSync(); list(); };
+  const undoPaint = () => { if (strokes.length) { strokes.pop(); paintChanged(); } };
+  pal.querySelector('[data-undo]').addEventListener('click', undoPaint);
+  pal.querySelector('[data-pclear]').addEventListener('click', () => { if (confirm('칠한 것을 모두 지울까요?')) { strokes = []; paintChanged(); } });
+  pal.querySelector('[data-pexp]').addEventListener('click', () => {
+    const c2 = document.createElement('canvas'); c2.width = GW * CELL; c2.height = GH * CELL; const x2 = c2.getContext('2d');
+    for (let i = 0; i < grid.length; i++) if (grid[i]) { x2.fillStyle = LANDK[grid[i] - 1][2]; x2.fillRect((i % GW) * CELL, Math.floor(i / GW) * CELL, CELL, CELL); }
+    c2.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `land_paint_${today()}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }, 'image/png');
+  });
+  const paintBtn = sec.querySelector('[data-paint]');
+  function setPaint(v) {
+    paintOn = v; paintBtn.setAttribute('aria-pressed', String(v)); view.classList.toggle('painting', v); pal.hidden = !v;
+    if (v && on) sec.querySelector('[data-edit]').click();
+    if (!v) { panKey = false; view.classList.remove('pan-key'); }
+    palSync(); paintPos();
+  }
+  paintBtn.addEventListener('click', () => setPaint(!paintOn));
+  const cellOf = e => { const q = toImg(e); return [Math.floor(q[0] / CELL), Math.floor(q[1] / CELL)]; };
+  pc.addEventListener('pointerdown', e => {
+    if (!paintOn || panKey || e.button === 1) return;  // 가운데 버튼·스페이스 = 지도 이동 (view로 넘김)
+    if (e.button > 0) return;
+    e.stopPropagation(); e.preventDefault(); try { pc.setPointerCapture(e.pointerId); } catch (er) {}
+    const [cx, cy] = cellOf(e); cur = { k: pk, s: psz, p: [cx, cy] }; strokes.push(cur); dab(cx, cy, psz, pk < 0 ? 0 : pk + 1); paintRender();
+  });
+  pc.addEventListener('pointermove', e => {
+    if (!cur) return; const [cx, cy] = cellOf(e), p = cur.p;
+    if (cx === p[p.length - 2] && cy === p[p.length - 1]) return;
+    p.push(cx, cy); paintRender();
+  });
+  const pEnd = () => { if (!cur) return; cur = null; paintChanged(); };
+  pc.addEventListener('pointerup', pEnd); pc.addEventListener('pointercancel', pEnd);
+  addEventListener('keydown', e => {
+    if (!paintOn || e.target.closest && e.target.closest('input,select,textarea')) return;
+    if (e.code === 'Space') { e.preventDefault(); if (!panKey) { panKey = true; view.classList.add('pan-key'); } }
+    else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undoPaint(); }
+  });
+  addEventListener('keyup', e => { if (e.code === 'Space' && panKey) { panKey = false; view.classList.remove('pan-key'); } });
+  var edReady = true; paintRender(); palSync(); list();
 
   draw();
 })();</script><style>
