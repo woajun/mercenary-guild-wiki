@@ -1,0 +1,345 @@
+[
+ {
+  "group": "엘름 들판",
+  "key": "meadow_edge",
+  "name": "숲 가장자리 풀밭",
+  "where": "보스 거울 웅덩이·슬라임 웅덩이·이븐숲 / 길 16곳 (검은 실숲) / 쉼터 돛대항·물새 마을·엘름포드",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "forest_path",
+  "name": "숲길",
+  "where": "보스 늑대 고개·황금 굴 / 길 78곳 (실바렌 들녘·검은 실숲·거목 해안 외) / 쉼터 광부 쉼터·구름 쉼터·남쪽 나루 외",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "clearing",
+  "name": "숲 속 빈터",
+  "where": "길 8곳 (참나무 숲·가시 곶·검은 실숲 외) / 쉼터 타르샤",
+  "note": "새 길 점 공터(#912)"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "forest",
+  "name": "숲",
+  "where": "지도 점엔 없음 · 지형을 모를 때 기본 배경",
+  "note": "옛 수배지 길(bounty_routes)도 씀"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "goblin_thicket",
+  "name": "고블린 흔적이 있는 덤불",
+  "where": "보스 고블린 덤불",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "herb_field",
+  "name": "숲 가장자리 약초밭",
+  "where": "보스 엘더숲",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "wolf_den",
+  "name": "늑대 굴 앞",
+  "where": "보스 갈래길",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "orc_camp",
+  "name": "목책 두른 오크 야영지",
+  "where": "보스 오크 언덕·오크 주둔지",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "creek_bridge",
+  "name": "개울과 다리 밑",
+  "where": "보스 트롤 고개 / 길 21곳 (검은 실숲·누런 풀벌·마른풀 비탈 외)",
+  "note": "새 길 점 개울(#912)"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "stepping_stones",
+  "name": "징검다리 개울",
+  "where": "지도에서 길이 개울·강을 건너는 곳 4곳",
+  "note": "(설치 기다림) #940 — 배경이 아니라 길 위에 까는 개울 띠, 용병이 디딤돌을 폴짝 건넘 · 사진은 첫 시작 용병 하나"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "castle_ruins",
+  "name": "무너진 옛 성터",
+  "where": "보스 잊혀진 유적지 / 길 6곳 (가시 곶·누런 풀벌·마른풀 비탈 외)",
+  "note": "새 길 점 폐허(#912) · 잊혀진 유적지 보스"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "dry_slope",
+  "name": "마른풀 비탈",
+  "where": "길 14곳 (마른풀 비탈)",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "elder_path",
+  "name": "엘더숲 숲길",
+  "where": "참나무 숲 지역 길 21곳 (#944 설치 뒤)",
+  "note": "(검수 중) #944 — 깊은 곳 약초밭과 같은 저녁 하늘로 이어짐 · 설치되면 참나무 숲 자리를 맡음"
+ },
+ {
+  "group": "엘름 들판",
+  "key": "water_marsh",
+  "name": "물빛 습지",
+  "where": "길 19곳 (물빛 습지) / 쉼터 황무지 전초기지",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "windmill_field",
+  "name": "풍차 들",
+  "where": "길 18곳 (풍차 들)",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "yellow_steppe",
+  "name": "누런 풀벌",
+  "where": "길 7곳 (누런 풀벌)",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "wind_hill",
+  "name": "바람목 언덕",
+  "where": "길 19곳 (바람목 언덕) / 쉼터 바람목 전초기지",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "rock_coast",
+  "name": "갯바위 해안",
+  "where": "길 8곳 (갯바위 해안)",
+  "note": ""
+ },
+ {
+  "group": "엘름 들판",
+  "key": "mast_bay",
+  "name": "돛대 만",
+  "where": "길 13곳 (돛대 만)",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "keeper_vale",
+  "name": "숲지기 골짜기",
+  "where": "길 34곳 (숲지기 골짜기)",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "estuary_wood",
+  "name": "강어귀 숲",
+  "where": "길 20곳 (강어귀 숲) / 쉼터 강어귀 나루",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "thorn_cape",
+  "name": "가시 곶",
+  "where": "길 9곳 (가시 곶)",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "dark_forest",
+  "name": "어두운 숲",
+  "where": "지도 점엔 없음 · 옛 출전 띠 '어두운 숲' 바탕",
+  "note": "옛 수배지 길(bounty_routes)도 씀"
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "webbed_forest",
+  "name": "거미줄 덮인 어두운 숲",
+  "where": "보스 거미줄 숲",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "black_web_1",
+  "name": "검은 실숲 1",
+  "where": "길 1곳 (검은 실숲)",
+  "note": "보스에 가까울수록 1 → 4로 깊어짐"
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "black_web_2",
+  "name": "검은 실숲 2",
+  "where": "길 1곳 (검은 실숲)",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "black_web_3",
+  "name": "검은 실숲 3",
+  "where": "길 1곳 (검은 실숲)",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "black_web_4",
+  "name": "검은 실숲 4",
+  "where": "길 1곳 (검은 실숲)",
+  "note": "보스 바로 앞"
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "lightless_wood",
+  "name": "빛이 들지 않는 숲",
+  "where": "보스 깊은 숲 둥지",
+  "note": "거미 여왕 방 — 어둠이 덮어 거의 검게 보임"
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "night_forest",
+  "name": "밤의 숲",
+  "where": "보스 달빛 웅덩이·안개 늪",
+  "note": ""
+ },
+ {
+  "group": "가시나무 숲",
+  "key": "ancient_grove",
+  "name": "이끼 낀 고목 공터",
+  "where": "보스 고목 성소",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "rocky_hill",
+  "name": "바위 언덕",
+  "where": "보스 오우거 숲",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "boulder_valley",
+  "name": "거대한 바위 골짜기",
+  "where": "보스 고개 지킴이 / 길 40곳",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "cliff",
+  "name": "바위 절벽",
+  "where": "보스 와이번 둥지 / 길 2곳 (빙룡 눈벌)",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "mountain_path",
+  "name": "산길",
+  "where": "길 9곳 (검은 늪·거목 해안) / 쉼터 브론하임",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "ridge_nest",
+  "name": "능선 위 둥지",
+  "where": "보스 그리폰 바위 / 길 11곳",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "crystal_vale",
+  "name": "수정 골",
+  "where": "길 21곳 (수정 골)",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "high_ridge",
+  "name": "높은 등성이",
+  "where": "길 13곳 (높은 등성이)",
+  "note": ""
+ },
+ {
+  "group": "산·눈",
+  "key": "snow_road",
+  "name": "설산 눈길",
+  "where": "보스 서리 거인의 눈길 / 길 17곳 (설원) / 쉼터 설원 전초기지",
+  "note": ""
+ },
+ {
+  "group": "사막·황무지",
+  "key": "red_waste",
+  "name": "붉은 황무지",
+  "where": "길 15곳 (붉은 황무지)",
+  "note": ""
+ },
+ {
+  "group": "사막·황무지",
+  "key": "burnt_forest",
+  "name": "불탄 숲",
+  "where": "쉼터 모르가스",
+  "note": ""
+ },
+ {
+  "group": "사막·황무지",
+  "key": "scorched_forest",
+  "name": "불에 그을린 숲",
+  "where": "지금 지도에선 안 씀",
+  "note": "지금 지도에선 안 씀"
+ },
+ {
+  "group": "사막·황무지",
+  "key": "ash_ruins",
+  "name": "재가 날리는 폐허",
+  "where": "길 47곳 (잿빛 둥지 골짜기·가라앉은 벌·검은 늪)",
+  "note": ""
+ },
+ {
+  "group": "사막·황무지",
+  "key": "lava_cave_front",
+  "name": "용암이 비치는 동굴 앞",
+  "where": "보스 잿빛 둥지",
+  "note": ""
+ },
+ {
+  "group": "늪",
+  "key": "swamp_ruins",
+  "name": "늪지 폐허",
+  "where": "보스 가라앉은 유적·바실리스크 못·히드라 늪 / 길 15곳 (안개 습지·검은 늪·거목 해안)",
+  "note": ""
+ },
+ {
+  "group": "땅속·동굴",
+  "key": "cave_entrance",
+  "name": "동굴 입구",
+  "where": "길 3곳 (갯바위 해안·높은 등성이·붉은 황무지)",
+  "note": "새 길 점 굴(#912)"
+ },
+ {
+  "group": "땅속·동굴",
+  "key": "cave_inside",
+  "name": "어두운 동굴 안",
+  "where": "던전 고블린 굴 · 보스 외눈 동굴 / 땅속 길 63곳 (높은 등성이·수정 골·숲지기 골짜기 외)",
+  "note": "던전 고블린 굴 층 배경(낮은 천장·어둠은 던전에서만)"
+ },
+ {
+  "group": "땅속·동굴",
+  "key": "crystal_cave",
+  "name": "수정 동굴 안",
+  "where": "던전 수정 동굴",
+  "note": "던전 수정 동굴 층 배경(어둠·푸른빛은 던전에서만)"
+ },
+ {
+  "group": "보관",
+  "key": "oak_wood",
+  "name": "참나무 숲",
+  "where": "(지금) 참나무 숲 지역 길 21곳",
+  "note": "엘프 대륙용 보관 — 지금(v0.1.401)은 참나무 숲 지역 길 배경, #944가 설치되면 엘더숲 숲길로 바뀌고 이 그림은 서쪽 엘프 대륙용"
+ }
+]
