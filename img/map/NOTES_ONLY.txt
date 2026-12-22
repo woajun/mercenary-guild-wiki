@@ -1,0 +1,2 @@
+노트에만: claude/royal-river 3aea66bf (#996 강 다시 그림, 사용자 "노트에만 적용")
+이 파일이 있으면 build_dev_page.py가 land.png를 게임 map/world_land.png로 덮지 않음 — 게임에 합쳐지면 지울 것
