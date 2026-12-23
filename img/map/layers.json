@@ -1563,8 +1563,8 @@
 {
 "id":"kobold_king",
 "kind":"boss",
-"x":360.0,
-"y":150.0,
+"x":883.0,
+"y":289.0,
 "name":"코볼트 왕의 굴",
 "sprite":"boss_kobold_king",
 "group":"boss",
