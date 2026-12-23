@@ -826,8 +826,8 @@
 {
 "id":"forked_path",
 "kind":"boss",
-"x":620.0,
-"y":450.0,
+"x":698.0,
+"y":458.0,
 "name":"갈래길",
 "sprite":"boss_forked_path",
 "group":"boss",
