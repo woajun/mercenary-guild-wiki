@@ -1,0 +1,330 @@
+{
+"_": "보스 점에 마우스를 올리면 뜨는 모습 (12/23) — 게임 Unit.setup_monster 그림을 찍음. ready 0 = 게임에 아직 없는 보스 (pic = 빌린 그림의 그림자), pic 없음 = 아직 안 정함",
+"bosses": {
+"even_wood": {
+"ready": 1,
+"pic": "horn_rabbit",
+"w": 102,
+"h": 84,
+"boss": "거대 뿔토끼"
+},
+"slime_pool": {
+"ready": 1,
+"pic": "slime",
+"w": 180,
+"h": 132,
+"boss": "우두머리 슬라임"
+},
+"goblin_bush": {
+"ready": 1,
+"pic": "goblin",
+"w": 138,
+"h": 120,
+"boss": "우두머리 고블린"
+},
+"elder_wood": {
+"ready": 1,
+"pic": "big_slime",
+"w": 113,
+"h": 83,
+"boss": "큰 슬라임"
+},
+"mirror_pool": {
+"ready": 1,
+"pic": "doppel_slime",
+"w": 108,
+"h": 79,
+"boss": "도플갱어 슬라임"
+},
+"slime_den": {
+"ready": 1,
+"pic": "king_slime",
+"w": 132,
+"h": 124,
+"boss": "킹 슬라임"
+},
+"vine_queen": {
+"ready": 0,
+"pic": "thorn_vine",
+"w": 132,
+"h": 72
+},
+"forked_path": {
+"ready": 1,
+"pic": "forest_wolf",
+"w": 150,
+"h": 90,
+"boss": "우두머리 숲 늑대"
+},
+"orc_hill": {
+"ready": 1,
+"pic": "orc",
+"w": 95,
+"h": 120,
+"boss": "우두머리 오크"
+},
+"wolf_pass": {
+"ready": 1,
+"pic": "wolf_rider",
+"w": 120,
+"h": 102,
+"boss": "늑대 탄 고블린"
+},
+"orc_camp": {
+"ready": 1,
+"pic": "orc_chief",
+"w": 82,
+"h": 85,
+"boss": "오크 족장"
+},
+"gold_den": {
+"ready": 1,
+"pic": "gold_goblin",
+"w": 90,
+"h": 112,
+"boss": "황금 고블린"
+},
+"bat_lord": {
+"ready": 0,
+"pic": "cave_bat",
+"w": 120,
+"h": 72
+},
+"web_wood": {
+"ready": 1,
+"pic": "giant_spider",
+"w": 192,
+"h": 108,
+"boss": "거대 거미"
+},
+"queen_nest": {
+"ready": 1,
+"pic": "spider_queen",
+"w": 141,
+"h": 84,
+"boss": "거미 여왕"
+},
+"moss_giant": {
+"ready": 0,
+"pic": "moss_statue",
+"w": 78,
+"h": 126
+},
+"troll_bridge": {
+"ready": 1,
+"pic": "troll",
+"w": 76,
+"h": 86,
+"boss": "숲 트롤"
+},
+"eagle_nest": {
+"ready": 0,
+"pic": "rock_eagle",
+"w": 105,
+"h": 110
+},
+"cyclops_cave": {
+"ready": 1,
+"pic": "cyclops",
+"w": 126,
+"h": 150,
+"boss": "동굴의 사이클롭스"
+},
+"venom_nest": {
+"ready": 0,
+"pic": "venom_spider",
+"w": 132,
+"h": 72
+},
+"ogre_wood": {
+"ready": 1,
+"pic": "ogre",
+"w": 93,
+"h": 105,
+"boss": "오우거"
+},
+"twin_pass": {
+"ready": 1,
+"pic": "twin_ogre",
+"w": 94,
+"h": 120,
+"boss": "트윈헤드 오우거"
+},
+"wyvern_cliff": {
+"ready": 1,
+"pic": "wyvern",
+"w": 152,
+"h": 122,
+"boss": "와이번"
+},
+"waste_nest": {
+"ready": 1,
+"pic": "orc_warlord",
+"w": 110,
+"h": 118,
+"boss": "오크 전쟁 족장"
+},
+"old_castle": {
+"ready": 1,
+"pic": "orc_black_knight",
+"w": 80,
+"h": 96,
+"boss": "오크 흑기사"
+},
+"griffon_rock": {
+"ready": 1,
+"pic": "griffon",
+"w": 126,
+"h": 138,
+"boss": "그리폰"
+},
+"frost_giant": {
+"ready": 1,
+"pic": "frost_giant",
+"w": 69,
+"h": 88,
+"boss": "서리 거인"
+},
+"frost_dragon": {
+"ready": 0,
+"pic": "green_dragon",
+"w": 116,
+"h": 84
+},
+"old_shrine": {
+"ready": 1,
+"pic": "ancient_ent",
+"w": 70,
+"h": 93,
+"boss": "고대 엔트"
+},
+"mist_marsh": {
+"ready": 1,
+"pic": "werewolf",
+"w": 86,
+"h": 128,
+"boss": "늑대인간 우두머리"
+},
+"elf_d": {
+"ready": 0
+},
+"elf_c": {
+"ready": 0
+},
+"shadow_wolf": {
+"ready": 0,
+"pic": "shadow_wolf",
+"w": 162,
+"h": 90
+},
+"basilisk_pond": {
+"ready": 1,
+"pic": "basilisk",
+"w": 189,
+"h": 78,
+"boss": "바실리스크"
+},
+"hydra_marsh": {
+"ready": 1,
+"pic": "swamp_hydra",
+"w": 188,
+"h": 130,
+"boss": "늪 히드라"
+},
+"sunken_ruin": {
+"ready": 1,
+"pic": "ancient_golem",
+"w": 125,
+"h": 94,
+"boss": "고대 골렘"
+},
+"ash_nest": {
+"ready": 1,
+"pic": "green_dragon",
+"w": 116,
+"h": 84,
+"boss": "레드 드래곤"
+},
+"kobold_king": {
+"ready": 1,
+"pic": "kobold_king",
+"w": 144,
+"h": 141,
+"boss": "코볼트 왕"
+},
+"sand_e": {
+"ready": 0
+},
+"sand_e2": {
+"ready": 0
+},
+"sand_d": {
+"ready": 0
+},
+"manticore": {
+"ready": 0,
+"pic": "werewolf",
+"w": 86,
+"h": 128
+},
+"sandworm": {
+"ready": 0,
+"pic": "basilisk",
+"w": 189,
+"h": 78
+},
+"salamander": {
+"ready": 0,
+"pic": "fire_salamander",
+"w": 180,
+"h": 54
+},
+"phoenix": {
+"ready": 0,
+"pic": "wyvern",
+"w": 152,
+"h": 122
+},
+"kraken": {
+"ready": 0,
+"pic": "swamp_hydra",
+"w": 188,
+"h": 130
+},
+"isle_b": {
+"ready": 0
+},
+"harpy_queen": {
+"ready": 0,
+"pic": "griffon",
+"w": 126,
+"h": 138
+},
+"u_mine": {
+"ready": 0
+},
+"u_shaft": {
+"ready": 0
+},
+"u_deep": {
+"ready": 0
+},
+"minotaur": {
+"ready": 1,
+"pic": "minotaur",
+"w": 105,
+"h": 140,
+"boss": "미노타우로스"
+},
+"lich": {
+"ready": 1,
+"pic": "lich",
+"w": 86,
+"h": 172,
+"boss": "리치"
+},
+"bagrak": {
+"ready": 0
+}
+}
+}
