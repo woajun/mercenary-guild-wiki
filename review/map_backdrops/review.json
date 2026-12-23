@@ -37,6 +37,7 @@
   "됨: 꽂개 scenes/tools/plugs/backdrop.gd (claude/web-viewer-1008d4 bafec7f9) — 지형 이름 하나를 게임 Terrain.draw로, 세로 화면 그대로(땅 250, 전투 띠 300) 흘림 · artJson {terr}로 바꿈 · 용병 없음",
   "됨: 표 tools/backdrop_table.gd → wiki-site/img/map/backdrops.json — 엘름 지역마다 지역 점들의 WorldNet.terr_of(게임이 걸을 때 쓰는 함수 그대로), 가장 많은 배경 · 표지 자리(그 배경 점 가운데 한가운데) · 다른 배경 수",
   "됨: 노트 tools/dev_map_backdrop.py + build_dev_page.py 훅 한 줄 (main f377f39f) — main에서 다시 뽑은 뒤 820×1000에서 버튼·표지 18곳·판·[다음]·칩·땅속 숨김 확인",
+  "고침: 표지 자리 — 물 위거나 지역 이름표(layers.json)에서 90px보다 먼 표지는 이름표 자리의 가장 가까운 땅(land.png)으로: 돛대 만(돛대항 옆 물가) · 검은 실숲(검은 숲 안) · 가시 곶(바다 → 가시나무 숲 해안) · 높은 등성이. 배경은 안 바꿈",
   "그 밖에 눈에 띈 것(바꾸지 않음): 숲 장면(숲 가장자리 풀밭·숲 속 빈터·숲길)이 풀벌·해안 지역 길 점에도 1~3곳씩 섞임 · 붉은 황무지 17곳 중 오크 전쟁 야영지 4·무너진 옛 성터 1 등",
   "아직: 다른 대륙 · 고정 소품(절벽·풍차 등)은 처음에만 보이고 오래 두면 화면 밖으로 지나감(게임도 그 구간 들어갈 때만) · 게임 배경은 안 고침",
   "그림 칸은 로컬 전용(wiki-site/tools/art_viewer, 깃에 안 올림) — 없으면 mercenary-proto 브랜치에서 tools/export_art_viewer.py <wiki-site> 한 번"
