@@ -2635,101 +2635,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 
   draw();
 })();</script><style>
-.ml-bar { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 4px 0; font-size: 13px; }
-.ml-bar button { font: inherit; font-size: 13px; padding: 2px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
-.ml-bar button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-.ml-bar button:disabled { opacity: .5; cursor: default; }
-.ml-bar select, .ml-bar input[type=range] { font: inherit; font-size: 12px; }
-.ml-st { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-.wm-view iframe.ml-fr { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }  /* 페이지 dark ↔ 칸 normal이 다르면 Chrome이 흰 바탕을 깖 */
-.wm-view.ml-painting { cursor: crosshair; }
-.ml-ring { position: absolute; border: 1px solid #fff; border-radius: 50%; pointer-events: none; box-shadow: 0 0 0 1px #000; display: none; }
-.ml-keys { display: grid; gap: 6px; margin-top: 6px; } .ml-keys[hidden] { display: none; }
-.ml-keys details { border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
-.ml-keys summary { cursor: pointer; padding: 4px 8px; font-weight: 700; font-size: 14px; }
-</style><script>(function(){  // 그림 칸 공통 (#1021·#1023): JSON 키 → 막대·색·켬끔 · 그림 칸 준비 알림 나눠 주기
-if(window.artKit) return;
-var ready=[];window.artViewerReady=function(w){ready.forEach(function(f){f(w)})};
-function clone(o){return JSON.parse(JSON.stringify(o))}
-function isCol(v){return typeof v==='string'&&/^#[0-9a-fA-F]{6}$/.test(v)}
-function get(o,p){for(var i=0;i<p.length;i++)o=o[p[i]];return o}
-function set(o,p,v){for(var i=0;i<p.length-1;i++)o=o[p[i]];o[p[p.length-1]]=v}
-function range(v){var a=Math.abs(v),w=Number.isInteger(v)?Math.max(8,Math.ceil(a)):Math.max(2,a*1.5);if(!Number.isInteger(v)&&a<1)w=Math.max(a*1.5,0.05);
- var st=Number.isInteger(v)?1:(a<0.1?0.001:(a<1?0.01:0.1));return{min:Number.isInteger(v)?v-w:+Math.max(a<1?0:-1e9,v-w).toFixed(3),max:Number.isInteger(v)?v+w:+(v+w).toFixed(3),step:st}}
-// box에 막대들 · def = 기본값 · cur = 지금 값(고쳐 씀) · send() = 바뀔 때
-function build(box,def,cur,send){box.innerHTML='';
- function row(p,v,el){var d=document.createElement('div');d.className='ae-row';var name=p.slice(1).map(function(k){return typeof k==='number'?'['+k+']':k}).join('.').replace(/\.\[/g,'[')||p[0];
-  var lb=document.createElement('label');lb.textContent=name;lb.title=p.join('.');d.appendChild(lb);var dv=get(def,p);
-  function mark(){d.classList.toggle('ch',JSON.stringify(get(cur,p))!==JSON.stringify(dv))}
-  if(typeof v==='number'){var r=range(dv),rg=document.createElement('input'),nb=document.createElement('input');
-   rg.type='range';rg.min=r.min;rg.max=r.max;rg.step=r.step;rg.value=v;nb.type='number';nb.step=r.step;nb.value=v;
-   rg.oninput=function(){nb.value=rg.value;set(cur,p,+rg.value);mark();send()};nb.oninput=function(){if(nb.value==='')return;rg.value=nb.value;set(cur,p,+nb.value);mark();send()};
-   d.appendChild(rg);d.appendChild(nb)}
-  else if(isCol(v)){var c=document.createElement('input'),t=document.createElement('code');c.type='color';c.value=v;t.textContent=v;
-   c.oninput=function(){t.textContent=c.value;set(cur,p,c.value);mark();send()};d.appendChild(c);d.appendChild(t)}
-  else if(typeof v==='boolean'){var b=document.createElement('input');b.type='checkbox';b.checked=v;b.onchange=function(){set(cur,p,b.checked);mark();send()};d.appendChild(b);d.appendChild(document.createElement('span'))}
-  else{var s=document.createElement('code');s.textContent=JSON.stringify(v);d.appendChild(s);d.appendChild(document.createElement('span'))}
-  mark();el.appendChild(d)}
- function walk(p,v,el){if(v!==null&&typeof v==='object'){for(var k in v)walk(p.concat(Array.isArray(v)?+k:k),v[k],el)}else row(p,v,el)}
- for(var k in cur){var v=cur[k],el;
-  if(v!==null&&typeof v==='object'){el=document.createElement('details');el.open=Object.keys(cur).length<=4;var sm=document.createElement('summary');sm.textContent=k;el.appendChild(sm)}
-  else el=document.createElement('div');walk([k],v,el);box.appendChild(el)}}
-function copy(btn,obj){var t=JSON.stringify(obj,null,1);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){var o=btn.textContent;btn.textContent='복사됨';setTimeout(function(){btn.textContent=o},1200)},function(){prompt('JSON',t)})}
-function have(src,yes,no){fetch(src.replace('index.html','index.pck'),{method:'HEAD'}).then(function(r){if(!r.ok)throw 0;yes&&yes()}).catch(function(){no&&no()})}
-window.artKit={clone:clone,build:build,copy:copy,have:have,onReady:function(f){ready.push(f)}};
-})();</script><script>(function(){
-var sec=document.getElementById('t-전체 지도'); if(!sec||!window.artKit) return; var K=window.artKit;
-var view=sec.querySelector('.wm-view'), bar=document.createElement('div'); bar.className='ml-bar';
-bar.innerHTML='<button type="button" class="ml-on" aria-pressed="false" title="게임 땅 그림 코드가 브라우저에서 직접 그림 (#1023, 이 맥에서만)">실시간 땅</button>'
- +'<button type="button" class="ml-paint" aria-pressed="false" disabled title="붓으로 땅 종류를 칠함 — 그 둘레만 다시 그림 (스페이스 누른 채 끌면 이동)">칠</button>'
- +'<select class="ml-b" disabled><option value="grass">풀</option><option value="grass2">짙은 풀</option><option value="savanna">마른 풀</option><option value="forest">숲</option><option value="forest2">깊은 숲</option><option value="sand">모래</option><option value="desert">사막</option><option value="bad">붉은 황무지</option><option value="hill">언덕</option><option value="mount">산</option><option value="snow">눈</option><option value="snow_d">눈 언덕</option><option value="ash">잿빛 땅</option><option value="volcano">화산</option><option value="sea">바다</option></select><label class="ml-st">붓 <input class="ml-r" type="range" min="4" max="80" value="16" disabled></label>'
- +'<button type="button" class="ml-knob" aria-pressed="false" disabled>막대</button><button type="button" class="ml-reset" disabled>초기화</button><button type="button" class="ml-copy" disabled>복사</button>'
- +'<span class="ml-st"></span>';
-view.parentNode.insertBefore(bar,view);
-var keys=document.createElement('div');keys.className='ml-keys';keys.hidden=true;view.parentNode.insertBefore(keys,view.nextSibling);
-var on=bar.querySelector('.ml-on'),pb=bar.querySelector('.ml-paint'),bs=bar.querySelector('.ml-b'),br=bar.querySelector('.ml-r'),kb=bar.querySelector('.ml-knob'),
- rb=bar.querySelector('.ml-reset'),cb=bar.querySelector('.ml-copy'),st=bar.querySelector('.ml-st:last-child');
-var SRC='tools/art_viewer/index.html',fr=null,win=null,def=null,cur=null,ver=0,camVer=0,pver=0,cam=null,strokes=[],tLoad=0,
- ring=document.createElement('div');ring.className='ml-ring';view.appendChild(ring);
-K.have(SRC,null,function(){on.disabled=true;on.title='로컬에서만 — 그림 칸(게임 웹 판)은 이 맥의 노트 미리보기(localhost:8766)에서만';st.textContent='실시간 땅: 로컬에서만'});
-function sendCam(){if(!win||!cam)return;var vw=view.clientWidth,vh=view.clientHeight;
- win.artCam=((vw/2-cam[0])/cam[2])+','+((vh/2-cam[1])/cam[2])+','+cam[2];win.artCamVer=++camVer}
-window.wmLive=function(x,y,k){cam=[x,y,k];sendCam();showFr()};
-// 땅 위 레이어 보기에서만 (S3 #1019: 땅속·천공성·던전·옛 그림에선 숨김) = 바탕 land.png가 보일 때만
-function land(){return view.querySelector('img.wm-land:not(.wm-roads)')}
-function showFr(){var l=land();if(l&&!l.ml){l.ml=1;new MutationObserver(showFr).observe(l,{attributes:true,attributeFilter:['hidden']})}if(fr)fr.style.display=(!l||l.hidden)?'none':''}
-function setBtns(b){[pb,bs,br,kb,rb,cb].forEach(function(e){e.disabled=!b})}
-function start(){if(fr)return;tLoad=performance.now();st.textContent='불러오는 중… (엔진 약 40MB, 처음 한 번)';
- fr=document.createElement('iframe');fr.className='ml-fr';fr.title='실시간 땅';
- fr.src=SRC+'?plug='+encodeURIComponent('res://scenes/tools/plugs/world_land.gd')+'&cam=page&t='+Date.now();
- var lyr=view.querySelector('.wm-clr')||view.querySelector('.wm-ly');view.insertBefore(fr,lyr||view.querySelector('svg')||null);showFr()}
-function stop(){if(fr){fr.remove();fr=null;win=null}setBtns(false);paint(false);st.textContent=''}
-K.onReady(function(w){if(!fr||w!==fr.contentWindow)return;win=w;def=K.clone(win.artDefault||{});cur=cur||K.clone(def);
- st.textContent='첫 로드 '+((performance.now()-tLoad)/1000).toFixed(1)+'초';setBtns(true);sendCam();
- if(JSON.stringify(cur)!==JSON.stringify(def))send();if(strokes.length){win.artPaint=JSON.stringify(strokes);win.artPaintVer=++pver}
- K.build(keys,def,cur,send)});
-function send(){if(!win)return;win.artJson=JSON.stringify(cur);win.artVer=++ver}
-setInterval(function(){if(!win||!win.artStats)return;var a=String(win.artStats).split(',');
- st.textContent='조각 '+a[0]+'개 그림 · 마지막 조각 '+a[1]+'ms · 남은 '+a[2]+(cam&&cam[2]<0.5?' · 50%보다 멀면 안 그림 (land.png)':'')},500);
-on.onclick=function(){var b=on.getAttribute('aria-pressed')!=='true';on.setAttribute('aria-pressed',b);b?start():stop()};
-kb.onclick=function(){var b=kb.getAttribute('aria-pressed')!=='true';kb.setAttribute('aria-pressed',b);keys.hidden=!b};
-rb.onclick=function(){if(!def)return;cur=K.clone(def);K.build(keys,def,cur,send);send()};
-cb.onclick=function(){if(cur)K.copy(cb,{knobs:cur,strokes:strokes})};
-// [칠]: 지도 위를 누르고 끌면 붓 획 (그림 px) — 페이지 이동은 스페이스 누른 채
-var painting=false,down=false,last=null,space=false;
-addEventListener('keydown',function(e){if(e.code==='Space')space=true});addEventListener('keyup',function(e){if(e.code==='Space')space=false});
-function paint(b){painting=b;pb.setAttribute('aria-pressed',b);view.classList.toggle('ml-painting',b);ring.style.display='none'}
-pb.onclick=function(){paint(!painting)};
-function at(e){var r=view.getBoundingClientRect();return[(e.clientX-r.left-cam[0])/cam[2],(e.clientY-r.top-cam[1])/cam[2],e.clientX-r.left,e.clientY-r.top]}
-function dab(p){var rr=+br.value;if(last&&Math.hypot(p[0]-last[0],p[1]-last[1])<rr*0.5)return;last=p;
- var s={x:Math.round(p[0]),y:Math.round(p[1]),r:rr,b:bs.value};strokes.push([s.x,s.y,s.r,s.b]);if(win){win.artPaint=JSON.stringify(JSON.parse(win.artPaint||'[]').concat([s]));win.artPaintVer=++pver}}
-view.addEventListener('pointerdown',function(e){if(!painting||space||!cam||!win)return;e.stopPropagation();e.preventDefault();down=true;last=null;dab(at(e))},true);
-view.addEventListener('pointermove',function(e){if(!painting||!cam)return;var p=at(e),d=+br.value*cam[2]*2;
- ring.style.display='block';ring.style.width=ring.style.height=d+'px';ring.style.left=(p[2]-d/2)+'px';ring.style.top=(p[3]-d/2)+'px';
- if(down&&!space){e.stopPropagation();dab(p)}},true);
-addEventListener('pointerup',function(){down=false});
-})();</script><style>
-.mb-btn[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.mb-btn[aria-pressed="false"] { opacity: .55; text-decoration: line-through; }
 .mb-mk { position: absolute; left: 0; top: 0; pointer-events: none; }
 .mb-mk[hidden] { display: none; }
 .mb-dot { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; border: 2px solid #fff; background: #3a6ea8; box-shadow: 0 0 0 1px #000, 0 1px 3px rgba(0,0,0,.6); cursor: pointer; pointer-events: auto; padding: 0; }
@@ -2778,9 +2684,9 @@ window.artKit={clone:clone,build:build,copy:copy,have:have,onReady:function(f){r
 })();</script><script>(function(){
 var sec=document.getElementById('t-전체 지도'); if(!sec) return; var view=sec.querySelector('.wm-view'); if(!view) return; var K=window.artKit;
 var SRC='tools/art_viewer/index.html', PLUG='res://scenes/tools/plugs/backdrop.gd';
-var host=sec.querySelector('.ml-bar')||sec.querySelector('.wm-bar');
-var btn=document.createElement('button');btn.type='button';btn.className='mb-btn';btn.textContent='배경';btn.setAttribute('aria-pressed','false');
-btn.title='땅마다 용병이 걸으며 지나가는 게임 배경 (#1028, 이 맥에서만)';host.appendChild(btn);
+var after=sec.querySelector('.wm-lyr [data-ly="label"]');  // 12/23 사용자 '배경만 다른 곳에 있어서 찾기 힘들어' → 레이어 줄 [이름] 옆
+var btn=document.createElement('button');btn.type='button';btn.className='wm-b sm mb-btn';btn.textContent='배경';btn.setAttribute('aria-pressed','false');
+btn.title='땅마다 용병이 걸으며 지나가는 게임 배경 (#1028, 이 맥에서만)';if(after)after.after(btn);else sec.querySelector('.wm-bar').appendChild(btn);
 var mk=document.createElement('div');mk.className='mb-mk';mk.hidden=true;view.appendChild(mk);
 var pan=document.createElement('div');pan.className='mb-pan';pan.hidden=true;
 pan.innerHTML='<div class="mb-hd"><b class="mb-name"></b><span class="mb-land"></span><span class="sp"></span><button type="button" class="mb-x" aria-label="닫기">✕</button></div>'
