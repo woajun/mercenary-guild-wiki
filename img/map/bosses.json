@@ -121,7 +121,8 @@
 "ready": 0,
 "pic": "rock_eagle",
 "w": 105,
-"h": 110
+"h": 110,
+"boss": "바위 독수리"
 },
 "cyclops_cave": {
 "ready": 1,
@@ -134,7 +135,8 @@
 "ready": 0,
 "pic": "venom_spider",
 "w": 132,
-"h": 72
+"h": 72,
+"boss": "독거미"
 },
 "ogre_wood": {
 "ready": 1,
@@ -189,7 +191,8 @@
 "ready": 0,
 "pic": "green_dragon",
 "w": 116,
-"h": 84
+"h": 84,
+"boss": "빙룡"
 },
 "old_shrine": {
 "ready": 1,
