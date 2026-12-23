@@ -1,6 +1,6 @@
 {
  "title": "싸움 중 앞 근접 바로 뒤에 붙은 근접 발이 땅에 붙게 — 단검 든 드워프가 살짝 떠 있던 것",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/dwarf-ground · af13f2d8",
  "ask": "뒤에 붙은 근접을 띄우지 않고 앞 근접 뒤에 그리는 것으로 될까요?",
  "items": [
@@ -8,14 +8,14 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 마른풀 비탈 · 엘름포드 갈림 가는 길 (v_human) · 상태 fight · 용병: 그림(shield Lv1) 88/108 x170 idle 쿨 w_bash 1.1s / 발린(dagger Lv1) 107/107 x156 idle 쿨 w_xslash 0.6s / 두리(staff Lv1) 102/102 x122 idle 쿨 w_bolt 0.8s · 적 1/1: goblin 11/26 x185 idle · FPS 59 · 프레임 최대 116.7ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 18.1초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "97장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 17장)"
   },
   {
@@ -23,7 +23,7 @@
    "before": "ground_before.png",
    "after": "ground_after.png",
    "desc": "앞: 뒤에 붙은 드워프만 2px 위(떠 보임) / 뒤: 모두 같은 땅 줄, 뒤 근접은 앞 방패전사 뒤에 그려짐 · 드워프 7직업 가만히 = 0px(전엔 붙은 검사·암살자 −2px), 걷기 1px 흔들림은 원래대로",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "tags": [
@@ -34,5 +34,6 @@
  "view_scale": 1,
  "no": 1066,
  "desc": "원인: 드워프 그림이 아니라 줄 서기 — 싸움 중 앞 근접에 한 칸보다 가까이 붙은 근접은 겹쳐 보이지 않게 그림을 2px 위로 올렸음(pack_dy). 신고 때 발린(x156)이 방패전사(x170) 바로 뒤라 떴음 · 종족·직업과 상관없이 같은 자리면 모두 떴음 → 띄우지 않고 땅에 선 채 앞 근접 뒤에 그림",
- "rec": "적용 — 발이 모두 같은 땅 줄에 닿고, 겹치는 곳은 앞 근접이 가려 자연스러움"
+ "rec": "적용 — 발이 모두 같은 땅 줄에 닿고, 겹치는 곳은 앞 근접이 가려 자연스러움",
+ "decision": "적용 결정 (12/24) — 설치 기다림 (이번 설치에 같이) · refs/heads/claude/dwarf-ground af13f2d8"
 }
