@@ -1575,7 +1575,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
     <button type="button" class="wm-b" data-fit>맞춤</button><button type="button" class="wm-b" data-full aria-pressed="false" title="Esc로 끝">전체 화면</button><span class="wm-hint" title="휠·두 손가락 = 확대 · 끌기 = 이동 · 두 번 누름 = 확대"></span>
     <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 마을·보스 같은 점을 끌어 옮김 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-paint aria-pressed="false" title="땅 칠하기 — 땅 종류를 칠해 PNG로 내보내기 (웹에서만)">칠</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
-  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·랜드마크 그림">자리</button><button type="button" class="wm-b sm" data-ly="dungeon" aria-pressed="true" title="굴·마법 아카데미·마왕성처럼 들어가는 곳">던전</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 점">보스</button><button type="button" class="wm-b sm" data-ly="under" aria-pressed="true" title="땅속으로 내려가는 입구 표시">땅속</button><button type="button" class="wm-b sm" data-ly="clear" aria-pressed="true" title="마을·전초기지 둘레와 길가의 나무를 벤 빈터 (#1024 — 마을·길을 옮기면 따라감)">빈터</button><button type="button" class="wm-b sm" data-roads aria-pressed="true" title="포장도로·흙길 (#1002·#1018 — 선으로, 옛 그림 보기에선 roads.png)">길</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-ly="old" aria-pressed="false" title="예전처럼 게임에서 찍은 한 장(world.png)으로 보기 — 비교용">옛 그림</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-lyed aria-pressed="false" title="레이어 고치기: 끌어 옮기기 · 누르면 이름 바꾸기·지우기 · [넣기…]로 고른 것을 지도에 (브라우저에 저장 — [복사]로 보내기)">고치기</button>
+  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·건물 그림 + 길 + 나무를 벤 빈터">마을·길</button><button type="button" class="wm-b sm" data-ly="dungeon" aria-pressed="true" title="굴·마법 아카데미·마왕성처럼 들어가는 곳">던전</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 점">보스</button><button type="button" class="wm-b sm" data-ly="under" aria-pressed="true" title="땅속으로 내려가는 입구 표시">땅속</button><button type="button" class="wm-b sm" data-roads hidden aria-pressed="true" title="포장도로·흙길 (#1002·#1018 — 선으로, 옛 그림 보기에선 roads.png)">길</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-ly="old" aria-pressed="false" title="예전처럼 게임에서 찍은 한 장(world.png)으로 보기 — 비교용">옛 그림</button><span class="wm-lyl">·</span><button type="button" class="wm-b sm" data-lyed aria-pressed="false" title="레이어 고치기: 끌어 옮기기 · 누르면 이름 바꾸기·지우기 · [넣기…]로 고른 것을 지도에 (브라우저에 저장 — [복사]로 보내기)">고치기</button>
     <span class="wm-lyed" hidden><span class="wm-seg"><button type="button" class="wm-b sm" data-lyt="place" aria-pressed="true">자리</button><button type="button" class="wm-b sm" data-lyt="boss" aria-pressed="false">보스</button><button type="button" class="wm-b sm" data-lyt="label" aria-pressed="false">이름</button><button type="button" class="wm-b sm" data-lyt="road" aria-pressed="false">길</button></span><select class="wm-b sm" data-lyadd aria-label="넣기"></select><button type="button" class="wm-b sm" data-lyc title="바뀐 것만 JSON으로 복사 (layers.json에 넣을 것)">복사 <b>0</b></button><button type="button" class="wm-b sm" data-lyall title="layers.json 전체를 복사">전체 복사</button><button type="button" class="wm-b sm" data-lyx>모두 되돌리기</button></span></div>
   <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797950054" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797950054" alt="전체 지도 — 땅속" draggable="false" hidden><img data-l="sky" src="img/map/sky.png?v=1797950054" alt="전체 지도 — 천공성" draggable="false" hidden>
     <div class="wm-list" hidden><div class="wm-lh"><b>바뀐 것</b><span>게임 id · 원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
@@ -2155,6 +2155,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const lyOn = { place: true, dungeon: true, boss: true, label: true, road: true, clear: true, under: true, old: !LAY.places };
   try { Object.assign(lyOn, JSON.parse(localStorage.getItem('devMapLy') || '{}')); } catch (e) {}
   if (!LAY.places) lyOn.old = true;
+  lyOn.road = lyOn.place;  // 마을 그림·빈터·길은 단추 하나 [마을·길] (12/23 사용자 '마을그림도 같은 레이어 아닌가')
   const lyG = p => p.group === 'boss' ? 'boss' : (p.kind === 'dungeon' || p.kind === 'lair') ? 'dungeon' : 'place';  // 던전 = 굴·아카데미·마왕성처럼 들어가는 곳 (12/23 사용자 '던전 버튼과 자리를 분리')
   function layLabels() {
     if (lyOn.old) { Object.assign(LBL, LBL0); return; }
@@ -2223,7 +2224,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const lyRe = () => { try { localStorage.setItem('devMapLy', JSON.stringify(lyOn)); } catch (e) {} layLabels(); lyBuild(); try { lvRender(); } catch (e) {} lbL = null; lbK = -1; lbPos(); try { redraw(); } catch (e) {} };
     sec.querySelectorAll('[data-ly]').forEach(b => {
       b.setAttribute('aria-pressed', String(!!lyOn[b.dataset.ly])); if (!LAY.places) b.disabled = true;
-      b.addEventListener('click', () => { lyOn[b.dataset.ly] = !lyOn[b.dataset.ly]; b.setAttribute('aria-pressed', String(lyOn[b.dataset.ly])); lyRe(); });
+      b.addEventListener('click', () => { lyOn[b.dataset.ly] = !lyOn[b.dataset.ly]; if (b.dataset.ly === 'place') roadOn = lyOn.road = lyOn.place; b.setAttribute('aria-pressed', String(lyOn[b.dataset.ly])); lyRe(); });
     });
     const roadBtn = sec.querySelector('[data-roads]'); roadBtn.setAttribute('aria-pressed', String(roadOn));
     roadBtn.addEventListener('click', () => { roadOn = lyOn.road = !roadOn; try { lvRender(); } catch (e) {} try { localStorage.setItem('devMapLy', JSON.stringify(lyOn)); } catch (e) {} roadBtn.setAttribute('aria-pressed', String(roadOn)); if (roadOn && !roadImg.src) roadImg.src = 'img/map/roads.png?v=' + DGV; lbPos(); });
@@ -2272,7 +2273,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     });
     sec.querySelectorAll('[data-lyt]').forEach(b => b.addEventListener('click', () => {
       edT = b.dataset.lyt; sec.querySelectorAll('[data-lyt]').forEach(o => o.setAttribute('aria-pressed', String(o === b)));
-      if (edT !== 'label' && !lyOn[edT]) { lyOn[edT] = true; if (edT === 'road') roadOn = true; const tb = edT === 'road' ? roadBtn : sec.querySelector(`[data-ly="${edT}"]`); if (tb) tb.setAttribute('aria-pressed', 'true'); lyRe(); }
+      if (edT !== 'label' && !lyOn[edT]) { lyOn[edT] = true; if (edT !== 'boss') roadOn = lyOn.road = lyOn.place = true; const tb = sec.querySelector(`[data-ly="${edT === 'road' ? 'place' : edT}"]`); if (tb) tb.setAttribute('aria-pressed', 'true'); lyRe(); }
       closePop(); lvSel = ''; draft = null; addOpts(); edMode();
     }));
     edAdd.addEventListener('change', () => { addKey = edAdd.value; view.classList.toggle('ly-add', !!addKey); });
@@ -2466,14 +2467,14 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const CLW = Object.assign({ city: 6, village: 5, camp: 3, paved: 2, dirt: 1 }, LAY.clear || {});
     let clrC = null, clrWait = false;
     const clrShapes = () => {
-      const m = new Map(); if (!LAY.places || !lyOn.clear) return m;
+      const m = new Map(); if (!LAY.places) return m;  // 따로 단추 없음 (12/23 사용자 '빈터와 길은 같은 레이어 아닌가') — 마을 둘레·길가는 [마을·길], 던전 둘레는 [던전]을 따름
       LAY.places.forEach(p => {
-        const s = LAY.sprites[p.sprite]; if (p.layer || !s || (p.kind !== 'village' && p.kind !== 'camp' && !p.clr)) return;
+        const s = LAY.sprites[p.sprite]; if (p.layer || !s || !lyOn[lyG(p)] || (p.kind !== 'village' && p.kind !== 'camp' && !p.clr)) return;
         const q = I2(p.x, p.y), dv = clrDrag && clrDrag.id === p.id ? clrDrag.d : [0, 0];
         if (p.clr) { m.set('p:' + p.id, [{ x: Math.round(q[0]) + dv[0], y: Math.round(q[1]) + dv[1], r: p.clr, w: 2 }]); return; }  // 긴 방벽이 붙은 마을: 둘레를 따로 적음 (그림 px)
         m.set('p:' + p.id, [{ x: Math.round(q[0] - s[0] + dv[0]) + s[2] / 2, y: Math.round(q[1] - s[1] + dv[1]) + s[3] / 2, r: Math.max(s[2], s[3]) / 2 - 1, w: 2 * CLW[p.kind === 'camp' ? 'camp' : p.size === 3 ? 'city' : 'village'] }]);
       });
-      (LAY.roads || []).forEach(r => { if (r.type === 'trail') return; const t = r.type === 'dirt' ? 'dirt' : 'paved', q = r.pts.map(p => I2(p[0], p[1])); m.set('r:' + r.id, q.slice(1).map((b, i) => ({ ax: q[i][0], ay: q[i][1], bx: b[0], by: b[1], r: t === 'dirt' ? 1.4 : 2, w: 2 * CLW[t] }))); });
+      if (lyOn.road) (LAY.roads || []).forEach(r => { if (r.type === 'trail') return; const t = r.type === 'dirt' ? 'dirt' : 'paved', q = r.pts.map(p => I2(p[0], p[1])); m.set('r:' + r.id, q.slice(1).map((b, i) => ({ ax: q[i][0], ay: q[i][1], bx: b[0], by: b[1], r: t === 'dirt' ? 1.4 : 2, w: 2 * CLW[t] }))); });
       return m;
     };
     let clrDrag = null;
@@ -2607,7 +2608,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
       roadImg.hidden = !(roadOn && L === 'world' && !lay); roadImg.style.transform = wImg.style.transform;
       ly.hidden = !lay || far0; ly.style.transform = wImg.style.transform; ly.style.setProperty('--ik', (1 / k).toFixed(4));
       if (typeof lv !== 'undefined') { lv.style.display = (!lay || far0) ? 'none' : ''; lv.style.transform = wImg.style.transform; lv.style.setProperty('--ik', (1 / k).toFixed(4));
-[[clrLayer.cv, lyOn.clear], [rdLayer.cv, lyOn.road]].forEach(([c, on2]) => { const c0 = c.style.display; c.style.display = (!lay || far0 || !on2) ? 'none' : ''; c.style.transform = wImg.style.transform; if (c0 !== c.style.display) clrUp(); }); }
+[[clrLayer.cv, true], [rdLayer.cv, lyOn.road]].forEach(([c, on2]) => { const c0 = c.style.display; c.style.display = (!lay || far0 || !on2) ? 'none' : ''; c.style.transform = wImg.style.transform; if (c0 !== c.style.display) clrUp(); }); }
       svg.style.visibility = far0 ? 'hidden' : '';
       if (!L) return;
       if (L !== lbL) { lbL = L; lbK = -1; lbBuild(L); }
