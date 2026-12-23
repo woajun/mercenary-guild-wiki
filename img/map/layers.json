@@ -1296,8 +1296,8 @@
 {
 "id":"academy",
 "kind":"lair",
-"x":350.0,
-"y":760.0,
+"x":1061.5,
+"y":532.0,
 "name":"마법 아카데미",
 "sprite":"bld_academy",
 "art":"academy",
@@ -1308,7 +1308,8 @@
 "d8ccb8",
 9,
 "lair"
-]
+],
+"clr":15
 },
 {
 "id":"old_shrine",
