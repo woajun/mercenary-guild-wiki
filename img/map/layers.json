@@ -1034,6 +1034,21 @@
 ]
 },
 {
+"id":"mine_gate",
+"kind":"dungeon",
+"x":752.5,
+"y":282.0,
+"name":"광산 입구",
+"sprite":"gate",
+"lab":[
+0.0,
+5.0,
+"e8d8b8",
+8,
+"dungeon"
+]
+},
+{
 "id":"crystal_cave",
 "kind":"dungeon",
 "x":712.0,
