@@ -1476,7 +1476,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-view img { position: absolute; left: 0; top: 0; transform-origin: 0 0; image-rendering: pixelated; max-width: none; pointer-events: none; }
 .wm-view img[hidden] { display: none; }
 .wm-ly { position: absolute; left: 0; top: 0; width: 3200px; height: 1800px; transform-origin: 0 0; pointer-events: none; } .wm-ly[hidden] { display: none; }
-.wm-ly img { transform: none; } .wm-ly img.bdot { transform: scale(var(--ik, 1)); transform-origin: 50% 50%; } .wm-view svg g.rtk.q { opacity: 0; cursor: pointer; } .wm-view svg g.rtk.q:hover { opacity: 1; } .wm-view.bossed svg g.rtk { display: none; } .wm-view.bossed .wm-ly img.bdot { transform: scale(calc(var(--ik, 1) * 1.35)); outline: none; } .wm-view.bossed .wm-ly img.bdot:hover { outline: 1px solid #ffd84d; border-radius: 50%; }
+.wm-ly img { transform: none; } .wm-ly img.bdot { transform: scale(var(--ik, 1)); transform-origin: 50% 50%; } .wm-view svg g.lk.q { opacity: 0; cursor: pointer; } .wm-view svg g.lk.q:hover { opacity: 1; } .wm-view.bossed svg g.rtk { display: none; } .wm-view.bossed .wm-ly img.bdot { transform: scale(calc(var(--ik, 1) * 1.35)); outline: none; } .wm-view.bossed .wm-ly img.bdot:hover { outline: 1px solid #ffd84d; border-radius: 50%; }
 .wm-ly.ed-place img.place, .wm-ly.ed-boss img.boss { pointer-events: auto; cursor: move; outline: 1px dashed rgba(255,216,77,.55); } .wm-ly.ed-place img.place:hover, .wm-ly.ed-boss img.boss:hover { outline: 1px solid #ffd84d; }
 .wm-lb.ed .l { pointer-events: auto; cursor: move; } .wm-lb.ed .l:hover { outline: 1px dashed #ffd84d; }
 .wm-px { position: absolute; left: 0; top: 0; transform-origin: 0 0; image-rendering: pixelated; pointer-events: none; }
@@ -1575,7 +1575,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     <button type="button" class="wm-b" data-z="-1" aria-label="축소">−</button><span class="wm-z">-</span><button type="button" class="wm-b" data-z="1" aria-label="확대">＋</button>
     <button type="button" class="wm-b" data-fit>맞춤</button><button type="button" class="wm-b" data-full aria-pressed="false" title="Esc로 끝">전체 화면</button><span class="wm-hint" title="휠·두 손가락 = 확대 · 끌기 = 이동 · 두 번 누름 = 확대"></span>
     <button type="button" class="wm-b" data-edit aria-pressed="false" title="켜면 마을·보스 같은 점을 끌어 옮김 (웹에서만 — 게임은 안 바뀜, 목록을 복사해 보내기)">편집</button><button type="button" class="wm-b" data-paint aria-pressed="false" title="땅 칠하기 — 땅 종류를 칠해 PNG로 내보내기 (웹에서만)">칠</button><button type="button" class="wm-b" data-list aria-pressed="false">바뀜 <b>0</b> ▾</button></div>
-  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·건물 그림 + 길 + 나무를 벤 빈터">마을·길</button><button type="button" class="wm-b sm" data-ly="dungeon" aria-pressed="true" title="굴·마법 아카데미·마왕성처럼 들어가는 곳">던전</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 점">보스</button><button type="button" class="wm-b sm" data-ly="under" aria-pressed="true" title="땅속으로 내려가는 입구 표시">땅속</button><button type="button" class="wm-b sm" data-roads hidden aria-pressed="true" title="포장도로·흙길 (#1002·#1018 — 선으로, 옛 그림 보기에선 roads.png)">길</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><button type="button" class="wm-b sm" data-lyed hidden aria-pressed="false" title="레이어 고치기: 끌어 옮기기 · 누르면 이름 바꾸기·지우기 · [넣기…]로 고른 것을 지도에 (브라우저에 저장 — [복사]로 보내기)">고치기</button>
+  <div class="wm-bar wm-lyr" role="group" aria-label="레이어"><span class="wm-lyl">레이어</span><button type="button" class="wm-b sm" data-ly="place" aria-pressed="true" title="마을·전초기지·건물·던전 그림 + 길 + 나무를 벤 빈터">마을·길</button><button type="button" class="wm-b sm" data-ly="boss" aria-pressed="true" title="보스 점·이름 + 던전 이름 — 보스나 던전에 마우스를 올리면 들어가는 표시가 뜸">보스·던전</button><button type="button" class="wm-b sm" data-ly="under" aria-pressed="true" title="땅속으로 내려가는 입구 표시">땅속</button><button type="button" class="wm-b sm" data-roads hidden aria-pressed="true" title="포장도로·흙길 (#1002·#1018 — 선으로, 옛 그림 보기에선 roads.png)">길</button><button type="button" class="wm-b sm" data-ly="label" aria-pressed="true" title="대륙·나라·땅·장소 이름">이름</button><button type="button" class="wm-b sm" data-lyed hidden aria-pressed="false" title="레이어 고치기: 끌어 옮기기 · 누르면 이름 바꾸기·지우기 · [넣기…]로 고른 것을 지도에 (브라우저에 저장 — [복사]로 보내기)">고치기</button>
     <span class="wm-lyed" hidden><span class="wm-seg"><button type="button" class="wm-b sm" data-lyt="place" aria-pressed="true">자리</button><button type="button" class="wm-b sm" data-lyt="boss" aria-pressed="false">보스</button><button type="button" class="wm-b sm" data-lyt="label" aria-pressed="false">이름</button><button type="button" class="wm-b sm" data-lyt="road" aria-pressed="false">길</button></span><select class="wm-b sm" data-lyadd aria-label="넣기"></select><button type="button" class="wm-b sm" data-lyc title="바뀐 것만 JSON으로 복사 (layers.json에 넣을 것)">복사 <b>0</b></button><button type="button" class="wm-b sm" data-lyall title="layers.json 전체를 복사">전체 복사</button><button type="button" class="wm-b sm" data-lyx>모두 되돌리기</button></span></div>
   <div class="wm-view"><img data-l="world" src="img/map/world.png?v=1797950054" alt="전체 지도 — 땅 위" draggable="false"><img data-l="under" src="img/map/under.png?v=1797950054" alt="전체 지도 — 땅속" draggable="false" hidden><img data-l="sky" src="img/map/sky.png?v=1797950054" alt="전체 지도 — 천공성" draggable="false" hidden>
     <div class="wm-list" hidden><div class="wm-lh"><b>바뀐 것</b><span>게임 id · 원래 좌표 (world_net_data.gd)</span></div><div class="wm-rows"></div>
@@ -1794,9 +1794,9 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
         out.push(`<g class="lk rtk${lyOn.old ? '' : ' q'}" data-rt="${p[0]}"><circle cx="${q[0]}" cy="${q[1]}" r="${10 * s}" style="stroke-width:${2 * s}px"/><rect x="${hx}" y="${hy}" width="${w}" height="${15 * s}" rx="${3 * s}" style="stroke-width:${1 * s}px"/><text x="${hx + 5 * s}" y="${hy + 11 * s}" style="font-size:${10.5 * s}px;stroke-width:0">${t}</text><title>${esc(p[4])} — 루트 지도 보기</title></g>`);
       }
       const gate = GATES.has(p[0]), dg = p[7] && DG[p[7]];  // 입구·던전 꼬리표 (늘 누를 수 있음)
-      if ((gate || dg) && (L || lyOn.old || (dg ? lyOn.dungeon : lyOn.under))) {  // 땅 위 레이어 보기: 던전은 [던전], 땅속 입구는 [땅속]을 따름
+      if ((gate || dg) && (L || lyOn.old || (dg ? lyOn.dungeon : lyOn.under))) {  // 땅 위 레이어 보기: 던전은 [보스·던전], 땅속 입구는 [땅속]을 따름
         const t = dg ? '던전 ▸' : (L ? '⇧ 땅 위로' : '⇩ 땅속으로'), w = (t.length * 9 + 10) * s, hx = q[0] + 9 * s, hy = q[1] - 22 * s;
-        out.push(`<g class="lk${dg ? ' dgk' : ''}" data-lk="${p[0]}"><circle cx="${q[0]}" cy="${q[1]}" r="${10 * s}" style="stroke-width:${2 * s}px"/><rect x="${hx}" y="${hy}" width="${w}" height="${15 * s}" rx="${3 * s}" style="stroke-width:${1 * s}px"/><text x="${hx + 5 * s}" y="${hy + 11 * s}" style="font-size:${10.5 * s}px;stroke-width:0">${t}</text><title>${esc(p[4])} — ${dg ? '던전 층 보기' : (L ? '땅 위 층으로' : '땅속 층으로')}</title></g>`);
+        out.push(`<g class="lk${dg ? ' dgk' + (L || lyOn.old ? '' : ' q') : ''}" data-lk="${p[0]}"><circle cx="${q[0]}" cy="${q[1]}" r="${10 * s}" style="stroke-width:${2 * s}px"/><rect x="${hx}" y="${hy}" width="${w}" height="${15 * s}" rx="${3 * s}" style="stroke-width:${1 * s}px"/><text x="${hx + 5 * s}" y="${hy + 11 * s}" style="font-size:${10.5 * s}px;stroke-width:0">${t}</text><title>${esc(p[4])} — ${dg ? '던전 층 보기' : (L ? '땅 위 층으로' : '땅속 층으로')}</title></g>`);
       }
     });
     g.innerHTML = out.join('');
@@ -2155,6 +2155,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
   const lyOn = { place: true, dungeon: true, boss: true, label: true, road: true, clear: true, under: true, old: !LAY.places };
   try { Object.assign(lyOn, JSON.parse(localStorage.getItem('devMapLy') || '{}')); } catch (e) {}
   lyOn.old = !LAY.places;  // [옛 그림] 단추 없앰 (12/23 사용자) — 레이어 자료가 없을 때만 옛 그림
+  lyOn.dungeon = lyOn.boss;  // 던전 이름·테두리는 [보스·던전], 던전 그림은 [마을·길] (12/23 사용자)
   lyOn.road = lyOn.place;  // 마을 그림·빈터·길은 단추 하나 [마을·길] (12/23 사용자 '마을그림도 같은 레이어 아닌가')
   const lyG = p => p.group === 'boss' ? 'boss' : (p.kind === 'dungeon' || p.kind === 'lair') ? 'dungeon' : 'place';  // 던전 = 굴·아카데미·마왕성처럼 들어가는 곳 (12/23 사용자 '던전 버튼과 자리를 분리')
   function layLabels() {
@@ -2213,7 +2214,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const ly = document.createElement('div'); ly.className = 'wm-ly'; ly.hidden = true; roadImg.after(ly);  // 자리 그림·보스 액자 (2배 그림 px, 지도와 같이 움직임)
     const DOT = c => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="${c}" stroke="#221c16" stroke-width="2"/></svg>`), DOT_P = DOT('#c060ff');
     const lyBuild = () => {
-      ly.innerHTML = (LAY.places || []).filter(p => !p.layer && p.sprite && LAY.sprites[p.sprite] && lyOn[lyG(p)]).map(p => {
+      ly.innerHTML = (LAY.places || []).filter(p => !p.layer && p.sprite && LAY.sprites[p.sprite] && lyOn[lyG(p) === 'boss' ? 'boss' : 'place']).map(p => {
         const q = I2(p.x, p.y), m = LAY.sprites[p.sprite];
         if (lyG(p) === 'boss') return `<img src="${DOT_P}" data-id="${p.id}" class="boss bdot" title="${esc(p.name)}" style="left:${Math.round(q[0] - 7)}px;top:${Math.round(q[1] - 7)}px;width:14px;height:14px" alt="" draggable="false">`;  // 12/23 사용자: 보스 그림 대신 점 (화면에서 늘 같은 크기)
         return `<img src="img/map/sprites/${p.sprite}.png?v=${DGV}" data-id="${p.id}" class="${lyG(p) === 'dungeon' ? 'place dungeon' : lyG(p)}" style="left:${Math.round(q[0] - m[0])}px;top:${Math.round(q[1] - m[1])}px;width:${m[2]}px;height:${m[3]}px" alt="" draggable="false">`;
@@ -2224,7 +2225,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const lyRe = () => { try { localStorage.setItem('devMapLy', JSON.stringify(lyOn)); } catch (e) {} layLabels(); lyBuild(); try { lvRender(); } catch (e) {} lbL = null; lbK = -1; lbPos(); try { redraw(); } catch (e) {} };
     sec.querySelectorAll('[data-ly]').forEach(b => {
       b.setAttribute('aria-pressed', String(!!lyOn[b.dataset.ly])); if (!LAY.places) b.disabled = true;
-      b.addEventListener('click', () => { lyOn[b.dataset.ly] = !lyOn[b.dataset.ly]; if (b.dataset.ly === 'place') roadOn = lyOn.road = lyOn.place; b.setAttribute('aria-pressed', String(lyOn[b.dataset.ly])); lyRe(); });
+      b.addEventListener('click', () => { lyOn[b.dataset.ly] = !lyOn[b.dataset.ly]; if (b.dataset.ly === 'boss') lyOn.dungeon = lyOn.boss; if (b.dataset.ly === 'place') roadOn = lyOn.road = lyOn.place; b.setAttribute('aria-pressed', String(lyOn[b.dataset.ly])); lyRe(); });
     });
     const roadBtn = sec.querySelector('[data-roads]'); roadBtn.setAttribute('aria-pressed', String(roadOn));
     roadBtn.addEventListener('click', () => { roadOn = lyOn.road = !roadOn; try { lvRender(); } catch (e) {} try { localStorage.setItem('devMapLy', JSON.stringify(lyOn)); } catch (e) {} roadBtn.setAttribute('aria-pressed', String(roadOn)); if (roadOn && !roadImg.src) roadImg.src = 'img/map/roads.png?v=' + DGV; lbPos(); });
@@ -2467,9 +2468,9 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
     const CLW = Object.assign({ city: 6, village: 5, camp: 3, paved: 2, dirt: 1 }, LAY.clear || {});
     let clrC = null, clrWait = false;
     const clrShapes = () => {
-      const m = new Map(); if (!LAY.places) return m;  // 따로 단추 없음 (12/23 사용자 '빈터와 길은 같은 레이어 아닌가') — 마을 둘레·길가는 [마을·길], 던전 둘레는 [던전]을 따름
+      const m = new Map(); if (!LAY.places) return m;  // 따로 단추 없음 (12/23 사용자 '빈터와 길은 같은 레이어 아닌가') — 모두 [마을·길]을 따름
       LAY.places.forEach(p => {
-        const s = LAY.sprites[p.sprite]; if (p.layer || !s || !lyOn[lyG(p)] || (p.kind !== 'village' && p.kind !== 'camp' && !p.clr)) return;
+        const s = LAY.sprites[p.sprite]; if (p.layer || !s || !lyOn.place || (p.kind !== 'village' && p.kind !== 'camp' && !p.clr)) return;
         const q = I2(p.x, p.y), dv = clrDrag && clrDrag.id === p.id ? clrDrag.d : [0, 0];
         if (p.clr) { m.set('p:' + p.id, [{ x: Math.round(q[0]) + dv[0], y: Math.round(q[1]) + dv[1], r: p.clr, w: 2 }]); return; }  // 긴 방벽이 붙은 마을: 둘레를 따로 적음 (그림 px)
         m.set('p:' + p.id, [{ x: Math.round(q[0] - s[0] + dv[0]) + s[2] / 2, y: Math.round(q[1] - s[1] + dv[1]) + s[3] / 2, r: Math.max(s[2], s[3]) / 2 - 1, w: 2 * CLW[p.kind === 'camp' ? 'camp' : p.size === 3 ? 'city' : 'village'] }]);
