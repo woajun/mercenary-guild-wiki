@@ -38,5 +38,5 @@
  "replaced": [],
  "no": 998,
  "desc": "알릴 것: 노트 지도에서 손으로 옮긴 자리는 브라우저에만 있어 못 가져옴 · 정산은 떠난 쉼터 그대로(#974 바탕 아님) · 본거지는 엘름포드",
- "decision": "적용 결정 (12/22) — 설치 기다림 (한 번에 설치) · claude/village-looks a8c8520b (← nations-villages ← royal-river #996 ← map-land-edges #995): #996이 아직 노트에만이라 설치 때 #996을 같이 넣을지 정해야 함"
+ "decision": "적용 결정 (12/22) — 설치 기다림 (한 번에 설치) · claude/village-looks a8c8520b (← nations-villages ← royal-river #996 ← map-land-edges #995): #996이 아직 노트에만이라 설치 때 #996을 같이 넣을지 정해야 함 · 마을 모습(a8c8520b)은 다음 설치"
 }
