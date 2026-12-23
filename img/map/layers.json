@@ -696,9 +696,9 @@
 {
 "id":"even_wood",
 "kind":"boss",
-"x":697.0,
-"y":517.0,
-"name":"이븐숲",
+"x":740.5,
+"y":478.5,
+"name":"엘름포드 밭",
 "sprite":"boss_even_wood",
 "group":"boss",
 "lab":[
