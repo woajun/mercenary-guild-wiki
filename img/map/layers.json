@@ -1036,8 +1036,8 @@
 {
 "id":"crystal_cave",
 "kind":"dungeon",
-"x":700.1,
-"y":350.0,
+"x":712.0,
+"y":308.0,
 "name":"수정 동굴",
 "sprite":"gate",
 "dg":"crystal_cave",
