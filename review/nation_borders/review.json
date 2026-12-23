@@ -40,6 +40,6 @@
  "replaced": [],
  "updated": null,
  "no": 1001,
- "decision": "적용 결정 (12/22) — 설치 기다림 (지도 묶음과 한 번에) · 엘름-드워프 국경은 기슭 그대로(추천) · claude/nations-villages 36fe0f84 (커밋됨, 위 스택 d0ecc1f5까지 다시 올림) · ⚠ --load·--explore가 바탕에서도 안 끝남(저장 탓으로 보임, 따로 볼 것)",
+ "decision": "적용 결정 (12/22) — 설치 기다림 (지도 묶음과 한 번에) · 12/23 바뀜: 국경 점선은 아예 그리지 않음 (노트에서 지움, 게임은 설치 전에 점선 그리기를 뺌) · 영토 옅은 색 없음 그대로 · claude/nations-villages 36fe0f84",
  "known": "알려진 문제: --load·--explore 검사가 이 브랜치 아래 바탕(main 쪽)에서도 끝나지 않음(exit 124) — 이 변경 탓 아님, --fresh는 오류 0"
 }
