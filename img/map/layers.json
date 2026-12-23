@@ -754,8 +754,8 @@
 {
 "id":"goblin_cave",
 "kind":"dungeon",
-"x":670.0,
-"y":500.0,
+"x":721.0,
+"y":397.0,
 "name":"고블린 굴",
 "sprite":"gate",
 "dg":"goblin_cave",
@@ -765,7 +765,8 @@
 "e8d8b8",
 8,
 "dungeon"
-]
+],
+"clr":8
 },
 {
 "id":"vine_queen",
