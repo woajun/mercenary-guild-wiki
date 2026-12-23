@@ -1,3 +1,0 @@
-노트에만: 지도 그림 = claude/notes-capture b35c3af9 (= claude/sky-castle b41e565a + #1001 국경 새 규칙 map_realm.gd ← map-satellite-marks ← map-fog ← route-maps-elm-r ← trail-rebuild ← sortie-flow ← nations-villages ← royal-river 위) · 루트 판 route/ = claude/route-journey 03940482
-#996 강 · #998 마을 · #1001 나라(제 땅 전부·만나는 곳만 강·산등성이 점선·영토 색 없음) · #1002 포장도로(roads.png) · #1009 노란 사냥 길 뺌 · #1010 엘름 루트 지도 9장(route/) · #1012 구름 안개 · #1018 위에서 본 마을·랜드마크·굴·새 포장도로 · #1013 천공성(떠다니는 섬 뺌·sky.png 천공성 지도) · #1015 세로 여정 판(route/<보스>_journey.png)
-이 파일이 있으면 build_dev_page.py가 land.png를 게임 map/world_land.png로 덮지 않음 — 게임에 합쳐지면 지울 것
