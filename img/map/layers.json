@@ -7,6 +7,12 @@
 0.693333333333333
 ],
 "sprites":{
+"lm_old_castle":[
+20,
+20,
+40,
+40
+],
 "bld_academy":[
 18.0,
 14.0,
@@ -639,6 +645,14 @@
 ]
 },
 "places":[
+{
+"id":"lm_old_castle",
+"kind":"landmark",
+"x":1040.0,
+"y":667.0,
+"name":"무너진 성터",
+"sprite":"lm_old_castle"
+},
 {
 "id":"v_human",
 "kind":"village",
