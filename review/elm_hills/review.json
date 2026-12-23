@@ -1,0 +1,31 @@
+{
+ "title": "엘름에 낮은 산 둘 — 남동쪽 숲의 바위 능선, 엘더숲의 나무 덮인 산",
+ "status": "검수 대기",
+ "no": 1045,
+ "ask": "두 산의 자리와 크기가 괜찮은지 봐 주세요.",
+ "rec": "이대로 — 밋밋하던 두 숲에 높낮이가 생기고, 유적지가 산 너머에 숨은 곳이 됨",
+ "branch": "노트 지도 (tools/map_land_thorn.py)",
+ "tags": [
+  "노트",
+  "지도"
+ ],
+ "replaced": [],
+ "items": [
+  {
+   "name": "남동쪽 숲 — 눈 없는 바위 능선, 가운데 낮은 고개 하나",
+   "before": "ridge_before.png",
+   "after": "ridge_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "강어귀 숲과 가시 곶을 나눠요."
+  },
+  {
+   "name": "엘더숲 — 나무 덮인 낮은 산, 꼭대기만 바위",
+   "before": "hill_before.png",
+   "after": "hill_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "남쪽 비탈이 물빛 습지로 내려가요."
+  }
+ ]
+}
