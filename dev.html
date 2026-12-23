@@ -1517,7 +1517,7 @@ html.wm-lock, html.wm-lock body { overflow: hidden; }
 .wm-sw button[aria-pressed="true"] { border-color: #ffd84d; background: rgba(255,216,77,.12); } .wm-sw i { display: inline-block; width: 10px; height: 10px; margin-right: 3px; vertical-align: -1px; border: 1px solid #1a120a; }
 .wm-sw i.er { background: repeating-linear-gradient(45deg, #fff 0 2px, #c33 2px 4px); }
 .wm-pr { display: flex; gap: 5px; align-items: center; margin-top: 5px; } .wm-pr label { display: flex; gap: 3px; align-items: center; margin-left: auto; } .wm-pn { margin-left: auto; color: #ffd84d; font-variant-numeric: tabular-nums; }
-.wm-b.sm[aria-pressed="true"] { border-color: #ffd84d; color: #ffd84d; } .wm-ph { margin: 5px 0 0; color: var(--muted, #b9b6ad); }
+.wm-b.sm[aria-pressed="true"] { background: #ffd84d; border-color: #ffd84d; color: #1a120a; font-weight: 700; } .wm-ph { margin: 5px 0 0; color: var(--muted, #b9b6ad); }
 .wm-ed .lk { pointer-events: auto; cursor: pointer; } .wm-ed .lk circle { fill: rgba(127,224,255,.18); stroke: #7fe0ff; } .wm-ed .lk rect { fill: rgba(14,22,30,.92); stroke: #7fe0ff; } .wm-ed .lk text { fill: #bfefff; }
 .wm-ed .lk.dgk circle { fill: rgba(255,176,80,.2); stroke: #ffb050; } .wm-ed .lk.dgk rect { fill: rgba(30,20,12,.92); stroke: #ffb050; } .wm-ed .lk.dgk text { fill: #ffd8a0; } .wm-ed .lk:hover rect { fill: #2a3a48; }
 .wm-dg { position: absolute; inset: 0; overflow: auto; background: #0e0c10; z-index: 1; padding: 0 10px 10px; cursor: default; user-select: text; } .wm-dg[hidden] { display: none; }
@@ -2781,7 +2781,9 @@ view.appendChild(pan);
 var R=[],cam=null,cur=-1,terr='',fr=null,win=null,ver=0,on=false;
 function I2(x,y){return[x*2,y*2]}  // 세계 px(WorldNet.world = layers.json) → 지도 그림 px (땅 그림 3200×1800 = 세계 × 2)
 function land(){return view.querySelector('img.wm-land:not(.wm-roads)')}
-function place(){watch();if(!cam)return;var l=land(),show=on&&l&&!l.hidden;mk.hidden=!show;if(!show)return;
+var EDIT='[data-edit],[data-paint],[data-lyed],.ml-paint';  // 지도를 누르는 다른 도구 (켜져 있으면 표지가 비켜 줌 — 끌기·선 그리기와 겹치지 않게)
+function busy(){return [].some.call(sec.querySelectorAll(EDIT),function(b){return b.getAttribute('aria-pressed')==='true'})}
+function place(){watch();if(!cam)return;var l=land(),show=on&&l&&!l.hidden&&!busy();mk.hidden=!show;if(!show)return;
  mk.querySelectorAll('.mb-dot').forEach(function(d){var p=I2(+d.dataset.x,+d.dataset.y);d.style.left=Math.round(cam[0]+p[0]*cam[2])+'px';d.style.top=Math.round(cam[1]+p[1]*cam[2])+'px'})}
 var prev=window.wmLive;window.wmLive=function(x,y,k){if(prev)prev(x,y,k);cam=[x,y,k];place()};
 function build(){mk.innerHTML=R.map(function(r,i){return '<button type="button" class="mb-dot" data-i="'+i+'" data-x="'+r.x+'" data-y="'+r.y+'" title="'+r.land+' · '+r.name+' — '+r.main+'"></button>'}).join('');
@@ -2807,6 +2809,7 @@ btn.onclick=function(){on=!on;btn.setAttribute('aria-pressed',on);if(!on)close()
  if(on&&!R.length){fetch('img/map/backdrops.json?t='+Date.now()).then(function(r){return r.json()}).then(function(a){R=a.regions||[];build()}).catch(function(){btn.disabled=true;btn.title='표(img/map/backdrops.json)를 못 읽음'})}
  place()};
 function watch(){var l=land();if(l&&!l.mb){l.mb=1;new MutationObserver(place).observe(l,{attributes:true,attributeFilter:['hidden']})}}
+sec.querySelectorAll(EDIT).forEach(function(b){new MutationObserver(place).observe(b,{attributes:true,attributeFilter:['aria-pressed']})});
 K.have(SRC,null,function(){btn.disabled=true;btn.title='로컬에서만 — 그림 칸(게임 웹 판)은 이 맥의 노트 미리보기(localhost:8766)에서만';btn.textContent='배경 (로컬에서만)'});
 })();</script><style>
 .mm-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 8px; }
