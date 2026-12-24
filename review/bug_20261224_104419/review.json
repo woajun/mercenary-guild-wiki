@@ -1,22 +1,46 @@
 {
  "title": "여정 지도를 줄였다가 다시 원래 크기로 키울 수 있음 — 한 번 줄이면 4배에서 멈춰 더 안 커짐 (신고 '한번 축소하면 다시 확대할 수가없네')",
- "status": "수정 중",
- "branch": "claude/journey-map-fix (만드는 중)",
- "ask": "",
+ "status": "검수 대기",
+ "branch": "claude/journey-map-fix (dde8b18d)",
+ "ask": "여정 지도 줌 고침을 다음 설치에 넣을까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 3/9 forked_path · 상태 march · 수배 chief_0_3 · 용병: 에이린(bow Lv3) 106/106 x186 idle · FPS 60 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server. / ERROR The object does not have any 'meta' values with the key 'place_row'."
   },
   {
    "name": "누르기 전 30.0초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  },
+  {
+   "name": "원인",
+   "desc": "world_map 줌 단계가 월드 지도용 ZOOMS [1, 2, 4] 하나라 14배로 열린 여정 판에서 −를 누르면 4배로 잘리고, +도 4배 위로 못 감(set_zoom이 ZOOMS.back()=4로 자름) · 그래서 판이 손톱만 해짐 · '지금'에서 오른쪽 끝까지 하얀 줄은 #1078 막대와 같은 것(거기서 고침)",
+   "status": "검수 대기"
+  },
+  {
+   "name": "고침",
+   "desc": "여정 판이면 단계 = 판 전체가 지도에 드는 배율 · 처음 연 배율 · 그 두 배 — + / − 단추·두 손가락·휠 모두 같은 단계(_zoom_step) · 판 밖(온통 그림자)은 안 보이게 붙잡음 · 키우면 지금 자리 둘레 · 월드 지도 1·2·4배는 그대로",
+   "status": "검수 대기"
+  },
+  {
+   "name": "고친 뒤 — 줄인 모습",
+   "after": "fix_zoom_out.png",
+   "desc": "14배에서 − 세 번 → 판 전체 13.4배에서 멈춤",
+   "scale": 0.62,
+   "status": "검수 대기"
+  },
+  {
+   "name": "고친 뒤 — 다시 키운 모습",
+   "after": "fix_zoom_in.png",
+   "desc": "이어서 + 세 번 → 14배 → 28배, 지금 자리 둘레",
+   "scale": 0.62,
+   "status": "검수 대기"
   }
  ],
  "tags": [
@@ -25,5 +49,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1087
+ "no": 1087,
+ "rec": "넣기 — 줄였다 다시 키우기가 되고, 판보다 더 줄지 않음 · 월드 지도 줌은 그대로"
 }
