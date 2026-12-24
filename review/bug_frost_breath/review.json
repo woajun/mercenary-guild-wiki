@@ -1,7 +1,7 @@
 {
  "title": "빙룡이 제 얼음 숨결을 뿜게 — 다른 몬스터의 숨결 코드가 먼저 가로챔",
  "no": 1279,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-25",
  "tags": [
   "버그"
@@ -9,5 +9,6 @@
  "branch": "claude/fix-frost-breath",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "적용 결정 (2026-12-25, 버그) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-frost-breath commit 2d0cbf2d"
 }

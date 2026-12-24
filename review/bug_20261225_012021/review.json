@@ -1,0 +1,32 @@
+{
+ "title": "지도의 점선과 물음표 표시를 게임 그림체로 — 신고 '점선이 어색하고 물음표 동그라미아이콘이 인게임에는 어울리지 않아'",
+ "status": "수정 중",
+ "branch": "claude/world-map-wide",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/5 goblin_bush · 상태 home · 마을 · 용병: 에이린(bow Lv7) 112/112 x211 idle / 돌쇠(blade Lv3) 106/106 x177 idle · FPS 60 · 프레임 최대 73.8ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 30.0초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고",
+  "지도"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1292,
+ "date": "2026-12-25",
+ "rec": ""
+}
