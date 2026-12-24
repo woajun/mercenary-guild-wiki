@@ -684,6 +684,18 @@
 21,
 28,
 24
+],
+"boss_bee_queen":[
+14,
+21,
+28,
+24
+],
+"boss_giant_mantis":[
+14,
+21,
+28,
+24
 ]
 },
 "places":[
@@ -1141,7 +1153,7 @@
 "x":840.0,
 "y":620.0,
 "name":"벌집 바위",
-"sprite":"boss_golem_ruin",
+"sprite":"boss_bee_queen",
 "group":"boss",
 "rank":1,
 "lab":[
@@ -1158,7 +1170,7 @@
 "x":832.0,
 "y":575.0,
 "name":"키 큰 풀밭",
-"sprite":"boss_golem_ruin",
+"sprite":"boss_giant_mantis",
 "group":"boss",
 "rank":2,
 "lab":[
