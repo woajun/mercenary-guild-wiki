@@ -1,0 +1,29 @@
+{
+ "title": "늑대 굴 안 싸움이 화면 가득 보이게 — 폰에서 그림이 왼쪽 위로 작게 줄고 나머지가 까맘 (신고 '늑다굴안보임')",
+ "status": "수정 중",
+ "branch": "claude/cave-screen-fix (만드는 중)",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 7/9 r_forked_path_t1 · 상태 fight · 수배 chief_0_3 · 어둠 단계 2 (늑대 굴방) · 용병: 발린(dagger Lv4) 113/113 x417 idle 쿨 w_shadow 4.7s,w_xslash 1.5s · 적 1/1: forest_wolf 19/47 x438 idle · FPS 58 · 프레임 최대 33.3ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1076
+}
