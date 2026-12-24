@@ -1,5 +1,5 @@
 {
- "_": "보스 점에 마우스를 올리면 뜨는 모습 (12/23) — 게임 Unit.setup_monster 그림을 찍음. ready 1 = 폰에 있는 보스 · ready 2 = 만들었고 설치 기다림 (제 색 그림 + '설치 기다림') · ready 0 = 게임에 아직 없는 보스 (pic = 빌린 그림의 그림자), pic 없음 = 아직 안 정함 · desc = 아직 안 만든 보스를 누르면 나오는 한 줄 (12/24 #1171)",
+ "_": "보스 점에 마우스를 올리면 뜨는 모습 (12/23) — 게임 Unit.setup_monster 그림을 찍음. ready 1 = 폰에 있는 보스 · ready 2 = 만들었고 설치 기다림 (제 색 그림 + '설치 기다림') · ready 0 = 게임에 아직 없는 보스 (pic = 빌린 그림의 그림자), pic 없음 = 아직 안 정함 · desc = 아직 안 만든 보스를 누르면 나오는 한 줄 (12/24 #1171) · mon 1 = 몬스터로는 게임에 있고 보스로는 아직 (제 색 그림, 12/24 골렘 넷)",
  "bosses": {
   "even_wood": {
    "ready": 1,
@@ -44,7 +44,7 @@
    "boss": "킹 슬라임"
   },
   "vine_queen": {
-   "ready": 2,
+   "ready": 1,
    "pic": "vine_queen",
    "w": 92,
    "h": 126,
@@ -86,7 +86,7 @@
    "boss": "황금 고블린"
   },
   "bat_lord": {
-   "ready": 2,
+   "ready": 1,
    "pic": "bat_lord",
    "w": 118,
    "h": 91,
@@ -107,7 +107,7 @@
    "boss": "거미 여왕"
   },
   "moss_giant": {
-   "ready": 2,
+   "ready": 1,
    "pic": "moss_giant",
    "w": 104,
    "h": 134,
@@ -121,7 +121,7 @@
    "boss": "숲 트롤"
   },
   "eagle_nest": {
-   "ready": 2,
+   "ready": 1,
    "pic": "rock_eagle_boss",
    "w": 102,
    "h": 130,
@@ -135,7 +135,7 @@
    "boss": "동굴의 사이클롭스"
   },
   "venom_nest": {
-   "ready": 2,
+   "ready": 1,
    "pic": "venom_boss",
    "w": 110,
    "h": 74,
@@ -191,7 +191,7 @@
    "boss": "서리 거인"
   },
   "frost_dragon": {
-   "ready": 2,
+   "ready": 1,
    "pic": "frost_dragon",
    "w": 133,
    "h": 76,
@@ -222,7 +222,7 @@
    "desc": "어둠 속에서 소리 없이 덮침"
   },
   "shadow_wolf": {
-   "ready": 2,
+   "ready": 1,
    "pic": "shadow_wolf_king",
    "w": 106,
    "h": 52,
@@ -279,35 +279,35 @@
    "desc": "노래로 용병을 끌어당김"
   },
   "manticore": {
-   "ready": 2,
+   "ready": 1,
    "pic": "manticore",
    "w": 164,
    "h": 148,
    "boss": "만티코어"
   },
   "sandworm": {
-   "ready": 2,
+   "ready": 1,
    "pic": "sandworm",
    "w": 124,
    "h": 190,
    "boss": "모래 벌레 왕"
   },
   "salamander": {
-   "ready": 2,
+   "ready": 1,
    "pic": "salamander_king",
    "w": 106,
    "h": 42,
    "boss": "불도마뱀 왕"
   },
   "phoenix": {
-   "ready": 2,
+   "ready": 1,
    "pic": "phoenix",
    "w": 148,
    "h": 119,
    "boss": "불사조"
   },
   "kraken": {
-   "ready": 2,
+   "ready": 1,
    "pic": "kraken",
    "w": 204,
    "h": 117,
@@ -319,7 +319,7 @@
    "desc": "물 위에 번개를 퍼뜨림"
   },
   "harpy_queen": {
-   "ready": 2,
+   "ready": 1,
    "pic": "harpy_queen",
    "w": 104,
    "h": 105,
@@ -364,7 +364,10 @@
    "boss": "잠든 골렘"
   },
   "giant_boar": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "giant_boar",
+   "w": 180,
+   "h": 122,
    "boss": "거대 멧돼지"
   },
   "estuary_croc": {
@@ -390,23 +393,64 @@
    "boss": "철갑 오크 기사"
   },
   "wreck_crab": {
-   "ready": 2,
+   "ready": 1,
    "pic": "wreck_crab",
    "w": 206,
    "h": 127,
    "boss": "난파선 소라게"
   },
   "orc_shaman": {
-   "ready": 0,
+   "ready": 1,
+   "pic": "orc_shaman",
+   "w": 64,
+   "h": 90,
    "boss": "붉은 오크 주술사"
   },
   "orc_overlord": {
-   "ready": 0,
+   "ready": 1,
+   "pic": "orc_overlord",
+   "w": 168,
+   "h": 130,
    "boss": "붉은 오크 군주"
   },
   "wolf_tent": {
-   "ready": 0,
+   "ready": 1,
+   "pic": "jackal_boss",
+   "w": 124,
+   "h": 94,
    "boss": "자칼 우두머리"
+  },
+  "moss_golem": {
+   "ready": 0,
+   "mon": 1,
+   "pic": "moss_golem",
+   "w": 160,
+   "h": 124,
+   "boss": "이끼 골렘"
+  },
+  "sand_golem": {
+   "ready": 0,
+   "mon": 1,
+   "pic": "sand_golem",
+   "w": 160,
+   "h": 124,
+   "boss": "모래 골렘"
+  },
+  "frost_golem": {
+   "ready": 0,
+   "mon": 1,
+   "pic": "frost_golem",
+   "w": 160,
+   "h": 128,
+   "boss": "서리 골렘"
+  },
+  "fire_golem": {
+   "ready": 0,
+   "mon": 1,
+   "pic": "fire_golem",
+   "w": 160,
+   "h": 130,
+   "boss": "화염 골렘"
   }
  }
 }

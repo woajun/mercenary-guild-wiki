@@ -279,6 +279,22 @@
 "at": "golem_ruin"
 },
 {
+"t": "은잎 숲",
+"at": "moss_golem"
+},
+{
+"t": "모래 언덕",
+"at": "sand_golem"
+},
+{
+"t": "설산 눈길",
+"at": "frost_golem"
+},
+{
+"t": "재가 날리는 폐허",
+"at": "fire_golem"
+},
+{
 "t": "어두운 숲",
 "at": "c2",
 "was": "물빛 습지"
