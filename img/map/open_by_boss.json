@@ -27,7 +27,8 @@
     "vine_queen",
     "goblin_cave",
     "crystal_cave",
-    "mine_gate"
+    "mine_gate",
+    "gold_den"
    ]
   ],
   "forked_path": [
@@ -36,8 +37,7 @@
     "v_fort",
     "c11",
     "orc_hill",
-    "orc_camp",
-    "gold_den"
+    "orc_camp"
    ]
   ],
   "even_wood": [

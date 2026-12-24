@@ -890,8 +890,8 @@
 {
 "id":"gold_den",
 "kind":"boss",
-"x":570.1,
-"y":480.0,
+"x":711.0,
+"y":374.0,
 "name":"황금 굴",
 "sprite":"boss_gold_den",
 "group":"boss",
