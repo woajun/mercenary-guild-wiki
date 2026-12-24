@@ -709,7 +709,7 @@
   },
   "slime_den": {
    "start": "mirror_pool",
-   "rank": 2,
+   "rank": 1,
    "at": {
     "p1": [
      832,
