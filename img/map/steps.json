@@ -2,7 +2,7 @@
  "_": "한 칸씩 이어진 자리 (12/24 사용자 '지금 있는곳에서 갈수있는 한칸은 모두 ? … 직접 가보고 뚫으면 다음 칸이 열리는 방식') — 보스를 잡거나 마을에 닿으면 그 줄에 적힌 곳이 '?'로 보임 · 양쪽으로 이어짐 · ship = 노트에만 있는 뱃길(잿빛 대륙, 12/24 #1160) · last = 그 랭크(5 = A) 보스를 모두 잡아 승급해야 '?'로 보이는 맨 끝 자리 · regions = 그 지역의 보스를 모두 잡으면 남은 그림자가 한 번에 걷힘 (12/24 #1121, 보스 없는 지역은 마을을 다 가 보면) · 옛 open_by_boss.json(#1108) 대신 · 그리는 쪽 tools/dev_map_player.py(유저 눈), dev_map_walk.py(보스·사냥길)",
  "start": "v_human",
  "steps": {
-  "v_human": ["even_wood", "goblin_bush", "forked_path", "elder_wood", "slime_pool"],
+  "v_human": ["even_wood", "goblin_bush", "forked_path", "v_mine", "elder_wood", "slime_pool"],
   "even_wood": ["v_bridge"],
   "goblin_bush": ["forked_path", "gold_den", "goblin_butcher"],
   "forked_path": ["wolf_pass", "v_fort"],
