@@ -44,5 +44,5 @@
  "view_scale": 1,
  "no": 1079,
  "rec": "넣기 — 들어간 직후엔 굴·이름이 그림자에 가리고, 굴 통로에 닿으면 나타남 · 잡은 뒤엔 늘 보임",
- "decision": "적용 결정 (12/24) — 설치 기다림 (#1096과 함께 설치) · refs/heads/claude/journey-map-fix edf00aff"
+ "decision": "적용 (12/24) — 설치 v0.1.410 · refs/heads/claude/journey-map-fix edf00aff"
 }

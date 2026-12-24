@@ -51,5 +51,5 @@
  "view_scale": 1,
  "no": 1078,
  "rec": "넣기 — 걷는 중 지도는 월드 지도에 지금 자리, 들어간 뒤만 여정 판 · 막대 없어짐 · 두 갈래·이어 하기 오류 0",
- "decision": "적용 결정 (12/24) — 설치 기다림 (#1096과 함께 설치) · refs/heads/claude/journey-map-fix e0c4abf0"
+ "decision": "적용 (12/24) — 설치 v0.1.410 · refs/heads/claude/journey-map-fix e0c4abf0"
 }
