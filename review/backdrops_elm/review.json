@@ -2,12 +2,39 @@
  "no": 1142,
  "title": "엘름에 새 배경 네 장 — 마른 언덕 늑대 굴, 오크 목책, 가시덩굴 숲, 이끼 바위 숲",
  "date": "2026-12-24",
- "status": "수정 중",
- "branch": "claude/backdrops-elm (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/backdrops-elm (9d627885)",
  "tags": [
   "배경"
  ],
- "ask": "",
- "rec": "",
- "items": []
+ "ask": "네 곳이 땅에 맞고 한눈에 구별되나요?",
+ "rec": "추천: 이대로 — 누런 땅 두 곳은 나무를 없앴고, 두 숲은 덩굴과 바위로 갈랐음",
+ "items": [
+  {
+   "name": "마른풀 언덕 늑대 굴",
+   "status": "검수 대기",
+   "after": "wolf_hill.png",
+   "desc": "나무 없는 누런 언덕, 바위에 뚫린 굴과 눈빛, 발톱 자국, 뼈"
+  },
+  {
+   "name": "마른풀 벌 오크 목책",
+   "status": "검수 대기",
+   "after": "orc_palisade.png",
+   "desc": "마른 벌판, 목책과 해골 문, 가죽 천막, 붉은 깃발, 모닥불"
+  },
+  {
+   "name": "가시덩굴 숲",
+   "status": "검수 대기",
+   "after": "thorn_wood.png",
+   "desc": "가시덩굴이 휘감은 나무, 검붉은 꽃과 떨어지는 꽃잎"
+  },
+  {
+   "name": "이끼 바위 숲",
+   "status": "검수 대기",
+   "after": "moss_rock_wood.png",
+   "desc": "아주 짙은 숲, 이끼 덮인 큰 바위와 옛 돌상, 고사리"
+  }
+ ],
+ "view_scale": 1,
+ "scale": 2
 }
