@@ -202,27 +202,27 @@
  },
  {
   "title": "고블린 도살자 D → C 랭크",
-  "state": "만드는 중",
+  "state": "설치 기다림",
   "no": 1317,
-  "desc": "세기, 현상금, 공략집 값도 C에 맞춤 · 굴 안 무리는 D 그대로 · S12 · claude/kobold-dungeon",
+  "desc": "세기, 현상금, 공략집 값도 C에 맞춤 · 굴 안 무리는 D 그대로 · S12 · claude/kobold-dungeon b5f96b36",
   "note": [
    "고블린 굴 보스 '고블린 도살자'"
   ]
  },
  {
   "title": "보스 이름 '잠든 골렘' → '바위 골렘'",
-  "state": "만드는 중",
+  "state": "설치 기다림",
   "no": 1319,
-  "desc": "다른 골렘처럼 재질 이름으로 · S12 · claude/kobold-dungeon",
+  "desc": "다른 골렘처럼 재질 이름으로 · S12 · claude/kobold-dungeon b5f96b36",
   "note": [
    "무너진 터의 바위 골렘"
   ]
  },
  {
   "title": "빙룡 → 아이스 드래곤 (얼음 눈벌 · 얼음 둥지 · 얼음 비늘검)",
-  "state": "만드는 중",
+  "state": "설치 기다림",
   "no": 1320,
-  "desc": "레드 드래곤과 이름 짝 맞추기 · S12 · claude/kobold-dungeon",
+  "desc": "레드 드래곤과 이름 짝 맞추기 · S12 · claude/kobold-dungeon b5f96b36",
   "note": [
    "아이스 드래곤이 사는 곳은 얼음 둥지"
   ]
