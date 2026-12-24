@@ -1,7 +1,7 @@
 {
  "title": "몬스터와 보스의 빠진 움직임 모두 채우기",
  "no": 1260,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "몬스터"
@@ -9,5 +9,6 @@
  "branch": "claude/mon-motions",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/mon-motions commit 81421d57"
 }

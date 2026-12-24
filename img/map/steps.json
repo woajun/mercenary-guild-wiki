@@ -51,7 +51,6 @@
   "v_gate": ["v_isle"],
   "v_isle": ["c17", "v_pilgrim"],
   "v_pilgrim": ["c6"],
-  "v_holy": ["minotaur"],
   "c15": ["v_beast", "wreck_crab"],
   "v_beast": ["v_oasis", "sand_e", "sand_e2"],
   "v_oasis": ["c7", "v_forge"],
@@ -65,7 +64,7 @@
   "c6": ["isle_b"],
   "v_spell": ["academy", "arcane_doll"]
  },
- "ship": [["v_port", "c5"], ["c17", "v_holy"], ["c1", "v_spell"]],
+ "ship": [["v_port", "c5"], ["c17", "v_holy"], ["c17", "minotaur"], ["c1", "v_spell"]],
  "last": {"ash_nest": 5},
  "seeds": {"붉은 황무지": [[540, 430], [512, 440], [566, 455], [566, 490], [545, 470]]},
  "regions": {
@@ -79,7 +78,7 @@
   "불탄 땅": ["ash_nest"],
   "잿빛 대륙": ["c5", "v_ashfort", "sunken_ruin", "v_demon", "basilisk_pond", "hydra_marsh", "v_slave"],
   "엘프 땅": ["v_tree", "old_shrine", "c3", "mist_marsh", "v_hermit", "v_elf", "c14"],
-  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur"],
+  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur", "isle_b"],
   "붉은 모래 대륙": ["c15", "v_beast", "v_oasis", "v_forge", "c7", "c16"]
  }
 }

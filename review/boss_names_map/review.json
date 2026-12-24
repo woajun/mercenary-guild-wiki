@@ -1,7 +1,7 @@
 {
  "title": "지도의 보스 점은 땅 이름 대신 보스 이름 — 고블린 덤불 → 우두머리 고블린",
  "no": 1268,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "지도"
@@ -9,5 +9,6 @@
  "branch": "claude/boss-names-map",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-names-map commit 72f45707"
 }

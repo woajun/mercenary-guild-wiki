@@ -1,6 +1,6 @@
 {
  "title": "모닥불 꼬치는 앞으로, 막대는 짧게 — 신고 '꼬치앞으로가야지 막대가 너무 길어'",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/camp-skewer",
  "ask": "",
  "items": [
@@ -8,14 +8,14 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘름포드 갈림 가는 길 (even_wood) · 길 1/5 p19_1 · 상태 march · 수배 chief_0_3 · 용병: 에이린(bow Lv6) 112/112 x171 walk · FPS 60 · 프레임 최대 133.2ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.7초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
   }
  ],
@@ -26,5 +26,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1266,
- "date": "2026-12-24"
+ "date": "2026-12-24",
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/camp-skewer"
 }

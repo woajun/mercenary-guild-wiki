@@ -220,7 +220,10 @@
    "desc": "달빛이 닿으면 상처가 나음"
   },
   "elf_c": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "night_owl_king",
+   "w": 102,
+   "h": 140,
    "boss": "밤 부엉이 왕",
    "desc": "어둠 속에서 소리 없이 덮침"
   },
@@ -331,12 +334,18 @@
    "desc": "큰 뿔로 용병을 집어 던짐, 날개를 펴면 물렁한 속이 드러남"
   },
   "arcane_doll": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "arcane_doll",
+   "w": 98,
+   "h": 190,
    "boss": "폭주한 마법 인형",
    "desc": "아카데미를 지키던 인형, 부서질수록 마법이 거세짐"
   },
   "isle_b": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "storm_eel",
+   "w": 252,
+   "h": 147,
    "boss": "폭풍 뱀장어",
    "desc": "물 위에 번개를 퍼뜨림"
   },
@@ -379,7 +388,10 @@
    "boss": "리치"
   },
   "bagrak": {
-   "ready": 0
+   "ready": 2,
+   "pic": "bagrak",
+   "w": 142,
+   "h": 150
   },
   "golem_ruin": {
    "ready": 0,

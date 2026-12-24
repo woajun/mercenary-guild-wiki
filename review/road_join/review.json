@@ -1,7 +1,7 @@
 {
  "title": "가까운 큰길로 바로 — 지나온 마을까지 되돌아가지 않기",
  "no": 1267,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "지도"
@@ -9,5 +9,6 @@
  "branch": "claude/road-join",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/road-join commit d4332fac"
 }
