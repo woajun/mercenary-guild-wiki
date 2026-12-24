@@ -1,7 +1,7 @@
 {
  "title": "용병 정보 — 복장도 무기·소지품처럼 한 줄",
  "no": 1225,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "복장",
@@ -10,5 +10,6 @@
  "branch": "",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/outfit-row commit b0ab14a5"
 }
