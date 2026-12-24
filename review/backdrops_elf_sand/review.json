@@ -1,15 +1,34 @@
 {
  "title": "엘프 땅과 사막에 새 배경 세 장 — 은잎 숲, 모래 언덕, 오아시스",
  "date": "2026-12-24",
- "status": "수정 중",
- "branch": "claude/backdrops-elf-sand (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/backdrops-elf-sand (cda65dbc)",
  "tags": [
   "배경"
  ],
- "ask": "",
- "rec": "",
+ "ask": "세 곳이 땅에 맞고 한눈에 구별되나요?",
+ "rec": "추천: 이대로 — 모래 언덕은 길이 길어 돌기둥과 큰 뼈를 드문드문 넣어 덜 지루함",
  "view_scale": 1,
  "scale": 2,
- "items": [],
+ "items": [
+  {
+   "name": "은잎 숲",
+   "status": "검수 대기",
+   "after": "silver_wood.png",
+   "desc": "흰 줄기 은잎 나무가 늘어선 밝은 숲, 아침빛, 떨어지는 은잎"
+  },
+  {
+   "name": "모래 언덕",
+   "status": "검수 대기",
+   "after": "sand_dunes.png",
+   "desc": "물결무늬 모래 언덕, 날리는 모래, 멀리 바위, 묻힌 돌기둥과 큰 뼈"
+  },
+  {
+   "name": "오아시스",
+   "status": "검수 대기",
+   "after": "oasis.png",
+   "desc": "모래 언덕 사이 푸른 못, 야자수, 유목민 천막"
+  }
+ ],
  "no": 1146
 }
