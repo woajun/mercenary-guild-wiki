@@ -1,26 +1,26 @@
 {
  "title": "지도에서 늑대 굴 둘레의 노란 길을 알아보기 쉽게 — 신고 '저 노란길들 뭐지'",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/direct-road",
  "ask": "",
  "items": [
   {
    "name": "원인과 고침",
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "원인: 사냥 중 지도는 지금 판의 길(걷는 길과 샛길)을 굵은 테두리 길로 그렸고(4배에서 폭 12px), 옛 걷는 길이 갈림길 굴(forked_path)을 거쳐 그 굴의 샛길 그물까지 판에 들어 늑대 굴 둘레가 그물처럼 보였어요. 고침: #1299로 엘름포드 → 바위 길목이 큰길로 바로 가서 갈림길 굴 판이 빠지고, 판 길은 땅에 어울리는 가는 흙길로(테두리 없음, 사냥 중에만), 색 점(빨강 지나온 무리 · 흰 갈림길 · 초록 쉼터 · 노랑 상자)은 누르면 이름 한 줄."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/10 v_human · 상태 march · 수배 wolf_rider · 용병: 에이린(bow Lv7) 112/112 x170 walk / 돌쇠(blade Lv3) 106/106 x146 walk · FPS 61 · 프레임 최대 145.1ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.7초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
   }
  ],
@@ -30,5 +30,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1302
+ "no": 1302,
+ "decision": "적용 (12/25, 버그) — 설치 기다림 (한 번에 설치) · refs/heads/claude/direct-road commit 69a2e84f"
 }
