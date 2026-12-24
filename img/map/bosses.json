@@ -1,5 +1,5 @@
 {
- "_": "보스 점에 마우스를 올리면 뜨는 모습 (12/23) — 게임 Unit.setup_monster 그림을 찍음. ready 1 = 폰에 있는 보스 · ready 2 = 만들었고 설치 기다림 (제 색 그림 + '설치 기다림') · ready 0 = 게임에 아직 없는 보스 (pic = 빌린 그림의 그림자), pic 없음 = 아직 안 정함",
+ "_": "보스 점에 마우스를 올리면 뜨는 모습 (12/23) — 게임 Unit.setup_monster 그림을 찍음. ready 1 = 폰에 있는 보스 · ready 2 = 만들었고 설치 기다림 (제 색 그림 + '설치 기다림') · ready 0 = 게임에 아직 없는 보스 (pic = 빌린 그림의 그림자), pic 없음 = 아직 안 정함 · desc = 아직 안 만든 보스를 누르면 나오는 한 줄 (12/24 #1171)",
  "bosses": {
   "even_wood": {
    "ready": 1,
@@ -212,10 +212,14 @@
    "boss": "늑대인간 우두머리"
   },
   "elf_d": {
-   "ready": 0
+   "ready": 0,
+   "boss": "달빛 사슴",
+   "desc": "달빛이 닿으면 상처가 나음"
   },
   "elf_c": {
-   "ready": 0
+   "ready": 0,
+   "boss": "밤 부엉이 왕",
+   "desc": "어둠 속에서 소리 없이 덮침"
   },
   "shadow_wolf": {
    "ready": 2,
@@ -260,13 +264,19 @@
    "boss": "코볼트 왕"
   },
   "sand_e": {
-   "ready": 0
+   "ready": 0,
+   "boss": "바다거북",
+   "desc": "등껍질에 숨으면 뒤집어야 함"
   },
   "sand_e2": {
-   "ready": 0
+   "ready": 0,
+   "boss": "모래 전갈",
+   "desc": "모래에 숨었다 독침"
   },
   "sand_d": {
-   "ready": 0
+   "ready": 0,
+   "boss": "세이렌",
+   "desc": "노래로 용병을 끌어당김"
   },
   "manticore": {
    "ready": 2,
@@ -304,7 +314,9 @@
    "boss": "크라켄"
   },
   "isle_b": {
-   "ready": 0
+   "ready": 0,
+   "boss": "폭풍 뱀장어",
+   "desc": "물 위에 번개를 퍼뜨림"
   },
   "harpy_queen": {
    "ready": 2,
@@ -321,10 +333,14 @@
    "boss": "거대 수정 거미"
   },
   "u_shaft": {
-   "ready": 0
+   "ready": 0,
+   "boss": "수정 골렘",
+   "desc": "수정이 마법을 튕김"
   },
   "u_deep": {
-   "ready": 0
+   "ready": 0,
+   "boss": "심연의 눈",
+   "desc": "눈이 보는 쪽만 공격, 작은 눈을 부름"
   },
   "minotaur": {
    "ready": 1,
