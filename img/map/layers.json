@@ -828,7 +828,7 @@
 "kind":"boss",
 "x":693.0,
 "y":469.5,
-"name":"갈래길",
+"name":"뒤집힌 짐수레",
 "sprite":"boss_forked_path",
 "group":"boss",
 "lab":[
