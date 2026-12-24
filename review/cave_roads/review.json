@@ -1,7 +1,7 @@
 {
  "title": "굴 입구까지 길 잇기 — 수정 동굴, 광산 입구, 다른 땅속 입구도",
  "no": 1281,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-25",
  "tags": [
   "지도",
@@ -10,5 +10,6 @@
  "branch": "claude/cave-roads",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "적용 (12/25, 버그 — 바로 넣음) — 설치 기다림 (한 번에 설치) · refs/heads/claude/cave-roads commit 2a1ea09a"
 }
