@@ -1,0 +1,29 @@
+{
+ "title": "여정 지도를 줄였다가 다시 원래 크기로 키울 수 있음 — 한 번 줄이면 4배에서 멈춰 더 안 커짐 (신고 '한번 축소하면 다시 확대할 수가없네')",
+ "status": "수정 중",
+ "branch": "claude/journey-map-fix (만드는 중)",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 3/9 forked_path · 상태 march · 수배 chief_0_3 · 용병: 에이린(bow Lv3) 106/106 x186 idle · FPS 60 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server. / ERROR The object does not have any 'meta' values with the key 'place_row'."
+  },
+  {
+   "name": "누르기 전 30.0초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1087
+}
