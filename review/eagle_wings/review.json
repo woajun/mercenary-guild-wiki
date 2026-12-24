@@ -1,7 +1,7 @@
 {
  "title": "거대 바위 독수리 날개 — 깃털이 겹겹이 난 큰 날개로",
  "no": 1249,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "몬스터"
@@ -9,5 +9,6 @@
  "branch": "claude/eagle-wings",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/eagle-wings commit f9dbb8fd"
 }

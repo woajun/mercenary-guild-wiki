@@ -123,8 +123,8 @@
   "eagle_nest": {
    "ready": 1,
    "pic": "rock_eagle_boss",
-   "w": 102,
-   "h": 130,
+   "w": 114,
+   "h": 156,
    "boss": "거대 바위 독수리"
   },
   "cyclops_cave": {
