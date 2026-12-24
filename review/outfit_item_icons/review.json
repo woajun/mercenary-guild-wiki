@@ -7,7 +7,7 @@
   "복장",
   "아이콘"
  ],
- "branch": "claude/outfit-icons-tall (63186236, claude/next-install 위)",
+ "branch": "claude/outfit-icons-tall (983e2d2b, claude/next-install 위)",
  "ask": "복장 아이콘 서른다섯이 이대로 좋은가요?",
  "rec": "추천: 이대로 — 모자·투구 없이 옷걸이에 걸린 세로로 긴 옷만, 갈래마다 윤곽이 달라(판금 둥근 어깨·튜닉과 망토·털 깃·두건 망토·사냥꾼 조끼와 망토·종 소매 로브·영대 사제복) 가방 크기에서도 갈래가 갈리고, 색은 입은 모습 그대로",
  "items": [
@@ -20,6 +20,6 @@
  ],
  "view_scale": 1,
  "scale": 1,
- "note": "게임 가방·옷장엔 아직 안 이음 — 새 복장을 게임에 넣는 마을 세션(#1193 claude/outfit-game)이 OutfitIcons.texture(갈래 art, 등급 1~5, 배율)로 부름 · 노트 [복장] 표 옷 이름 앞에도 같은 아이콘(바로 적용) · 12/24 다시: '옷이 눌린거같은데' → 모자 빼고 세로로 긴 옷만 (노트 표는 48px)",
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/outfit-icons-tall 63186236"
+ "note": "게임 가방·옷장엔 아직 안 이음 — 새 복장을 게임에 넣는 마을 세션(#1193 claude/outfit-game)이 OutfitIcons.texture(갈래 art, 등급 1~5, 배율)로 부름 · 노트 [복장] 표 옷 이름 앞에도 같은 아이콘(바로 적용) · 12/24 다시: '옷이 눌린거같은데' → 모자 빼고 세로로 긴 옷만 (노트 표는 48px) · 흰 영대 모자: 뾰족 관 → 낮은 둥근 흰 천 모자 + 금줄 (983e2d2b, 노트 표 그림 relic.png)",
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/outfit-icons-tall 983e2d2b"
 }
