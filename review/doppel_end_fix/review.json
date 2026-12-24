@@ -21,5 +21,5 @@
    "desc": "• 도플갱어가 살아 있는 채 끝나는 세 경우를 시험 수치로 만들어 headless: 이김(다른 보스 곁에 둠) · 짐(전멸) · 도망(후퇴) — 모두 오류 0\n• 같은 이김 경우를 고치기 전 코드로 돌리면 오류 3478줄 → 고친 뒤 0"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/doppel-end-fix 76162a2f"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/doppel-end-fix 76162a2f"
 }

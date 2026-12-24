@@ -57,5 +57,5 @@
    "desc": "옷 그림은 한 함수 outfits.icon_of(갈래, 등급)만 부름 → 옷 아이콘 OutfitIcons(#1201, 옷걸이에 걸린 옷 16px) — 옷장 칸·입은 옷 줄 · 보상 카드 · 가게 줄 · 보물상자 얻은 것 줄 · (옷은 가방이 아니라 옷 창고·옷장에 있음)"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/outfit-game-2 commit e9ba0667"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/outfit-game-2 commit e9ba0667"
 }

@@ -31,5 +31,5 @@
    "desc": "• 수배지 sea_turtle: E · 체력 500 · 공격 14 · 무리 작은 소라게 (난파선 소라게 칸 임시 값) · 지도 점·길은 아직 (시험 실행 --bounty=sea_turtle)\n• headless: 기본 파티(방패 넉백 있음) 숨음 → 뒤집힘 2번 → 처치 41초 · 넉백·기절 없는 파티(쌍검·활·스태프·성서, 스킬 없음) 저절로 나옴 3번 → 처치 71초 — 둘 다 오류 0"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/sea-turtle commit bb298f16"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/sea-turtle commit bb298f16"
 }

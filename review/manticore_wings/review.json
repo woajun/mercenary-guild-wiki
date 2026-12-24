@@ -26,5 +26,5 @@
    "desc": "• 주저앉음(d2)엔 손끝이 처지고, 누운 몸(d3)엔 같은 모양 날개가 땅 쪽으로 늘어짐\n• 노트 그림 img/map/bosses/manticore.png 다시 뽑음 (같은 크기 82×74)\n• headless: --bounty=manticore 처치 175초 · 오류 0"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/manticore-wings commit 34ab7b32"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/manticore-wings commit 34ab7b32"
 }

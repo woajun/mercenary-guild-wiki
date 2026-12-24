@@ -21,5 +21,5 @@
    "desc": "• headless --demo=guild --lookticket: PASS, 오류 0 · --demo=guild·--bounty=troll: 오류 0\n• 새 게임 빈 가방을 열어 봄: 변경권 칸 없음 · '가방이 비었어요' 보임"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/hide-look-ticket 09a6c412"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/hide-look-ticket 09a6c412"
 }

@@ -31,5 +31,5 @@
  ],
  "updated": "2026-12-24",
  "desc": "킹 슬라임(E) 무리: 슬라임 10 → 5, 대신 우두머리 슬라임 2 (새 보통 몬스터 chief_slime). 가는 길 무리는 그대로.",
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/king-slime-pack a4d6ddc3"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/king-slime-pack a4d6ddc3"
 }

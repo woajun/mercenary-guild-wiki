@@ -31,5 +31,5 @@
    "desc": "• 모든 장면을 직접 그려 보고 확인 (뾰로통 포함)\n• headless: 서큐버스를 붙인 시험 싸움(잠듦 → 꿈 먹기 → 시간·맞음으로 깸, 한꺼번에 둘까지) · --bounty=swamp_hydra·ancient_golem · 첫 화면 · 오류 0\n• 하는 일·세기·풀 길은 그대로"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/succubus 4a614a3f"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.414 · refs/heads/claude/succubus 4a614a3f"
 }
