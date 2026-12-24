@@ -1,0 +1,13 @@
+{
+ "title": "떠돌이 강적에 숲속 마녀의 솥이 섞이지 않게",
+ "no": 1280,
+ "status": "수정 중",
+ "date": "2026-12-25",
+ "tags": [
+  "버그"
+ ],
+ "branch": "claude/fix-event-cauldron",
+ "ask": "",
+ "rec": "",
+ "items": []
+}

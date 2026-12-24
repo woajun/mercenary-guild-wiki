@@ -1,7 +1,7 @@
 {
  "title": "보스 무기의 남은 것 — 새 스킬 셋, 전용 스킬 셋, 버릇을 막는 스킬",
  "no": 1270,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "무기"
@@ -9,5 +9,6 @@
  "branch": "claude/weapon-rest",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/weapon-rest commit a273bc48"
 }
