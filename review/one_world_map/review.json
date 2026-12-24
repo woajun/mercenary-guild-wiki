@@ -1,7 +1,7 @@
 {
  "title": "월드 지도 하나로 — 떠나면 그 보스 길만 크게 보임",
  "status": "검수 완료",
- "branch": "claude/one-world-map fe0da720 (main v0.1.410 + hide-sky)",
+ "branch": "claude/one-world-map 448c40ba (main v0.1.410 + hide-sky)",
  "ask": "엘름포드 둘레 다섯 보스를 판 없이 월드 지도의 점·선으로 걷게 할까요? (길 모양은 #1109 저절로 긋는 길로 바꿀 자리만 만들어 둠)",
  "rec": "이대로 — 지금 길 그대로 월드 지도에서, 스위치 RouteMapData.ONE_MAP으로 옛 판에 되돌릴 수 있음",
  "items": [
@@ -24,6 +24,11 @@
    "name": "멈춘 것 (방향 바뀜)",
    "status": "검수 완료",
    "desc": "노트 손그림 길(walk_plan.json) 옮기기와 고블린 ↔ 늑대 샛길은 하지 않음 — 커밋 안 함, #1109로"
+  },
+  {
+   "name": "[탐험] 단추 없앰 (#1101)",
+   "status": "검수 대기",
+   "desc": "지도 머리 [탐험] 없음 — 마을 [출정] 하나로 · 지도에서 점을 골라 걷는 자유 걷기는 그대로 · 확인: 엘름포드·전초기지에서 지도 열기(머리 단추 없음) · 출정 · 늑대 굴 이어 하기 PASS · --fresh·--flowtest·--explore ^ERROR 0"
   },
   {
    "name": "확인한 것",
