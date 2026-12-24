@@ -335,6 +335,18 @@
 "golem_ruin": {
 "ready": 0,
 "boss": "잠든 골렘"
+},
+"giant_boar": {
+"ready": 0,
+"boss": "거대 멧돼지"
+},
+"estuary_croc": {
+"ready": 0,
+"boss": "강어귀 악어"
+},
+"forest_witch": {
+"ready": 0,
+"boss": "숲속 마녀"
 }
 }
 }
