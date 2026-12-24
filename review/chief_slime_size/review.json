@@ -1,13 +1,23 @@
 {
  "title": "우두머리 슬라임을 큰 슬라임만큼 크게",
  "no": 1210,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "몬스터"
  ],
- "branch": "claude/chief-slime-size",
- "ask": "",
- "rec": "",
- "items": []
+ "branch": "claude/chief-slime-size fe9580f3 (claude/next-install 위)",
+ "ask": "우두머리 슬라임을 큰 슬라임만큼 키울까요?",
+ "rec": "적용 — 그려진 크기를 재서 큰 슬라임과 같게 맞춤, 처치까지 오류 0",
+ "items": [
+  {
+   "name": "크기",
+   "after": "20×15px → 23×17px (큰 슬라임 23×17px)",
+   "status": "검수 완료",
+   "desc": "땅에 붙어 있음 · 체력 막대·이름 자리도 같이 커짐 · 수배지·도감 그림은 칸에 맞춰 줄어 넘치지 않음"
+  }
+ ],
+ "updated": "2026-12-24",
+ "desc": "수배지 chief_0_1에 몸집 배율 scale 1.112 (우두머리 1.35배에 더 곱함 → 그림 배율 1.5 = 큰 슬라임과 같아 도트가 고름). 색·모양·세기 그대로, 다른 우두머리·CHIEF_SCALE 그대로.",
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/chief-slime-size fe9580f3"
 }
