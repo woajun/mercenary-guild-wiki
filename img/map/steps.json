@@ -61,16 +61,17 @@
   "c16": ["sandworm"],
   "v_forge": ["salamander"],
   "salamander": ["phoenix"],
-  "c6": ["isle_b"]
+  "c6": ["isle_b"],
+  "v_spell": ["academy", "arcane_doll"]
  },
- "ship": [["v_port", "c5"], ["c17", "v_holy"]],
+ "ship": [["v_port", "c5"], ["c17", "v_holy"], ["c1", "v_spell"]],
  "last": {"ash_nest": 5},
  "seeds": {"붉은 황무지": [[540, 430], [512, 440], [566, 455], [566, 490], [545, 470]]},
  "regions": {
   "엘름 들판": ["v_human", "even_wood", "slime_pool", "goblin_bush", "elder_wood", "mirror_pool", "v_bridge", "v_royal", "v_port"],
   "누런 풀벌": ["forked_path", "wolf_pass", "orc_hill", "orc_camp", "v_fort"],
   "붉은 황무지": ["waste_nest", "c11"],
-  "강어귀 숲": ["slime_den", "web_wood", "ogre_wood", "old_castle", "v_market", "c1", "c2"],
+  "강어귀 숲": ["slime_den", "web_wood", "ogre_wood", "old_castle", "v_market", "c1", "c2", "v_spell", "arcane_doll"],
   "검은 실숲": ["queen_nest", "cyclops_cave", "troll_bridge", "wyvern_cliff", "v_cat", "c4", "v_gate"],
   "쇠뿔 산맥": ["gold_den", "twin_pass", "kobold_king", "v_mine", "c13", "v_dwarf"],
   "서리 고원": ["griffon_rock", "frost_giant", "lich", "v_hunter", "c8", "c_frost"],
