@@ -63,7 +63,7 @@
   "salamander": ["phoenix"],
   "c6": ["isle_b"]
  },
- "ship": [["v_port", "c5"]],
+ "ship": [["v_port", "c5"], ["c17", "v_holy"]],
  "last": {"ash_nest": 5},
  "seeds": {"붉은 황무지": [[540, 430], [512, 440], [566, 455], [566, 490], [545, 470]]},
  "regions": {
