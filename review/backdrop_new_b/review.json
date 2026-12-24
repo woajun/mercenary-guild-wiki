@@ -1,13 +1,30 @@
 {
  "title": "배경 새로 — 절벽, 고목 성소",
  "no": 1287,
- "status": "수정 중",
+ "status": "검수 대기",
  "date": "2026-12-25",
  "tags": [
   "배경"
  ],
  "branch": "claude/backdrop-new-b",
- "ask": "",
- "rec": "",
- "items": []
+ "ask": "두 배경, 이 모습으로 바꿀까요?",
+ "rec": "추천: 이대로 적용. 절벽은 골짜기 위 바위벽으로, 고목 성소는 굵은 고목에 둘러싸인 공터로 한눈에 보임",
+ "items": [
+  {
+   "name": "바위 절벽",
+   "status": "검수 대기",
+   "before": "cliff_before.png",
+   "after": "cliff_after.png",
+   "desc": "갈라지고 층진 바위벽, 안개 낀 깊은 골짜기, 바위틈 소나무, 먼 능선. 와이번·만티코어 싸움터"
+  },
+  {
+   "name": "이끼 낀 고목 공터",
+   "status": "검수 대기",
+   "before": "grove_before.png",
+   "after": "grove_after.png",
+   "desc": "아주 굵은 이끼 고목, 드러난 뿌리, 돌 제단, 잎 사이 빛줄기. 고대 엔트 싸움터"
+  }
+ ],
+ "view_scale": 1,
+ "scale": 2
 }
