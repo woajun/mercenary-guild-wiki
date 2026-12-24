@@ -53,5 +53,5 @@
  "view_scale": 1,
  "no": 1076,
  "rec": "넣기 — 폰과 같은 늘임(1170×2532 비율)으로 똑같이 재현했고, 고친 뒤 늑대 굴 통로·굴방·어둠 5단계·1배 화면·흔들림 중 모두 화면 가득 보임. 아래 카드 칸은 여전히 복사하지 않아 #908 빠르기는 거의 그대로",
- "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/cave-screen-fix ec007a7b"
+ "decision": "적용 (12/24) — 설치 v0.1.407 · refs/heads/claude/cave-screen-fix ec007a7b"
 }
