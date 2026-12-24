@@ -1,0 +1,43 @@
+{
+ "title": "보스가 있는 땅에 보랏빛 기운이 깔렸다가 잡으면 걷힘 — 어느 땅이든 그 땅 본래 색이 드러남 (예상 그림)",
+ "status": "방향 확인",
+ "branch": "",
+ "ask": "보스 땅의 보랏빛 기운이 잡으면 걷히게 할까요?",
+ "rec": "그렇게 — 모든 보스가 같은 효과 하나라 새 그림이 필요 없고, 잡을수록 지도가 말끔해짐",
+ "tags": [
+  "지도",
+  "흐름"
+ ],
+ "replaced": [],
+ "no": 1099,
+ "items": [
+  {
+   "name": "초원",
+   "status": "방향 확인",
+   "before": "1_grass_a.png",
+   "after": "1_grass_b.png",
+   "desc": "왼쪽 보스가 있을 때 · 오른쪽 잡은 뒤"
+  },
+  {
+   "name": "사막",
+   "status": "방향 확인",
+   "before": "2_desert_a.png",
+   "after": "2_desert_b.png",
+   "desc": "아직 안 정한 보스라 물음표"
+  },
+  {
+   "name": "설산",
+   "status": "방향 확인",
+   "before": "3_snow_a.png",
+   "after": "3_snow_b.png",
+   "desc": "눈 위에서 가장 또렷함"
+  },
+  {
+   "name": "마족 땅",
+   "status": "방향 확인",
+   "before": "4_demon_a.png",
+   "after": "4_demon_b.png",
+   "desc": "원래 어두운 땅이라 가장 옅게 보임"
+  }
+ ]
+}
