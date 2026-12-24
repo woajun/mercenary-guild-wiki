@@ -1,5 +1,5 @@
 {
- "title": "#1185 초록 오크 → 들오크 (이름만)",
+ "title": "초록 오크 이름을 들오크로 — 붉은 오크와 구별",
  "status": "검수 대기",
  "branch": "claude/orc-tribe-names ec6c52cf (claude/next-install 위)",
  "updated": "2026-12-24",
@@ -37,5 +37,6 @@
    "status": "검수 대기",
    "desc": "data/weapons.json get"
   }
- ]
+ ],
+ "no": 1185
 }
