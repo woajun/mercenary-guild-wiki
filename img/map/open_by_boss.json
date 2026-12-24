@@ -37,7 +37,8 @@
     "v_fort",
     "c11",
     "orc_hill",
-    "orc_camp"
+    "orc_camp",
+    "wolf_pass"
    ]
   ],
   "even_wood": [
@@ -65,12 +66,6 @@
    "더 아래쪽",
    [
     "v_royal",
-    "wolf_pass"
-   ]
-  ],
-  "wolf_pass": [
-   "남쪽 바닷가",
-   [
     "v_port",
     "bat_lord",
     "golem_ruin"

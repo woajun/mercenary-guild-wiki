@@ -882,9 +882,9 @@
 {
 "id":"wolf_pass",
 "kind":"boss",
-"x":785.0,
-"y":668.0,
-"name":"늑대 숲",
+"x":666.0,
+"y":418.0,
+"name":"늑대 고개",
 "sprite":"boss_wolf_pass",
 "group":"boss",
 "lab":[
