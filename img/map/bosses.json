@@ -158,8 +158,8 @@
   "wyvern_cliff": {
    "ready": 1,
    "pic": "wyvern",
-   "w": 152,
-   "h": 122,
+   "w": 160,
+   "h": 146,
    "boss": "와이번"
   },
   "waste_nest": {
