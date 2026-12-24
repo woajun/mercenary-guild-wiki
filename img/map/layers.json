@@ -1746,7 +1746,7 @@
 "kind":"lair",
 "x":789,
 "y":214,
-"name":"빙룡의 둥지",
+"name":"얼음 둥지",
 "sprite":"boss_frost_dragon",
 "group":"boss",
 "rank":6,
@@ -3398,7 +3398,7 @@
 "kind":"sub",
 "x":787.7,
 "y":213.3,
-"text":"빙룡 눈벌",
+"text":"얼음 눈벌",
 "col":"d6c7eb",
 "size":8
 },
