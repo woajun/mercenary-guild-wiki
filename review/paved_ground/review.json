@@ -1,7 +1,7 @@
 {
  "title": "포장도로 위를 걸으면 돌길, 벗어나면 흙과 풀",
  "no": 1227,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "배경",
@@ -10,5 +10,6 @@
  "branch": "claude/paved-ground",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/paved-ground commit 4ae5e2db"
 }
