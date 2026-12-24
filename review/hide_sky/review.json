@@ -36,5 +36,5 @@
   "바꾼 파일 둘: sky_castle.gd(값 하나 + 다섯 곳 막기) · save_load.gd(한 줄)",
   "천공성 지도 그리기(paint)·오르내리기(travel)는 막힌 단추로만 들어가니 그대로 둠"
  ],
- "decision": "적용 결정 (12/24 사용자 '일단 인게임에서 천공성은 빼') — 설치 기다림 · refs/heads/claude/hide-sky 67fe050c"
+ "decision": "적용 (12/24) — 설치 v0.1.411 · refs/heads/claude/hide-sky 67fe050c"
 }
