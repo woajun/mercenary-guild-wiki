@@ -1,22 +1,6 @@
 {
  "_": "마을 그림 표 (12/24) — plan = 그려졌지만 게임에 아직 안 합친 그림 {자리: [검수 번호, 합치면 생기는 게임 파일]} (그 파일이 생기면 저절로 '적용 전'이 사라지고 tools/town_shot.gd가 게임에서 다시 뽑음) · gate = 마을 바깥 모습이 어느 성문 그림인지 {자리: 그림 이름} (town_shot.gd가 적음, 같은 이름 = 같은 그림) · plan_gate = 바깥 모습만 아직 안 합친 그림 (형식은 plan과 같음, 그림 = <자리>_gate_new.png)",
  "plan": {
-  "v_port": [
-   1144,
-   "scripts/draw/village_spot_d.gd"
-  ],
-  "v_isle": [
-   1144,
-   "scripts/draw/village_spot_d.gd"
-  ],
-  "v_gate": [
-   1144,
-   "scripts/draw/village_spot_d.gd"
-  ],
-  "v_bridge": [
-   1144,
-   "scripts/draw/village_spot_d.gd"
-  ],
   "c15": [
    1152,
    "scripts/draw/outposts_far.gd"
