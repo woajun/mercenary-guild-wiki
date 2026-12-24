@@ -1,7 +1,7 @@
 {
  "title": "새 보스 달빛 사슴 (D, 은잎 숲)",
  "no": 1251,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "몬스터"
@@ -9,5 +9,6 @@
  "branch": "claude/boss-moon-deer",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-moon-deer commit 5a6ae211"
 }
