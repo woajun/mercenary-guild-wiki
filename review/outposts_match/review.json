@@ -1,7 +1,7 @@
 {
  "title": "전초기지 세 곳을 그 땅에 맞게 — 서리 방벽, 섬 전초기지, 은잎 나루",
  "no": 1245,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "마을",
@@ -10,5 +10,6 @@
  "branch": "claude/outposts-match",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/outposts-match commit 7395c58c"
 }
