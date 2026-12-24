@@ -51,6 +51,7 @@
   "v_elf": ["c14", "elf_d", "moss_golem"],
   "v_gate": ["v_isle"],
   "v_isle": ["c17", "v_pilgrim"],
+  "c17": ["kraken"],
   "v_pilgrim": ["c6"],
   "c15": ["v_beast", "wreck_crab"],
   "v_beast": ["v_oasis", "sand_e", "sand_e2"],
