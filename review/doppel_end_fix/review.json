@@ -1,0 +1,13 @@
+{
+ "title": "도플갱어 슬라임이 남은 채 싸움이 끝나면 나는 오류 고침",
+ "no": 1222,
+ "status": "수정 중",
+ "date": "2026-12-24",
+ "tags": [
+  "버그"
+ ],
+ "branch": "claude/doppel-end-fix",
+ "ask": "",
+ "rec": "",
+ "items": []
+}
