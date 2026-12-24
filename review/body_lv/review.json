@@ -1,7 +1,7 @@
 {
  "title": "몸 Lv — 맞고 버틴 만큼 체력이 오름",
  "no": 1204,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "성장"
@@ -9,5 +9,6 @@
  "branch": "claude/body-lv",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/body-lv commit 47901eb1"
 }
