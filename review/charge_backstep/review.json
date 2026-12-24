@@ -34,5 +34,5 @@
    "desc": "• headless --bounty=minotaur 파티 셋, 오류 0 — 전열 있음(대형검·망치·활·지팡이): 무기 Lv 0에선 돌진마다 넷 모두 들이받음 / 무기 Lv 4에선 망치 기절로 뒷걸음 중 4번 모두 끊김 · 원거리만(활·지팡이·성서·활): 4번 돌진, 넷 모두 들이받음 · 방패전사 있음: 6번 중 5번 방패에 막힘\n• 모든 경우 처치·클리어 · --bounty=orc_chief 바뀜 없음"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/charge-through 30a9b35b"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/charge-through 30a9b35b"
 }

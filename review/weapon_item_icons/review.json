@@ -28,5 +28,5 @@
    "desc": "• 새 파일 scripts/weapon_item_icons.gd(앞 26개, 찾는 함수) · weapon_item_icons_b.gd(뒤 36개). unique-icons와 같은 표 방식(ART[무기 id] = [팔레트, 14줄])\n• 게임 코드에서 WeaponItemIcons.image(무기 id, 배) · tex(무기 id, 배). 이름이 WeaponIcons인 것은 이미 있는 무기 아이콘 파일이라 겹치지 않게 WeaponItemIcons로 함\n• 가방에 잇는 일은 안 함(무기가 아직 가방에 안 들어옴)\n• 노트 그림: dev_icons/wi_<무기 id>.png 62장(48px, 14칸을 16칸 가운데에 두고 3배 — 스킬 아이콘과 같은 크기). 다시 뽑기: godot --headless --path . -s tools/export_weapon_icons.gd -- <wiki-site> [--sheet=미리보기.png]\n• --import · 300프레임 --fresh ^ERROR 0"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/weapon-item-icons 9159fb66 (방패 딸린 무기: 긴 무기 앞·방패 뒤 겹침)"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/weapon-item-icons 9159fb66 (방패 딸린 무기: 긴 무기 앞·방패 뒤 겹침)"
 }

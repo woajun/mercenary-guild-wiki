@@ -42,5 +42,5 @@
    "desc": "--headless --bounty=king_slime --fast --mercgod: 출발 → 길 무리 → 킹 슬라임 처치(현상금 360G) → 귀환, 오류 0 · 단 claude/next-install 끝 자체가 terrain_elm_c.gd:54 Parse Error(#1168 _cave_mouth 꼴 바뀜)라 확인 때만 그 줄을 잠깐 끄고 돌림 — 그 파일은 안 고침"
   }
  ],
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/king-slime-rank-e commit f7b18ec3"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/king-slime-rank-e commit f7b18ec3"
 }

@@ -35,5 +35,5 @@
    "desc": "• headless 켜기와 --roadtrip=v_fort(엘름포드 → 그레이워드 길, 입구까지) 둘 다 오류 0\n• 왕도 아르덴 문 그림은 전후 똑같음\n• 노트 마을 사진 도구(tools/town_shot.gd)도 같은 문 갈래를 쓰게 맞춤. 합친 뒤 다시 돌리면 노트 '바깥' 사진도 새 문으로 바뀜"
   }
  ],
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/greyward-mid commit 86751988"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/greyward-mid commit 86751988"
 }

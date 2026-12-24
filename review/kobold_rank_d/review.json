@@ -37,5 +37,5 @@
    "desc": "--headless --bounty=kobold_king --fast --mercgod: 수배지 출발 → 깜박불 숲 무리 둘 → 코볼트 왕 처치(현상금 700G) → 귀환, 오류 0 · 노트 지도·노트 표·가시덩굴 여왕 자리는 안 건드림"
   }
  ],
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/kobold-rank-d commit 6b676502"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/kobold-rank-d commit 6b676502"
 }

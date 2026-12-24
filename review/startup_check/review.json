@@ -31,5 +31,5 @@
    "desc": "• 웹 그림 칸 브랜치(claude/web-monster-fight)에도 같은 줄을 '웹 판이면 건너뜀'으로 고친 것이 있어, 둘을 합칠 때 world_walk.gd 그 줄이 겹침. 이번 것(--netcheck일 때만)으로 맞추면 웹 판도 저절로 건너뜀"
   }
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/startup-check commit 9e5f17d2"
+ "decision": "바로 적용 (2026-12-24) — 설치 v0.1.413 (한 번에 설치) · refs/heads/claude/startup-check commit 9e5f17d2"
 }
