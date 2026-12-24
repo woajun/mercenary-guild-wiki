@@ -31,5 +31,5 @@
  "view_scale": 1,
  "scale": 2,
  "note": "게임 지도엔 아직 없음 — 수배지·테스트 실행(--bounty=orc_shaman)으로만 싸움. 이름 임시",
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/orc-shaman-boss (커밋 기다림)"
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/orc-shaman-boss e3e55b01"
 }
