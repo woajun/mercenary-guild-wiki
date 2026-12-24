@@ -1,7 +1,7 @@
 {
  "title": "걸어 들어가는 마을 다듬기 — 하늘의 어두운 조각 없애고, 마을 네 곳은 제 모습으로",
  "no": 1243,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "마을",
@@ -10,5 +10,6 @@
  "branch": "claude/open-towns-fix",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/open-towns-fix commit 8f1bb105"
 }
