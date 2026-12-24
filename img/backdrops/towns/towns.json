@@ -1,0 +1,65 @@
+{
+ "_": "마을 그림 표 (12/24) — plan = 그려졌지만 게임에 아직 안 합친 그림 {자리: [검수 번호, 합치면 생기는 게임 파일]} (그 파일이 생기면 저절로 '적용 전'이 사라지고 tools/town_shot.gd가 게임에서 다시 뽑음) · gate = 마을 바깥 모습이 어느 성문 그림인지 {자리: 그림 이름} (town_shot.gd가 적음, 같은 이름 = 같은 그림)",
+ "plan": {
+  "v_port": [
+   1144,
+   "scripts/draw/village_spot_d.gd"
+  ],
+  "v_isle": [
+   1144,
+   "scripts/draw/village_spot_d.gd"
+  ],
+  "v_gate": [
+   1144,
+   "scripts/draw/village_spot_d.gd"
+  ],
+  "v_bridge": [
+   1144,
+   "scripts/draw/village_spot_d.gd"
+  ],
+  "c15": [
+   1152,
+   "scripts/draw/outposts_far.gd"
+  ],
+  "c7": [
+   1152,
+   "scripts/draw/outposts_far.gd"
+  ],
+  "c16": [
+   1152,
+   "scripts/draw/outposts_far.gd"
+  ],
+  "c9": [
+   1152,
+   "scripts/draw/outposts_far.gd"
+  ]
+ },
+ "gate": {
+  "v_human": "human",
+  "c11": "human",
+  "v_port": "human",
+  "c4": "human",
+  "v_elf": "elf",
+  "c3": "elf",
+  "v_demon": "demon",
+  "v_beast": "ram",
+  "v_gate": "human",
+  "v_isle": "human",
+  "v_dwarf": "dwarf",
+  "v_cat": "beast",
+  "v_bridge": "human",
+  "v_royal": "royal",
+  "v_market": "human",
+  "v_mine": "human",
+  "v_fort": "royal",
+  "v_pilgrim": "holy",
+  "v_tree": "elf",
+  "v_hermit": "elf",
+  "v_ashfort": "demon",
+  "v_slave": "demon",
+  "v_oasis": "ram",
+  "v_forge": "ram",
+  "v_hunter": "dwarf",
+  "v_holy": "holy"
+ }
+}
