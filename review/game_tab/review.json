@@ -1,11 +1,15 @@
 {
  "title": "노트 [게임] 탭 — 게임 전체를 띄워 놓고 하면서 바로 피드백",
  "no": 1228,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
- "tags": ["노트", "화면"],
+ "tags": [
+  "노트",
+  "화면"
+ ],
  "branch": "claude/game-tab",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 노트에 넣음 · 게임 쪽 꽂개는 설치 기다림 (한 번에 설치) · refs/heads/claude/game-tab commit 0c2550df"
 }
