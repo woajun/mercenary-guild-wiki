@@ -4,9 +4,9 @@
  "steps": {
   "v_human": ["even_wood", "goblin_bush", "forked_path", "elder_wood", "slime_pool"],
   "even_wood": ["mirror_pool"],
-  "goblin_bush": ["forked_path", "gold_den", "vine_queen", "goblin_butcher"],
+  "goblin_bush": ["forked_path", "gold_den", "goblin_butcher"],
   "forked_path": ["wolf_pass", "v_fort"],
-  "elder_wood": ["web_wood", "v_cat"],
+  "elder_wood": ["web_wood", "v_cat", "vine_queen"],
   "slime_pool": ["slime_den", "mirror_pool"],
   "mirror_pool": ["v_bridge"],
   "v_bridge": ["v_royal", "v_port", "v_market"],
