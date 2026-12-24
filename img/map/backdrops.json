@@ -638,6 +638,18 @@
 {
 "t": "갯바위 해안",
 "at": "wreck_crab"
+},
+{
+"t": "붉은 협곡 동굴",
+"at": "orc_shaman"
+},
+{
+"t": "붉은 황무지",
+"at": "orc_overlord"
+},
+{
+"t": "마른풀 비탈",
+"at": "wolf_tent"
 }
 ],
 "still": [

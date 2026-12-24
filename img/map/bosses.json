@@ -379,6 +379,18 @@
    "w": 206,
    "h": 127,
    "boss": "난파선 소라게"
+  },
+  "orc_shaman": {
+   "ready": 0,
+   "boss": "붉은 오크 주술사"
+  },
+  "orc_overlord": {
+   "ready": 0,
+   "boss": "붉은 오크 군주"
+  },
+  "wolf_tent": {
+   "ready": 0,
+   "boss": "자칼 우두머리"
   }
  }
 }
