@@ -1,7 +1,7 @@
 {
  "title": "움직이는 미궁까지 가는 길 잇기 — 물새 나루에서 배로 섬, 섬에서 미궁 안까지",
  "no": 1223,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-25",
  "tags": [
   "지도",
@@ -10,5 +10,6 @@
  "branch": "claude/cave-roads",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/cave-roads commit 4ed45206"
 }
