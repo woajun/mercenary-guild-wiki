@@ -1,13 +1,25 @@
 {
  "title": "외형변경권 숨기기",
  "no": 1205,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "기능·화면"
  ],
- "branch": "claude/hide-look-ticket",
+ "branch": "claude/hide-look-ticket (09a6c412 — claude/next-install 24d15c1d 위 커밋 1개)",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [
+  {
+   "name": "① 외형 변경권 숨김",
+   "status": "검수 완료",
+   "desc": "• 스위치 한 곳 MainLookTicket.SHOWN = false — 가방(마을·사냥 중 [가방] 판)의 외형 변경권 칸이 안 나오고, 그 칸을 눌러야 뜨던 작은 판·용병 고르기·꾸미기 판도 열 길이 없음 (다른 곳엔 이름·단추가 나오는 자리 없음)\n• 기능 코드·저장 값 look_tickets 그대로 — SHOWN을 true로 바꾸면 다시 보임\n• 검사 --lookticket에선 그대로 보이고 PASS\n• 빈 가방: 전엔 변경권 칸이 늘 있어 빈 가방 글이 없었음 → 칸이 하나도 없으면 '가방이 비었어요' 한 줄"
+  },
+  {
+   "name": "② 확인",
+   "status": "검수 완료",
+   "desc": "• headless --demo=guild --lookticket: PASS, 오류 0 · --demo=guild·--bounty=troll: 오류 0\n• 새 게임 빈 가방을 열어 봄: 변경권 칸 없음 · '가방이 비었어요' 보임"
+  }
+ ],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/hide-look-ticket 09a6c412"
 }
