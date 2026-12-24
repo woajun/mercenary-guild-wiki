@@ -370,7 +370,9 @@
    "h": 122,
    "boss": "거대 멧돼지"
   },
-  "estuary_croc": {
+  "bee_queen": {"ready": 0, "boss": "꿀벌 여왕", "desc": "벌 떼는 연막에 얌전해지고, 벌집을 깨면 직접 나옴"},
+"giant_mantis": {"ready": 0, "boss": "거대 사마귀", "desc": "풀 속에 숨었다 낫 같은 앞발로 두 번 벰"},
+"estuary_croc": {
    "ready": 0,
    "boss": "강어귀 악어"
   },

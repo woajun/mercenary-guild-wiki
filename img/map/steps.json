@@ -9,7 +9,7 @@
   "elder_wood": ["web_wood", "v_cat"],
   "slime_pool": ["mirror_pool"],
   "mirror_pool": ["slime_den"],
-  "v_bridge": ["v_royal", "v_port", "v_market"],
+  "v_bridge": ["v_royal", "v_port", "v_market", "bee_queen", "giant_mantis"],
   "v_royal": ["v_port", "giant_boar"],
   "slime_den": ["v_market", "web_wood"],
   "v_market": ["c1", "c2", "ogre_wood"],
