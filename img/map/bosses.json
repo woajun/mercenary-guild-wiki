@@ -407,7 +407,7 @@
    "pic": "sleeping_golem",
    "w": 152,
    "h": 116,
-   "boss": "잠든 골렘"
+   "boss": "바위 골렘"
   },
   "giant_boar": {
    "ready": 1,
