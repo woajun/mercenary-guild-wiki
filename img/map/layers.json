@@ -4452,7 +4452,7 @@
 ]
 ]
 },
-{
+{"id": "rd_orc_hill_tent", "only": 1, "kind": "road", "type": "dirt", "a": "orc_hill", "b": "wolf_tent", "pts": [[650, 414], [658, 417], [666, 418]]}, {"id": "rd_orc_camp_tent", "only": 1, "kind": "road", "type": "dirt", "a": "orc_camp", "b": "wolf_tent", "pts": [[660, 404], [664, 411], [666, 418]]}, {"id": "rd_wolf_pass_tent", "only": 1, "kind": "road", "type": "dirt", "a": "wolf_pass", "b": "wolf_tent", "pts": [[687, 449.5], [682, 443], [677, 438], [672, 433], [669, 425], [666, 418]]}, {
 "id":"rd_wolf_tent",
 "only":1,
 "kind":"road",
