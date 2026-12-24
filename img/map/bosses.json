@@ -264,12 +264,18 @@
    "boss": "코볼트 왕"
   },
   "sand_e": {
-   "ready": 0,
+   "ready": 1,
+   "pic": "sea_turtle",
+   "w": 92,
+   "h": 46,
    "boss": "바다거북",
    "desc": "등껍질에 숨으면 뒤집어야 함"
   },
   "sand_e2": {
-   "ready": 0,
+   "ready": 1,
+   "pic": "sand_scorpion",
+   "w": 132,
+   "h": 80,
    "boss": "모래 전갈",
    "desc": "모래에 숨었다 독침"
   },
@@ -374,10 +380,16 @@
 "giant_mantis": {"ready": 2, "pic": "giant_mantis", "w": 136, "h": 118, "boss": "거대 사마귀", "desc": "풀 속에 숨었다 낫 같은 앞발로 두 번 벰"},
 "estuary_croc": {
    "ready": 1,
+   "pic": "estuary_croc",
+   "w": 163,
+   "h": 32,
    "boss": "강어귀 악어"
   },
   "forest_witch": {
    "ready": 1,
+   "pic": "forest_witch",
+   "w": 105,
+   "h": 144,
    "boss": "숲속 마녀"
   },
   "goblin_butcher": {
