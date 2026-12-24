@@ -1,15 +1,28 @@
 {
  "title": "먼 땅에 새 배경 두 장 — 화산 분화구, 구름 위 섬",
  "date": "2026-12-24",
- "status": "수정 중",
- "branch": "claude/backdrops-far (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/backdrops-far (702a604c)",
  "tags": [
   "배경"
  ],
- "ask": "",
- "rec": "",
+ "ask": "두 곳이 땅에 맞고 한눈에 구별되나요?",
+ "rec": "추천: 이대로 — 분화구는 바닥을 어둡고 잔잔하게 두어 용병이 용암 앞에서 또렷함",
  "view_scale": 1,
  "scale": 2,
- "items": [],
+ "items": [
+  {
+   "name": "화산 분화구",
+   "status": "검수 대기",
+   "after": "volcano_crater.png",
+   "desc": "벽을 타고 흘러내리는 용암, 용암 못, 검은 돌기둥, 날리는 불티"
+  },
+  {
+   "name": "구름 위 섬",
+   "status": "검수 대기",
+   "after": "cloud_isle.png",
+   "desc": "구름 바다 위 떠 있는 풀 섬, 흔들다리, 폭포, 옛 흰 돌기둥"
+  }
+ ],
  "no": 1150
 }
