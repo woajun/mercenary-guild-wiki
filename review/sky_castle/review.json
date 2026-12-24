@@ -72,5 +72,5 @@
  "replaced": [],
  "no": 1013,
  "rec": "정함 추천 — 그림자 아래 쉼터에서만 오르니 어디로 갈지 매번 달라지고, 섬 그림은 나중에 천공성 그림으로 바꾸기만 하면 됨",
- "decision": "적용 결정 (12/22) — 설치 기다림 (지도 묶음과 한 번에) · 움직이는 그림자 그대로 · claude/sky-castle b41e565a (map-satellite-marks 위, 해안 위치 고침 7f00cdc4 포함)"
+ "decision": "적용 (12/24) — 설치 v0.1.406 · 움직이는 그림자 그대로 · claude/sky-castle b41e565a (map-satellite-marks 위, 해안 위치 고침 7f00cdc4 포함)"
 }

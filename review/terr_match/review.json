@@ -31,5 +31,5 @@
   "같이 바뀐 것: 전초기지 c17(항구)은 그 지역 배경으로 그리는 규칙(#932 Outposts.look_of)이라 그림이 '검은 실숲 2 + 천막·나루'로 바뀜",
   "노트 [배경] 표 backdrops.json 다시 뽑음 — 검은 실숲 대표 배경 검은 실숲 2, 빙룡 눈벌 설산 눈길 (빙룡 눈벌 표지는 대표 배경이 바뀌어 지역 이름표 자리로 42px 옮겨감)"
  ],
- "decision": "적용 결정 (12/23) — 설치 기다림 (한 번에 설치) · branch refs/heads/claude/terr-match b4fa5c00"
+ "decision": "적용 (12/24) — 설치 v0.1.406 · branch refs/heads/claude/terr-match b4fa5c00"
 }
