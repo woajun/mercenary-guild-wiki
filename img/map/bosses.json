@@ -331,6 +331,10 @@
 },
 "bagrak": {
 "ready": 0
+},
+"golem_ruin": {
+"ready": 0,
+"boss": "잠든 골렘"
 }
 }
 }

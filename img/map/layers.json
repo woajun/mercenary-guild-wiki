@@ -415,6 +415,24 @@
 22.0,
 22.0
 ],
+"gate_crystal":[
+12.0,
+11.0,
+24.0,
+22.0
+],
+"gate_goblin":[
+12.0,
+11.0,
+24.0,
+22.0
+],
+"gate_mine":[
+12.0,
+11.0,
+24.0,
+22.0
+],
 "lm_isle":[
 10.0,
 10.0,
@@ -660,6 +678,12 @@
 17.0,
 34.0,
 35.0
+],
+"boss_golem_ruin":[
+14,
+21,
+28,
+24
 ]
 },
 "places":[
@@ -795,7 +819,7 @@
 "x":721.0,
 "y":397.0,
 "name":"고블린 굴",
-"sprite":"gate",
+"sprite":"gate_goblin",
 "dg":"goblin_cave",
 "lab":[
 -0.0,
@@ -914,6 +938,23 @@
 "rank":2,
 "lab":[
 0.1,
+1.6,
+"d8ccb8",
+8,
+"lair"
+]
+},
+{
+"id":"golem_ruin",
+"kind":"lair",
+"x":637.0,
+"y":682.0,
+"name":"무너진 터",
+"sprite":"boss_golem_ruin",
+"group":"boss",
+"rank":2,
+"lab":[
+0.0,
 1.6,
 "d8ccb8",
 8,
@@ -1074,7 +1115,7 @@
 "x":752.5,
 "y":282.0,
 "name":"광산 입구",
-"sprite":"gate",
+"sprite":"gate_mine",
 "lab":[
 0.0,
 5.0,
@@ -1121,7 +1162,7 @@
 "x":712.0,
 "y":308.0,
 "name":"수정 동굴",
-"sprite":"gate",
+"sprite":"gate_crystal",
 "dg":"crystal_cave",
 "lab":[
 -0.1,
