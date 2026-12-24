@@ -3,12 +3,12 @@
  "no": 1107,
  "date": "2026-12-24",
  "status": "검수 완료",
- "branch": "claude/step-map ae36e028 (next-install ff91662e + #1107 d58a9119 + claude/trail-all 3a471750 위)",
+ "branch": "claude/step-map 4f1a7ff0 (next-install ff91662e + #1107 d58a9119 + claude/trail-all 3a471750 위)",
  "tags": [
   "지도",
   "출정"
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/step-map commit ae36e028",
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/step-map commit 4f1a7ff0",
  "ask": "",
  "rec": "",
  "items": [

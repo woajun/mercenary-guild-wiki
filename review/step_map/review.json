@@ -3,11 +3,11 @@
  "no": 1122,
  "date": "2026-12-24",
  "status": "검수 완료",
- "branch": "claude/step-map ae36e028 (next-install ff91662e + #1107 d58a9119 + claude/trail-all 3a471750 위)",
+ "branch": "claude/step-map 4f1a7ff0 (next-install ff91662e + #1107 d58a9119 + claude/trail-all 3a471750 위)",
  "tags": [
   "지도"
  ],
- "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/step-map commit ae36e028",
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/step-map commit 4f1a7ff0",
  "ask": "",
  "rec": "",
  "items": [
@@ -43,7 +43,7 @@
   }
  ],
  "note": [
-  "minotaur(외딴 섬 미궁)는 노트 표에서 v_holy와만 이어지고 v_holy로 가는 줄이 없어 아직 '?'가 안 됨 — 노트 표 쪽",
+  "12/24 추가 고침 4f1a7ff0: 노트 뱃길 물새 나루 → 루미나스 — 루미나스를 뚫으면 미노타우로스 '?' · 보스 40/40 (마차 → 물새 나루 → 배 → 루미나스 → 걸음)",
   "아직 게임에 없는 보스 자리(kraken·sandworm·salamander·phoenix·harpy_queen 등)는 건너뛰어 이음",
   "world_walk.gd는 main에서 이미 869줄(이번에 줄 늘지 않음)",
   "확인: --fresh·--flowtest·--bounty=troll·--explore·--demo=codex·폰 저장 --load ^ERROR 0 · 보스 40 중 39 길 끝 닿음 (사진 없음)"
