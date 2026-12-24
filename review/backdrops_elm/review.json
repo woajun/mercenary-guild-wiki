@@ -2,7 +2,7 @@
  "no": 1142,
  "title": "엘름에 새 배경 네 장 — 마른 언덕 늑대 굴, 오크 목책, 가시덩굴 숲, 이끼 바위 숲",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/backdrops-elm (9d627885)",
  "tags": [
   "배경"
@@ -12,29 +12,30 @@
  "items": [
   {
    "name": "마른풀 언덕 늑대 굴",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "wolf_hill.png",
    "desc": "나무 없는 누런 언덕, 바위에 뚫린 굴과 눈빛, 발톱 자국, 뼈"
   },
   {
    "name": "마른풀 벌 오크 목책",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "orc_palisade.png",
    "desc": "마른 벌판, 목책과 해골 문, 가죽 천막, 붉은 깃발, 모닥불"
   },
   {
    "name": "가시덩굴 숲",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "thorn_wood.png",
    "desc": "가시덩굴이 휘감은 나무, 검붉은 꽃과 떨어지는 꽃잎"
   },
   {
    "name": "이끼 바위 숲",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "moss_rock_wood.png",
    "desc": "아주 짙은 숲, 이끼 덮인 큰 바위와 옛 돌상, 고사리"
   }
  ],
  "view_scale": 1,
- "scale": 2
+ "scale": 2,
+ "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrops-elm 9d627885"
 }

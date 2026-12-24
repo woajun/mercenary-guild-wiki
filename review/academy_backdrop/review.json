@@ -2,7 +2,7 @@
  "no": 1139,
  "title": "마법 아카데미에 제 배경이 생김 — 숲 섬 위 흰 탑과 안뜰",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/academy-backdrop",
  "tags": [
   "배경",
@@ -14,8 +14,9 @@
   {
    "after": "academy.png",
    "name": "아카데미 홈 배경 (마을 홈 배경 크기, 바닥 = 흰 돌 안뜰)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "흰 돌 안뜰과 아치 회랑, 푸른 뾰족 지붕의 둥근 탑, 창의 푸른 불빛, 회랑 너머 바다와 숲"
   }
- ]
+ ],
+ "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/academy-backdrop 70e2c7fb"
 }
