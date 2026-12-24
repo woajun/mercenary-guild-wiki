@@ -1,0 +1,14 @@
+{
+ "title": "직업마다 기본 무기에 스킬 다섯 개가 붙음 — 무기 Lv이 오르면 차례로 열림",
+ "status": "수정 중",
+ "branch": "claude/base-weapon-skills (만드는 중)",
+ "ask": "",
+ "rec": "",
+ "items": [],
+ "tags": [
+  "무기",
+  "스킬"
+ ],
+ "replaced": [],
+ "no": 1083
+}
