@@ -32,5 +32,5 @@
    "desc": "• --bounty=vine_queen 싸움: 덩굴 휩쓸기·가시 솟기 예고 → 적중 두 번씩, 47초에 처치 · 클리어: 오류 0 · 도감 화면 열기: 오류 0\n• 그림은 모습 확인용 한 장만 봄\n• 지도: 게임 지도 표(world_net_data)는 안 건드림 → 지금 vine_queen 점은 '아직 없는 굴'(ready false) 그대로라 지도에서는 못 감 · 표 검사에 'vine_queen 점 없음' 한 줄이 뜸 — 지도 세션이 그 점을 보스 점 + ready로 바꾸면 이어짐\n• 다른 세션과 같이 쓰는 표(monster_data 등)는 줄 더하기만 · 한 줄짜리 표(머리·부산물·희귀)엔 앞에 키만 더함"
   }
  ],
- "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-vine-queen 881998cf"
+ "decision": "적용 결정 (12/24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-vine-queen 881998cf"
 }

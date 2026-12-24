@@ -32,5 +32,5 @@
    "desc": "• --bounty=bat_lord 싸움: 급강하(표적 → 적중·회복)·초음파(기절 4명) 각 다섯 번, 114초에 처치 · 클리어: 오류 0\n• 그림은 모습 확인용 한 장만 봄\n• 지도: world_net_data는 안 건드림 → bat_lord 점은 '아직 없는 굴' 그대로 · 지도 세션이 보스 점 + ready로 바꾸면 이어짐\n• 같이 쓰는 표는 줄 더하기만"
   }
  ],
- "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-bat-lord ac50f039"
+ "decision": "적용 결정 (12/24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-bat-lord ac50f039"
 }

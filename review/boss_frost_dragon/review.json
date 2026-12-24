@@ -39,5 +39,5 @@
  ],
  "updated": "2026-12-24",
  "desc": "서리 고원 빙룡 눈벌 끝의 S 보스. 레드 드래곤 그림은 건드리지 않고 따로 그림. 지금 게임엔 --bounty=frost_dragon으로 싸워 봤어요 (기술 셋 다 나옴, 오류 0 · F 용병으론 1분 안에 못 잡음).",
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-frost-dragon 4d260a73"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-frost-dragon 4d260a73"
 }

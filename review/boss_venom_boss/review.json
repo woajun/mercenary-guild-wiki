@@ -32,5 +32,5 @@
    "desc": "• --bounty=venom_boss 싸움: 독 웅덩이 세 번(맞음 1~3명)·독액 뿜기 세 번 예고 → 적중, 49초에 처치 · 클리어: 오류 0\n• 그림은 모습 확인용 한 장만 봄\n• 지도: world_net_data는 안 건드림 → venom_nest 점은 '아직 없는 굴'(지나가기만) 그대로 · 지도 세션이 보스 점 + ready로 바꾸면 이어짐\n• 같이 쓰는 표는 줄 더하기만 (가시덩굴 여왕과 같은 자리라 합칠 때 두 줄이 나란히)"
   }
  ],
- "decision": "적용 결정 (12/24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-venom-boss c7980e65"
+ "decision": "적용 결정 (12/24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-venom-boss c7980e65"
 }

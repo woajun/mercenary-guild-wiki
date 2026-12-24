@@ -39,5 +39,5 @@
  ],
  "updated": "2026-12-24",
  "desc": "모래 사막의 B 보스. 지명 칸 '만티코어의 바위 그늘'(모래 사막). 지금 게임엔 --bounty=manticore로 싸워 봤어요 (기술 셋 다 나옴, 오류 0).",
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-manticore 2351dfb7"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-manticore 2351dfb7"
 }

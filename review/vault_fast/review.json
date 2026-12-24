@@ -27,5 +27,5 @@
    "desc": "닫았다 바로 열어도 뚜껑·판이 꼬이지 않음 (headless로 12번 되풀이 검사 PASS · 오류 0)"
   }
  ],
- "decision": "적용 (12/24) — main 합침, 설치 기다림 · refs/heads/claude/vault-fast e38b7513"
+ "decision": "적용 (12/24) — main 합침, 설치 v0.1.412 · refs/heads/claude/vault-fast e38b7513"
 }

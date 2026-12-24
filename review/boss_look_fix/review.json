@@ -30,5 +30,5 @@
    "desc": "claude/boss-look-fix = claude/boss-kraken + claude/boss-harpy-queen을 합친 위에 그림만 고침 · 외곽선 도우미 한 줄(그림이 정한 높이 아래 외곽선 없음, Unit meta bare_below — 크라켄만 씀) (합칠 때 겹친 표 줄은 둘 다 남김) · 이 브랜치를 설치하면 두 보스 브랜치를 따로 합칠 필요 없음 · 한 분씩 싸움 1분 오류 0"
   }
  ],
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/boss-look-fix f9eb7eb7"
+ "decision": "적용 결정 (2026-12-24) — 설치 v0.1.412 (한 번에 설치) · refs/heads/claude/boss-look-fix f9eb7eb7"
 }
