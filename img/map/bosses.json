@@ -286,7 +286,10 @@
    "desc": "모래에 숨었다 독침"
   },
   "sand_d": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "siren",
+   "w": 134,
+   "h": 116,
    "boss": "세이렌",
    "desc": "노래로 용병을 끌어당김"
   },
@@ -364,7 +367,10 @@
    "boss": "거대 수정 거미"
   },
   "u_shaft": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "crystal_golem",
+   "w": 116,
+   "h": 144,
    "boss": "수정 골렘",
    "desc": "수정이 마법을 튕김"
   },
@@ -394,7 +400,10 @@
    "h": 150
   },
   "golem_ruin": {
-   "ready": 0,
+   "ready": 2,
+   "pic": "sleeping_golem",
+   "w": 152,
+   "h": 116,
    "boss": "잠든 골렘"
   },
   "giant_boar": {
@@ -463,35 +472,31 @@
    "boss": "자칼 우두머리"
   },
   "moss_golem": {
-   "ready": 0,
-   "mon": 1,
-   "pic": "moss_golem",
-   "w": 160,
-   "h": 124,
+   "ready": 2,
+   "pic": "moss_golem_boss",
+   "w": 176,
+   "h": 135,
    "boss": "이끼 골렘"
   },
   "sand_golem": {
-   "ready": 0,
-   "mon": 1,
-   "pic": "sand_golem",
-   "w": 160,
-   "h": 124,
+   "ready": 2,
+   "pic": "sand_golem_boss",
+   "w": 176,
+   "h": 135,
    "boss": "모래 골렘"
   },
   "frost_golem": {
-   "ready": 0,
-   "mon": 1,
-   "pic": "frost_golem",
-   "w": 160,
-   "h": 128,
+   "ready": 2,
+   "pic": "frost_golem_boss",
+   "w": 188,
+   "h": 150,
    "boss": "서리 골렘"
   },
   "fire_golem": {
-   "ready": 0,
-   "mon": 1,
-   "pic": "fire_golem",
-   "w": 160,
-   "h": 130,
+   "ready": 2,
+   "pic": "fire_golem_boss",
+   "w": 200,
+   "h": 161,
    "boss": "화염 골렘"
   }
  }
