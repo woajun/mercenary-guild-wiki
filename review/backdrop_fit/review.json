@@ -3,7 +3,7 @@
  "title": "걷는 배경이 모든 자리에서 땅과 맞음 — 안 맞던 74곳을 바꿈",
  "date": "2026-12-24",
  "status": "검수 완료",
- "branch": "claude/backdrop-fit (030507c9)",
+ "branch": "claude/backdrop-fit (f77afb8a)",
  "tags": [
   "배경",
   "지도"
@@ -17,5 +17,5 @@
    "status": "검수 완료"
   }
  ],
- "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrop-fit 030507c9"
+ "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrop-fit f77afb8a"
 }
