@@ -1,7 +1,7 @@
 {
  "title": "붉은 오크 주술사 자리: 동굴 대신 뼈 토템 바위틈",
  "no": 1232,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "배경"
@@ -9,5 +9,6 @@
  "branch": "claude/shaman-rocks",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/shaman-rocks commit 1c8f7542"
 }
