@@ -62,7 +62,7 @@
    "pic": "orc",
    "w": 95,
    "h": 120,
-   "boss": "우두머리 오크"
+   "boss": "우두머리 들오크"
   },
   "wolf_pass": {
    "ready": 1,
@@ -76,7 +76,7 @@
    "pic": "orc_chief",
    "w": 82,
    "h": 85,
-   "boss": "오크 족장"
+   "boss": "들오크 족장"
   },
   "gold_den": {
    "ready": 1,
@@ -167,7 +167,7 @@
    "pic": "orc_warlord",
    "w": 110,
    "h": 118,
-   "boss": "오크 전쟁 족장"
+   "boss": "붉은 오크 선봉장"
   },
   "old_castle": {
    "ready": 1,
