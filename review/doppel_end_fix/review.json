@@ -1,13 +1,25 @@
 {
  "title": "도플갱어 슬라임이 남은 채 싸움이 끝나면 나는 오류 고침",
  "no": 1222,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "버그"
  ],
- "branch": "claude/doppel-end-fix",
+ "branch": "claude/doppel-end-fix (76162a2f — claude/next-install 00ae5b33 위 커밋 1개)",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [
+  {
+   "name": "① 원인과 고침",
+   "status": "검수 완료",
+   "desc": "• 원인: 빌린 모습을 쓴 몸 목록(main/doppel.gd `_hosts`)이 타입 있는 배열(Array[Unit])인데, 도플갱어 슬라임이 살아 있는 채 싸움이 끝나 몸이 먼저 치워지면 다음 프레임에 그 사라진 몸을 erase하려 함 — 타입 있는 배열은 사라진 것을 받지 못해 매 프레임 'Attempted to erase an invalid … TypedArray' 오류\n• 고침: 그 줄만 — 사라진 몸이 있으면 남은 몸만 다시 담음 (assign + filter)\n• 도플갱어의 싸움 방식·흉내·녹아내림·세기는 그대로"
+  },
+  {
+   "name": "② 확인",
+   "status": "검수 완료",
+   "desc": "• 도플갱어가 살아 있는 채 끝나는 세 경우를 시험 수치로 만들어 headless: 이김(다른 보스 곁에 둠) · 짐(전멸) · 도망(후퇴) — 모두 오류 0\n• 같은 이김 경우를 고치기 전 코드로 돌리면 오류 3478줄 → 고친 뒤 0"
+  }
+ ],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/doppel-end-fix 76162a2f"
 }
