@@ -1,0 +1,30 @@
+{
+ "title": "옛 '개울과 다리 밑' 그림은 '잊힌 신전 길'로, 개울 다리는 새 그림으로",
+ "date": "2026-12-24",
+ "status": "검수 대기",
+ "branch": "claude/temple-road (cc43f7b1)",
+ "tags": [
+  "배경"
+ ],
+ "ask": "두 배경이 이름과 잘 맞나요?",
+ "rec": "추천: 이대로 — 좋아하신 기둥 길은 발밑만 돌길로 바꾸고, 개울에는 아치 돌다리 하나만 또렷하게 둠",
+ "view_scale": 1,
+ "scale": 2,
+ "items": [
+  {
+   "name": "잊힌 신전 길 (새 이름)",
+   "status": "검수 대기",
+   "after": "temple_after.png",
+   "desc": "돌기둥·돌 천장·노을 숲은 그대로 · 발밑 개울 → 금 간 돌길, 풀, 무너진 기둥 토막, 덩굴",
+   "before": "creek_before.png"
+  },
+  {
+   "name": "개울과 다리 밑 (새 그림)",
+   "status": "검수 대기",
+   "after": "creek_after.png",
+   "desc": "돌기둥 줄 → 숲속 맑은 개울과 이끼 낀 아치 돌다리, 갈대, 자갈, 물가 풀",
+   "before": "creek_before.png"
+  }
+ ],
+ "no": 1158
+}
