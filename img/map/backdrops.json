@@ -626,6 +626,18 @@
 {
 "t": "숲길",
 "at": "forest_witch"
+},
+{
+"t": "어두운 동굴 안",
+"at": "goblin_butcher"
+},
+{
+"t": "마른풀 벌 오크 목책",
+"at": "orc_knight"
+},
+{
+"t": "갯바위 해안",
+"at": "wreck_crab"
 }
 ],
 "still": [

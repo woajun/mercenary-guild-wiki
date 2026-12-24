@@ -576,6 +576,85 @@
      "r"
     ]
    ]
+  },
+  "goblin_butcher": {
+   "start": "v_human",
+   "rank": 2,
+   "at": {
+    "a1": [
+     729,
+     411
+    ]
+   },
+   "text": {
+    "a1": [
+     "굴 앞 덤불",
+     [
+      "고블린 3",
+      "고블린 5"
+     ],
+     "pack"
+    ]
+   },
+   "chains": [
+    [
+     "goblin_bush",
+     "a1",
+     "goblin_butcher"
+    ]
+   ]
+  },
+  "orc_knight": {
+   "start": "c11",
+   "rank": 2,
+   "at": {
+    "a1": [
+     634,
+     380
+    ]
+   },
+   "text": {
+    "a1": [
+     "목책 밖",
+     [
+      "오크 2 · 오크 전사 1"
+     ],
+     "pack"
+    ]
+   },
+   "chains": [
+    [
+     "orc_camp",
+     "a1",
+     "orc_knight"
+    ]
+   ]
+  },
+  "wreck_crab": {
+   "start": "c15",
+   "rank": 1,
+   "at": {
+    "a1": [
+     1232,
+     562
+    ]
+   },
+   "text": {
+    "a1": [
+     "짐짝 널린 모래밭",
+     [
+      "작은 소라게 3"
+     ],
+     "pack"
+    ]
+   },
+   "chains": [
+    [
+     "c15",
+     "a1",
+     "wreck_crab"
+    ]
+   ]
   }
  }
 }
