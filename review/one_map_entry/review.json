@@ -1,7 +1,7 @@
 {
  "title": "지도 하나로 — [출정] 단추 없앰 · 고른 뒤 [출발]을 눌러야 떠남",
  "no": 1224,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-24",
  "tags": [
   "지도",
@@ -10,5 +10,6 @@
  "branch": "",
  "ask": "",
  "rec": "",
- "items": []
+ "items": [],
+ "decision": "바로 적용 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/one-map-entry commit 67b620f2"
 }
