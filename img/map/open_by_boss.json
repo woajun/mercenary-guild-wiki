@@ -1,0 +1,160 @@
+{
+ "_": "보스를 잡으면 그쪽 땅이 열림 (12/24 사용자 결정 #1108, 게임 적용 전) — gates: 보스 자리 → [방향, 열리는 자리들] · '*' = 표에 없는 나머지(바다 건너) · 처음부터 열린 곳 start · 그리는 쪽 tools/dev_map_player.py",
+ "start": [
+  "v_human",
+  "goblin_bush",
+  "forked_path",
+  "even_wood",
+  "elder_wood",
+  "slime_pool"
+ ],
+ "trails": [
+  [
+   "v_human",
+   "v_market",
+   [
+    "slime_pool",
+    "slime_den"
+   ]
+  ]
+ ],
+ "gates": {
+  "goblin_bush": [
+   "위쪽",
+   [
+    "v_mine",
+    "twin_pass",
+    "vine_queen",
+    "goblin_cave",
+    "crystal_cave",
+    "mine_gate"
+   ]
+  ],
+  "forked_path": [
+   "왼쪽",
+   [
+    "v_fort",
+    "c11",
+    "orc_hill",
+    "orc_camp",
+    "gold_den"
+   ]
+  ],
+  "even_wood": [
+   "아래쪽",
+   [
+    "v_bridge",
+    "mirror_pool"
+   ]
+  ],
+  "elder_wood": [
+   "오른쪽 위",
+   [
+    "v_cat",
+    "web_wood"
+   ]
+  ],
+  "slime_pool": [
+   "오른쪽 아래",
+   [
+    "v_market",
+    "slime_den"
+   ]
+  ],
+  "mirror_pool": [
+   "더 아래쪽",
+   [
+    "v_royal",
+    "wolf_pass"
+   ]
+  ],
+  "wolf_pass": [
+   "남쪽 바닷가",
+   [
+    "v_port",
+    "bat_lord"
+   ]
+  ],
+  "orc_camp": [
+   "오크 땅 깊은 곳",
+   [
+    "waste_nest"
+   ]
+  ],
+  "twin_pass": [
+   "설원",
+   [
+    "v_hunter",
+    "c8",
+    "eagle_nest",
+    "griffon_rock",
+    "frost_giant",
+    "c13",
+    "v_dwarf",
+    "u_mine",
+    "u_shaft"
+   ]
+  ],
+  "griffon_rock": [
+   "잿빛 전선",
+   [
+    "c_frost",
+    "ash_nest"
+   ]
+  ],
+  "frost_giant": [
+   "얼음 봉우리",
+   [
+    "frost_dragon",
+    "lich"
+   ]
+  ],
+  "web_wood": [
+   "검은 실숲",
+   [
+    "c4",
+    "moss_giant",
+    "venom_nest",
+    "queen_nest",
+    "troll_bridge"
+   ]
+  ],
+  "troll_bridge": [
+   "바위 능선",
+   [
+    "kobold_king",
+    "wyvern_cliff",
+    "cyclops_cave"
+   ]
+  ],
+  "kobold_king": [
+   "땅속 깊은 곳",
+   [
+    "deep_dwarf",
+    "u_deep",
+    "bagrak"
+   ]
+  ],
+  "slime_den": [
+   "강어귀",
+   [
+    "c1",
+    "c2",
+    "ogre_wood"
+   ]
+  ],
+  "ogre_wood": [
+   "동쪽 끝",
+   [
+    "old_castle",
+    "academy"
+   ]
+  ],
+  "queen_nest": [
+   "바다 건너",
+   [
+    "*"
+   ]
+  ]
+ }
+}
