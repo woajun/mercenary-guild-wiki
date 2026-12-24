@@ -1,0 +1,29 @@
+{
+ "title": "싸우는 중이 아니면 무기를 바꿀 수 있게 — 신고 '왜바구기를 못하지? 싸우는상황도 아닌데?'",
+ "status": "수정 중",
+ "branch": "claude/merc-info-clear",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 늑대 굴 옆길 (wolf_pass) · 길 0/5 wolf_pass · 상태 march · 수배 chief_0_3 · 용병: 돌쇠(blade Lv4) 108/108 x285 idle / 에이린(bow Lv7) 112/112 x194 idle · FPS 59 · 프레임 최대 144.9ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1309
+}

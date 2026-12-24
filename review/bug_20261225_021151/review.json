@@ -1,0 +1,30 @@
+{
+ "title": "쉬는 동안 앉아서 두 배로 회복 — 신고 '차라리 앉아서 쉬기 버튼같은게 있어서 앉아서 쉬면 회복 속도 두배 이런건 어떨까'",
+ "status": "검수 완료",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 2/10 t_forked_path_2 · 상태 march · 수배 wolf_rider · 용병: 돌쇠(blade Lv3) 54/106 x283 idle / 에이린(bow Lv7) 112/112 x191 idle · FPS 59 · 프레임 최대 51.2ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
+  },
+  {
+   "name": "누르기 전 29.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "검수 완료",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1308,
+ "decision": "아이디어 — 질문 #1312로 물음"
+}

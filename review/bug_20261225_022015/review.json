@@ -1,0 +1,29 @@
+{
+ "title": "어느 무기에 좋은 옷인지 옷장에서 바로 보이게 — 신고 '나무꾼옷이 활에좋은지 상세보기전애는 구별이 안돼'",
+ "status": "수정 중",
+ "branch": "claude/merc-info-clear",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 바위 길목 가는 길 (even_wood) · 길 2/4 t_even_wood_1 · 상태 won · 수배 chief_0_0 · 용병: 돌쇠(bow Lv1) 96/108 x213 idle 쿨 w_shot 0.7s / 에이린(bow Lv8) 112/112 x191 idle 쿨 w_caltrop 8.1s,w_lasso 4.9s,w_shot 0.6s · FPS 60 · 프레임 최대 142.7ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
+  },
+  {
+   "name": "누르기 전 29.5초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1310
+}

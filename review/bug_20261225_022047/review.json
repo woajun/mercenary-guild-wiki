@@ -1,0 +1,29 @@
+{
+ "title": "잡은 보스가 지도에 표시되고 그림자가 걷히게 — 신고 '늑대탄고블린 공략했는데도 지도에 표시가 안되고 그림자도 안걷혔어'",
+ "status": "수정 중",
+ "branch": "claude/near-village",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘름포드 옆길 (even_wood) · 길 2/4 t_even_wood_1 · 상태 won · 수배 chief_0_0 · 용병: 돌쇠(bow Lv1) 96/108 x213 idle 쿨 w_shot 0.7s / 에이린(bow Lv8) 112/112 x191 idle 쿨 w_caltrop 8.1s,w_lasso 4.9s,w_shot 0.6s · FPS 59 · 프레임 최대 109.7ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
+  },
+  {
+   "name": "누르기 전 18.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "98장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 18장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1311
+}

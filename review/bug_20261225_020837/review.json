@@ -1,0 +1,29 @@
+{
+ "title": "마을 바로 옆에는 약한 몬스터만 — 신고 '마을 바로옆 밭에서 자칼이 왜나오지 슬라임이나 뿔토끼 아니면 약한 고블린정도가 적당해'",
+ "status": "수정 중",
+ "branch": "claude/near-village",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/10 v_human · 상태 march · 수배 wolf_rider · 용병: 에이린(bow Lv7) 112/112 x169 idle / 돌쇠(blade Lv3) 106/106 x215 idle · FPS 60 · 프레임 최대 145.1ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "103장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 23장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1304
+}
