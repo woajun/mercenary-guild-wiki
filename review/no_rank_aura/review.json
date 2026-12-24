@@ -2,7 +2,7 @@
  "no": 1154,
  "title": "전설 옷 둘레의 아우라가 사라짐 — 수호자의 판금과 나머지 여섯 벌",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/no-rank-aura · 6b599f42",
  "tags": [
   "복장"
@@ -13,7 +13,8 @@
   {
    "name": "S 옷 아우라 없앰 (글)",
    "desc": "옛 #987 규칙(모든 직업 S = 종족 색 외곽 빛 + 발밑 빛 알갱이)을 통째로 뺌 — scripts/unit.gd의 RankAuraArt.draw 부르기와 draw/rank_aura_art.gd(다른 데서 안 씀)를 지움 · 신탁 금빛 아우라·광전사 붉은 테 등 스킬 효과 빛은 그대로 · headless 기본 실행·숲 트롤 사냥 ^ERROR 0 · 노트 [복장] 표 그림 일곱 장의 S 줄도 빛 없이 다시 뽑음",
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
- ]
+ ],
+ "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/no-rank-aura 6b599f42"
 }

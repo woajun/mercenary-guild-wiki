@@ -1,7 +1,7 @@
 {
  "title": "북쪽과 늪에 새 배경 세 장 — 눈 덮인 그리폰 바위, 검은 재 늪, 달밤 안개 늪",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/backdrops-north (8057b8ab)",
  "tags": [
   "배경"
@@ -13,22 +13,23 @@
  "items": [
   {
    "name": "눈 덮인 그리폰 바위",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "griffon_snow.png",
    "desc": "바다가 보이는 눈 덮인 바위산, 꼭대기 둥지와 알, 얼음 조각"
   },
   {
    "name": "검은 재 늪",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "ash_swamp.png",
    "desc": "검은 재 땅의 청록 못, 돌이 된 나무, 무너진 돌 아치"
   },
   {
    "name": "달밤 안개 늪",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "moon_marsh.png",
    "desc": "보름달과 물에 비친 달빛, 낮은 안개, 휜 나무"
   }
  ],
- "no": 1145
+ "no": 1145,
+ "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrops-north 8057b8ab"
 }

@@ -1,7 +1,7 @@
 {
  "title": "바다 건너는 길에 새 배경 — 바다 위 나무다리",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/backdrops-sea (5840c5ca)",
  "tags": [
   "배경"
@@ -13,10 +13,11 @@
  "items": [
   {
    "name": "바다 위 나무다리",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "after": "sea_bridge.png",
    "desc": "널판 다리와 밧줄 난간, 앞뒤로 치는 파도와 물보라, 멀리 작은 섬과 갈매기"
   }
  ],
- "no": 1165
+ "no": 1165,
+ "decision": "적용 결정 (2026-12-24) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrops-sea 5840c5ca"
 }
