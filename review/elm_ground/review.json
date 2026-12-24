@@ -2,7 +2,7 @@
  "no": 1113,
  "title": "엘름포드 둘레를 걸을 때 배경이 지도처럼 초록 — 지금은 누런 마른풀 비탈",
  "date": "2026-12-24",
- "status": "검수 대기",
+ "status": "검수 완료",
  "tags": [
   "배경",
   "지도"
@@ -15,7 +15,7 @@
    "before": "dry.png",
    "after": "meadow.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "엘름포드에서 떠나는 다섯 길 모두 첫 무리 자리가 여기예요. 게임에 이미 있는 배경이에요."
   },
   {
@@ -23,8 +23,9 @@
    "before": "dry.png",
    "after": "woods.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "지도에서는 짙은 숲을 지나는데 지금은 무리 자리 셋이 모두 누런 들판이에요. 보스 앞은 지금처럼 고블린 덤불이에요."
   }
- ]
+ ],
+ "decision": "적용 결정 (12/24) — 게임에 넣는 중 · refs/heads/claude/elm-ground"
 }
