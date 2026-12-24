@@ -69,9 +69,10 @@
   "salamander": ["phoenix"],
   "c6": ["isle_b", "fallen_paladin"],
   "fallen_paladin": ["isle_b"],
+  "mino_dock": ["minotaur"],
   "v_spell": ["academy", "arcane_doll"]
  },
- "ship": [["v_port", "c5"], ["c17", "minotaur"], ["c1", "v_spell"]],
+ "ship": [["v_port", "c5"], ["c17", "mino_dock"], ["c1", "v_spell"]],
  "last": {"ash_nest": 5},
  "gates": {"c13": "mine_gate", "lich": "s_cave1"},
  "seeds": {"붉은 황무지": [[540, 430], [512, 440], [566, 455], [566, 490], [545, 470]]},
@@ -86,7 +87,7 @@
   "불탄 땅": ["fire_boar", "ash_nest"],
   "잿빛 대륙": ["c5", "v_ashfort", "sunken_ruin", "v_demon", "basilisk_pond", "hydra_marsh", "v_slave"],
   "엘프 땅": ["v_tree", "old_shrine", "c3", "mist_marsh", "v_hermit", "v_elf", "c14"],
-  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur", "isle_b", "scarecrow_king", "bell_gargoyle", "gold_lion", "fallen_paladin"],
+  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur", "mino_dock", "isle_b", "scarecrow_king", "bell_gargoyle", "gold_lion", "fallen_paladin"],
   "붉은 모래 대륙": ["c15", "v_beast", "v_oasis", "v_forge", "c7", "c16"]
  }
 }
