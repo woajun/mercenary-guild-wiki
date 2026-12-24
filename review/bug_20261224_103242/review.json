@@ -1,6 +1,6 @@
 {
  "title": "여정 지도의 늑대 굴이 가까이 갈 때까지 안개에 가려짐 — 처음부터 또렷이 보임 (신고 '굴이너무잘보여')",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/journey-map-fix (edf00aff)",
  "ask": "늑대 굴이 한 칸 앞에서 나타나게 한 것을 다음 설치에 넣을까요?",
  "items": [
@@ -8,32 +8,32 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/4 v_human · 상태 march · 수배 chief_0_3 · 용병: 에이린(bow Lv3) 106/106 x170 walk · FPS 60 · 프레임 최대 128.8ms · 오류: ERROR Mouse is not supported by this display server. / ERROR The object does not have any 'meta' values with the key 'place_row'."
   },
   {
    "name": "누르기 전 29.7초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "52장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 15장)"
   },
   {
    "name": "원인",
    "desc": "여정 판의 굴 그림(그림자 위 덧그림 beacon)과 '늑대 굴' 이름이 안개 위 층이라 처음부터 또렷했음",
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "name": "고침",
    "desc": "굴방 점이 보일 때(#1084 한 칸 앞 — 굴 통로 점에 닿으면)나 그 보스를 잡은 뒤에만 그림자 위에 그림 · 그 전엔 판 바탕 그림 속 굴이 그림자(0.96)에 가려 거의 안 보임 · 판 가장자리 '엘름포드 →'·'← 그레이워드'는 늘 · 선바위·마른 고목은 판 바탕 그림이라 처음부터 그림자 아래(같은 규칙 — 한 칸 앞에 오면 걷힘)",
-   "status": "검수 대기"
+   "status": "검수 완료"
   },
   {
    "name": "고친 뒤 — 굴 한 칸 앞",
    "after": "fix_1079_den.png",
    "desc": "선바위 쪽 갈래로 굴 통로까지 걸었을 때 · 굴 그림과 '늑대 굴' 이름이 나타남 (들어간 직후 모습은 #1084 묶음 그림)",
    "scale": 0.62,
-   "status": "검수 대기"
+   "status": "검수 완료"
   }
  ],
  "tags": [
@@ -43,5 +43,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1079,
- "rec": "넣기 — 들어간 직후엔 굴·이름이 그림자에 가리고, 굴 통로에 닿으면 나타남 · 잡은 뒤엔 늘 보임"
+ "rec": "넣기 — 들어간 직후엔 굴·이름이 그림자에 가리고, 굴 통로에 닿으면 나타남 · 잡은 뒤엔 늘 보임",
+ "decision": "적용 결정 (12/24) — 설치 기다림 (#1096과 함께 설치) · refs/heads/claude/journey-map-fix edf00aff"
 }
