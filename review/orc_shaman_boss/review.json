@@ -1,0 +1,13 @@
+{
+ "title": "새 보스 붉은 오크 주술사 — 토템으로 부하를 고치는 C 보스",
+ "no": 1177,
+ "status": "수정 중",
+ "date": "2026-12-24",
+ "tags": [
+  "몬스터"
+ ],
+ "branch": "claude/orc-shaman-boss",
+ "ask": "",
+ "rec": "",
+ "items": []
+}
