@@ -1,21 +1,28 @@
 {
- "title": "입구에서 보이는 강과 들어왔을때 마을 풍경이 다르네",
- "status": "수정 중",
- "branch": "claude/bug-millbridge-river (고치는 중)",
- "ask": "입구와 마을의 강이 이어져 보이나요?",
+ "title": "밀브리지에 다가갈 때도 홈과 같은 강·밀밭·먼 강줄기·강 건너 집이 보임 (다리는 예전 작은 다리 그대로)",
+ "status": "검수 대기",
+ "branch": "claude/bug-millbridge-river",
+ "ask": "밀브리지로 걸어 들어갈 때 강·밭이 홈과 이어져 보이나요? (다리는 #1284대로 길 위에선 예전 작은 다리) → 적용 / 고칠 점",
  "items": [
+  {
+   "name": "전/후 (위: 고치기 전 길 위 · 가운데: 고친 뒤 길 위 · 아래: 홈)",
+   "after": "before_after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "원인: 길 위 그림(성벽 없는 마을, MainOpenTowns)은 하늘·먼 땅을 그리지 않는 규칙이라 밀브리지는 #1284 이전의 옛 그림을 썼음 — 밀밭 띠 없음 · 먼 강줄기·강 건너 집 없음 · 앞 강은 55%만 비치는 물 띠라 길 하늘·숲이 비쳐 거의 안 보임(홈은 짙은 물빛). 강 자리(땅에서 32px 위)·폭(22px)·물레방아 자리는 원래 같았음. 고침: 길 위 그림이 홈과 같은 함수(MillbridgeArt)로 밭·앞 강·이쪽 둑·먼 강·강 건너 집·물레방아·집을 그림 — 물은 홈과 같은 색(반쯤 비치지 않음), 화면 폭 전부인 밭·강·둑은 두 끝 48px만 서서히 흐려 가는 길 땅과 이어짐. 다리만 예전 작은 아치 다리 그대로(#1284 '길 위에서는 전이 낫다'). 하늘·먼 언덕은 가는 길 그림 그대로. 확인(헤드리스): 기본 실행·--passtown=v_bridge --sheltertest 오류 0 · 그림은 뒤에서 찍은 진짜 그리기(해 질 녘 길 배경). 물어볼 것: 낮 길에서도 물이 홈과 같은 짙은 밤 물빛이라 #1243(밤 색 네모)처럼 보일 수 있어요 — 지금은 밭·먼 강과 한 장면이라 네모로 보이진 않지만, 반쯤 비치게 되돌리길 원하시면 말씀해 주세요."
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 엘름 들판 · 들판 샛길 가는 길 (v_bridge) · 길 1/2 v_bridge · 상태 home · 마을 · 용병: 해럴드(shield Lv4) 112/112 x211 idle / 돌쇠(blade Lv6) 110/110 x177 idle / 에이린(bow Lv10) 112/112 x143 idle · FPS 59 · 프레임 최대 147.8ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
   },
   {
    "name": "누르기 전 11.1초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "83장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 3장)"
   }
  ],
@@ -26,5 +33,5 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1385,
- "rec": "고친 뒤 적음"
+ "rec": "적용 — 홈 그리기 함수를 그대로 불러 같은 자리·폭·색이고, 다리만 사용자가 정한 대로 예전 것"
 }
