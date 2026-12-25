@@ -33,5 +33,5 @@
   }
  ],
  "desc": "걷는 장면 그대로 (세로 360 화면 · 땅 250 · 게임 1배) · 한 배경 안 두 화면 = 카메라 650px 떨어진 자리 · 브랜치 claude/backdrop-new-a b3e52afb (next-install 58437bb0 위)",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/backdrop-new-a commit b3e52afb"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.418 · refs/heads/claude/backdrop-new-a commit b3e52afb"
 }

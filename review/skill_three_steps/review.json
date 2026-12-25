@@ -28,5 +28,5 @@
    "desc": "스킬 상세 옛 다섯 줄과 '몇 번 쓰면' 글·스킬 진행 막대(skill_page·skill_page_parts) · 스킬 고르기 판 칸 'Lv n'(skill_pick) · 배울 스킬 목록(growth_e_learn) · 단계 칸 다섯 개(skill_info.stage_pips) · 테스트 바 Lv 단추(hud) · 공용 라이트. 지금 용병은 모두 무기 묶음이라 이 화면들은 안 보임"
   }
  ],
- "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/merc-info-clear commit 266e67ad"
+ "decision": "적용 결정 (2026-12-25) — 설치 v0.1.418 · refs/heads/claude/merc-info-clear commit 266e67ad"
 }

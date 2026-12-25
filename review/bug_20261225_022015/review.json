@@ -48,5 +48,5 @@
  "view_scale": 1,
  "no": 1310,
  "rec": "이대로 — 공격력은 스킬 상세와 용병 정보가 같은 실제 값(무기 Lv·무기 등급·복장 몫을 한 곳에서 셈)이고, 더해진 몫만 초록이에요. 화면 줄은 늘지 않았어요. 무기·옷 바꾸기는 소지품과 같은 규칙(싸우는 중에만 막힘)이에요.",
- "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/merc-info-clear commit 266e67ad"
+ "decision": "적용 결정 (2026-12-25) — 설치 v0.1.418 · refs/heads/claude/merc-info-clear commit 266e67ad"
 }
