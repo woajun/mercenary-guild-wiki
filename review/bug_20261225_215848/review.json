@@ -1,22 +1,34 @@
 {
- "title": "새로뜬걸 다 눌러봐야 빨간점이 없어지는게 불편하고 일반몬스터는 공략 완료가 안뜨는거 같네",
- "status": "수정 중",
- "branch": "claude/codex-dots (고치는 중)",
+ "title": "도감 빨간 점은 보기만 해도 꺼지고, 일반 몬스터 칸에 '연구 3/10'",
+ "status": "검수 대기",
+ "branch": "claude/codex-dots",
  "ask": "이렇게 보면 빨간 점이 꺼지게 할까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 길 1/4 t_golem_ruin~bat_lord_2 · 상태 home · 마을 · 용병: 해럴드(shield Lv4) 112/112 x211 idle / 돌쇠(blade Lv6) 110/110 x177 idle / 에이린(bow Lv10) 112/112 x143 idle · FPS 60 · 프레임 최대 143.9ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
   },
   {
    "name": "누르기 전 29.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  },
+  {
+   "name": "고친 뒤 도감 (투석 고블린 3번 잡음)",
+   "after": "codex_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "'연구 완료'는 제대로 떠요: 일반 몬스터는 10번(Main.CODEX_KILLS), 보스·강적은 1번 잡으면 연구 완료. 투석 고블린·동굴 박쥐는 아직 10번이 안 돼서 없던 거예요. 그래서 덜 끝난 일반 몬스터 칸 그림 아래 오른쪽에 작게 '연구 3/10'을 넣었어요(규칙·보상은 그대로)."
+  },
+  {
+   "name": "빨간 점",
+   "status": "검수 대기",
+   "desc": "새 칸이 목록 화면에 보이면(칸 가운데가 보이는 곳) 적어 두었다가, 도감을 닫거나 갈래를 옮기면 그 칸들 점이 꺼져요. 아직 안 내려 본 아래 칸은 남고, 눌러 상세를 열면 지금처럼 바로 꺼져요. 종류 머리·갈래 탭·아래 [도감] 점은 남은 새 칸이 없으면 같이 꺼져요(headless: 새 칸 150개 → 첫 화면 보고 닫음 138 → 내리고 갈래 옮김 120). headless ^ERROR 0. 신고 로그의 'get_global_transform null' 오류는 이번에 안 봤어요."
   }
  ],
  "tags": [
@@ -26,5 +38,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1383,
- "rec": "고친 뒤 적음"
+ "rec": "넣기 — 하나하나 안 눌러도 되고, 안 내려 본 새 칸은 남음",
+ "commit": "3c72613d"
 }
