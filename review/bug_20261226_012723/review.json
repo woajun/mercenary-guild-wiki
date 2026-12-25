@@ -34,5 +34,5 @@
  "date": "12/26",
  "rec": "넣기 — 폰에서 겪은 버그",
  "commit": "f72bf6b7",
- "decision": "적용 결정 (12/26 바로 설치) — 합치기 기다림 · refs/heads/claude/fix-depart-btn commit f72bf6b7"
+ "decision": "적용 결정 (12/26 바로 설치) — 설치 v0.1.424 · refs/heads/claude/fix-depart-btn commit f72bf6b7"
 }
