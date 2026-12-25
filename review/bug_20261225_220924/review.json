@@ -1,22 +1,13 @@
 {
- "title": "지도에서 출발했는데 갑자기 레벨업하는지 의아함",
- "status": "수정 중",
- "branch": "claude/bug-levelup-late (고치는 중)",
- "ask": "카드를 고르자마자 레벨업이 뜨면 될까요?",
+ "title": "보스를 잡은 자리에서 오른 레벨 판이 지도보다 먼저 뜸",
+ "status": "검수 완료",
+ "branch": "claude/bug-levelup-late",
+ "ask": "보스 보상 카드로 레벨이 오르면 그 자리에서 판이 먼저 뜨고, 다 누른 뒤 지도가 열리면 될까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
-   "after": "shot.png",
-   "scale": 1,
-   "status": "수정 중",
-   "desc": "자리: 엘름 들판 · 밀브리지 옆길 (bee_queen) · 길 0/4 bee_queen · 상태 march · 수배 giant_mantis · 용병: 해럴드(shield Lv4) 75/112 x264 idle / 돌쇠(blade Lv7) 110/110 x252 idle / 에이린(bow Lv11) 112/112 x224 idle · FPS 60 · 프레임 최대 145.8ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
-  },
-  {
-   "name": "누르기 전 29.9초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "87장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 14장)"
+   "name": "원인과 고침",
+   "status": "검수 완료",
+   "desc": "원인: 꿀벌 여왕 보상 카드 '성장'(무기 경험치 +600)으로 돌쇠 칼 Lv7·에이린 활 Lv11이 올라 레벨 판이 줄에 섰는데, 바로 뒤 한 칸 지도의 보스 자리(boss_stand)가 지도를 먼저 띄웠습니다. 레벨 판은 지도 같은 화면이 떠 있으면 기다리게 되어 있어, 지도를 닫고 출발한 순간(로그 2680초에 오름 → 2713초 출발에 뜸)에야 떴습니다.\n고침: 보스 자리가 지도를 저절로 띄우기 전, 용병 정보·옷장을 기다리듯 남은 레벨 판도 기다림(boss_stand.busy에 passive_reveal.pending 한 줄). 판이 그 자리에서 먼저 뜨고, 다 눌러 닫으면 지도가 열립니다. 판의 모양·오르는 수치는 그대로."
   }
  ],
  "tags": [
@@ -26,5 +17,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1388,
- "rec": "고친 뒤 적음"
+ "rec": "이대로 합치기 — 판 모양·수치는 그대로, 뜨는 때만 '출발 뒤'에서 '보스 자리, 지도 전'으로 바뀝니다.",
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-levelup-late (커밋 기다림)"
 }
