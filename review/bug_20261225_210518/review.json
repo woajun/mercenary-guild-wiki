@@ -1,6 +1,6 @@
 {
  "title": "[지도] 탭 마을 그림이 확대·축소해도 땅에 붙은 크기로 (아르덴이 1배에서 커 보이던 것)",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/bug-town-scale",
  "ask": "마을 그림이 어느 배율에서나 땅에 붙은 크기로 보이게, 이대로 넣을까요?",
  "items": [
@@ -8,21 +8,21 @@
    "name": "원인과 고침",
    "after": "before_after.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "원인: 아래 탭 [지도]로 연 지도가 2배보다 작으면 '갈 곳' 표(main/sortie_marks)가 갈 수 있는 마을을 배율과 상관없이 늘 2배 크기로 그렸어요. 그래서 1배에서는 마을 그림이 땅에 비해 두 배로 커지고, 2배를 넘는 순간 원래 그림으로 바뀌어 크기가 달라져 보였어요. 아르덴은 노트 그림 자체가 다른 마을보다 커서(65px, 엘름포드 35px — 노트 지도와 같은 그림·같은 비율) 가장 크게 튀었어요. 전초기지는 같은 자리에서 마을 그림으로 잘못 그려지고 있었어요. 고침: 그 표의 마을 그림을 지금 배율(땅과 같은 크기)로, 전초기지는 다른 지도와 같은 전초기지 그림으로 그려요. 이름 글자만 지금처럼 또렷하게 두고, 1배 아래 작은 점은 그대로예요. 노트 그림을 쓰는 마을(아르덴 등)은 이름을 그림 아래 끝에 두도록 맞췄어요(전엔 아르덴 이름이 그림 위에 겹침). 큰 지도·사냥 중 지도·간이 지도는 원래 땅과 같은 배율이라 따로 바꿀 것이 없었고, 랜드마크도 땅과 같은 배율이에요. 그림: 왼쪽 1배 전 · 가운데 1배 후 · 오른쪽 2배(전·후 같음). 확인: headless 부팅·--flowtest 오류 0."
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 3/5 t_v_human~goblin_bush_2 · 상태 home · 마을 · 용병: 돌쇠(blade Lv6) 110/110 x211 idle / 에이린(bow Lv9) 112/112 x177 idle 쿨 w_lasso 2.0s · FPS 60 · 프레임 최대 83.3ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 30.0초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
   }
  ],
@@ -33,5 +33,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1363,
- "rec": "이대로 넣기 — 1배에서 아르덴·마을이 땅에 비해 두 배로 그려지던 것이 없어지고, 2배와 같은 비율로 이어져요. 아르덴은 노트 지도와 같은 비율(다른 마을 폭의 1.8배쯤)이에요."
+ "rec": "이대로 넣기 — 1배에서 아르덴·마을이 땅에 비해 두 배로 그려지던 것이 없어지고, 2배와 같은 비율로 이어져요. 아르덴은 노트 지도와 같은 비율(다른 마을 폭의 1.8배쯤)이에요.",
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-town-scale commit f7a51169"
 }
