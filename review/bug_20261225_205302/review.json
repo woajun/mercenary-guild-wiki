@@ -1,6 +1,6 @@
 {
  "title": "보스를 잡은 자리 지도 — 장비를 입히는 동안엔 안 뜨고, [닫기]로 닫고 [지도]로 다시 엶",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/bug-reward-map",
  "ask": "보상 장비를 입히는 동안 지도가 기다렸다 뜨고, 지도에 [닫기]가 생겨 닫으면 그 자리에서 정비 → 전투 단추 줄 [지도]로 다시 여는 흐름, 이대로 괜찮을까요?",
  "items": [
@@ -8,19 +8,19 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 마른풀 비탈 · 고블린 굴 가는 길 (goblin_bush) · 길 3/5 t_goblin_bush_2 · 상태 won · 수배 wolf_rider · 용병: 돌쇠(blade Lv6) 7/110 x297 idle 쿨 w_cleave 1.4s,w_stab 2.3s / 에이린(bow Lv9) 112/112 x198 idle 쿨 w_caltrop 1.7s,w_lasso 6.7s,w_shot 1.0s · FPS 60 · 프레임 최대 132.9ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 29.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
   },
   {
    "name": "고친 것 확인 (headless)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "scale": 1,
    "desc": "엘름포드 → 고블린 덤불 출발 · 우두머리 고블린 처치 · 보상 카드 고름 → 지도 뜸 · [닫기] 있음 / 용병 정보를 연 채 보스 자리 지도를 부름 → 2초 동안 지도 안 뜸 → 용병 정보 닫자 뜸 / [닫기] → 지도 닫힘 · 보스 자리 그대로 · 상태 won · 전투 단추 줄·[지도] 보임 / [지도] → 다시 뜸 · [닫기] 있음 / 그 자리에서 저장 → 이어하기: 보스 자리 고블린 덤불 · 지도 뜸 · [닫기] → 닫힘 · [지도] → 다시 뜸 · 오류 0. 지도 아래 비어 있는 아래 탭 자리는 지도 표시 쪽(S2·S7) 일이라 그대로."
   }
@@ -34,5 +34,6 @@
  "no": 1351,
  "rec": "이대로 — claude/bug-reward-map 65ec1a2b. 막혀서 아무것도 못 하는 상태가 없어졌고 저장하고 이어하기도 같은 자리·같은 [닫기]예요.",
  "cause": "보스를 잡고 보상 카드를 고르면 1.3초 뒤 보스 자리 지도(boss_stand)가 맨 위(z 20)로 떴어요. 그 사이 용병 정보를 열면 지도가 그 위를 덮음(신고 때 용병 정보도 열린 채). 이 지도는 홈 지도 모양이라 닫기가 아래 [지도] 탭뿐인데 사냥 화면엔 그 탭이 없어서([닫기]도 사냥 지도에만) 닫을 길이 없었어요.",
- "fix": "① 용병 정보·옷장·소지품·도감·설정이 떠 있으면 지도가 기다렸다가 다 닫힌 뒤에 뜸 (boss_stand.gd) ② 보스 자리 지도에도 아래 [닫기] — 닫으면 그 자리에 서 있고(상태 그대로) 용병 카드로 정비, 전투 단추 줄 [지도]로 다시 엶 (world_map.gd 한 줄)."
+ "fix": "① 용병 정보·옷장·소지품·도감·설정이 떠 있으면 지도가 기다렸다가 다 닫힌 뒤에 뜸 (boss_stand.gd) ② 보스 자리 지도에도 아래 [닫기] — 닫으면 그 자리에 서 있고(상태 그대로) 용병 카드로 정비, 전투 단추 줄 [지도]로 다시 엶 (world_map.gd 한 줄).",
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-reward-map commit 65ec1a2b"
 }
