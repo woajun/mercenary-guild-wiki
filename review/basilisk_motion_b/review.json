@@ -34,5 +34,5 @@
   }
  ],
  "check": "최신 claude/next-install 합침(react_art·unit_state 다툼 풂) · --headless --bounty=basilisk 처치까지(64초) ^ERROR 0 · 움직이는 그림 걷기·장면 4배로 봄",
- "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/basilisk-new commit ca205b62"
+ "decision": "적용 결정 (2026-12-25) — 설치 v0.1.419 · refs/heads/claude/basilisk-new commit ca205b62"
 }

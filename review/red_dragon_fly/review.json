@@ -35,5 +35,5 @@
   }
  ],
  "check": "--headless --bounty=green_dragon 처치까지(123초, 날아오른 브레스 네 번) · 올가미 화살 낀 궁수로 한 번 · 공중에서 끌어내림을 억지로 걸어 끊김·땅으로 돌아옴 확인 · --demo=first 첫 장면 · 모두 ^ERROR 0 · 고친 뒤 처치까지 다시 한 번·첫 장면 ^ERROR 0 · 불길 굵게 고친 뒤 처치까지(98초)·첫 장면 ^ERROR 0 · fly.gif 불 뿜는 장·흩어지는 장 4배로 봄",
- "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/red-dragon-fly commit 5c7e9e61"
+ "decision": "적용 결정 (2026-12-25) — 설치 v0.1.419 · refs/heads/claude/red-dragon-fly commit 5c7e9e61"
 }
