@@ -35,5 +35,5 @@
  "rec": "이대로 — claude/bug-band-queue ff9b3757. 같은 길을 headless로 걸어 보니 전엔 두 띠가 171프레임 겹쳤고, 이제 0프레임이에요(하나가 사라지는 순간 다음이 뜸).",
  "cause": "겹친 건 가운데 지명 띠(place_banner, 위에서 74px)와 발견 띠(boss_feat, 64px)예요. 발견·보스 공략 띠는 boss_feat 줄에서 차례로 나오지만 지명 띠는 그 줄 밖에서 따로 떠서, 땅이 바뀌는 순간 몬스터를 처음 만나면 두 띠가 10px 차이로 포개졌어요(신고 때는 마른풀 비탈 지명 띠 + 자칼 우두머리 발견). v0.1.420의 #1349·#1350은 지명 띠 글을 왼쪽 위와 맞춘 것이라 겹침은 그대로예요 — 고치기 전 코드(그 둘이 들어간 next-install)로 걸어도 겹쳤어요.",
  "fix": "boss_feat에 post_box를 더해 지명 띠도 같은 줄에 섬. 지명 띠는 제 모양·자리 그대로 뜨고, 사라지면 다음 띠가 나와요. 줄에서 기다리는 사이 다른 땅으로 넘어갔거나 마을로 돌아왔으면 낡은 지명은 건너뜀. 고친 파일: boss_feat.gd · place_banner.gd.",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-band-queue commit ff9b3757"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.421 · refs/heads/claude/bug-band-queue commit ff9b3757"
 }

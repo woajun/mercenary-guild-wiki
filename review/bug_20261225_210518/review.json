@@ -34,5 +34,5 @@
  "view_scale": 1,
  "no": 1363,
  "rec": "이대로 넣기 — 1배에서 아르덴·마을이 땅에 비해 두 배로 그려지던 것이 없어지고, 2배와 같은 비율로 이어져요. 아르덴은 노트 지도와 같은 비율(다른 마을 폭의 1.8배쯤)이에요.",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-town-scale commit f7a51169"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.421 · refs/heads/claude/bug-town-scale commit f7a51169"
 }
