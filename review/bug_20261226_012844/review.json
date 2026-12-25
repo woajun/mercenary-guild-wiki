@@ -1,22 +1,13 @@
 {
  "title": "배로 가는 곳은 땅길 점선 대신 뱃길로",
- "status": "수정 중",
- "branch": "claude/fix-ship-line (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/fix-ship-line",
  "ask": "이 버그 고침을 넣을까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
-   "after": "shot.png",
-   "scale": 1,
-   "status": "수정 중",
-   "desc": "쓴 글: \"저기가 보이면 안되는거아닌가?\" · 자리: 은잎 숲 · 실바렌 들녘 · 실바렌 갈림 가는 길 (c14) · 길 0/7 c14 · 상태 home · 마을 · 용병: 해럴드(shield Lv5) 115/115 x211 idle / 돌쇠(blade Lv7) 110/110 x177 attack 스킬 w_stab / 에이린(bow Lv11) 112/112 x143 idle · FPS 58 · 프레임 최대 141.7ms · 오류: ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose'"
-  },
-  {
-   "name": "누르기 전 29.6초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "100장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 37장)"
+   "name": "원인 · 고침",
+   "status": "검수 대기",
+   "desc": "원인: 배로만 가는 항구를 골라도 선은 땅길로 찾아, 안 가 본 땅을 지나는 긴 길(1896)이 그어졌음\n- 고침: 배로 갈 항구를 고르면 두 항구 사이 바다로만 뱃길을 그음 (은잎 나루 → 돛대항 226) · 항구 여섯 곳 사이 모두 같은 규칙\n- 오른쪽 위 밝은 땅: 가 본 곳은 아니고, 돛대항에서 배로 갈 수 있는 다음 자리 '?'(잿빛 전초기지) 둘레. 다른 '?' 자리도 모두 이만큼 밝아서 그대로 둠\n- 확인: 신고 저장으로 같은 카드를 열어 선이 바다로만 가는 것 확인, 오류 0"
   }
  ],
  "tags": [
@@ -27,5 +18,6 @@
  "view_scale": 1,
  "no": 1414,
  "date": "12/26",
- "rec": "넣기 — 폰에서 겪은 버그"
+ "rec": "넣기 — 폰에서 겪은 버그",
+ "commit": "f9810a50"
 }
