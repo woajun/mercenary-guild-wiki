@@ -1,0 +1,29 @@
+{
+ "title": "돌쇠 승급전 지정보스는 늑대탄고즐린인데 지도에는 우두머리 고블린이떠",
+ "status": "수정 중",
+ "branch": "claude/bug-map-marks",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 3/5 t_v_human~goblin_bush_2 · 상태 home · 마을 · 용병: 돌쇠(blade Lv6) 110/110 x211 idle / 에이린(bow Lv9) 112/112 x177 idle 쿨 w_lasso 2.0s · FPS 60 · 프레임 최대 125.0ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1353
+}

@@ -1,0 +1,29 @@
+{
+ "title": "위에 빨간점 초록점 흰점과 노란줄 버그",
+ "status": "수정 중",
+ "branch": "claude/bug-map-state",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/5 v_human · 상태 march · 수배 wolf_rider · 용병: 돌쇠(blade Lv5) 108/108 x170 walk / 에이린(bow Lv9) 112/112 x146 walk · FPS 60 · 프레임 최대 148.6ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
+  },
+  {
+   "name": "누르기 전 29.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "108장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 28장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1347
+}

@@ -1,0 +1,29 @@
+{
+ "title": "풍차는 이름도 있어서 갈수있을것같아 계속 눌러보게됨",
+ "status": "수정 중",
+ "branch": "claude/bug-map-marks",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 마른풀 비탈 · 엘름포드 옆길 (goblin_bush) · 길 3/5 t_goblin_bush_2 · 상태 won · 수배 wolf_rider · 용병: 돌쇠(blade Lv6) 7/110 x297 idle 쿨 w_cleave 1.4s,w_stab 2.3s / 에이린(bow Lv9) 112/112 x198 idle 쿨 w_caltrop 1.7s,w_lasso 6.7s,w_shot 1.0s · FPS 60 · 프레임 최대 145.0ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 38장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1352
+}
