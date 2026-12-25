@@ -25,5 +25,5 @@
  "view_scale": 1,
  "no": 1347,
  "rec": "추천: 이대로 — 색 점·흙길·노란 줄 없이 같은 그림, 걷는 중에 다른 건 얼굴 핀 자리와 남은 길 점선뿐",
- "decision": "적용 결정 (12/25) — 설치 v0.1.421 · refs/heads/claude/bug-map-state commit fef5827f"
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · v0.1.421에 지도 모습이 빠져 다시 넣음 · refs/heads/claude/bug-map-state commit 461bc304"
 }
