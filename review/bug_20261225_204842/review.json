@@ -41,5 +41,5 @@
  "view_scale": 1,
  "no": 1346,
  "rec": "이대로 — 원인: 빈 침대도 이불은 늘 그려지는데 잠든 사람이 있는 침대만 피해 첫 침대 자리에 섬 · 고침: 모든 침대를 피하고 출전 용병은 이불 앞 겹(6f188bf0)",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-inn-beds commit 6f188bf0"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.420 · refs/heads/claude/bug-inn-beds commit 6f188bf0"
 }

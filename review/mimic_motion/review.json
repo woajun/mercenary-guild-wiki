@@ -40,5 +40,5 @@
    "desc": "진짜 상자 · 잠든 미믹 · 들썩 · pop0·pop1 깨어남 · n0·n1 서 있기 · m0·m1 깡충 · a1·a2·a3 물기 · d1·d2·d3 쓰러짐 (d3 회색은 쓰러진 몬스터 공통 빛). 수치 임시: 열에 하나 10% · 알아챌 몫 50% · 골드 ×2(노트)."
   }
  ],
- "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/mimic commit b04d5c68"
+ "decision": "적용 결정 (2026-12-25) — 설치 v0.1.420 · refs/heads/claude/mimic commit b04d5c68"
 }
