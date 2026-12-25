@@ -5,7 +5,7 @@
   "v_human": ["even_wood", "goblin_bush", "forked_path", "v_mine", "elder_wood", "slime_pool"],
   "even_wood": ["v_bridge"],
   "goblin_bush": ["forked_path", "gold_den", "goblin_butcher"],
-  "forked_path": ["wolf_pass", "v_fort"],
+  "forked_path": ["wolf_pass", "v_fort", "c11"],
   "elder_wood": ["web_wood", "v_cat"],
   "slime_pool": ["mirror_pool"],
   "mirror_pool": ["slime_den"],
