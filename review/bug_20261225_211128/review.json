@@ -1,22 +1,28 @@
 {
- "title": "방금 자칼우두머리발견과 띠가 겹쳐서 표현돼서 하나를 못 읽었어",
- "status": "수정 중",
+ "title": "화면 위 띠는 한 번에 하나 — 지명 띠도 발견·보스 공략 띠와 차례로",
+ "status": "검수 대기",
  "branch": "claude/bug-band-queue",
- "ask": "",
+ "ask": "지명 띠가 발견·보스 공략 띠와 같은 줄에 서서 하나씩 차례로 나와요(모양·자리는 그대로). 이대로 괜찮을까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 6/8 t_wolf_tent~v_human_4 · 상태 fight · 수배 jackal_boss · 용병: 돌쇠(blade Lv6) 110/110 x171 idle / 에이린(bow Lv9) 112/112 x146 idle · 적 4/4: jackal 66/66 x477 idle / jackal 66/66 x497 idle / jackal 66/66 x517 idle / jackal_boss 300/300 x555 idle · FPS 59 · 프레임 최대 94.9ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 29.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  },
+  {
+   "name": "고친 것 확인 (headless 기록)",
+   "status": "검수 대기",
+   "scale": 1,
+   "desc": "엘름포드 → 버려진 천막(자칼 우두머리), 처음 시작 · 매 프레임 위 띠가 뜨고 지는 때 기록.\n전 (next-install): 6.08 지명 '엘름포드 밭' 뜸 → 6.24 '뿔토끼 · 슬라임 발견!' 뜸 = 겹침 … 11.35 지명 '마른풀 비탈' / 12.02 '마른풀 자칼 발견!' 겹침 · 모두 171프레임.\n후: 6.08 지명 '엘름포드 밭' → 8.12 그게 지는 순간 '뿔토끼 · 슬라임 발견!' → 10.09 '꼬마 슬라임 발견!' → 12.10 지명 '마른풀 비탈' → 14.11 '마른풀 자칼 발견!' → 33.76 '자칼 우두머리 발견!' → 54.77 지명 '버려진 천막' · 겹친 프레임 0 · 오류 0."
   }
  ],
  "tags": [
@@ -25,5 +31,8 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1364
+ "no": 1364,
+ "rec": "이대로 — claude/bug-band-queue ff9b3757. 같은 길을 headless로 걸어 보니 전엔 두 띠가 171프레임 겹쳤고, 이제 0프레임이에요(하나가 사라지는 순간 다음이 뜸).",
+ "cause": "겹친 건 가운데 지명 띠(place_banner, 위에서 74px)와 발견 띠(boss_feat, 64px)예요. 발견·보스 공략 띠는 boss_feat 줄에서 차례로 나오지만 지명 띠는 그 줄 밖에서 따로 떠서, 땅이 바뀌는 순간 몬스터를 처음 만나면 두 띠가 10px 차이로 포개졌어요(신고 때는 마른풀 비탈 지명 띠 + 자칼 우두머리 발견). v0.1.420의 #1349·#1350은 지명 띠 글을 왼쪽 위와 맞춘 것이라 겹침은 그대로예요 — 고치기 전 코드(그 둘이 들어간 next-install)로 걸어도 겹쳤어요.",
+ "fix": "boss_feat에 post_box를 더해 지명 띠도 같은 줄에 섬. 지명 띠는 제 모양·자리 그대로 뜨고, 사라지면 다음 띠가 나와요. 줄에서 기다리는 사이 다른 땅으로 넘어갔거나 마을로 돌아왔으면 낡은 지명은 건너뜀. 고친 파일: boss_feat.gd · place_banner.gd."
 }
