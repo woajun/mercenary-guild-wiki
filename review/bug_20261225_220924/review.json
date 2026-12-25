@@ -18,6 +18,6 @@
  "view_scale": 1,
  "no": 1388,
  "rec": "이대로 합치기 — 판 모양·수치는 그대로, 뜨는 때만 '출발 뒤'에서 '보스 자리, 지도 전'으로 바뀝니다.",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-levelup-late commit 146e5336",
+ "decision": "적용 결정 (12/25) — 설치 v0.1.423 · refs/heads/claude/bug-levelup-late commit 146e5336",
  "commit": "146e5336"
 }

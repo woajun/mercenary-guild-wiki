@@ -35,5 +35,5 @@
  "no": 1385,
  "rec": "적용 — 홈 그리기 함수를 그대로 불러 같은 자리·폭·색이고, 다리만 사용자가 정한 대로 예전 것",
  "commit": "9c6f647c",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-millbridge-river commit 9c6f647c"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.423 · refs/heads/claude/bug-millbridge-river commit 9c6f647c"
 }
