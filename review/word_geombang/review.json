@@ -50,5 +50,5 @@
    "desc": "무기 하나하나 이름(가시 방패검·독니 검과 방패·철갑 철퇴 등)·방패를 함께 드는 그림과 스킬·주석·id·지난 배포 기록 글. 잠긴 스킬 줄은 무기 숙련 말 그대로(#1378에서 바뀜). 조사: 받침 따라 저절로 '검방을'·'철퇴를'"
   }
  ],
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/word-geombang commit 27aafd7f"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.422 · refs/heads/claude/word-geombang commit 27aafd7f"
 }

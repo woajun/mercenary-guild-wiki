@@ -33,5 +33,5 @@
   }
  ],
  "desc": "사진 없이 글로만. 노트 [무기] 탭 써 보기 칸에서 그대로 볼 수 있어요 (웹 판 v0.1.420 + 이 고침 + #1371 철퇴 막기 자세)",
- "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · 특수 상황 검토는 #1381 · refs/heads/claude/arena-no-drift commit 0acbd701"
+ "decision": "적용 결정 (12/25) — 설치 v0.1.422 · 특수 상황 검토는 #1381 · refs/heads/claude/arena-no-drift commit 0acbd701"
 }
