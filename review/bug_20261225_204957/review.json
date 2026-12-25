@@ -1,21 +1,33 @@
 {
- "title": "방금 마른풀비탈인데 고블린 덤불 이라고 뜸",
- "status": "수정 중",
+ "title": "지명 띠가 왼쪽 위 이름을 그대로 따라감 — 마른풀 비탈에선 띠도 '마른풀 비탈'",
+ "status": "검수 대기",
  "branch": "claude/bug-place-names",
- "ask": "",
+ "ask": "지명 띠가 왼쪽 위와 늘 같은 이름으로, 같은 때 뜨게 바꿨는데 이대로 갈까요?",
  "items": [
+  {
+   "name": "원인",
+   "desc": "왼쪽 위와 띠가 이름을 따로 받았음\n- 왼쪽 위 = 깃발이 선 땅 이름(노트 지도 영역 '마른풀 비탈' — 배경도 이 칸으로 고름)\n- 띠 = 걷는 길 칸마다 붙은 지명표: 엘름포드→고블린 덤불 길의 작은 길 점(t_goblin_bush_1~3)은 모두 '고블린 덤불' 칸이라 마른풀 비탈을 걷는 중에도 '고블린 덤불'",
+   "status": "검수 대기",
+   "branch": "claude/bug-place-names"
+  },
+  {
+   "name": "고침",
+   "desc": "왼쪽 위 한 줄(where_am_i)을 이름의 한 곳으로: 가운데 지명 띠는 그 줄 글이 바뀌는 순간 그 글 그대로 뜸 — 두 곳이 늘 같은 글, 같은 때\n- 이름 = 깃발이 선 땅(노트 지도 영역 — 걷는 배경을 고르는 것과 같은 칸)·서 있는 보스 자리·마을 이름, 지도와 같은 이름\n- '초입'·'깊은 곳'·'지나는 길' 덧말 없앰 · 보스가 나올 때 다시 뜨던 '○○ 깊은 곳' 띠 없앰 (닿을 때 이미 '고블린 덤불'이 뜸)\n- 떠나는 자리 이름은 띠로 안 띄움 (바뀔 때부터) · 진행 점 ● ○ ○는 그대로\n- 확인: headless 엘름포드→엘름포드 밭 걷기·고블린 덤불·트롤 수배 오류 0, 띠 글 = 왼쪽 위 글",
+   "status": "검수 대기",
+   "branch": "claude/bug-place-names"
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/5 v_human · 상태 march · 수배 wolf_rider · 용병: 돌쇠(blade Lv5) 108/108 x320 walk / 에이린(bow Lv9) 112/112 x193 walk 쿨 w_caltrop 4.0s,w_lasso 2.2s · FPS 59 · 프레임 최대 148.6ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 29.4초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "108장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 27장)"
   }
  ],
@@ -25,5 +37,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1349
+ "no": 1349,
+ "rec": "이대로 — 이름은 걷는 땅·배경·지도와 같은 왼쪽 위 한 곳에서만 나와 다시 어긋날 수 없음"
 }
