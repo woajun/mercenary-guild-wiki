@@ -1,0 +1,30 @@
+{
+ "title": "지도에서 출발했는데 갑자기 레벨업하는지 의아함",
+ "status": "수정 중",
+ "branch": "claude/bug-levelup-late (고치는 중)",
+ "ask": "카드를 고르자마자 레벨업이 뜨면 될까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 밀브리지 옆길 (bee_queen) · 길 0/4 bee_queen · 상태 march · 수배 giant_mantis · 용병: 해럴드(shield Lv4) 75/112 x264 idle / 돌쇠(blade Lv7) 110/110 x252 idle / 에이린(bow Lv11) 112/112 x224 idle · FPS 60 · 프레임 최대 145.8ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "87장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 14장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1388,
+ "rec": "고친 뒤 적음"
+}

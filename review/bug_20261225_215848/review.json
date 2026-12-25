@@ -1,0 +1,30 @@
+{
+ "title": "새로뜬걸 다 눌러봐야 빨간점이 없어지는게 불편하고 일반몬스터는 공략 완료가 안뜨는거 같네",
+ "status": "수정 중",
+ "branch": "claude/codex-dots (고치는 중)",
+ "ask": "이렇게 보면 빨간 점이 꺼지게 할까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 길 1/4 t_golem_ruin~bat_lord_2 · 상태 home · 마을 · 용병: 해럴드(shield Lv4) 112/112 x211 idle / 돌쇠(blade Lv6) 110/110 x177 idle / 에이린(bow Lv10) 112/112 x143 idle · FPS 60 · 프레임 최대 143.9ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1383,
+ "rec": "고친 뒤 적음"
+}

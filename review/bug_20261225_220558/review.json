@@ -1,0 +1,30 @@
+{
+ "title": "지도에서 고를때 길을따라 가던 것과는 다르게 직선으로 이동하네?",
+ "status": "수정 중",
+ "branch": "claude/map-reports (고치는 중)",
+ "ask": "고른 길과 걷는 길이 같게 보이나요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 길 0/2 v_port · 상태 march · 수배 giant_spider · 용병: 해럴드(shield Lv4) 112/112 x170 walk / 돌쇠(blade Lv6) 110/110 x146 walk / 에이린(bow Lv10) 112/112 x122 walk · FPS 59 · 프레임 최대 146.8ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1384,
+ "rec": "고친 뒤 적음"
+}

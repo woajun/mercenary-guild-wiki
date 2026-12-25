@@ -1,0 +1,30 @@
+{
+ "title": "리버턴을가는데 밀브리지를 들르는 동선이이상하고 리버턴 마을그림이 사라지는 버그",
+ "status": "수정 중",
+ "branch": "claude/map-reports (고치는 중)",
+ "ask": "이 길로 바로 가면 될까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 밀브리지 옆길 (bee_queen) · 길 3/5 t_bee_queen_2 · 상태 won · 수배 bee_queen · 용병: 해럴드(shield Lv4) 62/112 x264 idle / 돌쇠(blade Lv7) 110/110 x252 idle / 에이린(bow Lv11) 112/112 x224 idle 쿨 w_caltrop 0.5s,w_lasso 5.4s · FPS 59 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1387,
+ "rec": "고친 뒤 적음"
+}

@@ -1,0 +1,30 @@
+{
+ "title": "어떤보스는 그림이보이고 어떤보스는 점으로만 표현되네",
+ "status": "수정 중",
+ "branch": "claude/map-reports (고치는 중)",
+ "ask": "못 만난 보스도 같은 액자로 보일까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 들판 샛길 가는 길 (v_bridge) · 길 1/2 v_bridge · 상태 home · 마을 · 용병: 해럴드(shield Lv4) 112/112 x211 idle / 돌쇠(blade Lv6) 110/110 x177 idle / 에이린(bow Lv10) 112/112 x143 idle · FPS 60 · 프레임 최대 118.0ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.8초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1386,
+ "rec": "고친 뒤 적음"
+}
