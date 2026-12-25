@@ -1,22 +1,27 @@
 {
  "title": "지도에서 보스를 고르고 [출발]을 누르면 바로 떠나게",
- "status": "수정 중",
- "branch": "claude/fix-depart-btn (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/fix-depart-btn (f72bf6b7, next-install a979c25f 위)",
  "ask": "이 버그 고침을 넣을까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "쓴 글: \"출발눌러도 반응이없어\" · 자리: 은잎 숲 · 실바렌 들녘 · 실바렌 갈림 가는 길 (v_elf) · 길 5/6 elf_d · 상태 home · 마을 · 용병: 해럴드(shield Lv5) 115/115 x211 idle / 돌쇠(blade Lv7) 110/110 x177 idle / 에이린(bow Lv11) 112/112 x143 idle · FPS 60 · 프레임 최대 142.4ms · 오류: ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose'"
   },
   {
    "name": "누르기 전 27.4초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "113장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 34장)"
+  },
+  {
+   "name": "원인과 고침",
+   "status": "검수 대기",
+   "desc": "원인: #1392에서 [소탕]을 없애며 sortie.choose가 값 하나(보스 점)만 받게 됐는데, 한 칸 지도 카드의 [출발](StepGo)만 옛 값까지 둘을 넘기고 있어 누를 때마다 'expected 1 argument(s), but called with 2' 오류로 아무 일도 안 일어남. 고침: 그 단추가 값 하나만 넘기게 (scripts/main/sortie.gd 한 줄). 다른 choose 부름·옛 소탕 이름(sweeping·walk_k·SWEEP_K)은 남은 것 없음. 확인: 새 게임 엘름포드에서 한 칸 지도로 보스(고요한 숲)를 고르고 [출발] 단추 pressed를 실제로 불러 떠남(state march) · import·--quit-after 300 오류 0 · commit f72bf6b7"
   }
  ],
  "tags": [
