@@ -1,22 +1,13 @@
 {
  "title": "이정표에서 점선과 고르는 곳을 맞추고 보물상자 아이콘 보이기",
- "status": "수정 중",
- "branch": "claude/fix-fork-line (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/fix-fork-line",
  "ask": "이 버그 고침을 넣을까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
-   "after": "shot.png",
-   "scale": 1,
-   "status": "수정 중",
-   "desc": "쓴 글: \"점선과 선택하는곳이 달라 보물상자아이콘도없어서 눌러봐서야 무언가반짝인다는 단서를 알았어\" · 자리: 엘름 들판 · 벌집 바위 옆길 (v_bridge) · 길 3/9 t_gold_den_5 · 상태 fight · 수배 gold_goblin · 용병: 해럴드(shield Lv5) 112/112 x171 walk / 돌쇠(blade Lv7) 110/110 x148 walk / 에이린(bow Lv11) 112/112 x196 walk · 적 2/2: goblin_pickpocket 56/56 x450 idle / goblin 76/76 x484 idle · FPS 59 · 프레임 최대 59.2ms · 오류: ERROR Mouse is not supported by this display server."
-  },
-  {
-   "name": "누르기 전 8.5초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "69장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기"
+   "name": "원인 · 고침",
+   "status": "검수 대기",
+   "desc": "원인: 샛길 끝을 '들르기 전엔 안 보임'으로 다뤄, [들르기]를 고르면 선이 갈림길에서 끊기고 고르는 액자도 '지금' 자리에 겹쳤음. 상자 표지도 안 그렸음\n- 고침 ①: 고른 갈래를 바꾸면 선과 액자가 그 샛길 끝까지 따라감\n- 고침 ②: 갈림길에 서면 샛길 끝의 상자가 누르기 전부터 보임 · 모닥불·상인 갈래도 같은 규칙, 지도에 있는 표지 그림 그대로\n- 그대로: 갈림길에 서기 전에는 큰 지도에 샛길 끝이 안 보임\n- 확인: 신고 저장으로 같은 갈림길을 열어 두 갈래와 출발 뒤 모습 확인, 오류 0"
   }
  ],
  "tags": [
@@ -27,5 +18,6 @@
  "view_scale": 1,
  "no": 1413,
  "date": "12/26",
- "rec": "넣기 — 폰에서 겪은 버그"
+ "rec": "넣기 — 폰에서 겪은 버그",
+ "commit": "d755a763"
 }
