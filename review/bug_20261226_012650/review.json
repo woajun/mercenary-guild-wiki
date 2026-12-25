@@ -1,0 +1,31 @@
+{
+ "title": "길 끝에서 보스를 만나지 못하고 계속 걷던 것 고침",
+ "status": "수정 중",
+ "branch": "claude/fix-endless-walk (만드는 중)",
+ "ask": "이 버그 고침을 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"보스를 못만나고 무한히 걸어\" · 자리: 은잎 숲 · 실바렌 들녘 · 실바렌 갈림 가는 길 (v_elf) · 길 5/6 elf_d · 상태 march · 수배 moon_deer · 용병: 해럴드(shield Lv5) 115/115 x171 walk / 돌쇠(blade Lv7) 110/110 x147 walk / 에이린(bow Lv11) 112/112 x123 walk · FPS 60 · 프레임 최대 149.4ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1412,
+ "date": "12/26",
+ "rec": "넣기 — 폰에서 겪은 버그"
+}

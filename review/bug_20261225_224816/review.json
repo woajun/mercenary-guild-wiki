@@ -1,0 +1,31 @@
+{
+ "title": "이정표에서 점선과 고르는 곳을 맞추고 보물상자 아이콘 보이기",
+ "status": "수정 중",
+ "branch": "claude/fix-fork-line (만드는 중)",
+ "ask": "이 버그 고침을 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"점선과 선택하는곳이 달라 보물상자아이콘도없어서 눌러봐서야 무언가반짝인다는 단서를 알았어\" · 자리: 엘름 들판 · 벌집 바위 옆길 (v_bridge) · 길 3/9 t_gold_den_5 · 상태 fight · 수배 gold_goblin · 용병: 해럴드(shield Lv5) 112/112 x171 walk / 돌쇠(blade Lv7) 110/110 x148 walk / 에이린(bow Lv11) 112/112 x196 walk · 적 2/2: goblin_pickpocket 56/56 x450 idle / goblin 76/76 x484 idle · FPS 59 · 프레임 최대 59.2ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 8.5초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "69장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1413,
+ "date": "12/26",
+ "rec": "넣기 — 폰에서 겪은 버그"
+}

@@ -1,0 +1,31 @@
+{
+ "title": "배로 가는 곳은 땅길 점선 대신 뱃길로",
+ "status": "수정 중",
+ "branch": "claude/fix-ship-line (만드는 중)",
+ "ask": "이 버그 고침을 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"저기가 보이면 안되는거아닌가?\" · 자리: 은잎 숲 · 실바렌 들녘 · 실바렌 갈림 가는 길 (c14) · 길 0/7 c14 · 상태 home · 마을 · 용병: 해럴드(shield Lv5) 115/115 x211 idle / 돌쇠(blade Lv7) 110/110 x177 attack 스킬 w_stab / 에이린(bow Lv11) 112/112 x143 idle · FPS 58 · 프레임 최대 141.7ms · 오류: ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose' / ERROR Error calling from signal 'pressed' to callable: 'RefCounted(sortie.gd)::choose'"
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "100장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 37장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1414,
+ "date": "12/26",
+ "rec": "넣기 — 폰에서 겪은 버그"
+}

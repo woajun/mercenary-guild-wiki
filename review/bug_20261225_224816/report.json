@@ -1,0 +1,9866 @@
+{
+ "camera": {
+  "front_x": 170.0,
+  "ground_y": 250.0,
+  "scroll": 1249.93141642857,
+  "shake_left": 0.0,
+  "view_offset": [
+   -112.0,
+   0.0
+  ],
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "world_pos": [
+   -112.0,
+   0.0
+  ]
+ },
+ "darkness": {
+  "active": false,
+  "burning": true,
+  "cave": "",
+  "level": 1,
+  "ratio": 1.8,
+  "sight": 99.0,
+  "test_lv": 0,
+  "wide": 4.0
+ },
+ "dev_toggles": {
+  "bug_button": true,
+  "bug_record": true,
+  "can_save": true,
+  "dark_test_lv": 0,
+  "debug_speed": 1.0,
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace_walk": false,
+  "dev_region_lines": false,
+  "speed_index": 0,
+  "test_auto": false,
+  "test_mode": false
+ },
+ "enemies": [
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "",
+    "loadout": [],
+    "origin_job": "",
+    "skill_hand": "",
+    "weapon_id": "obsidian_knife",
+    "weapon_item": ""
+   },
+   "global": [
+    337.7,
+    250.0
+   ],
+   "hp": 56.0,
+   "id": "goblin_pickpocket",
+   "is_boss": false,
+   "is_merc": false,
+   "job": "",
+   "job_level": 0,
+   "lv": 0,
+   "max_hp": 56.0,
+   "metas": {
+    "look_t": 2.43441304265341,
+    "react_hand": [
+     0.0,
+     0.0
+    ]
+   },
+   "mp": null,
+   "name": "goblin_pickpocket",
+   "pos": [
+    449.7,
+    250.0
+   ],
+   "race": "goblin",
+   "rank": 0,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {},
+   "skill_timers": {},
+   "slot": -1,
+   "state": "idle",
+   "target_guess": "에이린#1",
+   "vars": {
+    "_cache_key": "obsidian_knife#-1.0|goblin_pickpocketR|0|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     0.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -14.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -6.0
+    ],
+    "_head_top": [
+     -1.06,
+     -19.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": -1000,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -3.0,
+      -4.0
+     ],
+     [
+      -2.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -4.0
+     ],
+     [
+      -3.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.0,
+      -3.0
+     ],
+     [
+      -3.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      5.0,
+      -1.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      4.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -10.0
+     ],
+     [
+      2.0,
+      -10.0
+     ],
+     [
+      -4.0,
+      -9.0
+     ],
+     [
+      3.0,
+      -9.0
+     ],
+     [
+      -4.0,
+      -8.0
+     ],
+     [
+      3.0,
+      -8.0
+     ],
+     [
+      -4.0,
+      -7.0
+     ],
+     [
+      -4.0,
+      -6.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      3.0,
+      -5.0
+     ],
+     [
+      -4.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      -5.0,
+      -14.0
+     ],
+     [
+      4.0,
+      -14.0
+     ],
+     [
+      -5.0,
+      -13.0
+     ],
+     [
+      4.0,
+      -13.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      -3.0,
+      -11.0
+     ],
+     [
+      2.0,
+      -11.0
+     ],
+     [
+      -6.0,
+      -15.0
+     ],
+     [
+      -7.0,
+      -16.0
+     ],
+     [
+      -6.0,
+      -17.0
+     ],
+     [
+      -8.0,
+      -17.0
+     ],
+     [
+      -7.0,
+      -18.0
+     ],
+     [
+      5.0,
+      -15.0
+     ],
+     [
+      6.0,
+      -16.0
+     ],
+     [
+      5.0,
+      -17.0
+     ],
+     [
+      -5.0,
+      -17.0
+     ],
+     [
+      -3.0,
+      -19.0
+     ],
+     [
+      -2.0,
+      -20.0
+     ],
+     [
+      -1.0,
+      -20.0
+     ],
+     [
+      0.0,
+      -20.0
+     ],
+     [
+      2.0,
+      -19.0
+     ],
+     [
+      1.0,
+      -20.0
+     ],
+     [
+      -4.0,
+      -18.0
+     ],
+     [
+      3.0,
+      -18.0
+     ],
+     [
+      -5.0,
+      -12.0
+     ],
+     [
+      -4.0,
+      -11.0
+     ],
+     [
+      4.0,
+      -7.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#6e802eff",
+     "(-1, -10)": "#3a3040ff",
+     "(-1, -11)": "#8aa03aff",
+     "(-1, -12)": "#8aa03aff",
+     "(-1, -13)": "#8aa03aff",
+     "(-1, -14)": "#8aa03aff",
+     "(-1, -15)": "#8aa03aff",
+     "(-1, -16)": "#8aa03aff",
+     "(-1, -17)": "#3a3040ff",
+     "(-1, -18)": "#3a3040ff",
+     "(-1, -19)": "#3a3040ff",
+     "(-1, -2)": "#5a4026ff",
+     "(-1, -3)": "#8aa03aff",
+     "(-1, -4)": "#8aa03aff",
+     "(-1, -5)": "#3a3040ff",
+     "(-1, -6)": "#ffe070ff",
+     "(-1, -7)": "#3a3040ff",
+     "(-1, -8)": "#3a3040ff",
+     "(-1, -9)": "#8aa03aff",
+     "(-2, -1)": "#6e802eff",
+     "(-2, -10)": "#3a3040ff",
+     "(-2, -11)": "#8aa03aff",
+     "(-2, -12)": "#8aa03aff",
+     "(-2, -13)": "#8aa03aff",
+     "(-2, -14)": "#8aa03aff",
+     "(-2, -15)": "#3a3040ff",
+     "(-2, -16)": "#3a3040ff",
+     "(-2, -17)": "#3a3040ff",
+     "(-2, -18)": "#3a3040ff",
+     "(-2, -19)": "#3a3040ff",
+     "(-2, -2)": "#5a4026ff",
+     "(-2, -3)": "#8aa03aff",
+     "(-2, -4)": "#8aa03aff",
+     "(-2, -6)": "#ffe070ff",
+     "(-2, -7)": "#3a3040ff",
+     "(-2, -8)": "#2a2230ff",
+     "(-2, -9)": "#3a3040ff",
+     "(-3, -12)": "#3a3040ff",
+     "(-3, -13)": "#3a3040ff",
+     "(-3, -14)": "#3a3040ff",
+     "(-3, -15)": "#3a3040ff",
+     "(-3, -16)": "#3a3040ff",
+     "(-3, -17)": "#3a3040ff",
+     "(-3, -18)": "#3a3040ff",
+     "(-3, -5)": "#3a3040ff",
+     "(-3, -6)": "#ffe070ff",
+     "(-3, -7)": "#3a3040ff",
+     "(-3, -8)": "#3a3040ff",
+     "(-3, -9)": "#3a3040ff",
+     "(-4, -12)": "#3a3040ff",
+     "(-4, -13)": "#3a3040ff",
+     "(-4, -14)": "#3a3040ff",
+     "(-4, -15)": "#3a3040ff",
+     "(-4, -16)": "#3a3040ff",
+     "(-4, -17)": "#3a3040ff",
+     "(-5, -15)": "#8aa03aff",
+     "(-5, -16)": "#758831ff",
+     "(-6, -16)": "#8aa03aff",
+     "(-7, -17)": "#8aa03aff",
+     "(0, -1)": "#6e802eff",
+     "(0, -10)": "#3a3040ff",
+     "(0, -11)": "#8aa03aff",
+     "(0, -12)": "#8aa03aff",
+     "(0, -13)": "#8aa03aff",
+     "(0, -14)": "#8aa03aff",
+     "(0, -15)": "#8aa03aff",
+     "(0, -16)": "#8aa03aff",
+     "(0, -17)": "#3a3040ff",
+     "(0, -18)": "#3a3040ff",
+     "(0, -19)": "#3a3040ff",
+     "(0, -5)": "#2a2230ff",
+     "(0, -6)": "#ffe070ff",
+     "(0, -7)": "#8aa03aff",
+     "(0, -8)": "#3a3040ff",
+     "(0, -9)": "#3a3040ff",
+     "(1, -10)": "#3a3040ff",
+     "(1, -11)": "#8aa03aff",
+     "(1, -12)": "#8aa03aff",
+     "(1, -13)": "#8aa03aff",
+     "(1, -14)": "#8aa03aff",
+     "(1, -15)": "#8aa03aff",
+     "(1, -16)": "#8aa03aff",
+     "(1, -17)": "#3a3040ff",
+     "(1, -18)": "#3a3040ff",
+     "(1, -19)": "#3a3040ff",
+     "(1, -2)": "#5a4026ff",
+     "(1, -3)": "#8aa03aff",
+     "(1, -4)": "#8aa03aff",
+     "(1, -6)": "#ffe070ff",
+     "(1, -7)": "#2a2230ff",
+     "(1, -8)": "#758831ff",
+     "(1, -9)": "#758831ff",
+     "(2, -1)": "#6e802eff",
+     "(2, -12)": "#8aa03aff",
+     "(2, -13)": "#8aa03aff",
+     "(2, -14)": "#ffd84dff",
+     "(2, -15)": "#8aa03aff",
+     "(2, -16)": "#8aa03aff",
+     "(2, -17)": "#2a3a1aff",
+     "(2, -18)": "#3a3040ff",
+     "(2, -2)": "#5a4026ff",
+     "(2, -3)": "#8aa03aff",
+     "(2, -4)": "#8aa03aff",
+     "(2, -5)": "#3a3040ff",
+     "(2, -6)": "#8aa03aff",
+     "(2, -7)": "#758831ff",
+     "(2, -8)": "#758831ff",
+     "(2, -9)": "#758831ff",
+     "(3, -1)": "#6e802eff",
+     "(3, -13)": "#8aa03aff",
+     "(3, -14)": "#8aa03aff",
+     "(3, -15)": "#8aa03aff",
+     "(3, -16)": "#8aa03aff",
+     "(3, -6)": "#8aa03aff",
+     "(3, -7)": "#8aa03aff",
+     "(4, -1)": "#6e802eff",
+     "(4, -15)": "#8aa03aff",
+     "(5, -16)": "#8aa03aff"
+    },
+    "_pose": "",
+    "_rest_top": -19,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {},
+    "_st_name": "",
+    "_st_shown": {},
+    "_st_t": 0.0,
+    "_st_wkey": "",
+    "_st_wout": [],
+    "_st_wpix": {},
+    "_stance_pose": {},
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -1.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      3.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -3.0
+     ]
+    ],
+    "_wpix": {
+     "(0, -1)": "#7a5a3aff",
+     "(0, 0)": "#7a5a3aff",
+     "(1, -2)": "#2a2232ff",
+     "(1, -3)": "#2a2232ff",
+     "(2, -3)": "#6a5a8aff",
+     "(2, -4)": "#2a2232ff"
+    },
+    "accessory": "",
+    "alive": true,
+    "anim_time": 3.35211333333335,
+    "asleep": false,
+    "atk": 5.4,
+    "attack_anim": 0.0,
+    "attack_cd": 0.8,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.15,
+    "bangs": false,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     16.0
+    ],
+    "body_type": "default",
+    "boss_kills": [],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {},
+    "e_mast": {},
+    "e_mast_base": {},
+    "e_use": {},
+    "e_xp": {},
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#ffd84dff",
+    "eye_style": "dot",
+    "flap_t": 0.0,
+    "flash_k": 0.6,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 2,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 0.0,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#2a3a1aff",
+    "hair_style": "buzz",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 0.0,
+    "hp": 56.0,
+    "humanoid": true,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": false,
+    "job_lv": {},
+    "job_xp": {},
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "",
+    "max_hp": 56.0,
+    "mon_id": "goblin_pickpocket",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": false,
+    "origin_job": "",
+    "outfit": "",
+    "outfit_job": "",
+    "outfit_override": {
+     "colors": "{Dictionary 7}",
+     "head": "hood",
+     "skirt": 0,
+     "sleeve": "none",
+     "torso": "dual_f"
+    },
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 0.8,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "goblin",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 3.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {},
+    "skill_crit": 0.0,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {},
+    "skill_stop": {},
+    "skill_timers": {},
+    "skin_color": "#8aa03aff",
+    "sky_left": [],
+    "slot": -1,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 92.0445321798325,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 0.0,
+    "target_rules": {},
+    "tough_lv": 0,
+    "tough_xp": 0.0,
+    "trials": [],
+    "uid": 0,
+    "wake_t": 0.0,
+    "walking": false,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [],
+    "weapon_id": "obsidian_knife",
+    "weapon_item": "",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  },
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "",
+    "loadout": [],
+    "origin_job": "",
+    "skill_hand": "",
+    "weapon_id": "stone_spear",
+    "weapon_item": ""
+   },
+   "global": [
+    371.7,
+    250.0
+   ],
+   "hp": 76.0,
+   "id": "goblin",
+   "is_boss": false,
+   "is_merc": false,
+   "job": "",
+   "job_level": 0,
+   "lv": 0,
+   "max_hp": 76.0,
+   "metas": {
+    "look_t": 1.89506992398581,
+    "react_hand": [
+     0.0,
+     0.0
+    ]
+   },
+   "mp": null,
+   "name": "goblin",
+   "pos": [
+    483.7,
+    250.0
+   ],
+   "race": "goblin",
+   "rank": 0,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {},
+   "skill_timers": {},
+   "slot": -1,
+   "state": "idle",
+   "target_guess": "에이린#1",
+   "vars": {
+    "_cache_key": "stone_spear#-1.0|goblinR|0|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     0.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -14.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -6.0
+    ],
+    "_head_top": [
+     -1.0,
+     -18.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": -1000,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -3.0,
+      -4.0
+     ],
+     [
+      0.0,
+      -4.0
+     ],
+     [
+      3.0,
+      -4.0
+     ],
+     [
+      -3.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.0,
+      -3.0
+     ],
+     [
+      -3.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      5.0,
+      -1.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      4.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -10.0
+     ],
+     [
+      3.0,
+      -10.0
+     ],
+     [
+      2.0,
+      -11.0
+     ],
+     [
+      -4.0,
+      -9.0
+     ],
+     [
+      3.0,
+      -9.0
+     ],
+     [
+      -4.0,
+      -8.0
+     ],
+     [
+      3.0,
+      -8.0
+     ],
+     [
+      -4.0,
+      -7.0
+     ],
+     [
+      -4.0,
+      -6.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      -4.0,
+      -5.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      -3.0,
+      -18.0
+     ],
+     [
+      -2.0,
+      -19.0
+     ],
+     [
+      -1.0,
+      -19.0
+     ],
+     [
+      0.0,
+      -19.0
+     ],
+     [
+      2.0,
+      -18.0
+     ],
+     [
+      1.0,
+      -19.0
+     ],
+     [
+      -4.0,
+      -17.0
+     ],
+     [
+      3.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      -5.0,
+      -14.0
+     ],
+     [
+      4.0,
+      -14.0
+     ],
+     [
+      -5.0,
+      -13.0
+     ],
+     [
+      -4.0,
+      -12.0
+     ],
+     [
+      4.0,
+      -13.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      -3.0,
+      -11.0
+     ],
+     [
+      -6.0,
+      -15.0
+     ],
+     [
+      -7.0,
+      -16.0
+     ],
+     [
+      -6.0,
+      -17.0
+     ],
+     [
+      -8.0,
+      -17.0
+     ],
+     [
+      -7.0,
+      -18.0
+     ],
+     [
+      5.0,
+      -15.0
+     ],
+     [
+      6.0,
+      -16.0
+     ],
+     [
+      5.0,
+      -17.0
+     ],
+     [
+      -5.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -7.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#557b2eff",
+     "(-1, -10)": "#6a9a3aff",
+     "(-1, -11)": "#6a9a3aff",
+     "(-1, -12)": "#6a9a3aff",
+     "(-1, -13)": "#6a9a3aff",
+     "(-1, -14)": "#6a9a3aff",
+     "(-1, -15)": "#6a9a3aff",
+     "(-1, -16)": "#6a9a3aff",
+     "(-1, -17)": "#2a3a1aff",
+     "(-1, -18)": "#2a3a1aff",
+     "(-1, -2)": "#5a4026ff",
+     "(-1, -3)": "#6a9a3aff",
+     "(-1, -4)": "#6a9a3aff",
+     "(-1, -5)": "#4a3020ff",
+     "(-1, -6)": "#3a2418ff",
+     "(-1, -7)": "#6a9a3aff",
+     "(-1, -8)": "#6a9a3aff",
+     "(-1, -9)": "#6a9a3aff",
+     "(-2, -1)": "#557b2eff",
+     "(-2, -10)": "#6a9a3aff",
+     "(-2, -11)": "#6a9a3aff",
+     "(-2, -12)": "#6a9a3aff",
+     "(-2, -13)": "#6a9a3aff",
+     "(-2, -14)": "#6a9a3aff",
+     "(-2, -15)": "#6a9a3aff",
+     "(-2, -16)": "#6a9a3aff",
+     "(-2, -17)": "#2a3a1aff",
+     "(-2, -18)": "#2a3a1aff",
+     "(-2, -2)": "#5a4026ff",
+     "(-2, -3)": "#6a9a3aff",
+     "(-2, -4)": "#6a9a3aff",
+     "(-2, -5)": "#6a4a2aff",
+     "(-2, -6)": "#3a2418ff",
+     "(-2, -7)": "#6a9a3aff",
+     "(-2, -8)": "#6a9a3aff",
+     "(-2, -9)": "#6a9a3aff",
+     "(-3, -12)": "#6a9a3aff",
+     "(-3, -13)": "#6a9a3aff",
+     "(-3, -14)": "#6a9a3aff",
+     "(-3, -15)": "#6a9a3aff",
+     "(-3, -16)": "#2a3a1aff",
+     "(-3, -17)": "#2a3a1aff",
+     "(-3, -5)": "#6a4a2aff",
+     "(-3, -6)": "#3a2418ff",
+     "(-3, -7)": "#6a9a3aff",
+     "(-3, -8)": "#6a9a3aff",
+     "(-3, -9)": "#6a9a3aff",
+     "(-4, -13)": "#2a3a1aff",
+     "(-4, -14)": "#2a3a1aff",
+     "(-4, -15)": "#2a3a1aff",
+     "(-4, -16)": "#2a3a1aff",
+     "(-5, -15)": "#6a9a3aff",
+     "(-5, -16)": "#5a8331ff",
+     "(-6, -16)": "#6a9a3aff",
+     "(-7, -17)": "#6a9a3aff",
+     "(0, -1)": "#557b2eff",
+     "(0, -10)": "#6a9a3aff",
+     "(0, -11)": "#6a9a3aff",
+     "(0, -12)": "#6a9a3aff",
+     "(0, -13)": "#6a9a3aff",
+     "(0, -14)": "#6a9a3aff",
+     "(0, -15)": "#6a9a3aff",
+     "(0, -16)": "#6a9a3aff",
+     "(0, -17)": "#2a3a1aff",
+     "(0, -18)": "#2a3a1aff",
+     "(0, -5)": "#6a4a2aff",
+     "(0, -6)": "#3a2418ff",
+     "(0, -7)": "#6a9a3aff",
+     "(0, -8)": "#6a9a3aff",
+     "(0, -9)": "#6a9a3aff",
+     "(1, -10)": "#6a9a3aff",
+     "(1, -11)": "#6a9a3aff",
+     "(1, -12)": "#6a9a3aff",
+     "(1, -13)": "#6a9a3aff",
+     "(1, -14)": "#6a9a3aff",
+     "(1, -15)": "#6a9a3aff",
+     "(1, -16)": "#6a9a3aff",
+     "(1, -17)": "#2a3a1aff",
+     "(1, -18)": "#2a3a1aff",
+     "(1, -2)": "#5a4026ff",
+     "(1, -3)": "#6a9a3aff",
+     "(1, -4)": "#6a9a3aff",
+     "(1, -5)": "#6a4a2aff",
+     "(1, -6)": "#3a2418ff",
+     "(1, -7)": "#6a9a3aff",
+     "(1, -8)": "#5a8331ff",
+     "(1, -9)": "#5a8331ff",
+     "(2, -1)": "#557b2eff",
+     "(2, -10)": "#6a9a3aff",
+     "(2, -12)": "#6a9a3aff",
+     "(2, -13)": "#6a9a3aff",
+     "(2, -14)": "#e03030ff",
+     "(2, -15)": "#6a9a3aff",
+     "(2, -16)": "#6a9a3aff",
+     "(2, -17)": "#2a3a1aff",
+     "(2, -2)": "#5a4026ff",
+     "(2, -3)": "#6a9a3aff",
+     "(2, -4)": "#6a9a3aff",
+     "(2, -5)": "#4a3020ff",
+     "(2, -6)": "#6a9a3aff",
+     "(2, -7)": "#5a8331ff",
+     "(2, -8)": "#5a8331ff",
+     "(2, -9)": "#5a8331ff",
+     "(3, -1)": "#557b2eff",
+     "(3, -13)": "#6a9a3aff",
+     "(3, -14)": "#6a9a3aff",
+     "(3, -15)": "#6a9a3aff",
+     "(3, -16)": "#6a9a3aff",
+     "(3, -5)": "#6a4a2aff",
+     "(3, -6)": "#6a9a3aff",
+     "(3, -7)": "#6a9a3aff",
+     "(4, -1)": "#557b2eff",
+     "(4, -15)": "#6a9a3aff",
+     "(5, -16)": "#6a9a3aff"
+    },
+    "_pose": "",
+    "_rest_top": -18,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {},
+    "_st_name": "",
+    "_st_shown": {},
+    "_st_t": 0.0,
+    "_st_wkey": "",
+    "_st_wout": [],
+    "_st_wpix": {},
+    "_stance_pose": {},
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      -6.0,
+      -1.0
+     ],
+     [
+      -5.0,
+      0.0
+     ],
+     [
+      -5.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      0.0
+     ],
+     [
+      -4.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -3.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      -2.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      4.0,
+      -2.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      6.0,
+      0.0
+     ],
+     [
+      6.0,
+      -2.0
+     ],
+     [
+      7.0,
+      0.0
+     ],
+     [
+      7.0,
+      -2.0
+     ],
+     [
+      8.0,
+      -3.0
+     ],
+     [
+      9.0,
+      0.0
+     ],
+     [
+      8.0,
+      1.0
+     ],
+     [
+      11.0,
+      -1.0
+     ],
+     [
+      10.0,
+      0.0
+     ],
+     [
+      10.0,
+      -2.0
+     ],
+     [
+      9.0,
+      -3.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -1)": "#8a6a44ff",
+     "(-2, -1)": "#8a6a44ff",
+     "(-3, -1)": "#8a6a44ff",
+     "(-4, -1)": "#8a6a44ff",
+     "(-5, -1)": "#8a6a44ff",
+     "(0, -1)": "#8a6a44ff",
+     "(1, -1)": "#8a6a44ff",
+     "(10, -1)": "#8a8a8aff",
+     "(2, -1)": "#8a6a44ff",
+     "(3, -1)": "#8a6a44ff",
+     "(4, -1)": "#8a6a44ff",
+     "(5, -1)": "#8a6a44ff",
+     "(6, -1)": "#8a6a44ff",
+     "(7, -1)": "#c8a06aff",
+     "(8, -1)": "#8a8a8aff",
+     "(8, -2)": "#8a8a8aff",
+     "(8, 0)": "#8a8a8aff",
+     "(9, -1)": "#8a8a8aff",
+     "(9, -2)": "#b8b8b8ff"
+    },
+    "accessory": "",
+    "alive": true,
+    "anim_time": 3.35211333333335,
+    "asleep": false,
+    "atk": 8.91,
+    "attack_anim": 0.0,
+    "attack_cd": 1.0,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.15,
+    "bangs": false,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     16.0
+    ],
+    "body_type": "default",
+    "boss_kills": [],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {},
+    "e_mast": {},
+    "e_mast_base": {},
+    "e_use": {},
+    "e_xp": {},
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#e03030ff",
+    "eye_style": "dot",
+    "flap_t": 0.0,
+    "flash_k": 0.6,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 3,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 0.0,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#2a3a1aff",
+    "hair_style": "buzz",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 0.0,
+    "hp": 76.0,
+    "humanoid": true,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": false,
+    "job_lv": {},
+    "job_xp": {},
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "",
+    "max_hp": 76.0,
+    "mon_id": "goblin",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": false,
+    "origin_job": "",
+    "outfit": "",
+    "outfit_job": "",
+    "outfit_override": {
+     "colors": "{Dictionary 7}",
+     "head": "",
+     "skirt": 0,
+     "sleeve": "none",
+     "torso": "bare_strap"
+    },
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 0.8,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "goblin",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 3.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {},
+    "skill_crit": 0.0,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {},
+    "skill_stop": {},
+    "skill_timers": {},
+    "skin_color": "#6a9a3aff",
+    "sky_left": [],
+    "slot": -1,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 71.2347929477692,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 0.0,
+    "target_rules": {},
+    "tough_lv": 0,
+    "tough_xp": 0.0,
+    "trials": [],
+    "uid": 0,
+    "wake_t": 0.0,
+    "walking": false,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [],
+    "weapon_id": "stone_spear",
+    "weapon_item": "",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  }
+ ],
+ "files": {
+  "clip": "clip/",
+  "clip_frames": 69,
+  "clip_ms": [
+   277071,
+   277215,
+   277324,
+   277453,
+   277578,
+   277712,
+   277821,
+   277955,
+   278079,
+   278211,
+   278337,
+   278440,
+   278562,
+   278688,
+   278803,
+   278955,
+   279069,
+   279195,
+   279321,
+   279445,
+   279570,
+   279703,
+   279828,
+   279953,
+   280070,
+   280196,
+   280328,
+   280478,
+   280564,
+   280687,
+   280820,
+   280953,
+   281084,
+   281254,
+   281354,
+   281487,
+   281587,
+   281721,
+   281853,
+   281987,
+   282112,
+   282228,
+   282355,
+   282454,
+   282579,
+   282704,
+   282829,
+   282940,
+   283070,
+   283220,
+   283345,
+   283470,
+   283596,
+   283720,
+   283846,
+   283970,
+   284095,
+   284220,
+   284346,
+   284471,
+   284596,
+   284712,
+   284829,
+   284948,
+   285088,
+   285198,
+   285346,
+   285463,
+   285588
+  ],
+  "note": "",
+  "shot": "shot.png",
+  "trail": "trail.json"
+ },
+ "hunt_checkpoint": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "dark": true,
+    "edge": true,
+    "path": true
+   }
+  },
+  "boss_log": {
+   "bat_lord": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "bee_queen": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "chief_0_0": {
+    "first": "2026.12.24",
+    "n": 4
+   },
+   "chief_0_2": {
+    "first": "2026.12.24",
+    "n": 2
+   },
+   "chief_0_3": {
+    "first": "2026.12.24",
+    "n": 2
+   },
+   "giant_mantis": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "jackal_boss": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "wolf_rider": {
+    "first": "2026.12.25",
+    "n": 3
+   }
+  },
+  "boss_lost": {},
+  "bounty_done": {
+   "bat_lord": 1,
+   "bee_queen": 1,
+   "chief_0_0": 4,
+   "chief_0_2": 2,
+   "chief_0_3": 2,
+   "giant_mantis": 1,
+   "jackal_boss": 1,
+   "wolf_rider": 3
+  },
+  "closet": [
+   "bow:0",
+   "bow:1",
+   "blade:0",
+   "shield:2"
+  ],
+  "codex": {
+   "done": {
+    "bat_lord": true,
+    "bee_queen": true,
+    "forest_wolf": true,
+    "giant_mantis": true,
+    "goblin": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "jackal_boss": true,
+    "mini_slime": true,
+    "slime": true,
+    "wolf_rider": true
+   },
+   "kills": {
+    "bat_lord": 1,
+    "bear": 2,
+    "bee_hive": 1,
+    "bee_queen": 1,
+    "bee_swarm": 6,
+    "cave_bat": 8,
+    "cave_lizard": 1,
+    "forest_wolf": 37,
+    "giant_mantis": 1,
+    "goblin": 41,
+    "goblin_pickpocket": 1,
+    "goblin_slinger": 6,
+    "horn_rabbit": 39,
+    "hunt_wolf": 27,
+    "jackal": 20,
+    "jackal_boss": 1,
+    "mini_golem": 2,
+    "mini_slime": 36,
+    "moss_golem": 1,
+    "orc_warrior": 4,
+    "red_orc_ironclad": 1,
+    "slime": 13,
+    "stone_spirit": 1,
+    "wolf_rider": 3
+   },
+   "loot": {
+    "forest_wolf": true,
+    "goblin": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "mini_slime": true,
+    "part:bat_lord": true,
+    "part:bee_queen": true,
+    "part:chief_0_0": true,
+    "part:chief_0_2": true,
+    "part:chief_0_3": true,
+    "part:giant_mantis": true,
+    "part:jackal_boss": true,
+    "part:wolf_rider": true,
+    "slime": true,
+    "stone_spirit": true
+   },
+   "met_at": {
+    "goblin_pickpocket": [
+     12,
+     -1
+    ]
+   },
+   "races": {
+    "dwarf": true,
+    "elf": true,
+    "human": true
+   },
+   "seen": {
+    "bat_lord": true,
+    "bear": true,
+    "bee_hive": true,
+    "bee_queen": true,
+    "bee_swarm": true,
+    "cave_bat": true,
+    "cave_lizard": true,
+    "forest_wolf": true,
+    "giant_mantis": true,
+    "goblin": true,
+    "goblin_pickpocket": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "jackal_boss": true,
+    "mini_golem": true,
+    "mini_slime": true,
+    "moss_golem": true,
+    "orc_warrior": true,
+    "red_orc_ironclad": true,
+    "slime": true,
+    "stone_spirit": true,
+    "wolf_rider": true
+   },
+   "weapons": {
+    "big_shield": true,
+    "bow": true,
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {
+   "bat_lord": true,
+   "bee_queen": true,
+   "chief_0_0": true,
+   "chief_0_2": true,
+   "chief_0_3": true,
+   "giant_mantis": true,
+   "mon:bear": true,
+   "mon:bee_hive": true,
+   "mon:bee_swarm": true,
+   "mon:cave_bat": true,
+   "mon:cave_lizard": true,
+   "mon:forest_wolf": true,
+   "mon:goblin_pickpocket": true,
+   "mon:goblin_slinger": true,
+   "mon:horn_rabbit": true,
+   "mon:jackal": true,
+   "mon:mini_golem": true,
+   "mon:mini_slime": true,
+   "mon:moss_golem": true,
+   "mon:orc_warrior": true,
+   "mon:red_orc_ironclad": true,
+   "mon:slime": true,
+   "mon:stone_spirit": true
+  },
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "fame": 214,
+   "rank": 1,
+   "rec": {
+    "1": [
+     "wolf_rider",
+     "jackal_boss"
+    ],
+    "2": [
+     "giant_mantis"
+    ]
+   }
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "departed": [],
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": false,
+  "dev_region_lines": false,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_fresh": {},
+  "gold": 4390,
+  "guild_told": 2,
+  "hunt": {
+   "at": "t_gold_den_5",
+   "bounty": "gold_goblin",
+   "down": [],
+   "goal": "",
+   "goods": {
+    "horn_rabbit": {
+     "g": 10,
+     "n": 1,
+     "name": "뿔토끼의 뿔"
+    }
+   },
+   "held": 14,
+   "hp": {
+    "1": 112.0,
+    "2": 110.0,
+    "3": 112.0
+   },
+   "items": [],
+   "loose": 8,
+   "picked": true,
+   "prev": "t_gold_den_2",
+   "route": [
+    "t_gold_den_5",
+    "t_gold_den_6",
+    "t_gold_den_3",
+    "t_gold_den_7",
+    "t_gold_den_4",
+    "gold_den"
+   ],
+   "run": {
+    "bounty_first": false,
+    "bounty_gold": 0,
+    "clear_gold": 0,
+    "kill_gold": 18,
+    "kills": {
+     "goblin": 1,
+     "goblin_pickpocket": 1,
+     "horn_rabbit": 2,
+     "mini_slime": 2,
+     "slime": 1
+    },
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 1,
+      "uid": 3,
+      "xp": 0
+     },
+     {
+      "rank": 1,
+      "uid": 2,
+      "xp": 0
+     },
+     {
+      "rank": 2,
+      "uid": 1,
+      "xp": 0
+     }
+    ]
+   },
+   "tokens": [],
+   "trip": {
+    "bosses": [],
+    "gold": 0,
+    "lv0": {
+     "1": 11,
+     "2": 7,
+     "3": 5
+    },
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 1,
+      "uid": 3,
+      "xp": 0
+     },
+     {
+      "rank": 1,
+      "uid": 2,
+      "xp": 0
+     },
+     {
+      "rank": 2,
+      "uid": 1,
+      "xp": 0
+     }
+    ],
+    "tough0": {
+     "1": 6,
+     "2": 5,
+     "3": 4
+    },
+    "xp": {
+     "1": 109.527248574,
+     "2": 5.24519948681669,
+     "3": 9.11118951048368
+    }
+   },
+   "walked": [
+    "v_bridge",
+    "t_gold_den_1",
+    "t_gold_den_2",
+    "t_gold_den_5"
+   ]
+  },
+  "intel": {
+   "bat_lord": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 3,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "bee_queen": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 2,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_0": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 8
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_2": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 6
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_3": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 3
+    },
+    "skills": {},
+    "tip": false
+   },
+   "giant_mantis": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 4,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "jackal_boss": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 5,
+     "1": 1,
+     "2": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "wolf_rider": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 19,
+     "1": 3,
+     "2": 3,
+     "3": 1
+    },
+    "skills": {},
+    "tip": false
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "land_told": [
+   "even_wood",
+   "goblin_bush",
+   "forked_path"
+  ],
+  "look_tickets": -1,
+  "map_tip": 3,
+  "market": [
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "로저",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 3,
+      "dagger": 3
+     },
+     "e_mast_base": {
+      "blade": 3
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 400,
+      "dagger": 400
+     },
+     "eye_color": "5a3418",
+     "eye_style": "low",
+     "hair_color": "2b1d0e",
+     "hair_style": "long_wavy",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 3
+     },
+     "job_xp": {
+      "blade": 0
+     },
+     "loadout": [],
+     "look_desc": "검은 웨이브 장발 · 갈색 눈",
+     "origin_job": "blade",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_cleave": 1,
+       "w_parry": 1,
+       "w_stab": 1,
+       "whirl": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 310,
+    "seen": true,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "길버트",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "shield": 3
+     },
+     "e_mast_base": {
+      "shield": 3
+     },
+     "e_use": {},
+     "e_xp": {
+      "shield": 400
+     },
+     "eye_color": "6a7078",
+     "eye_style": "tall",
+     "hair_color": "b55239",
+     "hair_style": "buzz",
+     "hat_on": true,
+     "job_lv": {
+      "shield": 3
+     },
+     "job_xp": {
+      "shield": 0
+     },
+     "loadout": [],
+     "look_desc": "붉은 까까머리 · 회색 눈",
+     "origin_job": "shield",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "shield": {
+       "w_bash": 1,
+       "w_block": 1,
+       "w_charge": 1,
+       "w_taunt": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "big_shield",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "seen": true,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "headband",
+     "bangs": true,
+     "body_type": "female",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "노라",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "bow": 7
+     },
+     "e_mast_base": {
+      "bow": 7
+     },
+     "e_use": {},
+     "e_xp": {
+      "bow": 4250
+     },
+     "eye_color": "5a3418",
+     "eye_style": "dot",
+     "hair_color": "3b3b3b",
+     "hair_style": "bob",
+     "hat_on": true,
+     "job_lv": {
+      "bow": 7
+     },
+     "job_xp": {
+      "bow": 0
+     },
+     "loadout": [],
+     "look_desc": "짙은 갈색 단발 (앞머리) · 갈색 눈 · 머리띠",
+     "origin_job": "bow",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 1,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "bow": {
+       "w_fan": 1,
+       "w_lasso": 1,
+       "w_rapid": 1,
+       "w_shot": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "c68642",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "bow",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 1610,
+    "seen": true,
+    "town": "human"
+   }
+  ],
+  "market_at": "v_bridge",
+  "mercs": [
+   {
+    "accessory": "",
+    "bangs": false,
+    "body_type": "default",
+    "boss_kills": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "해럴드",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 19.0,
+     "big_hit": 3,
+     "big_taken": 6,
+     "boss_last": 1,
+     "cover": 34.0,
+     "f:kill": 1,
+     "f:pkill": 5,
+     "first_touch": 7.0,
+     "hit_bound": 2,
+     "hit_fast": 13.0,
+     "hit_hard": 9,
+     "hit_slow": 9.0,
+     "kill": 2.0,
+     "kill_hard": 1,
+     "kill_slow": 2.0,
+     "pkill": 20.0,
+     "push": 21.0,
+     "push:w_bash": 15.0,
+     "streak5": 2,
+     "surround": 1,
+     "surround_fight": 1,
+     "trade": 14.0,
+     "wall_block": 8.0
+    },
+    "e_mast": {
+     "shield": 5
+    },
+    "e_mast_base": {
+     "shield": 4
+    },
+    "e_use": {
+     "w_bash": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "shield": 1863.5075515
+    },
+    "eye_color": "1a1a1a",
+    "eye_style": "tall",
+    "hair_color": "3b3b3b",
+    "hair_style": "long_wavy",
+    "hat_on": true,
+    "job_lv": {
+     "shield": 5
+    },
+    "job_xp": {
+     "shield": 0.0
+    },
+    "loadout": [],
+    "look_desc": "짙은 갈색 웨이브 장발 · 검은 눈",
+    "origin_job": "shield",
+    "outfit": "shield:1",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "shield": {
+      "w_bash": 2,
+      "w_block": 1,
+      "w_charge": 1,
+      "w_taunt": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c68642",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 4,
+    "tough_xp": 1563.07,
+    "uid": 3,
+    "wanted_x": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "big_shield",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   },
+   {
+    "accessory": "headband",
+    "bangs": false,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "돌쇠",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 82,
+     "big_hit": 14,
+     "big_taken": 4,
+     "boss_last": 3,
+     "cover": 145,
+     "crisis": 4,
+     "f:kill": 4,
+     "f:pkill": 12,
+     "f:use:w_stab": 5,
+     "first_touch": 27,
+     "hit_bound": 9,
+     "hit_fast": 116.0,
+     "hit_hard": 33,
+     "hit_slow": 38,
+     "kill": 44.0,
+     "kill_back": 1,
+     "kill_hard": 3,
+     "kill_one": 7,
+     "kill_slow": 12,
+     "low_fight": 7,
+     "multi2": 20,
+     "pkill": 148.0,
+     "ranged_taken": 3,
+     "streak5": 3,
+     "streak8": 2,
+     "surround": 6,
+     "surround_fight": 4,
+     "trade": 49,
+     "use:w_shot": 16,
+     "use:w_stab": 53
+    },
+    "e_mast": {
+     "blade": 7,
+     "bow": 2,
+     "dagger": 7
+    },
+    "e_mast_base": {
+     "blade": 3
+    },
+    "e_use": {
+     "w_stab": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "blade": 5313.52749881814,
+     "bow": 414.84308,
+     "dagger": 5313.52749881814
+    },
+    "eye_color": "5a3418",
+    "eye_style": "low",
+    "hair_color": "a8c8e8",
+    "hair_style": "buzz",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 7,
+     "bow": 2
+    },
+    "job_xp": {
+     "blade": 0.0,
+     "bow": 0.0
+    },
+    "loadout": [],
+    "look_desc": "은청색 까까머리 · 갈색 눈 · 머리띠",
+    "origin_job": "blade",
+    "outfit": "blade:2",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_cleave": 1,
+      "w_parry": 1,
+      "w_stab": 2,
+      "whirl": 1
+     },
+     "bow": {
+      "w_shot": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "8d5524",
+    "slot": 1,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 5,
+    "tough_xp": 2550.70499999999,
+    "uid": 2,
+    "wanted_x": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "blade_rabbit",
+    "xp_carry": 0.0
+   },
+   {
+    "accessory": "",
+    "bangs": true,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "에이린",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 100,
+     "ally_down": 2,
+     "ambush": 63.0,
+     "big_hit": 112.0,
+     "big_taken": 5,
+     "boss_last": 11,
+     "boss_slow": 7,
+     "crisis": 9,
+     "f:kill": 13,
+     "f:pkill": 13,
+     "first_touch": 25,
+     "hit_bound": 24.0,
+     "hit_fast": 479.0,
+     "hit_hard": 153,
+     "hit_slow": 200.0,
+     "kill": 204.0,
+     "kill_back": 9,
+     "kill_burn": 1,
+     "kill_hard": 15,
+     "kill_one": 89.0,
+     "kill_slow": 61.0,
+     "low_fight": 5,
+     "multi2": 32.0,
+     "pkill": 252.0,
+     "ranged_taken": 1,
+     "streak5": 11,
+     "streak8": 8,
+     "stun": 3567.0,
+     "trade": 78,
+     "use:w_shot": 297.0,
+     "wipe_crisis": 9
+    },
+    "e_mast": {
+     "bow": 11
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_bounce": [
+      8,
+      694.973829375
+     ],
+     "w_lasso": [
+      1,
+      8.93
+     ],
+     "w_shot": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "bow": 15529.0245362959
+    },
+    "eye_color": "f0c020",
+    "eye_style": "low",
+    "hair_color": "c99a5b",
+    "hair_style": "braid",
+    "hat_on": true,
+    "job_lv": {
+     "bow": 11
+    },
+    "job_xp": {
+     "bow": 0.0
+    },
+    "loadout": [],
+    "look_desc": "금 땋은 머리 (앞머리) · 금 눈",
+    "origin_job": "bow",
+    "outfit": "bow:2",
+    "promo_trial": false,
+    "race": "elf",
+    "rank": 2,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "bow": {
+      "w_arrowrain": 1,
+      "w_bounce": 1,
+      "w_lasso": 1,
+      "w_shot": 3
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "f0d0b0",
+    "slot": 2,
+    "start_gift": null,
+    "target_rules": {
+     "w_lasso": "strong"
+    },
+    "tough_lv": 6,
+    "tough_xp": 3665.8195,
+    "uid": 1,
+    "wanted_x": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "bow",
+    "weapon_item": "bow_hunter",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "v_bridge",
+  "net_seen": [
+   "v_human",
+   "j_v_human",
+   "p19_1",
+   "even_wood",
+   "c9",
+   "gw_field",
+   "forked_path",
+   "r_forked_path_f1",
+   "r_forked_path_a1",
+   "r_forked_path_t1",
+   "p20_1",
+   "p20_2",
+   "goblin_bush",
+   "gw_dry",
+   "gw_slope",
+   "v_fort",
+   "t_goblin_bush_1",
+   "t_goblin_bush_4",
+   "t_goblin_bush_2",
+   "t_goblin_bush_3",
+   "t_even_wood_3",
+   "t_even_wood_1",
+   "t_even_wood_2",
+   "v_bridge",
+   "v_royal",
+   "t_forked_path_1",
+   "t_forked_path_2",
+   "t_forked_path_4",
+   "t_forked_path_5",
+   "t_forked_path_3",
+   "t_wolf_pass~forked_path_1",
+   "t_wolf_pass~forked_path_3",
+   "t_wolf_pass~forked_path_2",
+   "wolf_pass",
+   "t_forked_path~wolf_pass_1",
+   "t_forked_path~wolf_pass_2",
+   "t_forked_path~wolf_pass_3",
+   "t_wolf_pass~even_wood_1",
+   "t_wolf_pass~even_wood_2",
+   "t_wolf_pass~even_wood_4",
+   "t_wolf_pass~even_wood_3",
+   "t_v_human~wolf_pass_1",
+   "t_v_human~wolf_pass_2",
+   "t_v_human~wolf_pass_4",
+   "t_v_human~wolf_pass_3",
+   "t_v_human~goblin_bush_1",
+   "t_v_human~goblin_bush_3",
+   "t_v_human~goblin_bush_2",
+   "t_wolf_tent~v_human_1",
+   "t_wolf_tent~v_human_5",
+   "t_wolf_tent~v_human_2",
+   "t_wolf_tent~v_human_3",
+   "t_wolf_tent~v_human_7",
+   "t_wolf_tent~v_human_4",
+   "wolf_tent",
+   "t_v_fort~wolf_tent_1",
+   "t_v_fort~wolf_tent_4",
+   "t_v_fort~wolf_tent_2",
+   "t_v_fort~wolf_tent_6",
+   "t_v_fort~wolf_tent_3",
+   "c11",
+   "v_port",
+   "t_bat_lord_1",
+   "t_bat_lord_2",
+   "t_bat_lord_4",
+   "t_bat_lord_3",
+   "bat_lord",
+   "t_golem_ruin~bat_lord_2",
+   "t_bee_queen_1",
+   "t_bee_queen_3",
+   "t_bee_queen_2",
+   "bee_queen",
+   "t_giant_mantis~bee_queen_2",
+   "t_giant_mantis~bee_queen_1",
+   "giant_mantis",
+   "t_v_bridge~giant_mantis_1",
+   "t_v_bridge~giant_mantis_3",
+   "t_v_bridge~giant_mantis_2",
+   "t_gold_den_1",
+   "t_gold_den_2",
+   "t_gold_den_5"
+  ],
+  "open_all": false,
+  "opened_chests": [],
+  "party_slots": 4,
+  "peek": "all",
+  "play_sec": 17807,
+  "promo_seen": [],
+  "rank_rewards_got": [
+   0,
+   1,
+   2
+  ],
+  "roster_cap": 5,
+  "scrolls": {
+   "hp_potion": 0
+  },
+  "sea_routes": [],
+  "skill_names": false,
+  "sky_at": "c14",
+  "sortie_shown": {
+   "even_wood": true,
+   "forked_path": true,
+   "goblin_bush": true,
+   "slime_pool": true
+  },
+  "sound": true,
+  "speed_index": 0,
+  "step_rd": {},
+  "step_st": {
+   "bat_lord": 2,
+   "bee_queen": 2,
+   "c11": 2,
+   "c9": 2,
+   "even_wood": 2,
+   "forked_path": 2,
+   "giant_mantis": 2,
+   "goblin_bush": 2,
+   "v_bridge": 2,
+   "v_fort": 2,
+   "v_human": 2,
+   "v_port": 2,
+   "v_royal": 2,
+   "wolf_pass": 2,
+   "wolf_tent": 2
+  },
+  "storage": [
+   {
+    "kind": "weapon",
+    "name": "물방울 활",
+    "wid": "bow_split"
+   },
+   {
+    "kind": "weapon",
+    "name": "늑대활",
+    "wid": "bow_wolf"
+   },
+   {
+    "kind": "weapon",
+    "name": "사마귀 낫",
+    "wid": "dagger_mantis"
+   }
+  ],
+  "test_mode": false,
+  "torch_tip": false,
+  "vibrate": true,
+  "visited": [
+   "edge",
+   "path",
+   "dark"
+  ],
+  "warm": {},
+  "warm_kind": {}
+ },
+ "location": {
+  "current_bounty": "gold_goblin",
+  "kind": "village",
+  "land": "엘름 들판",
+  "land_index": 12,
+  "map_cam": [
+   678.0,
+   370.0
+  ],
+  "map_zoom": 2.0,
+  "name": "벌집 바위 옆길",
+  "near_boss_point": "giant_mantis",
+  "net_at": "v_bridge",
+  "net_goal": "",
+  "net_prev": "",
+  "route_base": 4,
+  "route_cur": 3,
+  "route_list": [
+   "v_bridge",
+   "t_gold_den_1",
+   "t_gold_den_2",
+   "t_gold_den_5",
+   "t_gold_den_6",
+   "t_gold_den_3",
+   "t_gold_den_7",
+   "t_gold_den_4",
+   "gold_den"
+  ],
+  "route_point": "t_gold_den_5",
+  "route_progress": "3/9",
+  "route_stop_i": 4,
+  "scroll": 1249.93141642857,
+  "sub_index": -1,
+  "sub_name": ""
+ },
+ "log": {
+  "errors": [
+   {
+    "at": "servers/display/display_server.cpp:536 mouse_get_position()",
+    "kind": "ERROR",
+    "msg": "Mouse is not supported by this display server.",
+    "t": 6198,
+    "trace": ""
+   }
+  ],
+  "lines": [
+   "6.20 ERROR: Mouse is not supported by this display server. (servers/display/display_server.cpp:536)",
+   "6.81 저장된 진행을 불러왔습니다.",
+   "6.92 [route] 탐험 판 v_bridge · 보스 [\"gold_den\", \"bee_queen\", \"giant_mantis\"]",
+   "6.94 사냥을 이어 갑니다: 밀브리지",
+   "6.94 [hunt] 이어 가기 밀브리지 · 성문에서 · 길 2점 · 주머니 0G",
+   "6.94 [net] 그물 길 자리 [424, 2159] (출발 장면 118)",
+   "6.96 [net] 돌길 구간 [[-inf, inf]] · 길이 2159",
+   "6.96 [net] 갈래 1곳 · [\"밀브리지(황금 굴,벌집 바위,키 큰 풀밭)\"]",
+   "6.96 [hunt] 체크포인트 출발 · 밀브리지 (0번) · 남은 길 2점 · 주머니 0G",
+   "6.96 현상금 사냥 출발: 거대 거미",
+   "187.21 [net] 돌길 구간 [[-inf, 1916.84871446712]] · 길이 1830",
+   "187.21 [net] 다시 깖 밀브리지 → 황금 굴 · 황금 굴 · 보스 gold_goblin · 무리 [194, 325, 1244, 1670]",
+   "187.21 [hunt] 체크포인트 이정표 · 밀브리지 (0번) · 남은 길 8점 · 주머니 0G",
+   "189.27 [map] 전투 지도 · 지금 v_bridge · 목표",
+   "198.19 [hunt] 체크포인트 무리 · 숲길 (1번) · 남은 길 7점 · 주머니 10G",
+   "199.19 [hunt] 체크포인트 휴식 끝 · 숲길 (1번) · 남은 길 7점 · 주머니 10G",
+   "199.69 고블린 소매치기 발견!",
+   "206.25 [map] 전투 지도 · 지금 t_gold_den_1 · 목표",
+   "210.51 [hunt] 체크포인트 무리 · 숲길 (2번) · 남은 길 6점 · 주머니 14G",
+   "211.52 [hunt] 체크포인트 휴식 끝 · 숲길 (2번) · 남은 길 6점 · 주머니 14G",
+   "281.21 [net] 돌길 구간 [[-inf, 1561.32184471705]] · 길이 1475",
+   "281.21 [net] 다시 깖 갈림길 → 반짝이는 것 · 황금 굴 · 보스 gold_goblin · 무리 [193, 889, 1315]",
+   "281.21 [net] 멈출 점 반짝이는 것 (목표 없음 · 보스 아님)",
+   "281.21 [hunt] 체크포인트 이정표 · 갈림길 (3번) · 남은 길 6점 · 주머니 14G"
+  ]
+ },
+ "main_vars": {
+  "_ci": "Node2D:Main",
+  "_gray_cache": {
+   "-9223371597543369505": "<ImageTexture>",
+   "-9223371597929245494": "<ImageTexture>",
+   "-9223371598298344264": "<ImageTexture>",
+   "-9223371598667443032": "<ImageTexture>",
+   "-9223371599070096234": "<ImageTexture>",
+   "-9223371599170759535": "<ImageTexture>"
+  },
+  "_sketch_mat": null,
+  "_stat_icons": {
+   "gold": "<ImageTexture>"
+  },
+  "abyss_eye": "<RefCounted>",
+  "air_guard": "<RefCounted>",
+  "ambush": "<RefCounted>",
+  "ambush_ask": "<RefCounted>",
+  "ambush_cut": "<RefCounted>",
+  "ambush_found": "<RefCounted>",
+  "ambush_mark": "<RefCounted>",
+  "ambush_menu": "<RefCounted>",
+  "ambush_pick": {},
+  "aoe_gather": "<RefCounted>",
+  "arcane_doll": "<RefCounted>",
+  "at_home": false,
+  "auto_clear": "<RefCounted>",
+  "auto_depart": false,
+  "auto_go": "<RefCounted>",
+  "back_shot": "<RefCounted>",
+  "bag": "<RefCounted>",
+  "bag_pop": "<RefCounted>",
+  "bagrak": "<RefCounted>",
+  "band_h": 300.0,
+  "bat_lord": "<RefCounted>",
+  "battle_flow": "<RefCounted>",
+  "battle_paused": false,
+  "bee_queen": "<RefCounted>",
+  "blade_aura": "<RefCounted>",
+  "blast_arrow": "<RefCounted>",
+  "board": "<RefCounted>",
+  "boss_clues": {
+   "bands": "{Dictionary 3}"
+  },
+  "boss_codex": "<RefCounted>",
+  "boss_feat": "<RefCounted>",
+  "boss_kin": "<RefCounted>",
+  "boss_log": {
+   "bat_lord": "{Dictionary 2}",
+   "bee_queen": "{Dictionary 2}",
+   "chief_0_0": "{Dictionary 2}",
+   "chief_0_2": "{Dictionary 2}",
+   "chief_0_3": "{Dictionary 2}",
+   "giant_mantis": "{Dictionary 2}",
+   "jackal_boss": "{Dictionary 2}",
+   "wolf_rider": "{Dictionary 2}"
+  },
+  "boss_lost": {},
+  "boss_revive": "<RefCounted>",
+  "boss_skills": "<RefCounted>",
+  "boss_stand": "<RefCounted>",
+  "bounty_done": {
+   "bat_lord": 1,
+   "bee_queen": 1,
+   "chief_0_0": 4,
+   "chief_0_2": 2,
+   "chief_0_3": 2,
+   "giant_mantis": 1,
+   "jackal_boss": 1,
+   "wolf_rider": 3
+  },
+  "breakdown": "<RefCounted>",
+  "bug_report": "<RefCounted>",
+  "caltrop_arrow": "<RefCounted>",
+  "camp_act": "<RefCounted>",
+  "camp_lute": "<RefCounted>",
+  "camp_meal": "<RefCounted>",
+  "can_save": true,
+  "card_style": "<StyleBoxFlat>",
+  "card_style_hot": "<StyleBoxFlat>",
+  "carry_home": "<RefCounted>",
+  "charge_backstep": "<RefCounted>",
+  "charge_through": "<RefCounted>",
+  "chest_peek": "<RefCounted>",
+  "clear_flow": "<RefCounted>",
+  "closet": [
+   "bow:0",
+   "bow:1",
+   "blade:0",
+   "shield:2"
+  ],
+  "codex": {
+   "done": "{Dictionary 12}",
+   "kills": "{Dictionary 24}",
+   "loot": "{Dictionary 17}",
+   "met_at": "{Dictionary 1}",
+   "races": "{Dictionary 3}",
+   "seen": "{Dictionary 24}",
+   "weapons": "{Dictionary 3}"
+  },
+  "codex_boss_rows": "<RefCounted>",
+  "codex_dump": "<RefCounted>",
+  "codex_fresh": {
+   "bat_lord": true,
+   "bee_queen": true,
+   "chief_0_0": true,
+   "chief_0_2": true,
+   "chief_0_3": true,
+   "giant_mantis": true,
+   "mon:bear": true,
+   "mon:bee_hive": true,
+   "mon:bee_swarm": true,
+   "mon:cave_bat": true,
+   "mon:cave_lizard": true,
+   "mon:forest_wolf": true,
+   "mon:goblin_pickpocket": true,
+   "mon:goblin_slinger": true,
+   "mon:horn_rabbit": true,
+   "mon:jackal": true,
+   "mon:mini_golem": true,
+   "mon:mini_slime": true,
+   "mon:moss_golem": true,
+   "mon:orc_warrior": true,
+   "mon:red_orc_ironclad": true,
+   "mon:slime": true,
+   "mon:stone_spirit": true
+  },
+  "codex_guide": "<RefCounted>",
+  "codex_intel": {},
+  "codex_lists": "<RefCounted>",
+  "codex_more": "<RefCounted>",
+  "codex_new": true,
+  "codex_regions": "<RefCounted>",
+  "codex_tab": "Button:@Button@734",
+  "codex_where": "<RefCounted>",
+  "combat": "<RefCounted>",
+  "company": "<RefCounted>",
+  "company_badge": "<RefCounted>",
+  "company_promo": "<RefCounted>",
+  "company_rank": 1,
+  "cross_slash": "<RefCounted>",
+  "crystal_cave": "<RefCounted>",
+  "crystal_golem": "<RefCounted>",
+  "current_bounty": "gold_goblin",
+  "cut_seen": {},
+  "dagger_dive": "<RefCounted>",
+  "dagger_lv5": "<RefCounted>",
+  "dagger_rain": "<RefCounted>",
+  "dark_cave": "<RefCounted>",
+  "debug_speed": 1.0,
+  "deep_water": "<RefCounted>",
+  "delayed": [],
+  "demo": "",
+  "depart_scene": "<RefCounted>",
+  "deploy_log": "<RefCounted>",
+  "detail": "<RefCounted>",
+  "detail_body": "VBoxContainer:@VBoxContainer@744",
+  "detail_new": "<RefCounted>",
+  "detail_pause": "Label:@Label@740",
+  "detail_screen": "PanelContainer:@PanelContainer@737",
+  "detail_unit": null,
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": "<RefCounted>",
+  "dev_peace_walk": false,
+  "dev_region_lines": false,
+  "dizzy": "<RefCounted>",
+  "dmg_stat": {},
+  "door_walk": "<RefCounted>",
+  "doppel": "<RefCounted>",
+  "doppel_skill": "<RefCounted>",
+  "dps_log": {
+   "@Node2D@15:<Node2D#393576713081>": "{Dictionary 4}",
+   "@Node2D@16:<Node2D#393593490296>": "{Dictionary 2}",
+   "@Node2D@17:<Node2D#393660599159>": "{Dictionary 3}"
+  },
+  "dps_panel": null,
+  "dps_time": 4.20144894708996,
+  "drag_merc": null,
+  "dragon_fly": "<RefCounted>",
+  "dungeon": "<RefCounted>",
+  "dungeon_deadend": "<RefCounted>",
+  "dungeon_fork": "<RefCounted>",
+  "dungeon_map": "<RefCounted>",
+  "dungeon_stairs": "<RefCounted>",
+  "e_reward": "<RefCounted>",
+  "empty_slot": "<RefCounted>",
+  "engaged": false,
+  "entrance_torch": "<RefCounted>",
+  "estuary_croc": "<RefCounted>",
+  "explore": "<RefCounted>",
+  "extra_skills": "<RefCounted>",
+  "fade_rect": "ColorRect:@ColorRect@895",
+  "fame": 214,
+  "field_tick": "<RefCounted>",
+  "finale_left": 0.0,
+  "finale_slow": 0.0,
+  "finale_wait": null,
+  "fire_boar": "<RefCounted>",
+  "fire_element": "<RefCounted>",
+  "fire_light": "<RefCounted>",
+  "first_arrival": "<RefCounted>",
+  "first_contract": "<RefCounted>",
+  "first_dragon": "<RefCounted>",
+  "first_ride": "<RefCounted>",
+  "first_start": "<RefCounted>",
+  "foe_interrupt": "<RefCounted>",
+  "forest_witch": "<RefCounted>",
+  "fork_map_peek": "<RefCounted>",
+  "formation": "<RefCounted>",
+  "found_caves": [],
+  "frame_count": 12412,
+  "front_x": 170.0,
+  "frost_dragon": "<RefCounted>",
+  "frost_giant": "<RefCounted>",
+  "fx_layer": "Node2D:@Node2D@14",
+  "game_ms": 214139.427777746,
+  "gear_fresh": {},
+  "gear_new": "<RefCounted>",
+  "giant_boar": "<RefCounted>",
+  "giant_mantis": "<RefCounted>",
+  "gold": 4390,
+  "gold_label": "Label:@Label@25",
+  "gold_mimic": "<RefCounted>",
+  "golem_boss": "<RefCounted>",
+  "golem_scroll": "<RefCounted>",
+  "groggy": "<RefCounted>",
+  "ground_y": 250.0,
+  "growth": "<RefCounted>",
+  "growth_e": "<RefCounted>",
+  "growth_e_learn": "<RefCounted>",
+  "guild_hall": "<RefCounted>",
+  "guild_known": "<RefCounted>",
+  "guild_told": 2,
+  "guild_vault": "<RefCounted>",
+  "habit_counter": "<RefCounted>",
+  "hall_mood": "<RefCounted>",
+  "heavy_hit": "<RefCounted>",
+  "hidden_cave": "<RefCounted>",
+  "holy_brand": "<RefCounted>",
+  "holy_light": "<RefCounted>",
+  "home_btn": "Button:@Button@736",
+  "home_ui": "Control:@Control@715",
+  "hot_spring": "<RefCounted>",
+  "hud": "<RefCounted>",
+  "hunt_save": "<RefCounted>",
+  "icon_cache": {
+   "big_shield": "<ImageTexture>",
+   "bow": "<ImageTexture>",
+   "greatsword": "<ImageTexture>",
+   "rk:big_shield#1 x1": "<ImageTexture>",
+   "rk:bow#3 x1": "<ImageTexture>",
+   "rk:greatsword#1 x1": "<ImageTexture>",
+   "skill:p_blade": "<ImageTexture>",
+   "skill:p_bow": "<ImageTexture>",
+   "skill:p_shield": "<ImageTexture>",
+   "skill:w_bash": "<ImageTexture>",
+   "skill:w_block": "<ImageTexture>",
+   "skill:w_caltrop": "<ImageTexture>",
+   "skill:w_cleave": "<ImageTexture>",
+   "skill:w_lasso": "<ImageTexture>",
+   "skill:w_shot": "<ImageTexture>",
+   "skill:w_stab": "<ImageTexture>"
+  },
+  "ildo": "<RefCounted>",
+  "inn": "<RefCounted>",
+  "intel": {
+   "bat_lord": "{Dictionary 5}",
+   "bee_queen": "{Dictionary 5}",
+   "chief_0_0": "{Dictionary 5}",
+   "chief_0_2": "{Dictionary 5}",
+   "chief_0_3": "{Dictionary 5}",
+   "giant_mantis": "{Dictionary 5}",
+   "jackal_boss": "{Dictionary 5}",
+   "wolf_rider": "{Dictionary 5}"
+  },
+  "intel_new_run": [],
+  "inventory": [],
+  "issen": "<RefCounted>",
+  "item_page": "<RefCounted>",
+  "jackal_boss": "<RefCounted>",
+  "job_arts": "<RefCounted>",
+  "journey": "<RefCounted>",
+  "knockdown": "<RefCounted>",
+  "kobold_kinds": "<RefCounted>",
+  "land_open": "<RefCounted>",
+  "land_told": [
+   "even_wood",
+   "goblin_bush",
+   "forked_path"
+  ],
+  "lift": "<RefCounted>",
+  "light_blade": "<RefCounted>",
+  "light_orb": "<RefCounted>",
+  "look_ticket": "<RefCounted>",
+  "manticore": "<RefCounted>",
+  "map_crowd": "<RefCounted>",
+  "map_fog": "<RefCounted>",
+  "map_layer": "<RefCounted>",
+  "map_realm": "<RefCounted>",
+  "map_target": "<RefCounted>",
+  "map_test_go": "<RefCounted>",
+  "map_tip": 3,
+  "map_trials": "<RefCounted>",
+  "map_zoom_labels": "<RefCounted>",
+  "march_prep": "<RefCounted>",
+  "market_at": "v_bridge",
+  "market_offers": [
+   "{Dictionary 4}",
+   "{Dictionary 4}",
+   "{Dictionary 4}"
+  ],
+  "market_ui": "<RefCounted>",
+  "merc_viewer": "<RefCounted>",
+  "mercs": [
+   "unit:해럴드#3",
+   "unit:돌쇠#2",
+   "unit:에이린#1"
+  ],
+  "mimic": "<RefCounted>",
+  "modal_gate": "<RefCounted>",
+  "mon_range_cap": 100.0,
+  "monster_ai": "<RefCounted>",
+  "monsters": [
+   "unit:goblin_pickpocket#goblin_pickpocket",
+   "unit:goblin#goblin"
+  ],
+  "moon_deer": "<RefCounted>",
+  "moss_giant": "<RefCounted>",
+  "moving_maze": "<RefCounted>",
+  "name_go": "<RefCounted>",
+  "net_at": "v_bridge",
+  "net_goal": "",
+  "net_prev": "",
+  "net_seen": [
+   "v_human",
+   "j_v_human",
+   "p19_1",
+   "even_wood",
+   "c9",
+   "gw_field",
+   "forked_path",
+   "r_forked_path_f1",
+   "r_forked_path_a1",
+   "r_forked_path_t1",
+   "p20_1",
+   "p20_2",
+   "goblin_bush",
+   "gw_dry",
+   "gw_slope",
+   "v_fort",
+   "t_goblin_bush_1",
+   "t_goblin_bush_4",
+   "t_goblin_bush_2",
+   "t_goblin_bush_3",
+   "t_even_wood_3",
+   "t_even_wood_1",
+   "t_even_wood_2",
+   "v_bridge",
+   "v_royal",
+   "t_forked_path_1",
+   "t_forked_path_2",
+   "t_forked_path_4",
+   "t_forked_path_5",
+   "t_forked_path_3",
+   "t_wolf_pass~forked_path_1",
+   "t_wolf_pass~forked_path_3",
+   "t_wolf_pass~forked_path_2",
+   "wolf_pass",
+   "t_forked_path~wolf_pass_1",
+   "t_forked_path~wolf_pass_2",
+   "t_forked_path~wolf_pass_3",
+   "t_wolf_pass~even_wood_1",
+   "t_wolf_pass~even_wood_2",
+   "t_wolf_pass~even_wood_4",
+   "t_wolf_pass~even_wood_3",
+   "t_v_human~wolf_pass_1",
+   "t_v_human~wolf_pass_2",
+   "t_v_human~wolf_pass_4",
+   "t_v_human~wolf_pass_3",
+   "t_v_human~goblin_bush_1",
+   "t_v_human~goblin_bush_3",
+   "t_v_human~goblin_bush_2",
+   "t_wolf_tent~v_human_1",
+   "t_wolf_tent~v_human_5",
+   "t_wolf_tent~v_human_2",
+   "t_wolf_tent~v_human_3",
+   "t_wolf_tent~v_human_7",
+   "t_wolf_tent~v_human_4",
+   "wolf_tent",
+   "t_v_fort~wolf_tent_1",
+   "t_v_fort~wolf_tent_4",
+   "t_v_fort~wolf_tent_2",
+   "t_v_fort~wolf_tent_6",
+   "t_v_fort~wolf_tent_3",
+   "c11",
+   "v_port",
+   "t_bat_lord_1",
+   "t_bat_lord_2",
+   "t_bat_lord_4",
+   "t_bat_lord_3",
+   "bat_lord",
+   "t_golem_ruin~bat_lord_2",
+   "t_bee_queen_1",
+   "t_bee_queen_3",
+   "t_bee_queen_2",
+   "bee_queen",
+   "t_giant_mantis~bee_queen_2",
+   "t_giant_mantis~bee_queen_1",
+   "giant_mantis",
+   "t_v_bridge~giant_mantis_1",
+   "t_v_bridge~giant_mantis_3",
+   "t_v_bridge~giant_mantis_2",
+   "t_gold_den_1",
+   "t_gold_den_2",
+   "t_gold_den_5"
+  ],
+  "night_owl_king": "<RefCounted>",
+  "nimble_hands": "<RefCounted>",
+  "opened_chests": [],
+  "oracle": "<RefCounted>",
+  "orc_knight": "<RefCounted>",
+  "orc_overlord": "<RefCounted>",
+  "orc_shaman": "<RefCounted>",
+  "outfit_buy": "<RefCounted>",
+  "outfit_cards": "<RefCounted>",
+  "outfits": "<RefCounted>",
+  "parry_chain": "<RefCounted>",
+  "party_boxes": [
+   "{Dictionary 23}",
+   "{Dictionary 23}",
+   "{Dictionary 23}"
+  ],
+  "party_cards": "<RefCounted>",
+  "party_enter": "<RefCounted>",
+  "party_setup": "<RefCounted>",
+  "party_slots": 4,
+  "party_strip": "HBoxContainer:@HBoxContainer@647",
+  "passive_reveal": "<RefCounted>",
+  "passive_ui": "<RefCounted>",
+  "passives": "<RefCounted>",
+  "pause_button": "Button:@Button@40",
+  "peek_mode": "all",
+  "pending_test_mission": [],
+  "perch": "<RefCounted>",
+  "perch_state": {},
+  "pics": "<RefCounted>",
+  "place_banner": "<RefCounted>",
+  "place_icon": "<RefCounted>",
+  "plant_kin": "<RefCounted>",
+  "play_sec": 17812.0148010001,
+  "portrait": true,
+  "pouch_loot": "<RefCounted>",
+  "pouch_view": "<RefCounted>",
+  "prey_mark": "<RefCounted>",
+  "priest_light": "<RefCounted>",
+  "projectiles": [],
+  "promo_pick": "<RefCounted>",
+  "promo_rec": {
+   "1": "[Array 2]",
+   "2": "[Array 1]"
+  },
+  "promo_scene": "<RefCounted>",
+  "promo_seen": [],
+  "promo_trial": "<RefCounted>",
+  "rank_rewards_got": [
+   0,
+   1,
+   2
+  ],
+  "rank_stamp": "<RefCounted>",
+  "recruit_lock": "<RefCounted>",
+  "red_orc_vanguard": "<RefCounted>",
+  "region_lines": "<RefCounted>",
+  "rescue": "<RefCounted>",
+  "reserve_panel": null,
+  "reserve_pick_slot": -1,
+  "result": "<RefCounted>",
+  "result_body": "VBoxContainer:@VBoxContainer@752",
+  "result_ok": "Button:@Button@753",
+  "result_screen": "PanelContainer:@PanelContainer@745",
+  "retire": "<RefCounted>",
+  "retreat_spill": "<RefCounted>",
+  "retreat_view": "<RefCounted>",
+  "return_report": "<RefCounted>",
+  "reveal": "<RefCounted>",
+  "revive": "<RefCounted>",
+  "reward_dim": null,
+  "reward_panel": null,
+  "reward_queue": [],
+  "rewards": "<RefCounted>",
+  "rider_fall": "<RefCounted>",
+  "rng": "<RandomNumberGenerator>",
+  "road_event": "<RefCounted>",
+  "road_merchant": "<RefCounted>",
+  "rock_eagle_boss": "<RefCounted>",
+  "roster_body": "VBoxContainer:@VBoxContainer@892",
+  "roster_cap": 5,
+  "roster_screen": "PanelContainer:@PanelContainer@863",
+  "route_chest": "<RefCounted>",
+  "route_fork": "<RefCounted>",
+  "route_mark": "<RefCounted>",
+  "route_scene": "<RefCounted>",
+  "route_walk": "<RefCounted>",
+  "route_waves": "<RefCounted>",
+  "run": {
+   "bounty": "gold_goblin",
+   "bounty_first": false,
+   "bounty_gold": 0,
+   "clear_gold": 0,
+   "kill_gold": 18,
+   "kills": "{Dictionary 5}",
+   "net": true,
+   "rank_rewards": "[Array 0]",
+   "result": "",
+   "team": "[Array 3]"
+  },
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "sand_scorpion": "<RefCounted>",
+  "sandbox": false,
+  "save_load": "<RefCounted>",
+  "save_slots": "<RefCounted>",
+  "save_timer": 1.00781700000001,
+  "scenery": "<RefCounted>",
+  "scroll": 1249.93141642857,
+  "scroll_cast": "<RefCounted>",
+  "scroll_fx": "<RefCounted>",
+  "scroll_have": {
+   "hp_potion": 0
+  },
+  "scroll_menu": "<RefCounted>",
+  "scroll_shop": "<RefCounted>",
+  "scrolls": "<RefCounted>",
+  "sea_routes": [],
+  "sea_turtle": "<RefCounted>",
+  "settings": "<RefCounted>",
+  "settings_body": "VBoxContainer:@VBoxContainer@853",
+  "settings_button": "Button:@Button@646",
+  "settings_screen": "PanelContainer:@PanelContainer@844",
+  "settings_test_confirm": false,
+  "settle_pouch": "<RefCounted>",
+  "sfx": "Node:@Node@3",
+  "shadow_wolf_king": "<RefCounted>",
+  "shake_left": 0.0,
+  "shake_px": 0.0,
+  "shelter_gate": "<RefCounted>",
+  "shield_charge": "<RefCounted>",
+  "shield_wall": "<RefCounted>",
+  "ship_ride": "<RefCounted>",
+  "shop_scene": "<RefCounted>",
+  "siren": "<RefCounted>",
+  "sit_rest": "<RefCounted>",
+  "skill_acquire": "<RefCounted>",
+  "skill_book": "<RefCounted>",
+  "skill_buttons": "<RefCounted>",
+  "skill_buy": "<RefCounted>",
+  "skill_element": "<RefCounted>",
+  "skill_hand": "<RefCounted>",
+  "skill_info": "<RefCounted>",
+  "skill_mode": "<RefCounted>",
+  "skill_page": "<RefCounted>",
+  "skill_pick": "<RefCounted>",
+  "skill_targets": "<RefCounted>",
+  "skill_try": "<RefCounted>",
+  "skill_use": "<RefCounted>",
+  "sky_at": "c14",
+  "sky_castle": "<RefCounted>",
+  "sky_folk": "<RefCounted>",
+  "slot_fx": "<RefCounted>",
+  "slot_pick": "<RefCounted>",
+  "smoke_cloud": "<RefCounted>",
+  "sortie": "<RefCounted>",
+  "sortie_card": "<RefCounted>",
+  "sortie_marks": "<RefCounted>",
+  "sortie_pick": "<RefCounted>",
+  "sortie_shown": {
+   "even_wood": true,
+   "forked_path": true,
+   "goblin_bush": true,
+   "slime_pool": true
+  },
+  "sortie_tab": "Button:@Button@731",
+  "sound_on": true,
+  "speed_button": "HBoxContainer:@HBoxContainer@27",
+  "speed_index": 0,
+  "spirits": "<RefCounted>",
+  "spring_warm": "<RefCounted>",
+  "stag_beetle": "<RefCounted>",
+  "stance_dy": {},
+  "stance_x": {
+   "@Node2D@15:<Node2D#393576713081>": 170.0,
+   "@Node2D@16:<Node2D#393593490296>": 146.0,
+   "@Node2D@17:<Node2D#393660599159>": 122.0
+  },
+  "state": "fight",
+  "state_timer": 1.5,
+  "step_map": "<RefCounted>",
+  "step_rd": {},
+  "step_route": "<RefCounted>",
+  "step_st": {
+   "bat_lord": 2,
+   "bee_queen": 2,
+   "c11": 2,
+   "c9": 2,
+   "even_wood": 2,
+   "forked_path": 2,
+   "giant_mantis": 2,
+   "goblin_bush": 2,
+   "v_bridge": 2,
+   "v_fort": 2,
+   "v_human": 2,
+   "v_port": 2,
+   "v_royal": 2,
+   "wolf_pass": 2,
+   "wolf_tent": 2
+  },
+  "stepping_stones": "<RefCounted>",
+  "storage": [
+   "{Dictionary 3}",
+   "{Dictionary 3}",
+   "{Dictionary 3}"
+  ],
+  "storm_eel": "<RefCounted>",
+  "succubus": "<RefCounted>",
+  "tab_bar": "HBoxContainer:@HBoxContainer@729",
+  "target_rule": "<RefCounted>",
+  "tavern_recruit": "<RefCounted>",
+  "test_args": "<RefCounted>",
+  "test_auto": false,
+  "test_bar": "HBoxContainer:@HBoxContainer@43",
+  "test_bounty": "",
+  "test_cells_force": false,
+  "test_cells_on": true,
+  "test_mode": false,
+  "test_pause": "<RefCounted>",
+  "test_runs": "<RefCounted>",
+  "test_setup": "<RefCounted>",
+  "test_summon_i": 0,
+  "test_table_open": {},
+  "test_time": 18.4205233174603,
+  "test_tools": "<RefCounted>",
+  "test_twin_solo": false,
+  "test_unit_god": true,
+  "throne_hall": "<RefCounted>",
+  "top_label": "Label:@Label@22",
+  "torch_hand": "<RefCounted>",
+  "torch_tip": false,
+  "tornado": "<RefCounted>",
+  "touch_scroll": "<RefCounted>",
+  "tough": "<RefCounted>",
+  "town": "<RefCounted>",
+  "town_card": "<RefCounted>",
+  "town_hub": "<RefCounted>",
+  "trail_jump": "<RefCounted>",
+  "trail_pick": "<RefCounted>",
+  "trip": "<RefCounted>",
+  "try_arena": "<RefCounted>",
+  "try_foes": "<RefCounted>",
+  "try_monster": "<RefCounted>",
+  "ui_font": "<FontFile>",
+  "ui_kit": "<RefCounted>",
+  "ui_root": "Control:@Control@19",
+  "venom_boss": "<RefCounted>",
+  "vibrate_on": true,
+  "view_pan": "<RefCounted>",
+  "viewer": false,
+  "viewer_play": false,
+  "vine_queen": "<RefCounted>",
+  "visited": [
+   "edge",
+   "path",
+   "dark"
+  ],
+  "wagon_ride": "<RefCounted>",
+  "walk_home": "<RefCounted>",
+  "wanted": "<RefCounted>",
+  "wanted_screen": "<RefCounted>",
+  "wanted_x": "<RefCounted>",
+  "wardrobe": "<RefCounted>",
+  "warm_kind": {},
+  "warm_left": {},
+  "weak_trait": "<RefCounted>",
+  "weapon_buy": "<RefCounted>",
+  "weapon_kit": "<RefCounted>",
+  "weapon_slot": "<RefCounted>",
+  "weapon_unique": "<RefCounted>",
+  "where_am_i": "<RefCounted>",
+  "won_time": 0.0,
+  "world": "Node2D:@Node2D@2",
+  "world_map": "<RefCounted>",
+  "world_map_draw": "<RefCounted>",
+  "world_map_frame": "<RefCounted>",
+  "world_walk": "<RefCounted>",
+  "wreck_crab": "<RefCounted>",
+  "wreck_event": "<RefCounted>",
+  "wskills": "<RefCounted>"
+ },
+ "meta": {
+  "args": [],
+  "comment": "점선과 선택하는곳이 달라 보물상자아이콘도없어서 눌러봐서야 무언가반짝인다는 단서를 알았어",
+  "content_scale": [
+   360.0,
+   640.0
+  ],
+  "debug_build": true,
+  "engine": "4.7.2-stable (official)",
+  "frame_count": 12412,
+  "game_ms": 214139.427777746,
+  "model": "iPhone14,2",
+  "os": "iOS",
+  "play_sec": 17812.0148010001,
+  "portrait": true,
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "time": "2026-12-25 22:48:16",
+  "unix": 1798206496.5219,
+  "uptime_s": 307.15,
+  "user_dir": "/var/mobile/Containers/Data/Application/561AAE73-6A58-40A5-AFC0-6B65DF8D94E5/Documents",
+  "version": "0.1.422",
+  "window": [
+   1170.0,
+   2532.0
+  ]
+ },
+ "modules": {
+  "auto_clear": {
+   "_ask": null,
+   "_ask_goal": false,
+   "_ask_id": "",
+   "_ask_t": 0.0,
+   "_asked": {},
+   "_bar": null,
+   "_strip_mod": "#ffffffff",
+   "main": "Node2D:Main",
+   "skip": ""
+  },
+  "battle_flow": {
+   "main": "Node2D:Main"
+  },
+  "dark_cave": {
+   "_burn_ms": -1.0,
+   "_fade": 0.0,
+   "_fade_ms": 285660.0,
+   "_flash_until": 0.0,
+   "_jumped": false,
+   "_veil": null,
+   "_was_on": false,
+   "main": "Node2D:Main",
+   "test_dusk": 0.0,
+   "test_lv": 0
+  },
+  "dev_peace": {
+   "_cv": null,
+   "_drawn_cam": [
+    1e99999,
+    1e99999
+   ],
+   "_drawn_size": [
+    0.0,
+    0.0
+   ],
+   "_here": null,
+   "_pics": {},
+   "_redraw_t": 0.0,
+   "_scroll": 1248.79899142857,
+   "main": "Node2D:Main",
+   "map_panel": null,
+   "props": []
+  },
+  "dungeon": {
+   "_resuming": false,
+   "_test": false,
+   "_test_in": false,
+   "boss_done": false,
+   "cleared": [],
+   "floor_no": 0,
+   "gate": "",
+   "gate_prev": "",
+   "got": [],
+   "here": "",
+   "id": "",
+   "main": "Node2D:Main",
+   "path": [],
+   "seen": [],
+   "target": "",
+   "walked": []
+  },
+  "field_tick": {
+   "main": "Node2D:Main"
+  },
+  "hunt_save": {
+   "_pending": {},
+   "_res": {},
+   "cp": {
+    "ambush": "{Dictionary 0}",
+    "auto_depart": false,
+    "boss_clues": "{Dictionary 1}",
+    "boss_log": "{Dictionary 8}",
+    "boss_lost": "{Dictionary 0}",
+    "bounty_done": "{Dictionary 8}",
+    "closet": "[Array 4]",
+    "codex": "{Dictionary 7}",
+    "codex_fresh": "{Dictionary 23}",
+    "codex_intel": "{Dictionary 0}",
+    "codex_new": true,
+    "company": "{Dictionary 3}",
+    "custom_order": true,
+    "cut_seen": "{Dictionary 0}",
+    "departed": "[Array 0]",
+    "dev_codex_all": false,
+    "dev_map_all": false,
+    "dev_peace": false,
+    "dev_region_lines": false,
+    "dragon_statue": "{Dictionary 0}",
+    "first_start": "{Dictionary 1}",
+    "found_caves": "[Array 0]",
+    "gear_fresh": "{Dictionary 0}",
+    "gold": 4390,
+    "guild_told": 2,
+    "hunt": "{Dictionary 16}",
+    "intel": "{Dictionary 8}",
+    "intel_v": 4,
+    "inventory": "[Array 0]",
+    "land_told": "[Array 3]",
+    "look_tickets": -1,
+    "map_tip": 3,
+    "market": "[Array 3]",
+    "market_at": "v_bridge",
+    "mercs": "[Array 3]",
+    "net_at": "v_bridge",
+    "net_seen": "[Array 81]",
+    "open_all": false,
+    "opened_chests": "[Array 0]",
+    "party_slots": 4,
+    "peek": "all",
+    "play_sec": 17807,
+    "promo_seen": "[Array 0]",
+    "rank_rewards_got": "[Array 3]",
+    "roster_cap": 5,
+    "scrolls": "{Dictionary 1}",
+    "sea_routes": "[Array 0]",
+    "skill_names": false,
+    "sky_at": "c14",
+    "sortie_shown": "{Dictionary 4}",
+    "sound": true,
+    "speed_index": 0,
+    "step_rd": "{Dictionary 0}",
+    "step_st": "{Dictionary 15}",
+    "storage": "[Array 3]",
+    "test_mode": false,
+    "torch_tip": false,
+    "vibrate": true,
+    "visited": "[Array 3]",
+    "warm": "{Dictionary 0}",
+    "warm_kind": "{Dictionary 0}"
+   },
+   "done": 3,
+   "main": "Node2D:Main",
+   "picked": true
+  },
+  "route_walk": {
+   "_alerted": 0,
+   "_fought": false,
+   "_hold_from": 193.246428316106,
+   "_shown": 1,
+   "_spotted": true,
+   "main": "Node2D:Main",
+   "origin": 1119.25435642857,
+   "skip": false,
+   "strip": "<RefCounted>",
+   "walk_fast": 1.0,
+   "walking": true
+  },
+  "route_waves": {
+   "_count": "Label:@Label@1061",
+   "_cross": "Control:@Control@1062",
+   "_grace": 0.0,
+   "_log_t": 0.0,
+   "_rest_el": 1.0118777936508,
+   "_scroll0": 1222.60204642857,
+   "_sit_ms": 285661,
+   "_sleep_sat": false,
+   "_spark_ms": 211721,
+   "_spark_n": 8,
+   "_wandered": false,
+   "in_wave": true,
+   "main": "Node2D:Main",
+   "marks": [
+    193.246428316106,
+    888.648946003128,
+    1314.53247988904
+   ],
+   "next": 1,
+   "rest_on": false,
+   "tap_hold": false,
+   "waves": [
+    "{Dictionary 8}",
+    "{Dictionary 8}",
+    "{Dictionary 8}"
+   ]
+  },
+  "view_pan": {
+   "_amb": true,
+   "_cap": 3.0,
+   "_early": true,
+   "_fc_on": false,
+   "_fcam": false,
+   "_fl": 305.6474609375,
+   "_flog": -4.97925728042328,
+   "_fn": 1,
+   "_fr": 539.887451171875,
+   "_fx": 112.0,
+   "_hold_after": 0.025,
+   "_hold_all": 0.809936111111111,
+   "_hold_ours": [],
+   "_hold_pre": {},
+   "_hold_t": 0.478264333333333,
+   "_hold_u": null,
+   "_last_scroll": 1248.79899142857,
+   "_on": true,
+   "_peek": "done",
+   "_peek_back": false,
+   "_peek_k": 1.0,
+   "_peek_t": 0.600017,
+   "_peek_why": "엿보기 설정 '전부 엿보기'",
+   "_to": 112.0,
+   "_v": 0.0,
+   "_walk_t": 0.0,
+   "_walking": false,
+   "_wlog": -193.726774830702,
+   "ahead": -1.0,
+   "main": "Node2D:Main",
+   "moves": 11,
+   "pinned": false,
+   "x": 112.0
+  },
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "walk_home": {
+   "_done": "<callable>",
+   "down": {},
+   "main": "Node2D:Main",
+   "mode": "",
+   "t": 0.0
+  },
+  "world_map": {
+   "_anim_t": null,
+   "_bar": "HBoxContainer:@HBoxContainer@982",
+   "_close_btn": "Button:@Button@987",
+   "_drag": true,
+   "_glow": "Panel:@Panel@902",
+   "_goal0": "",
+   "_last_b": [
+    552.0,
+    273.0,
+    403.0,
+    482.0
+   ],
+   "_map": "Control:@Control@964",
+   "_pick_row": "HBoxContainer:@HBoxContainer@988",
+   "_pinch0": 0.0,
+   "_press": [
+    255.08,
+    497.18
+   ],
+   "_tipping": false,
+   "_top": "Control:@Control@965",
+   "_touch": {},
+   "_trip": {},
+   "_unknown_lbl": null,
+   "_vc": {
+    "bee_queen": 2,
+    "c11": 2,
+    "e_field_path": 1,
+    "giant_mantis": 2,
+    "gold_den": 2,
+    "t_bat_lord_1": 2,
+    "t_bat_lord_2": 2,
+    "t_bat_lord_3": 2,
+    "t_bat_lord_4": 2,
+    "t_bee_queen_1": 2,
+    "t_bee_queen_2": 2,
+    "t_bee_queen_3": 2,
+    "t_even_wood_1": 2,
+    "t_even_wood_2": 2,
+    "t_even_wood_3": 2,
+    "t_giant_mantis_1": 1,
+    "t_giant_mantis_2": 1,
+    "t_giant_mantis~bee_queen_1": 2,
+    "t_giant_mantis~bee_queen_2": 2,
+    "t_goblin_bush_1": 2,
+    "t_goblin_bush_2": 2,
+    "t_goblin_bush_3": 2,
+    "t_goblin_bush_4": 2,
+    "t_gold_den_1": 2,
+    "t_gold_den_2": 2,
+    "t_gold_den_3": 1,
+    "t_gold_den_5": 2,
+    "t_golem_ruin~bat_lord_2": 2,
+    "t_v_bridge~giant_mantis_1": 2,
+    "t_v_bridge~giant_mantis_2": 2,
+    "t_v_bridge~giant_mantis_3": 2,
+    "t_v_fort~wolf_tent_1": 2,
+    "t_v_fort~wolf_tent_2": 2,
+    "t_v_fort~wolf_tent_3": 2,
+    "t_v_fort~wolf_tent_4": 2,
+    "t_v_fort~wolf_tent_6": 2,
+    "t_v_human~goblin_bush_1": 2,
+    "t_v_human~goblin_bush_2": 2,
+    "t_v_human~goblin_bush_3": 2,
+    "t_v_human~wolf_pass_1": 2,
+    "t_v_human~wolf_pass_2": 2,
+    "t_v_human~wolf_pass_3": 2,
+    "t_v_human~wolf_pass_4": 2,
+    "t_wolf_pass~even_wood_1": 2,
+    "t_wolf_pass~even_wood_2": 2,
+    "t_wolf_pass~even_wood_3": 2,
+    "t_wolf_pass~even_wood_4": 2,
+    "t_wolf_pass~forked_path_1": 2,
+    "t_wolf_pass~forked_path_2": 2,
+    "t_wolf_pass~forked_path_3": 2,
+    "t_wolf_tent~v_human_1": 2,
+    "t_wolf_tent~v_human_2": 2,
+    "t_wolf_tent~v_human_3": 2,
+    "t_wolf_tent~v_human_4": 2,
+    "t_wolf_tent~v_human_5": 2,
+    "t_wolf_tent~v_human_7": 2,
+    "v_bridge": 2,
+    "v_fort": 2,
+    "v_human": 2,
+    "v_market": 2,
+    "v_mine": 2,
+    "v_port": 2,
+    "v_royal": 2
+   },
+   "_zoom_lbl": "Label:@Label@972",
+   "cam": [
+    678.0,
+    370.0
+   ],
+   "go_btn": "Button:@Button@983",
+   "main": "Node2D:Main",
+   "screen": "PanelContainer:WorldMap",
+   "sel": "",
+   "ship_btn": "Button:@Button@984",
+   "trip_btn": "Button:TripMap",
+   "zoom": 2.0
+  },
+  "world_walk": {
+   "_P": [
+    -1.47022608765064,
+    193.246428316106,
+    888.648946003128,
+    917.050942458361,
+    1314.53247988904,
+    1474.82695547627
+   ],
+   "_arrive_at": -1,
+   "_base": 4,
+   "_cur": 3,
+   "_dead_at": -1,
+   "_fresh": false,
+   "_list": [
+    "v_bridge",
+    "t_gold_den_1",
+    "t_gold_den_2",
+    "t_gold_den_5",
+    "t_gold_den_6",
+    "t_gold_den_3",
+    "t_gold_den_7",
+    "t_gold_den_4",
+    "gold_den"
+   ],
+   "_next": 2,
+   "_prev0": "",
+   "_regoal": false,
+   "_stand": {},
+   "arrive_next": false,
+   "first_step": "",
+   "forks": [
+    "{Dictionary 6}",
+    "{Dictionary 6}",
+    "{Dictionary 6}"
+   ],
+   "main": "Node2D:Main",
+   "nav": "<RefCounted>",
+   "stand_next": false,
+   "stop_i": 4,
+   "walked": [
+    "v_bridge",
+    "t_gold_den_1",
+    "t_gold_den_2",
+    "t_gold_den_5"
+   ]
+  }
+ },
+ "party": [
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "hp_potion",
+    "loadout": [],
+    "origin_job": "shield",
+    "skill_hand": "",
+    "weapon_id": "big_shield",
+    "weapon_item": ""
+   },
+   "global": [
+    59.43,
+    250.0
+   ],
+   "hp": 112.0,
+   "id": 3,
+   "is_boss": false,
+   "is_merc": true,
+   "job": "shield",
+   "job_level": 5,
+   "job_lv": {
+    "shield": 5
+   },
+   "lv": 0,
+   "max_hp": 112.0,
+   "metas": {
+    "acq_hurt_by": "<WeakRef>",
+    "acq_hurt_ms": 208821,
+    "hold_until": 203.44542980953,
+    "home_pos": [
+     170.0,
+     250.0
+    ],
+    "pose_at": 202.758498592599,
+    "stroll_until": 0,
+    "wall_adv": 0.0,
+    "wall_hit_at": 201.354794888896,
+    "wall_shove_until": 201.754794888896,
+    "wall_txt_at": 201.354794888896
+   },
+   "mp": null,
+   "name": "해럴드",
+   "pos": [
+    171.43,
+    250.0
+   ],
+   "race": "human",
+   "rank": 1,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {
+    "w_bash": 2.17640399932861,
+    "w_block": 8.19159507751465
+   },
+   "skill_st": {
+    "shield": {
+     "w_bash": 2,
+     "w_block": 1,
+     "w_charge": 1,
+     "w_taunt": 1
+    }
+   },
+   "skill_timers": {
+    "w_bash": -3.35211333333335,
+    "w_block": -3.35211333333335
+   },
+   "slot": 0,
+   "state": "walk",
+   "target_guess": "goblin_pickpocket#goblin_pickpocket",
+   "vars": {
+    "_cache_key": "big_shieldshield_base/shield#1.2001|R|1|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     -1.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -16.0
+     ],
+     [
+      2.0,
+      -15.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -8.0
+    ],
+    "_head_top": [
+     -0.5,
+     -21.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": 208821,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -5.0,
+      -19.0
+     ],
+     [
+      -6.0,
+      -19.0
+     ],
+     [
+      -8.0,
+      -18.0
+     ],
+     [
+      -7.0,
+      -19.0
+     ],
+     [
+      -8.0,
+      -17.0
+     ],
+     [
+      -7.0,
+      -16.0
+     ],
+     [
+      -7.0,
+      -15.0
+     ],
+     [
+      -6.0,
+      -14.0
+     ],
+     [
+      -3.0,
+      -12.0
+     ],
+     [
+      -6.0,
+      -13.0
+     ],
+     [
+      -7.0,
+      -12.0
+     ],
+     [
+      -4.0,
+      -10.0
+     ],
+     [
+      -7.0,
+      -11.0
+     ],
+     [
+      -8.0,
+      -10.0
+     ],
+     [
+      -7.0,
+      -9.0
+     ],
+     [
+      -4.0,
+      -9.0
+     ],
+     [
+      -6.0,
+      -8.0
+     ],
+     [
+      -6.0,
+      -7.0
+     ],
+     [
+      -5.0,
+      -6.0
+     ],
+     [
+      -4.0,
+      -5.0
+     ],
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      -3.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -5.0
+     ],
+     [
+      -1.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      -4.0,
+      -4.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      -4.0,
+      -3.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -3.0
+     ],
+     [
+      5.0,
+      -3.0
+     ],
+     [
+      -4.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      -1.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      6.0,
+      -1.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      2.0,
+      -13.0
+     ],
+     [
+      4.0,
+      -11.0
+     ],
+     [
+      4.0,
+      -10.0
+     ],
+     [
+      4.0,
+      -9.0
+     ],
+     [
+      4.0,
+      -8.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -18.0
+     ],
+     [
+      4.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      4.0,
+      -15.0
+     ],
+     [
+      3.0,
+      -14.0
+     ],
+     [
+      -3.0,
+      -21.0
+     ],
+     [
+      -2.0,
+      -22.0
+     ],
+     [
+      -1.0,
+      -22.0
+     ],
+     [
+      0.0,
+      -22.0
+     ],
+     [
+      2.0,
+      -21.0
+     ],
+     [
+      1.0,
+      -22.0
+     ],
+     [
+      -4.0,
+      -20.0
+     ],
+     [
+      3.0,
+      -20.0
+     ],
+     [
+      4.0,
+      -19.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#2a2018ff",
+     "(-1, -10)": "#3a2818ff",
+     "(-1, -11)": "#6a4a30ff",
+     "(-1, -12)": "#3b3b3bff",
+     "(-1, -13)": "#c68642ff",
+     "(-1, -14)": "#c68642ff",
+     "(-1, -15)": "#c68642ff",
+     "(-1, -16)": "#c68642ff",
+     "(-1, -17)": "#c68642ff",
+     "(-1, -18)": "#3b3b3bff",
+     "(-1, -19)": "#8a8e96ff",
+     "(-1, -20)": "#8a8e96ff",
+     "(-1, -21)": "#8a8e94ff",
+     "(-1, -5)": "#4e3a2aff",
+     "(-1, -6)": "#6a4a30ff",
+     "(-1, -7)": "#8a8e94ff",
+     "(-1, -8)": "#3a2818ff",
+     "(-1, -9)": "#6a4a30ff",
+     "(-2, -1)": "#2a2018ff",
+     "(-2, -10)": "#6a4a30ff",
+     "(-2, -11)": "#7a7e84ff",
+     "(-2, -12)": "#3b3b3bff",
+     "(-2, -13)": "#3b3b3bff",
+     "(-2, -14)": "#3b3b3bff",
+     "(-2, -15)": "#3b3b3bff",
+     "(-2, -16)": "#3b3b3bff",
+     "(-2, -17)": "#3b3b3bff",
+     "(-2, -18)": "#3b3b3bff",
+     "(-2, -19)": "#8a8e96ff",
+     "(-2, -2)": "#5e4630ff",
+     "(-2, -20)": "#8a8e96ff",
+     "(-2, -21)": "#8a8e96ff",
+     "(-2, -3)": "#5e4630ff",
+     "(-2, -4)": "#4e3a2aff",
+     "(-2, -5)": "#4e3a2aff",
+     "(-2, -6)": "#6a4a30ff",
+     "(-2, -7)": "#6a6e74ff",
+     "(-2, -8)": "#3a2818ff",
+     "(-2, -9)": "#6a4a30ff",
+     "(-3, -1)": "#2a2018ff",
+     "(-3, -10)": "#6a6e74ff",
+     "(-3, -11)": "#8a8e94ff",
+     "(-3, -13)": "#3b3b3bff",
+     "(-3, -14)": "#3b3b3bff",
+     "(-3, -15)": "#8a8e94ff",
+     "(-3, -16)": "#6a6e74ff",
+     "(-3, -17)": "#8a8e94ff",
+     "(-3, -18)": "#6a6e74ff",
+     "(-3, -19)": "#8a8e96ff",
+     "(-3, -2)": "#5e4630ff",
+     "(-3, -20)": "#8a8e96ff",
+     "(-3, -3)": "#5e4630ff",
+     "(-3, -4)": "#4e3a2aff",
+     "(-3, -6)": "#6a4a30ff",
+     "(-3, -7)": "#8a8e94ff",
+     "(-3, -8)": "#3a2818ff",
+     "(-3, -9)": "#8a8e94ff",
+     "(-4, -11)": "#666666ff",
+     "(-4, -12)": "#3b3b3bff",
+     "(-4, -13)": "#3b3b3bff",
+     "(-4, -14)": "#3b3b3bff",
+     "(-4, -15)": "#6a6e74ff",
+     "(-4, -16)": "#8a8e94ff",
+     "(-4, -17)": "#6a6e74ff",
+     "(-4, -18)": "#8a8e96ff",
+     "(-4, -19)": "#8a8e96ff",
+     "(-4, -6)": "#2c2c2cff",
+     "(-4, -7)": "#3b3b3bff",
+     "(-4, -8)": "#666666ff",
+     "(-5, -10)": "#3b3b3bff",
+     "(-5, -11)": "#3b3b3bff",
+     "(-5, -12)": "#3b3b3bff",
+     "(-5, -13)": "#2c2c2cff",
+     "(-5, -14)": "#2c2c2cff",
+     "(-5, -15)": "#3b3b3bff",
+     "(-5, -16)": "#3b3b3bff",
+     "(-5, -17)": "#666666ff",
+     "(-5, -18)": "#3b3b3bff",
+     "(-5, -7)": "#2c2c2cff",
+     "(-5, -8)": "#2c2c2cff",
+     "(-5, -9)": "#3b3b3bff",
+     "(-6, -10)": "#3b3b3bff",
+     "(-6, -11)": "#2c2c2cff",
+     "(-6, -12)": "#2c2c2cff",
+     "(-6, -15)": "#2c2c2cff",
+     "(-6, -16)": "#2c2c2cff",
+     "(-6, -17)": "#3b3b3bff",
+     "(-6, -18)": "#3b3b3bff",
+     "(-6, -9)": "#2c2c2cff",
+     "(-7, -10)": "#2c2c2cff",
+     "(-7, -17)": "#2c2c2cff",
+     "(-7, -18)": "#2c2c2cff",
+     "(0, -10)": "#6a4a30ff",
+     "(0, -11)": "#6a4a30ff",
+     "(0, -12)": "#8a8e94ff",
+     "(0, -13)": "#c68642ff",
+     "(0, -14)": "#c68642ff",
+     "(0, -15)": "#c68642ff",
+     "(0, -16)": "#c68642ff",
+     "(0, -17)": "#c68642ff",
+     "(0, -18)": "#c68642ff",
+     "(0, -19)": "#8a8e96ff",
+     "(0, -20)": "#8a8e96ff",
+     "(0, -21)": "#8a8e94ff",
+     "(0, -6)": "#6a4a30ff",
+     "(0, -7)": "#6a6e74ff",
+     "(0, -8)": "#8a8e96ff",
+     "(0, -9)": "#6a4a30ff",
+     "(1, -10)": "#7a7e84ff",
+     "(1, -11)": "#7a7e84ff",
+     "(1, -12)": "#6a6e74ff",
+     "(1, -13)": "#c68642ff",
+     "(1, -14)": "#c68642ff",
+     "(1, -15)": "#c68642ff",
+     "(1, -16)": "#c68642ff",
+     "(1, -17)": "#c68642ff",
+     "(1, -18)": "#c68642ff",
+     "(1, -19)": "#8a8e96ff",
+     "(1, -20)": "#8a8e96ff",
+     "(1, -21)": "#8a8e96ff",
+     "(1, -6)": "#6a4a30ff",
+     "(1, -7)": "#8a8e94ff",
+     "(1, -8)": "#3a2818ff",
+     "(1, -9)": "#3a2818ff",
+     "(2, -10)": "#7a7e84ff",
+     "(2, -11)": "#7a7e84ff",
+     "(2, -12)": "#8a8e94ff",
+     "(2, -14)": "#c68642ff",
+     "(2, -15)": "#0e0e0eff",
+     "(2, -16)": "#1a1a1aff",
+     "(2, -17)": "#2a1418ff",
+     "(2, -18)": "#6a6e74ff",
+     "(2, -19)": "#8a8e96ff",
+     "(2, -20)": "#8a8e96ff",
+     "(2, -5)": "#4e3a2aff",
+     "(2, -6)": "#6a4a30ff",
+     "(2, -7)": "#6a6e74ff",
+     "(2, -8)": "#c68642ff",
+     "(2, -9)": "#7a7e84ff",
+     "(3, -1)": "#2a2018ff",
+     "(3, -10)": "#7a7e84ff",
+     "(3, -11)": "#8a8e94ff",
+     "(3, -15)": "#c68642ff",
+     "(3, -16)": "#c68642ff",
+     "(3, -17)": "#c68642ff",
+     "(3, -18)": "#c68642ff",
+     "(3, -19)": "#8a8e96ff",
+     "(3, -2)": "#5e4630ff",
+     "(3, -3)": "#5e4630ff",
+     "(3, -4)": "#4e3a2aff",
+     "(3, -5)": "#4e3a2aff",
+     "(3, -6)": "#6a4a30ff",
+     "(3, -7)": "#8a8e94ff",
+     "(3, -8)": "#c68642ff",
+     "(3, -9)": "#c68642ff",
+     "(4, -1)": "#2a2018ff",
+     "(4, -2)": "#5e4630ff",
+     "(4, -3)": "#5e4630ff",
+     "(4, -4)": "#4e3a2aff",
+     "(5, -1)": "#2a2018ff"
+    },
+    "_pose": "",
+    "_rest_top": 0,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {
+     "crouch": 1,
+     "o": [
+      2.0,
+      -1.0
+     ]
+    },
+    "_st_name": "ready",
+    "_st_shown": {
+     "o": [
+      1.0,
+      0.0
+     ]
+    },
+    "_st_t": 225.169131126995,
+    "_st_wkey": "",
+    "_st_wout": [],
+    "_st_wpix": {},
+    "_stance_pose": {
+     "o": [
+      1.0,
+      0.0
+     ]
+    },
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      -3.0,
+      -7.0
+     ],
+     [
+      -2.0,
+      -8.0
+     ],
+     [
+      -1.0,
+      -8.0
+     ],
+     [
+      0.0,
+      -8.0
+     ],
+     [
+      1.0,
+      -8.0
+     ],
+     [
+      2.0,
+      -8.0
+     ],
+     [
+      3.0,
+      -8.0
+     ],
+     [
+      5.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -8.0
+     ],
+     [
+      -3.0,
+      -6.0
+     ],
+     [
+      5.0,
+      -6.0
+     ],
+     [
+      -3.0,
+      -5.0
+     ],
+     [
+      5.0,
+      -5.0
+     ],
+     [
+      -3.0,
+      -4.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      -3.0,
+      -3.0
+     ],
+     [
+      5.0,
+      -3.0
+     ],
+     [
+      -3.0,
+      -2.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      5.0,
+      -1.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      -3.0,
+      1.0
+     ],
+     [
+      5.0,
+      1.0
+     ],
+     [
+      -3.0,
+      2.0
+     ],
+     [
+      5.0,
+      2.0
+     ],
+     [
+      -3.0,
+      3.0
+     ],
+     [
+      -2.0,
+      4.0
+     ],
+     [
+      -1.0,
+      4.0
+     ],
+     [
+      0.0,
+      4.0
+     ],
+     [
+      1.0,
+      4.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      3.0,
+      4.0
+     ],
+     [
+      5.0,
+      3.0
+     ],
+     [
+      4.0,
+      4.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -1)": "#b08458ff",
+     "(-1, -2)": "#b08458ff",
+     "(-1, -3)": "#b08458ff",
+     "(-1, -4)": "#b08458ff",
+     "(-1, -5)": "#b08458ff",
+     "(-1, -6)": "#b08458ff",
+     "(-1, -7)": "#9aa0acff",
+     "(-1, 0)": "#b08458ff",
+     "(-1, 1)": "#b08458ff",
+     "(-1, 2)": "#b08458ff",
+     "(-1, 3)": "#9aa0acff",
+     "(-2, -1)": "#9aa0acff",
+     "(-2, -2)": "#9aa0acff",
+     "(-2, -3)": "#9aa0acff",
+     "(-2, -4)": "#9aa0acff",
+     "(-2, -5)": "#9aa0acff",
+     "(-2, -6)": "#9aa0acff",
+     "(-2, -7)": "#9aa0acff",
+     "(-2, 0)": "#9aa0acff",
+     "(-2, 1)": "#9aa0acff",
+     "(-2, 2)": "#9aa0acff",
+     "(-2, 3)": "#9aa0acff",
+     "(0, -1)": "#74482aff",
+     "(0, -2)": "#d8dce4ff",
+     "(0, -3)": "#74482aff",
+     "(0, -4)": "#74482aff",
+     "(0, -5)": "#74482aff",
+     "(0, -6)": "#74482aff",
+     "(0, -7)": "#9aa0acff",
+     "(0, 0)": "#74482aff",
+     "(0, 1)": "#74482aff",
+     "(0, 2)": "#74482aff",
+     "(0, 3)": "#9aa0acff",
+     "(1, -1)": "#d8dce4ff",
+     "(1, -2)": "#fffcf0ff",
+     "(1, -3)": "#d8dce4ff",
+     "(1, -4)": "#b08458ff",
+     "(1, -5)": "#b08458ff",
+     "(1, -6)": "#b08458ff",
+     "(1, -7)": "#9aa0acff",
+     "(1, 0)": "#b08458ff",
+     "(1, 1)": "#b08458ff",
+     "(1, 2)": "#b08458ff",
+     "(1, 3)": "#9aa0acff",
+     "(2, -1)": "#74482aff",
+     "(2, -2)": "#d8dce4ff",
+     "(2, -3)": "#74482aff",
+     "(2, -4)": "#74482aff",
+     "(2, -5)": "#74482aff",
+     "(2, -6)": "#74482aff",
+     "(2, -7)": "#9aa0acff",
+     "(2, 0)": "#74482aff",
+     "(2, 1)": "#74482aff",
+     "(2, 2)": "#74482aff",
+     "(2, 3)": "#9aa0acff",
+     "(3, -1)": "#b08458ff",
+     "(3, -2)": "#b08458ff",
+     "(3, -3)": "#b08458ff",
+     "(3, -4)": "#b08458ff",
+     "(3, -5)": "#b08458ff",
+     "(3, -6)": "#b08458ff",
+     "(3, -7)": "#9aa0acff",
+     "(3, 0)": "#b08458ff",
+     "(3, 1)": "#b08458ff",
+     "(3, 2)": "#b08458ff",
+     "(3, 3)": "#9aa0acff",
+     "(4, -1)": "#9aa0acff",
+     "(4, -2)": "#9aa0acff",
+     "(4, -3)": "#9aa0acff",
+     "(4, -4)": "#9aa0acff",
+     "(4, -5)": "#9aa0acff",
+     "(4, -6)": "#9aa0acff",
+     "(4, -7)": "#9aa0acff",
+     "(4, 0)": "#9aa0acff",
+     "(4, 1)": "#9aa0acff",
+     "(4, 2)": "#9aa0acff",
+     "(4, 3)": "#9aa0acff"
+    },
+    "accessory": "",
+    "alive": true,
+    "anim_time": 225.752582460328,
+    "asleep": false,
+    "atk": 4.0,
+    "attack_anim": 0.0,
+    "attack_cd": 1.2,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.4,
+    "bangs": false,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     20.0
+    ],
+    "body_type": "default",
+    "boss_kills": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "해럴드",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {
+     "after_hurt": 19.0,
+     "big_hit": 3,
+     "big_taken": 6,
+     "boss_last": 1,
+     "cover": 34.0,
+     "f:kill": 1,
+     "f:pkill": 5,
+     "first_touch": 7.0,
+     "hit_bound": 2,
+     "hit_fast": 13.0,
+     "hit_hard": 9,
+     "hit_slow": 9.0,
+     "kill": 2.0,
+     "kill_hard": 1,
+     "kill_slow": 2.0,
+     "pkill": 20.0,
+     "push": 21.0,
+     "push:w_bash": 15.0,
+     "streak5": 2,
+     "surround": 1,
+     "surround_fight": 1,
+     "trade": 14.0,
+     "wall_block": 8.0
+    },
+    "e_mast": {
+     "shield": 5
+    },
+    "e_mast_base": {
+     "shield": 4
+    },
+    "e_use": {
+     "w_bash": "[Array 2]"
+    },
+    "e_xp": {
+     "shield": 1863.5075515
+    },
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#1a1a1aff",
+    "eye_style": "tall",
+    "flap_t": 0.0,
+    "flash_k": 0.15,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 1,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 14.94,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#3b3b3bff",
+    "hair_style": "long_wavy",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 170.0,
+    "hp": 112.0,
+    "humanoid": false,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": true,
+    "job_lv": {
+     "shield": 5
+    },
+    "job_xp": {
+     "shield": 0.0
+    },
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "짙은 갈색 웨이브 장발 · 검은 눈",
+    "max_hp": 112.0,
+    "mon_id": "",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": true,
+    "origin_job": "shield",
+    "outfit": "shield:1",
+    "outfit_job": "",
+    "outfit_override": {},
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 1.0,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 0.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {
+     "w_bash": 2.17640399932861,
+     "w_block": 8.19159507751465
+    },
+    "skill_crit": 0.0,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "shield": "{Dictionary 4}"
+    },
+    "skill_stop": {},
+    "skill_timers": {
+     "w_bash": -3.35211333333335,
+     "w_block": -3.35211333333335
+    },
+    "skin_color": "#c68642ff",
+    "sky_left": [],
+    "slot": 0,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 30.0,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "spot",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 6.54381,
+    "target_rules": {},
+    "tough_lv": 4,
+    "tough_xp": 1563.07,
+    "trials": [],
+    "uid": 3,
+    "wake_t": 0.0,
+    "walking": true,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "big_shield",
+    "weapon_item": "",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  },
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "hp_potion",
+    "loadout": [],
+    "origin_job": "blade",
+    "skill_hand": "",
+    "weapon_id": "greatsword",
+    "weapon_item": "blade_rabbit"
+   },
+   "global": [
+    35.57,
+    250.0
+   ],
+   "hp": 110.0,
+   "id": 2,
+   "is_boss": false,
+   "is_merc": true,
+   "job": "blade",
+   "job_level": 7,
+   "job_lv": {
+    "blade": 7,
+    "bow": 2
+   },
+   "lv": 0,
+   "max_hp": 110.0,
+   "metas": {
+    "home_pos": [
+     146.0,
+     250.0
+    ],
+    "pas_pulse_blade": 208488,
+    "pose_at": 200.696341222229,
+    "stroll_until": 0
+   },
+   "mp": null,
+   "name": "돌쇠",
+   "pos": [
+    147.57,
+    250.0
+   ],
+   "race": "human",
+   "rank": 1,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {
+    "w_cleave": 3.21025228500366,
+    "w_stab": 0.0
+   },
+   "skill_st": {
+    "blade": {
+     "w_cleave": 1,
+     "w_parry": 1,
+     "w_stab": 2,
+     "whirl": 1
+    },
+    "bow": {
+     "w_shot": 1
+    }
+   },
+   "skill_timers": {
+    "w_cleave": -3.35211333333335,
+    "w_stab": -3.35211333333335
+   },
+   "slot": 1,
+   "state": "walk",
+   "target_guess": "goblin_pickpocket#goblin_pickpocket",
+   "vars": {
+    "_cache_key": "greatswordblade_rabbit/blade#1.3001|R|1|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     -1.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -16.0
+     ],
+     [
+      2.0,
+      -15.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -8.0
+    ],
+    "_head_top": [
+     -0.5,
+     -21.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": -1000,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -3.0,
+      -6.0
+     ],
+     [
+      0.0,
+      -6.0
+     ],
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -6.0
+     ],
+     [
+      -3.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -5.0
+     ],
+     [
+      -1.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      -4.0,
+      -4.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      -4.0,
+      -3.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -3.0
+     ],
+     [
+      5.0,
+      -3.0
+     ],
+     [
+      -4.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      -1.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      6.0,
+      -1.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      -3.0,
+      -12.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      2.0,
+      -13.0
+     ],
+     [
+      -4.0,
+      -11.0
+     ],
+     [
+      4.0,
+      -11.0
+     ],
+     [
+      -4.0,
+      -10.0
+     ],
+     [
+      -3.0,
+      -9.0
+     ],
+     [
+      4.0,
+      -10.0
+     ],
+     [
+      -4.0,
+      -8.0
+     ],
+     [
+      4.0,
+      -8.0
+     ],
+     [
+      -4.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -18.0
+     ],
+     [
+      4.0,
+      -17.0
+     ],
+     [
+      -5.0,
+      -16.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      -5.0,
+      -15.0
+     ],
+     [
+      -4.0,
+      -14.0
+     ],
+     [
+      4.0,
+      -15.0
+     ],
+     [
+      -3.0,
+      -13.0
+     ],
+     [
+      4.0,
+      -14.0
+     ],
+     [
+      3.0,
+      -13.0
+     ],
+     [
+      -5.0,
+      -19.0
+     ],
+     [
+      -4.0,
+      -20.0
+     ],
+     [
+      -6.0,
+      -18.0
+     ],
+     [
+      -6.0,
+      -17.0
+     ],
+     [
+      -3.0,
+      -21.0
+     ],
+     [
+      -2.0,
+      -22.0
+     ],
+     [
+      -1.0,
+      -22.0
+     ],
+     [
+      0.0,
+      -22.0
+     ],
+     [
+      2.0,
+      -21.0
+     ],
+     [
+      1.0,
+      -22.0
+     ],
+     [
+      3.0,
+      -20.0
+     ],
+     [
+      4.0,
+      -19.0
+     ],
+     [
+      4.0,
+      -9.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#2a2420ff",
+     "(-1, -10)": "#8a8e96ff",
+     "(-1, -11)": "#6a6e76ff",
+     "(-1, -12)": "#8a8e96ff",
+     "(-1, -13)": "#8d5524ff",
+     "(-1, -14)": "#8d5524ff",
+     "(-1, -15)": "#8d5524ff",
+     "(-1, -16)": "#8d5524ff",
+     "(-1, -17)": "#8d5524ff",
+     "(-1, -18)": "#4a4e56ff",
+     "(-1, -19)": "#8e949cff",
+     "(-1, -20)": "#cfd5dcff",
+     "(-1, -21)": "#8e949cff",
+     "(-1, -5)": "#4a443cff",
+     "(-1, -6)": "#4a443cff",
+     "(-1, -7)": "#54483eff",
+     "(-1, -8)": "#3a2c1eff",
+     "(-1, -9)": "#6a6e76ff",
+     "(-2, -1)": "#2a2420ff",
+     "(-2, -10)": "#6a6e76ff",
+     "(-2, -11)": "#6a6e76ff",
+     "(-2, -12)": "#8a8e96ff",
+     "(-2, -13)": "#8d5524ff",
+     "(-2, -14)": "#8d5524ff",
+     "(-2, -15)": "#8d5524ff",
+     "(-2, -16)": "#8d5524ff",
+     "(-2, -17)": "#8e949cff",
+     "(-2, -18)": "#4a4e56ff",
+     "(-2, -19)": "#8e949cff",
+     "(-2, -2)": "#54483eff",
+     "(-2, -20)": "#cfd5dcff",
+     "(-2, -21)": "#8e949cff",
+     "(-2, -3)": "#54483eff",
+     "(-2, -4)": "#4a443cff",
+     "(-2, -5)": "#4a443cff",
+     "(-2, -6)": "#4a443cff",
+     "(-2, -7)": "#54483eff",
+     "(-2, -8)": "#3a2c1eff",
+     "(-2, -9)": "#6a6e76ff",
+     "(-3, -1)": "#2a2420ff",
+     "(-3, -10)": "#6a6e76ff",
+     "(-3, -11)": "#8a8e96ff",
+     "(-3, -14)": "#8d5524ff",
+     "(-3, -15)": "#8d5524ff",
+     "(-3, -16)": "#8e949cff",
+     "(-3, -17)": "#8e949cff",
+     "(-3, -18)": "#4a4e56ff",
+     "(-3, -19)": "#8e949cff",
+     "(-3, -2)": "#54483eff",
+     "(-3, -20)": "#8e949cff",
+     "(-3, -3)": "#54483eff",
+     "(-3, -4)": "#4a443cff",
+     "(-3, -7)": "#54483eff",
+     "(-3, -8)": "#3a2c1eff",
+     "(-4, -15)": "#8e949cff",
+     "(-4, -16)": "#8e949cff",
+     "(-4, -17)": "#8e949cff",
+     "(-4, -18)": "#4a4e56ff",
+     "(-4, -19)": "#8e949cff",
+     "(-5, -17)": "#3153a3ff",
+     "(-5, -18)": "#3a62c0ff",
+     "(0, -10)": "#6a6e76ff",
+     "(0, -11)": "#6a6e76ff",
+     "(0, -12)": "#8a8e96ff",
+     "(0, -13)": "#8d5524ff",
+     "(0, -14)": "#8d5524ff",
+     "(0, -15)": "#8e949cff",
+     "(0, -16)": "#8e949cff",
+     "(0, -17)": "#8e949cff",
+     "(0, -18)": "#4a4e56ff",
+     "(0, -19)": "#8e949cff",
+     "(0, -20)": "#8e949cff",
+     "(0, -21)": "#8e949cff",
+     "(0, -7)": "#54483eff",
+     "(0, -8)": "#3a2c1eff",
+     "(0, -9)": "#6a6e76ff",
+     "(1, -10)": "#54483eff",
+     "(1, -11)": "#54483eff",
+     "(1, -12)": "#8a8e96ff",
+     "(1, -13)": "#8d5524ff",
+     "(1, -14)": "#8d5524ff",
+     "(1, -15)": "#8d5524ff",
+     "(1, -16)": "#8e949cff",
+     "(1, -17)": "#8e949cff",
+     "(1, -18)": "#4a4e56ff",
+     "(1, -19)": "#8e949cff",
+     "(1, -20)": "#8e949cff",
+     "(1, -21)": "#8e949cff",
+     "(1, -6)": "#4a443cff",
+     "(1, -7)": "#54483eff",
+     "(1, -8)": "#3a2c1eff",
+     "(1, -9)": "#6a6e76ff",
+     "(2, -10)": "#54483eff",
+     "(2, -11)": "#54483eff",
+     "(2, -12)": "#8a8e96ff",
+     "(2, -14)": "#8d5524ff",
+     "(2, -15)": "#321d0dff",
+     "(2, -16)": "#5a3418ff",
+     "(2, -17)": "#8d5524ff",
+     "(2, -18)": "#4a4e56ff",
+     "(2, -19)": "#8e949cff",
+     "(2, -20)": "#8e949cff",
+     "(2, -5)": "#4a443cff",
+     "(2, -6)": "#4a443cff",
+     "(2, -7)": "#54483eff",
+     "(2, -8)": "#8d5524ff",
+     "(2, -9)": "#54483eff",
+     "(3, -1)": "#2a2420ff",
+     "(3, -10)": "#6a6e76ff",
+     "(3, -11)": "#8a8e96ff",
+     "(3, -14)": "#c8706aff",
+     "(3, -15)": "#8d5524ff",
+     "(3, -16)": "#8d5524ff",
+     "(3, -17)": "#8d5524ff",
+     "(3, -18)": "#4a4e56ff",
+     "(3, -19)": "#8e949cff",
+     "(3, -2)": "#54483eff",
+     "(3, -3)": "#54483eff",
+     "(3, -4)": "#4a443cff",
+     "(3, -5)": "#4a443cff",
+     "(3, -7)": "#54483eff",
+     "(3, -8)": "#8d5524ff",
+     "(3, -9)": "#8d5524ff",
+     "(4, -1)": "#2a2420ff",
+     "(4, -2)": "#54483eff",
+     "(4, -3)": "#54483eff",
+     "(4, -4)": "#4a443cff",
+     "(5, -1)": "#2a2420ff"
+    },
+    "_pose": "",
+    "_rest_top": 0,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {
+     "crouch": 1,
+     "grip": "[Array 2]",
+     "o": [
+      1.0,
+      0.0
+     ]
+    },
+    "_st_name": "ready",
+    "_st_shown": {
+     "o": [
+      1.0,
+      1.0
+     ]
+    },
+    "_st_t": 225.169131126995,
+    "_st_wkey": "greatswordblade_rabbit/blade#1.3001|R|0|true|false|false|false|false|0|c2|-0.785|[]|",
+    "_st_wout": [
+     [
+      0.0,
+      -15.0
+     ],
+     [
+      -2.0,
+      -15.0
+     ],
+     [
+      -1.0,
+      -14.0
+     ],
+     [
+      -1.0,
+      -16.0
+     ],
+     [
+      0.0,
+      -12.0
+     ],
+     [
+      -2.0,
+      -12.0
+     ],
+     [
+      -1.0,
+      -13.0
+     ],
+     [
+      0.0,
+      -11.0
+     ],
+     [
+      -2.0,
+      -11.0
+     ],
+     [
+      -1.0,
+      -10.0
+     ],
+     [
+      1.0,
+      -10.0
+     ],
+     [
+      -2.0,
+      -9.0
+     ],
+     [
+      1.0,
+      -9.0
+     ],
+     [
+      -2.0,
+      -8.0
+     ],
+     [
+      -1.0,
+      -7.0
+     ],
+     [
+      1.0,
+      -8.0
+     ],
+     [
+      1.0,
+      -7.0
+     ],
+     [
+      -2.0,
+      -6.0
+     ],
+     [
+      1.0,
+      -6.0
+     ],
+     [
+      -2.0,
+      -5.0
+     ],
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      -2.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      -2.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      -2.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -1.0,
+      1.0
+     ],
+     [
+      -2.0,
+      2.0
+     ],
+     [
+      -1.0,
+      3.0
+     ],
+     [
+      1.0,
+      2.0
+     ],
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "_st_wpix": {
+     "(-1, -1)": "#d8c8a8ff",
+     "(-1, -11)": "#efe4c8ff",
+     "(-1, -12)": "#b8a888ff",
+     "(-1, -15)": "#fffcf0ff",
+     "(-1, -2)": "#efe4c8ff",
+     "(-1, -3)": "#fffcf0ff",
+     "(-1, -4)": "#fffcf0ff",
+     "(-1, -5)": "#efe4c8ff",
+     "(-1, -6)": "#b8a888ff",
+     "(-1, -8)": "#efe4c8ff",
+     "(-1, -9)": "#b8a888ff",
+     "(-1, 2)": "#d8c8a8ff",
+     "(-2, -1)": "#d8c8a8ff",
+     "(0, -10)": "#efe4c8ff",
+     "(0, -3)": "#b8a888ff",
+     "(0, -4)": "#efe4c8ff",
+     "(0, -5)": "#b8a888ff",
+     "(0, -6)": "#b8a888ff",
+     "(0, -7)": "#efe4c8ff",
+     "(0, -8)": "#b8a888ff",
+     "(0, -9)": "#b8a888ff",
+     "(0, 0)": "#8a4a2aff",
+     "(0, 1)": "#5a2e1aff",
+     "(0, 2)": "#5a2e1aff",
+     "(1, -1)": "#d8c8a8ff"
+    },
+    "_stance_pose": {
+     "o": [
+      1.0,
+      1.0
+     ]
+    },
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      11.0,
+      -11.0
+     ],
+     [
+      9.0,
+      -11.0
+     ],
+     [
+      10.0,
+      -10.0
+     ],
+     [
+      10.0,
+      -12.0
+     ],
+     [
+      8.0,
+      -10.0
+     ],
+     [
+      9.0,
+      -9.0
+     ],
+     [
+      7.0,
+      -9.0
+     ],
+     [
+      8.0,
+      -8.0
+     ],
+     [
+      6.0,
+      -8.0
+     ],
+     [
+      5.0,
+      -7.0
+     ],
+     [
+      8.0,
+      -7.0
+     ],
+     [
+      7.0,
+      -6.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      6.0,
+      -5.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -6.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -3.0,
+      1.0
+     ],
+     [
+      -2.0,
+      2.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      -1.0,
+      2.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -2)": "#d8c8a8ff",
+     "(-1, 1)": "#5a2e1aff",
+     "(-2, 1)": "#d8c8a8ff",
+     "(0, -1)": "#d8c8a8ff",
+     "(0, 0)": "#8a4a2aff",
+     "(1, -2)": "#efe4c8ff",
+     "(1, -3)": "#fffcf0ff",
+     "(1, 0)": "#d8c8a8ff",
+     "(10, -11)": "#fffcf0ff",
+     "(2, -2)": "#b8a888ff",
+     "(2, -3)": "#b8a888ff",
+     "(2, -4)": "#fffcf0ff",
+     "(3, -3)": "#efe4c8ff",
+     "(3, -4)": "#efe4c8ff",
+     "(3, -5)": "#fffcf0ff",
+     "(4, -4)": "#b8a888ff",
+     "(4, -5)": "#b8a888ff",
+     "(5, -5)": "#efe4c8ff",
+     "(5, -6)": "#efe4c8ff",
+     "(6, -6)": "#b8a888ff",
+     "(6, -7)": "#b8a888ff",
+     "(7, -7)": "#efe4c8ff",
+     "(7, -8)": "#efe4c8ff",
+     "(8, -9)": "#b8a888ff",
+     "(9, -10)": "#efe4c8ff"
+    },
+    "accessory": "headband",
+    "alive": true,
+    "anim_time": 225.752582460328,
+    "asleep": false,
+    "atk": 4.0,
+    "attack_anim": 0.0,
+    "attack_cd": 1.2,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.5,
+    "bangs": false,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     20.0
+    ],
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "돌쇠",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {
+     "after_hurt": 82,
+     "big_hit": 14,
+     "big_taken": 4,
+     "boss_last": 3,
+     "cover": 145,
+     "crisis": 4,
+     "f:kill": 4,
+     "f:pkill": 12,
+     "f:use:w_stab": 5,
+     "first_touch": 27,
+     "hit_bound": 9,
+     "hit_fast": 116.0,
+     "hit_hard": 33,
+     "hit_slow": 38,
+     "kill": 44.0,
+     "kill_back": 1,
+     "kill_hard": 3,
+     "kill_one": 7,
+     "kill_slow": 12,
+     "low_fight": 7,
+     "multi2": 20,
+     "pkill": 148.0,
+     "ranged_taken": 3,
+     "streak5": 3,
+     "streak8": 2,
+     "surround": 6,
+     "surround_fight": 4,
+     "trade": 49,
+     "use:w_shot": 16,
+     "use:w_stab": 53
+    },
+    "e_mast": {
+     "blade": 7,
+     "bow": 2,
+     "dagger": 7
+    },
+    "e_mast_base": {
+     "blade": 3
+    },
+    "e_use": {
+     "w_stab": "[Array 2]"
+    },
+    "e_xp": {
+     "blade": 5313.52749881814,
+     "bow": 414.84308,
+     "dagger": 5313.52749881814
+    },
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#5a3418ff",
+    "eye_style": "low",
+    "flap_t": 0.0,
+    "flash_k": 0.6,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 1,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 0.0,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#a8c8e8ff",
+    "hair_style": "buzz",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 146.0,
+    "hp": 110.0,
+    "humanoid": false,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": true,
+    "job_lv": {
+     "blade": 7,
+     "bow": 2
+    },
+    "job_xp": {
+     "blade": 0.0,
+     "bow": 0.0
+    },
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "은청색 까까머리 · 갈색 눈 · 머리띠",
+    "max_hp": 110.0,
+    "mon_id": "",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": true,
+    "origin_job": "blade",
+    "outfit": "blade:2",
+    "outfit_job": "",
+    "outfit_override": {},
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 1.0,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 0.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {
+     "w_cleave": 3.21025228500366,
+     "w_stab": 0.0
+    },
+    "skill_crit": 0.0,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": "{Dictionary 4}",
+     "bow": "{Dictionary 1}"
+    },
+    "skill_stop": {},
+    "skill_timers": {
+     "w_cleave": -3.35211333333335,
+     "w_stab": -3.35211333333335
+    },
+    "skin_color": "#8d5524ff",
+    "sky_left": [],
+    "slot": 1,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 30.0,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "spot",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 0.0,
+    "target_rules": {},
+    "tough_lv": 5,
+    "tough_xp": 2550.70499999999,
+    "trials": [],
+    "uid": 2,
+    "wake_t": 0.0,
+    "walking": true,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "blade_rabbit",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  },
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "hp_potion",
+    "loadout": [],
+    "origin_job": "bow",
+    "skill_hand": "",
+    "weapon_id": "bow",
+    "weapon_item": "bow_hunter"
+   },
+   "global": [
+    84.18,
+    250.0
+   ],
+   "hp": 112.0,
+   "id": 1,
+   "is_boss": false,
+   "is_merc": true,
+   "job": "bow",
+   "job_level": 11,
+   "job_lv": {
+    "bow": 11
+   },
+   "lv": 0,
+   "max_hp": 112.0,
+   "metas": {
+    "bs_cd_until": 205022,
+    "home_pos": [
+     122.0,
+     250.0
+    ],
+    "pas_pulse_bow": 210488,
+    "pose_at": 202.317916000007,
+    "stroll_until": 0
+   },
+   "mp": null,
+   "name": "에이린",
+   "pos": [
+    196.18,
+    250.0
+   ],
+   "race": "elf",
+   "rank": 2,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {
+    "w_caltrop": 9.43372249603271,
+    "w_lasso": 7.29264163970947,
+    "w_shot": 0.840278806686401
+   },
+   "skill_st": {
+    "bow": {
+     "w_arrowrain": 1,
+     "w_bounce": 1,
+     "w_lasso": 1,
+     "w_shot": 3
+    }
+   },
+   "skill_timers": {
+    "w_caltrop": -3.35211333333335,
+    "w_lasso": -3.35211333333335,
+    "w_shot": -3.35211333333335
+   },
+   "slot": 2,
+   "state": "walk",
+   "target_guess": "goblin_pickpocket#goblin_pickpocket",
+   "vars": {
+    "_cache_key": "bowbow_hunter/bow#2.3002|R|1|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     -1.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -18.0
+     ],
+     [
+      2.0,
+      -17.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -10.0
+    ],
+    "_head_top": [
+     -1.75,
+     -25.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": -1000,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      -6.0,
+      -17.0
+     ],
+     [
+      -5.0,
+      -18.0
+     ],
+     [
+      -6.0,
+      -16.0
+     ],
+     [
+      -3.0,
+      -15.0
+     ],
+     [
+      -6.0,
+      -15.0
+     ],
+     [
+      -6.0,
+      -14.0
+     ],
+     [
+      -3.0,
+      -14.0
+     ],
+     [
+      -6.0,
+      -13.0
+     ],
+     [
+      -6.0,
+      -12.0
+     ],
+     [
+      -3.0,
+      -11.0
+     ],
+     [
+      -6.0,
+      -11.0
+     ],
+     [
+      -6.0,
+      -10.0
+     ],
+     [
+      -6.0,
+      -9.0
+     ],
+     [
+      -6.0,
+      -8.0
+     ],
+     [
+      -3.0,
+      -8.0
+     ],
+     [
+      -4.0,
+      -7.0
+     ],
+     [
+      -6.0,
+      -7.0
+     ],
+     [
+      -5.0,
+      -6.0
+     ],
+     [
+      0.0,
+      -8.0
+     ],
+     [
+      1.0,
+      -7.0
+     ],
+     [
+      3.0,
+      -8.0
+     ],
+     [
+      -3.0,
+      -7.0
+     ],
+     [
+      0.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      -3.0,
+      -6.0
+     ],
+     [
+      0.0,
+      -6.0
+     ],
+     [
+      -1.0,
+      -5.0
+     ],
+     [
+      1.0,
+      -6.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      -4.0,
+      -5.0
+     ],
+     [
+      5.0,
+      -5.0
+     ],
+     [
+      -4.0,
+      -4.0
+     ],
+     [
+      -1.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -4.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      -4.0,
+      -3.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -3.0
+     ],
+     [
+      5.0,
+      -3.0
+     ],
+     [
+      -4.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      -1.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      6.0,
+      -1.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      3.0,
+      -14.0
+     ],
+     [
+      2.0,
+      -15.0
+     ],
+     [
+      4.0,
+      -13.0
+     ],
+     [
+      4.0,
+      -12.0
+     ],
+     [
+      4.0,
+      -10.0
+     ],
+     [
+      4.0,
+      -9.0
+     ],
+     [
+      -5.0,
+      -20.0
+     ],
+     [
+      4.0,
+      -20.0
+     ],
+     [
+      -5.0,
+      -19.0
+     ],
+     [
+      4.0,
+      -19.0
+     ],
+     [
+      4.0,
+      -18.0
+     ],
+     [
+      4.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      3.0,
+      -15.0
+     ],
+     [
+      -5.0,
+      -25.0
+     ],
+     [
+      -4.0,
+      -24.0
+     ],
+     [
+      -4.0,
+      -26.0
+     ],
+     [
+      -2.0,
+      -25.0
+     ],
+     [
+      -3.0,
+      -26.0
+     ],
+     [
+      -3.0,
+      -23.0
+     ],
+     [
+      -1.0,
+      -24.0
+     ],
+     [
+      0.0,
+      -24.0
+     ],
+     [
+      2.0,
+      -23.0
+     ],
+     [
+      1.0,
+      -24.0
+     ],
+     [
+      -4.0,
+      -22.0
+     ],
+     [
+      4.0,
+      -22.0
+     ],
+     [
+      3.0,
+      -23.0
+     ],
+     [
+      6.0,
+      -21.0
+     ],
+     [
+      5.0,
+      -20.0
+     ],
+     [
+      5.0,
+      -22.0
+     ],
+     [
+      -6.0,
+      -21.0
+     ],
+     [
+      -5.0,
+      -22.0
+     ],
+     [
+      4.0,
+      -11.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#221e1aff",
+     "(-1, -10)": "#2e2418ff",
+     "(-1, -11)": "#5a6a48ff",
+     "(-1, -12)": "#8a8e96ff",
+     "(-1, -13)": "#5a6a48ff",
+     "(-1, -14)": "#8a8e96ff",
+     "(-1, -15)": "#f0d0b0ff",
+     "(-1, -16)": "#f0d0b0ff",
+     "(-1, -17)": "#f0d0b0ff",
+     "(-1, -18)": "#f0d0b0ff",
+     "(-1, -19)": "#c99a5bff",
+     "(-1, -20)": "#c99a5bff",
+     "(-1, -21)": "#2e2418ff",
+     "(-1, -22)": "#5a6a48ff",
+     "(-1, -23)": "#5a6a48ff",
+     "(-1, -6)": "#3e3a30ff",
+     "(-1, -7)": "#3e3a30ff",
+     "(-1, -8)": "#3e3a30ff",
+     "(-1, -9)": "#4a5a3aff",
+     "(-2, -1)": "#221e1aff",
+     "(-2, -10)": "#2e2418ff",
+     "(-2, -11)": "#5a6a48ff",
+     "(-2, -12)": "#5a6a48ff",
+     "(-2, -13)": "#5a6a48ff",
+     "(-2, -14)": "#8a8e96ff",
+     "(-2, -15)": "#f0d0b0ff",
+     "(-2, -16)": "#f0d0b0ff",
+     "(-2, -17)": "#f0d0b0ff",
+     "(-2, -18)": "#f0d0b0ff",
+     "(-2, -19)": "#c99a5bff",
+     "(-2, -2)": "#4a4038ff",
+     "(-2, -20)": "#c99a5bff",
+     "(-2, -21)": "#2e2418ff",
+     "(-2, -22)": "#5a6a48ff",
+     "(-2, -23)": "#b84a3aff",
+     "(-2, -24)": "#b84a3aff",
+     "(-2, -3)": "#4a4038ff",
+     "(-2, -4)": "#4a4038ff",
+     "(-2, -5)": "#3e3a30ff",
+     "(-2, -6)": "#3e3a30ff",
+     "(-2, -7)": "#3e3a30ff",
+     "(-2, -8)": "#3e3a30ff",
+     "(-2, -9)": "#4a5a3aff",
+     "(-3, -1)": "#221e1aff",
+     "(-3, -10)": "#2e2418ff",
+     "(-3, -12)": "#5a6a48ff",
+     "(-3, -13)": "#8a8e96ff",
+     "(-3, -16)": "#c99a5bff",
+     "(-3, -17)": "#c99a5bff",
+     "(-3, -18)": "#c99a5bff",
+     "(-3, -19)": "#f0d0b0ff",
+     "(-3, -2)": "#4a4038ff",
+     "(-3, -20)": "#c99a5bff",
+     "(-3, -21)": "#2e2418ff",
+     "(-3, -22)": "#5a6a48ff",
+     "(-3, -24)": "#b84a3aff",
+     "(-3, -25)": "#b84a3aff",
+     "(-3, -3)": "#4a4038ff",
+     "(-3, -4)": "#4a4038ff",
+     "(-3, -5)": "#3e3a30ff",
+     "(-3, -9)": "#4a5a3aff",
+     "(-4, -10)": "#4a5a3aff",
+     "(-4, -11)": "#4a5a3aff",
+     "(-4, -12)": "#4a5a3aff",
+     "(-4, -13)": "#4a5a3aff",
+     "(-4, -14)": "#4a5a3aff",
+     "(-4, -15)": "#c99a5bff",
+     "(-4, -16)": "#8d6c40ff",
+     "(-4, -17)": "#c99a5bff",
+     "(-4, -18)": "#c99a5bff",
+     "(-4, -19)": "#c99a5bff",
+     "(-4, -20)": "#f0d0b0ff",
+     "(-4, -21)": "#2e2418ff",
+     "(-4, -25)": "#b84a3aff",
+     "(-4, -8)": "#4a5a3aff",
+     "(-4, -9)": "#4a5a3aff",
+     "(-5, -10)": "#414f33ff",
+     "(-5, -11)": "#414f33ff",
+     "(-5, -12)": "#c99a5bff",
+     "(-5, -13)": "#8d6c40ff",
+     "(-5, -14)": "#c99a5bff",
+     "(-5, -15)": "#8d6c40ff",
+     "(-5, -16)": "#c99a5bff",
+     "(-5, -17)": "#8d6c40ff",
+     "(-5, -21)": "#ccb196ff",
+     "(-5, -7)": "#c99a5bff",
+     "(-5, -8)": "#414f33ff",
+     "(-5, -9)": "#414f33ff",
+     "(0, -10)": "#2e2418ff",
+     "(0, -11)": "#5a6a48ff",
+     "(0, -12)": "#5a6a48ff",
+     "(0, -13)": "#5a6a48ff",
+     "(0, -14)": "#8a8e96ff",
+     "(0, -15)": "#f0d0b0ff",
+     "(0, -16)": "#f0d0b0ff",
+     "(0, -17)": "#f0d0b0ff",
+     "(0, -18)": "#f0d0b0ff",
+     "(0, -19)": "#c99a5bff",
+     "(0, -20)": "#c99a5bff",
+     "(0, -21)": "#2e2418ff",
+     "(0, -22)": "#5a6a48ff",
+     "(0, -23)": "#5a6a48ff",
+     "(0, -9)": "#4a5a3aff",
+     "(1, -10)": "#2e2418ff",
+     "(1, -11)": "#5a6a48ff",
+     "(1, -12)": "#4a5a3aff",
+     "(1, -13)": "#4a5a3aff",
+     "(1, -14)": "#8a8e96ff",
+     "(1, -15)": "#f0d0b0ff",
+     "(1, -16)": "#f0d0b0ff",
+     "(1, -17)": "#f0d0b0ff",
+     "(1, -18)": "#f0d0b0ff",
+     "(1, -19)": "#f0d0b0ff",
+     "(1, -20)": "#c99a5bff",
+     "(1, -21)": "#2e2418ff",
+     "(1, -22)": "#5a6a48ff",
+     "(1, -23)": "#5a6a48ff",
+     "(1, -8)": "#3e3a30ff",
+     "(1, -9)": "#4a5a3aff",
+     "(2, -10)": "#f0d0b0ff",
+     "(2, -11)": "#4a5a3aff",
+     "(2, -12)": "#4a5a3aff",
+     "(2, -13)": "#4a5a3aff",
+     "(2, -14)": "#8a8e96ff",
+     "(2, -16)": "#f0d0b0ff",
+     "(2, -17)": "#846a12ff",
+     "(2, -18)": "#f0c020ff",
+     "(2, -19)": "#f0d0b0ff",
+     "(2, -20)": "#c99a5bff",
+     "(2, -21)": "#2e2418ff",
+     "(2, -22)": "#5a6a48ff",
+     "(2, -6)": "#3e3a30ff",
+     "(2, -7)": "#3e3a30ff",
+     "(2, -8)": "#3e3a30ff",
+     "(2, -9)": "#4a5a3aff",
+     "(3, -1)": "#221e1aff",
+     "(3, -10)": "#f0d0b0ff",
+     "(3, -11)": "#f0d0b0ff",
+     "(3, -12)": "#5a6a48ff",
+     "(3, -13)": "#8a8e96ff",
+     "(3, -16)": "#c8706aff",
+     "(3, -17)": "#f0d0b0ff",
+     "(3, -18)": "#f0d0b0ff",
+     "(3, -19)": "#c99a5bff",
+     "(3, -2)": "#4a4038ff",
+     "(3, -20)": "#c99a5bff",
+     "(3, -21)": "#2e2418ff",
+     "(3, -22)": "#5a6a48ff",
+     "(3, -3)": "#4a4038ff",
+     "(3, -4)": "#4a4038ff",
+     "(3, -5)": "#3e3a30ff",
+     "(3, -6)": "#3e3a30ff",
+     "(3, -7)": "#3e3a30ff",
+     "(3, -9)": "#4a5a3aff",
+     "(4, -1)": "#221e1aff",
+     "(4, -2)": "#4a4038ff",
+     "(4, -21)": "#2e2418ff",
+     "(4, -3)": "#4a4038ff",
+     "(4, -4)": "#4a4038ff",
+     "(4, -5)": "#3e3a30ff",
+     "(5, -1)": "#221e1aff",
+     "(5, -21)": "#2e2418ff"
+    },
+    "_pose": "",
+    "_rest_top": 0,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {
+     "hide": "[Array 7]",
+     "o": [
+      1.0,
+      -1.0
+     ]
+    },
+    "_st_name": "ready",
+    "_st_shown": {
+     "a": 0.785398163397448,
+     "o": [
+      1.0,
+      2.0
+     ]
+    },
+    "_st_t": 224.360904460328,
+    "_st_wkey": "bowbow_hunter/bow#2.3002|R|1|true|false|false|false|false|0|c0|0.785|[]|",
+    "_st_wout": [
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      3.0,
+      -5.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -3.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      4.0,
+      -1.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -1.0,
+      1.0
+     ],
+     [
+      2.0,
+      1.0
+     ],
+     [
+      -4.0,
+      1.0
+     ],
+     [
+      -3.0,
+      2.0
+     ],
+     [
+      -2.0,
+      2.0
+     ],
+     [
+      -1.0,
+      2.0
+     ],
+     [
+      2.0,
+      2.0
+     ],
+     [
+      1.0,
+      3.0
+     ],
+     [
+      -2.0,
+      3.0
+     ],
+     [
+      -4.0,
+      3.0
+     ],
+     [
+      -3.0,
+      4.0
+     ],
+     [
+      -1.0,
+      3.0
+     ],
+     [
+      0.0,
+      4.0
+     ]
+    ],
+    "_st_wpix": {
+     "(-1, -1)": "#e8e8e8ff",
+     "(-1, 0)": "#e8e8e8ff",
+     "(-2, 0)": "#e8e8e8ff",
+     "(-2, 1)": "#e8e8e8ff",
+     "(-3, 1)": "#b08458ff",
+     "(-3, 3)": "#74482aff",
+     "(0, -1)": "#e8e8e8ff",
+     "(0, -2)": "#e8e8e8ff",
+     "(0, 1)": "#8a4a2aff",
+     "(0, 2)": "#8a4a2aff",
+     "(0, 3)": "#ff5a3aff",
+     "(1, -2)": "#e8e8e8ff",
+     "(1, -3)": "#e8e8e8ff",
+     "(1, 0)": "#8a4a2aff",
+     "(1, 1)": "#e8e8e8ff",
+     "(1, 2)": "#ff5a3aff",
+     "(2, -1)": "#b08458ff",
+     "(2, -3)": "#e8e8e8ff",
+     "(2, -4)": "#e8e8e8ff",
+     "(2, 0)": "#8a4a2aff",
+     "(3, -1)": "#b08458ff",
+     "(3, -3)": "#b08458ff",
+     "(3, -4)": "#b08458ff",
+     "(4, -4)": "#74482aff"
+    },
+    "_stance_pose": {
+     "a": 0.785398163397448,
+     "o": [
+      1.0,
+      2.0
+     ]
+    },
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      1.0,
+      -6.0
+     ],
+     [
+      -1.0,
+      -6.0
+     ],
+     [
+      0.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -7.0
+     ],
+     [
+      -2.0,
+      -5.0
+     ],
+     [
+      -2.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      -2.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      -1.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      -2.0,
+      1.0
+     ],
+     [
+      1.0,
+      2.0
+     ],
+     [
+      3.0,
+      1.0
+     ],
+     [
+      -2.0,
+      2.0
+     ],
+     [
+      0.0,
+      3.0
+     ],
+     [
+      3.0,
+      2.0
+     ],
+     [
+      -2.0,
+      3.0
+     ],
+     [
+      -1.0,
+      4.0
+     ],
+     [
+      3.0,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ],
+     [
+      2.0,
+      4.0
+     ],
+     [
+      1.0,
+      4.0
+     ],
+     [
+      0.0,
+      5.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -1)": "#e8e8e8ff",
+     "(-1, -2)": "#e8e8e8ff",
+     "(-1, -3)": "#e8e8e8ff",
+     "(-1, -4)": "#e8e8e8ff",
+     "(-1, -5)": "#b08458ff",
+     "(-1, 0)": "#e8e8e8ff",
+     "(-1, 1)": "#e8e8e8ff",
+     "(-1, 2)": "#e8e8e8ff",
+     "(-1, 3)": "#b08458ff",
+     "(0, -4)": "#b08458ff",
+     "(0, -6)": "#74482aff",
+     "(0, 2)": "#74482aff",
+     "(0, 4)": "#74482aff",
+     "(1, -1)": "#8a4a2aff",
+     "(1, -2)": "#b08458ff",
+     "(1, -3)": "#b08458ff",
+     "(1, 0)": "#e8e8e8ff",
+     "(1, 1)": "#8a4a2aff",
+     "(2, 1)": "#ff5a3aff",
+     "(2, 2)": "#ff5a3aff",
+     "(2, 3)": "#b02a1eff"
+    },
+    "accessory": "",
+    "alive": true,
+    "anim_time": 225.752582460328,
+    "asleep": false,
+    "atk": 4.0,
+    "attack_anim": 0.0,
+    "attack_cd": 1.2,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.35,
+    "bangs": true,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     11.0,
+     22.0
+    ],
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "에이린",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {
+     "after_hurt": 100,
+     "ally_down": 2,
+     "ambush": 63.0,
+     "big_hit": 112.0,
+     "big_taken": 5,
+     "boss_last": 11,
+     "boss_slow": 7,
+     "crisis": 9,
+     "f:kill": 13,
+     "f:pkill": 13,
+     "first_touch": 25,
+     "hit_bound": 24.0,
+     "hit_fast": 479.0,
+     "hit_hard": 153,
+     "hit_slow": 200.0,
+     "kill": 204.0,
+     "kill_back": 9,
+     "kill_burn": 1,
+     "kill_hard": 15,
+     "kill_one": 89.0,
+     "kill_slow": 61.0,
+     "low_fight": 5,
+     "multi2": 32.0,
+     "pkill": 252.0,
+     "ranged_taken": 1,
+     "streak5": 11,
+     "streak8": 8,
+     "stun": 3567.0,
+     "trade": 78,
+     "use:w_shot": 297.0,
+     "wipe_crisis": 9
+    },
+    "e_mast": {
+     "bow": 11
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_bounce": "[Array 2]",
+     "w_lasso": "[Array 2]",
+     "w_shot": "[Array 2]"
+    },
+    "e_xp": {
+     "bow": 15529.0245362959
+    },
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#f0c020ff",
+    "eye_style": "low",
+    "flap_t": 0.0,
+    "flash_k": 0.6,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 1,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 0.0,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#c99a5bff",
+    "hair_style": "braid",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 122.0,
+    "hp": 112.0,
+    "humanoid": false,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": true,
+    "job_lv": {
+     "bow": 11
+    },
+    "job_xp": {
+     "bow": 0.0
+    },
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "금 땋은 머리 (앞머리) · 금 눈",
+    "max_hp": 112.0,
+    "mon_id": "",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": true,
+    "origin_job": "bow",
+    "outfit": "bow:2",
+    "outfit_job": "",
+    "outfit_override": {},
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 1.0,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "elf",
+    "rank": 2,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 0.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {
+     "w_caltrop": 9.43372249603271,
+     "w_lasso": 7.29264163970947,
+     "w_shot": 0.840278806686401
+    },
+    "skill_crit": 0.1,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "bow": "{Dictionary 4}"
+    },
+    "skill_stop": {},
+    "skill_timers": {
+     "w_caltrop": -3.35211333333335,
+     "w_lasso": -3.35211333333335,
+     "w_shot": -3.35211333333335
+    },
+    "skin_color": "#f0d0b0ff",
+    "sky_left": [],
+    "slot": 2,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 30.0,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "spot",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 0.0,
+    "target_rules": {
+     "w_lasso": "strong"
+    },
+    "tough_lv": 6,
+    "tough_xp": 3665.8195,
+    "trials": [],
+    "uid": 1,
+    "wake_t": 0.0,
+    "walking": true,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "bow",
+    "weapon_item": "bow_hunter",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  }
+ ],
+ "perf": {
+  "draw_calls": 789.0,
+  "fps": 59.0,
+  "frame_ms_recent": [
+   [
+    277008,
+    16.67
+   ],
+   [
+    277034,
+    16.67
+   ],
+   [
+    277052,
+    16.67
+   ],
+   [
+    277069,
+    16.67
+   ],
+   [
+    277094,
+    16.67
+   ],
+   [
+    277111,
+    16.67
+   ],
+   [
+    277127,
+    16.67
+   ],
+   [
+    277144,
+    16.67
+   ],
+   [
+    277160,
+    16.67
+   ],
+   [
+    277175,
+    16.67
+   ],
+   [
+    277194,
+    16.67
+   ],
+   [
+    277210,
+    16.67
+   ],
+   [
+    277236,
+    32.77
+   ],
+   [
+    277252,
+    16.89
+   ],
+   [
+    277269,
+    16.67
+   ],
+   [
+    277285,
+    16.67
+   ],
+   [
+    277302,
+    16.67
+   ],
+   [
+    277320,
+    16.67
+   ],
+   [
+    277344,
+    16.67
+   ],
+   [
+    277360,
+    16.67
+   ],
+   [
+    277385,
+    24.99
+   ],
+   [
+    277402,
+    18.06
+   ],
+   [
+    277419,
+    18.06
+   ],
+   [
+    277435,
+    18.06
+   ],
+   [
+    277451,
+    20.61
+   ],
+   [
+    277470,
+    16.89
+   ],
+   [
+    277494,
+    16.67
+   ],
+   [
+    277511,
+    16.67
+   ],
+   [
+    277527,
+    16.67
+   ],
+   [
+    277542,
+    16.67
+   ],
+   [
+    277560,
+    16.67
+   ],
+   [
+    277577,
+    16.67
+   ],
+   [
+    277595,
+    16.67
+   ],
+   [
+    277610,
+    16.67
+   ],
+   [
+    277625,
+    16.67
+   ],
+   [
+    277644,
+    16.67
+   ],
+   [
+    277660,
+    16.67
+   ],
+   [
+    277677,
+    16.67
+   ],
+   [
+    277695,
+    16.67
+   ],
+   [
+    277710,
+    16.67
+   ],
+   [
+    277728,
+    16.67
+   ],
+   [
+    277752,
+    33.11
+   ],
+   [
+    277769,
+    16.87
+   ],
+   [
+    277784,
+    16.67
+   ],
+   [
+    277802,
+    17.8
+   ],
+   [
+    277819,
+    17.51
+   ],
+   [
+    277837,
+    17.39
+   ],
+   [
+    277860,
+    18.06
+   ],
+   [
+    277877,
+    18.06
+   ],
+   [
+    277894,
+    18.06
+   ],
+   [
+    277911,
+    18.06
+   ],
+   [
+    277935,
+    18.06
+   ],
+   [
+    277952,
+    18.06
+   ],
+   [
+    277977,
+    23.79
+   ],
+   [
+    277994,
+    18.06
+   ],
+   [
+    278010,
+    18.06
+   ],
+   [
+    278027,
+    18.06
+   ],
+   [
+    278044,
+    18.06
+   ],
+   [
+    278060,
+    18.06
+   ],
+   [
+    278078,
+    18.06
+   ],
+   [
+    278095,
+    17.76
+   ],
+   [
+    278119,
+    18.06
+   ],
+   [
+    278135,
+    18.06
+   ],
+   [
+    278152,
+    18.06
+   ],
+   [
+    278169,
+    18.04
+   ],
+   [
+    278191,
+    18.06
+   ],
+   [
+    278210,
+    18.06
+   ],
+   [
+    278228,
+    18.06
+   ],
+   [
+    278244,
+    18.06
+   ],
+   [
+    278280,
+    19.89
+   ],
+   [
+    278302,
+    34.35
+   ],
+   [
+    278319,
+    19.44
+   ],
+   [
+    278335,
+    19.44
+   ],
+   [
+    278354,
+    17.98
+   ],
+   [
+    278369,
+    16.67
+   ],
+   [
+    278387,
+    16.67
+   ],
+   [
+    278404,
+    19.7
+   ],
+   [
+    278420,
+    19.44
+   ],
+   [
+    278437,
+    19.44
+   ],
+   [
+    278461,
+    19.44
+   ],
+   [
+    278477,
+    19.44
+   ],
+   [
+    278494,
+    19.19
+   ],
+   [
+    278510,
+    18.03
+   ],
+   [
+    278527,
+    16.75
+   ],
+   [
+    278544,
+    16.69
+   ],
+   [
+    278560,
+    16.65
+   ],
+   [
+    278578,
+    17.68
+   ],
+   [
+    278603,
+    19.44
+   ],
+   [
+    278620,
+    19.05
+   ],
+   [
+    278635,
+    18.75
+   ],
+   [
+    278652,
+    16.71
+   ],
+   [
+    278669,
+    16.59
+   ],
+   [
+    278685,
+    16.78
+   ],
+   [
+    278703,
+    18.06
+   ],
+   [
+    278719,
+    15.68
+   ],
+   [
+    278736,
+    16.67
+   ],
+   [
+    278753,
+    16.67
+   ],
+   [
+    278769,
+    16.23
+   ],
+   [
+    278785,
+    16.67
+   ],
+   [
+    278802,
+    16.55
+   ],
+   [
+    278820,
+    16.67
+   ],
+   [
+    278844,
+    16.86
+   ],
+   [
+    278860,
+    16.67
+   ],
+   [
+    278877,
+    16.67
+   ],
+   [
+    278894,
+    16.67
+   ],
+   [
+    278912,
+    17.94
+   ],
+   [
+    278935,
+    22.23
+   ],
+   [
+    278952,
+    18.06
+   ],
+   [
+    278977,
+    18.06
+   ],
+   [
+    278994,
+    18.06
+   ],
+   [
+    279019,
+    22.39
+   ],
+   [
+    279035,
+    18.06
+   ],
+   [
+    279052,
+    18.06
+   ],
+   [
+    279067,
+    18.06
+   ],
+   [
+    279085,
+    18.06
+   ],
+   [
+    279103,
+    17.89
+   ],
+   [
+    279127,
+    18.33
+   ],
+   [
+    279144,
+    18.33
+   ],
+   [
+    279159,
+    18.33
+   ],
+   [
+    279177,
+    18.33
+   ],
+   [
+    279194,
+    18.33
+   ],
+   [
+    279211,
+    18.33
+   ],
+   [
+    279236,
+    18.33
+   ],
+   [
+    279252,
+    18.33
+   ],
+   [
+    279267,
+    18.33
+   ],
+   [
+    279285,
+    18.33
+   ],
+   [
+    279302,
+    18.25
+   ],
+   [
+    279319,
+    18.18
+   ],
+   [
+    279344,
+    18.33
+   ],
+   [
+    279361,
+    18.33
+   ],
+   [
+    279377,
+    18.33
+   ],
+   [
+    279394,
+    18.31
+   ],
+   [
+    279410,
+    18.18
+   ],
+   [
+    279427,
+    18.18
+   ],
+   [
+    279444,
+    18.18
+   ],
+   [
+    279462,
+    18.18
+   ],
+   [
+    279486,
+    18.33
+   ],
+   [
+    279502,
+    18.18
+   ],
+   [
+    279519,
+    18.18
+   ],
+   [
+    279537,
+    18.18
+   ],
+   [
+    279553,
+    18.18
+   ],
+   [
+    279569,
+    18.18
+   ],
+   [
+    279586,
+    18.18
+   ],
+   [
+    279610,
+    18.18
+   ],
+   [
+    279627,
+    18.18
+   ],
+   [
+    279644,
+    18.18
+   ],
+   [
+    279660,
+    18.18
+   ],
+   [
+    279679,
+    18.18
+   ],
+   [
+    279702,
+    18.18
+   ],
+   [
+    279720,
+    18.18
+   ],
+   [
+    279735,
+    18.18
+   ],
+   [
+    279761,
+    18.33
+   ],
+   [
+    279777,
+    18.33
+   ],
+   [
+    279794,
+    18.18
+   ],
+   [
+    279810,
+    18.18
+   ],
+   [
+    279827,
+    18.18
+   ],
+   [
+    279845,
+    18.18
+   ],
+   [
+    279863,
+    18.18
+   ],
+   [
+    279886,
+    18.33
+   ],
+   [
+    279902,
+    18.18
+   ],
+   [
+    279933,
+    18.18
+   ],
+   [
+    279950,
+    20.3
+   ],
+   [
+    279970,
+    19.4
+   ],
+   [
+    279986,
+    18.33
+   ],
+   [
+    280002,
+    18.33
+   ],
+   [
+    280019,
+    18.33
+   ],
+   [
+    280035,
+    17.69
+   ],
+   [
+    280052,
+    16.67
+   ],
+   [
+    280069,
+    18.27
+   ],
+   [
+    280087,
+    18.18
+   ],
+   [
+    280103,
+    18.18
+   ],
+   [
+    280119,
+    18.18
+   ],
+   [
+    280144,
+    18.33
+   ],
+   [
+    280161,
+    18.33
+   ],
+   [
+    280177,
+    18.18
+   ],
+   [
+    280194,
+    18.18
+   ],
+   [
+    280219,
+    18.33
+   ],
+   [
+    280236,
+    18.33
+   ],
+   [
+    280252,
+    18.33
+   ],
+   [
+    280269,
+    18.18
+   ],
+   [
+    280286,
+    18.18
+   ],
+   [
+    280304,
+    18.18
+   ],
+   [
+    280327,
+    18.33
+   ],
+   [
+    280349,
+    18.33
+   ],
+   [
+    280369,
+    18.33
+   ],
+   [
+    280385,
+    18.33
+   ],
+   [
+    280402,
+    18.33
+   ],
+   [
+    280419,
+    18.33
+   ],
+   [
+    280455,
+    18.33
+   ],
+   [
+    280478,
+    34.68
+   ],
+   [
+    280495,
+    25.0
+   ],
+   [
+    280511,
+    25.0
+   ],
+   [
+    280527,
+    16.72
+   ],
+   [
+    280545,
+    17.92
+   ],
+   [
+    280561,
+    15.49
+   ],
+   [
+    280586,
+    20.0
+   ],
+   [
+    280602,
+    19.44
+   ],
+   [
+    280619,
+    18.63
+   ],
+   [
+    280636,
+    16.96
+   ],
+   [
+    280652,
+    16.6
+   ],
+   [
+    280669,
+    16.3
+   ],
+   [
+    280686,
+    16.84
+   ],
+   [
+    280704,
+    17.95
+   ],
+   [
+    280727,
+    22.09
+   ],
+   [
+    280744,
+    18.06
+   ],
+   [
+    280760,
+    16.85
+   ],
+   [
+    280786,
+    18.06
+   ],
+   [
+    280802,
+    18.06
+   ],
+   [
+    280819,
+    18.06
+   ],
+   [
+    280837,
+    18.06
+   ],
+   [
+    280861,
+    18.18
+   ],
+   [
+    280877,
+    18.06
+   ],
+   [
+    280894,
+    18.06
+   ],
+   [
+    280919,
+    18.18
+   ],
+   [
+    280936,
+    20.4
+   ],
+   [
+    280952,
+    18.18
+   ],
+   [
+    280970,
+    18.06
+   ],
+   [
+    280994,
+    18.18
+   ],
+   [
+    281011,
+    18.18
+   ],
+   [
+    281027,
+    18.18
+   ],
+   [
+    281044,
+    18.18
+   ],
+   [
+    281061,
+    18.11
+   ],
+   [
+    281082,
+    18.18
+   ],
+   [
+    281102,
+    18.18
+   ],
+   [
+    281120,
+    18.18
+   ],
+   [
+    281136,
+    18.38
+   ],
+   [
+    281161,
+    18.36
+   ],
+   [
+    281224,
+    59.24
+   ],
+   [
+    281252,
+    40.59
+   ],
+   [
+    281286,
+    33.36
+   ],
+   [
+    281319,
+    38.89
+   ],
+   [
+    281353,
+    36.43
+   ],
+   [
+    281386,
+    33.3
+   ],
+   [
+    281419,
+    33.31
+   ],
+   [
+    281453,
+    33.21
+   ],
+   [
+    281486,
+    33.47
+   ],
+   [
+    281519,
+    33.22
+   ],
+   [
+    281553,
+    33.47
+   ],
+   [
+    281586,
+    33.14
+   ],
+   [
+    281619,
+    33.27
+   ],
+   [
+    281653,
+    33.33
+   ],
+   [
+    281686,
+    33.33
+   ],
+   [
+    281720,
+    33.33
+   ],
+   [
+    281753,
+    33.33
+   ],
+   [
+    281786,
+    33.32
+   ],
+   [
+    281819,
+    33.33
+   ],
+   [
+    281852,
+    33.33
+   ],
+   [
+    281886,
+    33.33
+   ],
+   [
+    281919,
+    33.33
+   ],
+   [
+    281953,
+    33.33
+   ],
+   [
+    281986,
+    33.33
+   ],
+   [
+    282011,
+    25.11
+   ],
+   [
+    282045,
+    33.33
+   ],
+   [
+    282078,
+    33.33
+   ],
+   [
+    282111,
+    33.33
+   ],
+   [
+    282136,
+    25.0
+   ],
+   [
+    282169,
+    31.94
+   ],
+   [
+    282203,
+    31.94
+   ],
+   [
+    282227,
+    27.7
+   ],
+   [
+    282261,
+    31.94
+   ],
+   [
+    282294,
+    33.1
+   ],
+   [
+    282328,
+    33.33
+   ],
+   [
+    282353,
+    26.95
+   ],
+   [
+    282378,
+    24.76
+   ],
+   [
+    282403,
+    25.12
+   ],
+   [
+    282428,
+    25.13
+   ],
+   [
+    282453,
+    24.9
+   ],
+   [
+    282478,
+    24.83
+   ],
+   [
+    282503,
+    25.19
+   ],
+   [
+    282528,
+    24.98
+   ],
+   [
+    282553,
+    24.92
+   ],
+   [
+    282578,
+    24.94
+   ],
+   [
+    282603,
+    25.0
+   ],
+   [
+    282628,
+    25.0
+   ],
+   [
+    282653,
+    25.0
+   ],
+   [
+    282678,
+    25.0
+   ],
+   [
+    282703,
+    25.0
+   ],
+   [
+    282728,
+    25.0
+   ],
+   [
+    282753,
+    25.0
+   ],
+   [
+    282778,
+    25.0
+   ],
+   [
+    282803,
+    25.0
+   ],
+   [
+    282828,
+    25.0
+   ],
+   [
+    282853,
+    25.0
+   ],
+   [
+    282871,
+    18.63
+   ],
+   [
+    282895,
+    23.11
+   ],
+   [
+    282920,
+    24.24
+   ],
+   [
+    282937,
+    18.69
+   ],
+   [
+    282961,
+    23.33
+   ],
+   [
+    282979,
+    18.17
+   ],
+   [
+    282996,
+    17.1
+   ],
+   [
+    283020,
+    22.22
+   ],
+   [
+    283045,
+    24.42
+   ],
+   [
+    283069,
+    22.22
+   ],
+   [
+    283095,
+    21.67
+   ],
+   [
+    283120,
+    22.78
+   ],
+   [
+    283144,
+    22.22
+   ],
+   [
+    283169,
+    22.22
+   ],
+   [
+    283195,
+    24.26
+   ],
+   [
+    283220,
+    24.84
+   ],
+   [
+    283245,
+    24.93
+   ],
+   [
+    283270,
+    25.14
+   ],
+   [
+    283295,
+    24.98
+   ],
+   [
+    283319,
+    24.83
+   ],
+   [
+    283345,
+    25.19
+   ],
+   [
+    283370,
+    24.99
+   ],
+   [
+    283395,
+    25.01
+   ],
+   [
+    283420,
+    24.83
+   ],
+   [
+    283445,
+    25.16
+   ],
+   [
+    283470,
+    25.01
+   ],
+   [
+    283495,
+    25.04
+   ],
+   [
+    283520,
+    25.1
+   ],
+   [
+    283545,
+    25.0
+   ],
+   [
+    283569,
+    25.0
+   ],
+   [
+    283595,
+    25.0
+   ],
+   [
+    283620,
+    25.0
+   ],
+   [
+    283645,
+    25.0
+   ],
+   [
+    283670,
+    25.0
+   ],
+   [
+    283695,
+    25.02
+   ],
+   [
+    283719,
+    25.0
+   ],
+   [
+    283745,
+    25.0
+   ],
+   [
+    283769,
+    25.0
+   ],
+   [
+    283795,
+    25.0
+   ],
+   [
+    283820,
+    25.0
+   ],
+   [
+    283845,
+    25.0
+   ],
+   [
+    283870,
+    25.0
+   ],
+   [
+    283895,
+    25.0
+   ],
+   [
+    283920,
+    25.0
+   ],
+   [
+    283945,
+    25.0
+   ],
+   [
+    283970,
+    25.0
+   ],
+   [
+    283995,
+    25.0
+   ],
+   [
+    284020,
+    25.0
+   ],
+   [
+    284045,
+    25.0
+   ],
+   [
+    284070,
+    25.0
+   ],
+   [
+    284095,
+    25.0
+   ],
+   [
+    284120,
+    25.0
+   ],
+   [
+    284145,
+    25.0
+   ],
+   [
+    284170,
+    25.0
+   ],
+   [
+    284195,
+    25.0
+   ],
+   [
+    284220,
+    25.0
+   ],
+   [
+    284245,
+    25.0
+   ],
+   [
+    284270,
+    25.0
+   ],
+   [
+    284295,
+    25.0
+   ],
+   [
+    284320,
+    25.0
+   ],
+   [
+    284345,
+    25.0
+   ],
+   [
+    284370,
+    25.0
+   ],
+   [
+    284395,
+    25.0
+   ],
+   [
+    284420,
+    25.0
+   ],
+   [
+    284445,
+    25.0
+   ],
+   [
+    284470,
+    25.0
+   ],
+   [
+    284495,
+    25.0
+   ],
+   [
+    284520,
+    25.0
+   ],
+   [
+    284545,
+    25.0
+   ],
+   [
+    284570,
+    25.0
+   ],
+   [
+    284595,
+    25.0
+   ],
+   [
+    284620,
+    25.0
+   ],
+   [
+    284645,
+    25.0
+   ],
+   [
+    284670,
+    25.0
+   ],
+   [
+    284688,
+    25.0
+   ],
+   [
+    284711,
+    24.78
+   ],
+   [
+    284737,
+    24.98
+   ],
+   [
+    284762,
+    25.0
+   ],
+   [
+    284780,
+    23.14
+   ],
+   [
+    284803,
+    24.24
+   ],
+   [
+    284828,
+    24.24
+   ],
+   [
+    284853,
+    24.24
+   ],
+   [
+    284878,
+    24.24
+   ],
+   [
+    284903,
+    24.24
+   ],
+   [
+    284928,
+    24.24
+   ],
+   [
+    284946,
+    24.24
+   ],
+   [
+    284970,
+    23.85
+   ],
+   [
+    284995,
+    24.24
+   ],
+   [
+    285020,
+    24.24
+   ],
+   [
+    285038,
+    19.43
+   ],
+   [
+    285062,
+    23.87
+   ],
+   [
+    285087,
+    24.24
+   ],
+   [
+    285112,
+    24.24
+   ],
+   [
+    285137,
+    24.24
+   ],
+   [
+    285154,
+    20.0
+   ],
+   [
+    285178,
+    23.61
+   ],
+   [
+    285197,
+    18.88
+   ],
+   [
+    285220,
+    22.92
+   ],
+   [
+    285245,
+    23.2
+   ],
+   [
+    285270,
+    22.92
+   ],
+   [
+    285295,
+    27.08
+   ],
+   [
+    285320,
+    22.92
+   ],
+   [
+    285345,
+    22.92
+   ],
+   [
+    285370,
+    22.92
+   ],
+   [
+    285388,
+    22.92
+   ],
+   [
+    285412,
+    22.92
+   ],
+   [
+    285437,
+    22.92
+   ],
+   [
+    285462,
+    22.92
+   ],
+   [
+    285487,
+    23.33
+   ],
+   [
+    285512,
+    23.33
+   ],
+   [
+    285537,
+    23.33
+   ],
+   [
+    285562,
+    23.33
+   ],
+   [
+    285587,
+    23.36
+   ],
+   [
+    285612,
+    24.89
+   ],
+   [
+    285637,
+    24.94
+   ],
+   [
+    285662,
+    25.17
+   ]
+  ],
+  "nodes": 1124.0,
+  "objects": 5610.0,
+  "orphans": 1.0,
+  "process_ms": 8.984,
+  "recorder": {
+   "clip_frames": 69,
+   "clip_kb": 582.0,
+   "clip_size": [
+    148,
+    320
+   ],
+   "enc_ms_avg_worker": 0.405,
+   "frames": 12412,
+   "main_ms_per_frame": 0.1523,
+   "read_ms_avg": 1.015,
+   "read_ms_max": 6.749,
+   "reads": 1756,
+   "rec_fps": 8.0,
+   "rec_on": true,
+   "trail_ms_per_frame": 0.003
+  },
+  "static_mem_mb": 705.701844215393
+ },
+ "projectiles": {
+  "delayed": 0,
+  "n": 0
+ },
+ "save": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "dark": true,
+    "edge": true,
+    "path": true
+   }
+  },
+  "boss_log": {
+   "bat_lord": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "bee_queen": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "chief_0_0": {
+    "first": "2026.12.24",
+    "n": 4
+   },
+   "chief_0_2": {
+    "first": "2026.12.24",
+    "n": 2
+   },
+   "chief_0_3": {
+    "first": "2026.12.24",
+    "n": 2
+   },
+   "giant_mantis": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "jackal_boss": {
+    "first": "2026.12.25",
+    "n": 1
+   },
+   "wolf_rider": {
+    "first": "2026.12.25",
+    "n": 3
+   }
+  },
+  "boss_lost": {},
+  "bounty_done": {
+   "bat_lord": 1,
+   "bee_queen": 1,
+   "chief_0_0": 4,
+   "chief_0_2": 2,
+   "chief_0_3": 2,
+   "giant_mantis": 1,
+   "jackal_boss": 1,
+   "wolf_rider": 3
+  },
+  "closet": [
+   "bow:0",
+   "bow:1",
+   "blade:0",
+   "shield:2"
+  ],
+  "codex": {
+   "done": {
+    "bat_lord": true,
+    "bee_queen": true,
+    "forest_wolf": true,
+    "giant_mantis": true,
+    "goblin": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "jackal_boss": true,
+    "mini_slime": true,
+    "slime": true,
+    "wolf_rider": true
+   },
+   "kills": {
+    "bat_lord": 1,
+    "bear": 2,
+    "bee_hive": 1,
+    "bee_queen": 1,
+    "bee_swarm": 6,
+    "cave_bat": 8,
+    "cave_lizard": 1,
+    "forest_wolf": 37,
+    "giant_mantis": 1,
+    "goblin": 41,
+    "goblin_pickpocket": 1,
+    "goblin_slinger": 6,
+    "horn_rabbit": 39,
+    "hunt_wolf": 27,
+    "jackal": 20,
+    "jackal_boss": 1,
+    "mini_golem": 2,
+    "mini_slime": 36,
+    "moss_golem": 1,
+    "orc_warrior": 4,
+    "red_orc_ironclad": 1,
+    "slime": 13,
+    "stone_spirit": 1,
+    "wolf_rider": 3
+   },
+   "loot": {
+    "forest_wolf": true,
+    "goblin": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "mini_slime": true,
+    "part:bat_lord": true,
+    "part:bee_queen": true,
+    "part:chief_0_0": true,
+    "part:chief_0_2": true,
+    "part:chief_0_3": true,
+    "part:giant_mantis": true,
+    "part:jackal_boss": true,
+    "part:wolf_rider": true,
+    "slime": true,
+    "stone_spirit": true
+   },
+   "met_at": {
+    "goblin_pickpocket": [
+     12,
+     -1
+    ]
+   },
+   "races": {
+    "dwarf": true,
+    "elf": true,
+    "human": true
+   },
+   "seen": {
+    "bat_lord": true,
+    "bear": true,
+    "bee_hive": true,
+    "bee_queen": true,
+    "bee_swarm": true,
+    "cave_bat": true,
+    "cave_lizard": true,
+    "forest_wolf": true,
+    "giant_mantis": true,
+    "goblin": true,
+    "goblin_pickpocket": true,
+    "goblin_slinger": true,
+    "horn_rabbit": true,
+    "hunt_wolf": true,
+    "jackal": true,
+    "jackal_boss": true,
+    "mini_golem": true,
+    "mini_slime": true,
+    "moss_golem": true,
+    "orc_warrior": true,
+    "red_orc_ironclad": true,
+    "slime": true,
+    "stone_spirit": true,
+    "wolf_rider": true
+   },
+   "weapons": {
+    "big_shield": true,
+    "bow": true,
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {
+   "bat_lord": true,
+   "bee_queen": true,
+   "chief_0_0": true,
+   "chief_0_2": true,
+   "chief_0_3": true,
+   "giant_mantis": true,
+   "mon:bear": true,
+   "mon:bee_hive": true,
+   "mon:bee_swarm": true,
+   "mon:cave_bat": true,
+   "mon:cave_lizard": true,
+   "mon:forest_wolf": true,
+   "mon:goblin_pickpocket": true,
+   "mon:goblin_slinger": true,
+   "mon:horn_rabbit": true,
+   "mon:jackal": true,
+   "mon:mini_golem": true,
+   "mon:mini_slime": true,
+   "mon:moss_golem": true,
+   "mon:orc_warrior": true,
+   "mon:red_orc_ironclad": true,
+   "mon:slime": true,
+   "mon:stone_spirit": true
+  },
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "fame": 214,
+   "rank": 1,
+   "rec": {
+    "1": [
+     "wolf_rider",
+     "jackal_boss"
+    ],
+    "2": [
+     "giant_mantis"
+    ]
+   }
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "departed": [],
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": false,
+  "dev_region_lines": false,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_fresh": {},
+  "gold": 4390,
+  "guild_told": 2,
+  "intel": {
+   "bat_lord": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 3,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "bee_queen": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 2,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_0": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 8
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_2": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 6
+    },
+    "skills": {},
+    "tip": false
+   },
+   "chief_0_3": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 3
+    },
+    "skills": {},
+    "tip": false
+   },
+   "giant_mantis": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 4,
+     "1": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "jackal_boss": {
+    "fails": 0,
+    "new": false,
+    "seen": {
+     "0": 5,
+     "1": 1,
+     "2": 1
+    },
+    "skills": {},
+    "tip": false
+   },
+   "wolf_rider": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 19,
+     "1": 3,
+     "2": 3,
+     "3": 1
+    },
+    "skills": {},
+    "tip": false
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "land_told": [
+   "even_wood",
+   "goblin_bush",
+   "forked_path"
+  ],
+  "look_tickets": -1,
+  "map_tip": 3,
+  "market": [
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "로저",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 3,
+      "dagger": 3
+     },
+     "e_mast_base": {
+      "blade": 3
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 400,
+      "dagger": 400
+     },
+     "eye_color": "5a3418",
+     "eye_style": "low",
+     "hair_color": "2b1d0e",
+     "hair_style": "long_wavy",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 3
+     },
+     "job_xp": {
+      "blade": 0
+     },
+     "loadout": [],
+     "look_desc": "검은 웨이브 장발 · 갈색 눈",
+     "origin_job": "blade",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_cleave": 1,
+       "w_parry": 1,
+       "w_stab": 1,
+       "whirl": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 310,
+    "seen": true,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "길버트",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "shield": 3
+     },
+     "e_mast_base": {
+      "shield": 3
+     },
+     "e_use": {},
+     "e_xp": {
+      "shield": 400
+     },
+     "eye_color": "6a7078",
+     "eye_style": "tall",
+     "hair_color": "b55239",
+     "hair_style": "buzz",
+     "hat_on": true,
+     "job_lv": {
+      "shield": 3
+     },
+     "job_xp": {
+      "shield": 0
+     },
+     "loadout": [],
+     "look_desc": "붉은 까까머리 · 회색 눈",
+     "origin_job": "shield",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "shield": {
+       "w_bash": 1,
+       "w_block": 1,
+       "w_charge": 1,
+       "w_taunt": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "e0ac69",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "big_shield",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "seen": true,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "headband",
+     "bangs": true,
+     "body_type": "female",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "노라",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "bow": 7
+     },
+     "e_mast_base": {
+      "bow": 7
+     },
+     "e_use": {},
+     "e_xp": {
+      "bow": 4250
+     },
+     "eye_color": "5a3418",
+     "eye_style": "dot",
+     "hair_color": "3b3b3b",
+     "hair_style": "bob",
+     "hat_on": true,
+     "job_lv": {
+      "bow": 7
+     },
+     "job_xp": {
+      "bow": 0
+     },
+     "loadout": [],
+     "look_desc": "짙은 갈색 단발 (앞머리) · 갈색 눈 · 머리띠",
+     "origin_job": "bow",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 1,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "bow": {
+       "w_fan": 1,
+       "w_lasso": 1,
+       "w_rapid": 1,
+       "w_shot": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "c68642",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "bow",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 1610,
+    "seen": true,
+    "town": "human"
+   }
+  ],
+  "market_at": "v_bridge",
+  "mercs": [
+   {
+    "accessory": "",
+    "bangs": false,
+    "body_type": "default",
+    "boss_kills": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "해럴드",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 19.0,
+     "big_hit": 3,
+     "big_taken": 6,
+     "boss_last": 1,
+     "cover": 34.0,
+     "f:kill": 1,
+     "f:pkill": 5,
+     "first_touch": 7.0,
+     "hit_bound": 2,
+     "hit_fast": 13.0,
+     "hit_hard": 9,
+     "hit_slow": 9.0,
+     "kill": 2.0,
+     "kill_hard": 1,
+     "kill_slow": 2.0,
+     "pkill": 20.0,
+     "push": 21.0,
+     "push:w_bash": 15.0,
+     "streak5": 2,
+     "surround": 1,
+     "surround_fight": 1,
+     "trade": 14.0,
+     "wall_block": 8.0
+    },
+    "e_mast": {
+     "shield": 5
+    },
+    "e_mast_base": {
+     "shield": 4
+    },
+    "e_use": {
+     "w_bash": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "shield": 1863.5075515
+    },
+    "eye_color": "1a1a1a",
+    "eye_style": "tall",
+    "hair_color": "3b3b3b",
+    "hair_style": "long_wavy",
+    "hat_on": true,
+    "job_lv": {
+     "shield": 5
+    },
+    "job_xp": {
+     "shield": 0.0
+    },
+    "loadout": [],
+    "look_desc": "짙은 갈색 웨이브 장발 · 검은 눈",
+    "origin_job": "shield",
+    "outfit": "shield:1",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "shield": {
+      "w_bash": 2,
+      "w_block": 1,
+      "w_charge": 1,
+      "w_taunt": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c68642",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 4,
+    "tough_xp": 1563.07,
+    "uid": 3,
+    "wanted_x": [
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "big_shield",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   },
+   {
+    "accessory": "headband",
+    "bangs": false,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "돌쇠",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 82,
+     "big_hit": 14,
+     "big_taken": 4,
+     "boss_last": 3,
+     "cover": 145,
+     "crisis": 4,
+     "f:kill": 4,
+     "f:pkill": 12,
+     "f:use:w_stab": 5,
+     "first_touch": 27,
+     "hit_bound": 9,
+     "hit_fast": 116.0,
+     "hit_hard": 33,
+     "hit_slow": 38,
+     "kill": 44.0,
+     "kill_back": 1,
+     "kill_hard": 3,
+     "kill_one": 7,
+     "kill_slow": 12,
+     "low_fight": 7,
+     "multi2": 20,
+     "pkill": 148.0,
+     "ranged_taken": 3,
+     "streak5": 3,
+     "streak8": 2,
+     "surround": 6,
+     "surround_fight": 4,
+     "trade": 49,
+     "use:w_shot": 16,
+     "use:w_stab": 53
+    },
+    "e_mast": {
+     "blade": 7,
+     "bow": 2,
+     "dagger": 7
+    },
+    "e_mast_base": {
+     "blade": 3
+    },
+    "e_use": {
+     "w_stab": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "blade": 5313.52749881814,
+     "bow": 414.84308,
+     "dagger": 5313.52749881814
+    },
+    "eye_color": "5a3418",
+    "eye_style": "low",
+    "hair_color": "a8c8e8",
+    "hair_style": "buzz",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 7,
+     "bow": 2
+    },
+    "job_xp": {
+     "blade": 0.0,
+     "bow": 0.0
+    },
+    "loadout": [],
+    "look_desc": "은청색 까까머리 · 갈색 눈 · 머리띠",
+    "origin_job": "blade",
+    "outfit": "blade:2",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 1,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_cleave": 1,
+      "w_parry": 1,
+      "w_stab": 2,
+      "whirl": 1
+     },
+     "bow": {
+      "w_shot": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "8d5524",
+    "slot": 1,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 5,
+    "tough_xp": 2550.70499999999,
+    "uid": 2,
+    "wanted_x": [
+     "chief_0_2",
+     "wolf_rider",
+     "chief_0_0",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "greatsword",
+    "weapon_item": "blade_rabbit",
+    "xp_carry": 0.0
+   },
+   {
+    "accessory": "",
+    "bangs": true,
+    "body_type": "female",
+    "boss_kills": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "carry_item": "hp_potion",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "에이린",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 100,
+     "ally_down": 2,
+     "ambush": 63.0,
+     "big_hit": 112.0,
+     "big_taken": 5,
+     "boss_last": 11,
+     "boss_slow": 7,
+     "crisis": 9,
+     "f:kill": 13,
+     "f:pkill": 13,
+     "first_touch": 25,
+     "hit_bound": 24.0,
+     "hit_fast": 479.0,
+     "hit_hard": 153,
+     "hit_slow": 200.0,
+     "kill": 204.0,
+     "kill_back": 9,
+     "kill_burn": 1,
+     "kill_hard": 15,
+     "kill_one": 89.0,
+     "kill_slow": 61.0,
+     "low_fight": 5,
+     "multi2": 32.0,
+     "pkill": 252.0,
+     "ranged_taken": 1,
+     "streak5": 11,
+     "streak8": 8,
+     "stun": 3567.0,
+     "trade": 78,
+     "use:w_shot": 297.0,
+     "wipe_crisis": 9
+    },
+    "e_mast": {
+     "bow": 11
+    },
+    "e_mast_base": {},
+    "e_use": {
+     "w_bounce": [
+      8,
+      694.973829375
+     ],
+     "w_lasso": [
+      1,
+      8.93
+     ],
+     "w_shot": [
+      0,
+      0
+     ]
+    },
+    "e_xp": {
+     "bow": 15529.0245362959
+    },
+    "eye_color": "f0c020",
+    "eye_style": "low",
+    "hair_color": "c99a5b",
+    "hair_style": "braid",
+    "hat_on": true,
+    "job_lv": {
+     "bow": 11
+    },
+    "job_xp": {
+     "bow": 0.0
+    },
+    "loadout": [],
+    "look_desc": "금 땋은 머리 (앞머리) · 금 눈",
+    "origin_job": "bow",
+    "outfit": "bow:2",
+    "promo_trial": false,
+    "race": "elf",
+    "rank": 2,
+    "rank_xp": 0.0,
+    "rare_look": true,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "bow": {
+      "w_arrowrain": 1,
+      "w_bounce": 1,
+      "w_lasso": 1,
+      "w_shot": 3
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "f0d0b0",
+    "slot": 2,
+    "start_gift": null,
+    "target_rules": {
+     "w_lasso": "strong"
+    },
+    "tough_lv": 6,
+    "tough_xp": 3665.8195,
+    "uid": 1,
+    "wanted_x": [
+     "chief_0_0",
+     "chief_0_3",
+     "chief_0_2",
+     "wolf_rider",
+     "jackal_boss",
+     "bat_lord",
+     "bee_queen",
+     "giant_mantis"
+    ],
+    "weapon_id": "bow",
+    "weapon_item": "bow_hunter",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "v_bridge",
+  "net_seen": [
+   "v_human",
+   "j_v_human",
+   "p19_1",
+   "even_wood",
+   "c9",
+   "gw_field",
+   "forked_path",
+   "r_forked_path_f1",
+   "r_forked_path_a1",
+   "r_forked_path_t1",
+   "p20_1",
+   "p20_2",
+   "goblin_bush",
+   "gw_dry",
+   "gw_slope",
+   "v_fort",
+   "t_goblin_bush_1",
+   "t_goblin_bush_4",
+   "t_goblin_bush_2",
+   "t_goblin_bush_3",
+   "t_even_wood_3",
+   "t_even_wood_1",
+   "t_even_wood_2",
+   "v_bridge",
+   "v_royal",
+   "t_forked_path_1",
+   "t_forked_path_2",
+   "t_forked_path_4",
+   "t_forked_path_5",
+   "t_forked_path_3",
+   "t_wolf_pass~forked_path_1",
+   "t_wolf_pass~forked_path_3",
+   "t_wolf_pass~forked_path_2",
+   "wolf_pass",
+   "t_forked_path~wolf_pass_1",
+   "t_forked_path~wolf_pass_2",
+   "t_forked_path~wolf_pass_3",
+   "t_wolf_pass~even_wood_1",
+   "t_wolf_pass~even_wood_2",
+   "t_wolf_pass~even_wood_4",
+   "t_wolf_pass~even_wood_3",
+   "t_v_human~wolf_pass_1",
+   "t_v_human~wolf_pass_2",
+   "t_v_human~wolf_pass_4",
+   "t_v_human~wolf_pass_3",
+   "t_v_human~goblin_bush_1",
+   "t_v_human~goblin_bush_3",
+   "t_v_human~goblin_bush_2",
+   "t_wolf_tent~v_human_1",
+   "t_wolf_tent~v_human_5",
+   "t_wolf_tent~v_human_2",
+   "t_wolf_tent~v_human_3",
+   "t_wolf_tent~v_human_7",
+   "t_wolf_tent~v_human_4",
+   "wolf_tent",
+   "t_v_fort~wolf_tent_1",
+   "t_v_fort~wolf_tent_4",
+   "t_v_fort~wolf_tent_2",
+   "t_v_fort~wolf_tent_6",
+   "t_v_fort~wolf_tent_3",
+   "c11",
+   "v_port",
+   "t_bat_lord_1",
+   "t_bat_lord_2",
+   "t_bat_lord_4",
+   "t_bat_lord_3",
+   "bat_lord",
+   "t_golem_ruin~bat_lord_2",
+   "t_bee_queen_1",
+   "t_bee_queen_3",
+   "t_bee_queen_2",
+   "bee_queen",
+   "t_giant_mantis~bee_queen_2",
+   "t_giant_mantis~bee_queen_1",
+   "giant_mantis",
+   "t_v_bridge~giant_mantis_1",
+   "t_v_bridge~giant_mantis_3",
+   "t_v_bridge~giant_mantis_2",
+   "t_gold_den_1",
+   "t_gold_den_2",
+   "t_gold_den_5"
+  ],
+  "open_all": false,
+  "opened_chests": [],
+  "party_slots": 4,
+  "peek": "all",
+  "play_sec": 17812,
+  "promo_seen": [],
+  "rank_rewards_got": [
+   0,
+   1,
+   2
+  ],
+  "roster_cap": 5,
+  "scrolls": {
+   "hp_potion": 0
+  },
+  "sea_routes": [],
+  "skill_names": false,
+  "sky_at": "c14",
+  "sortie_shown": {
+   "even_wood": true,
+   "forked_path": true,
+   "goblin_bush": true,
+   "slime_pool": true
+  },
+  "sound": true,
+  "speed_index": 0,
+  "step_rd": {},
+  "step_st": {
+   "bat_lord": 2,
+   "bee_queen": 2,
+   "c11": 2,
+   "c9": 2,
+   "even_wood": 2,
+   "forked_path": 2,
+   "giant_mantis": 2,
+   "goblin_bush": 2,
+   "v_bridge": 2,
+   "v_fort": 2,
+   "v_human": 2,
+   "v_port": 2,
+   "v_royal": 2,
+   "wolf_pass": 2,
+   "wolf_tent": 2
+  },
+  "storage": [
+   {
+    "kind": "weapon",
+    "name": "물방울 활",
+    "wid": "bow_split"
+   },
+   {
+    "kind": "weapon",
+    "name": "늑대활",
+    "wid": "bow_wolf"
+   },
+   {
+    "kind": "weapon",
+    "name": "사마귀 낫",
+    "wid": "dagger_mantis"
+   }
+  ],
+  "test_mode": false,
+  "torch_tip": false,
+  "vibrate": true,
+  "visited": [
+   "edge",
+   "path",
+   "dark"
+  ],
+  "warm": {},
+  "warm_kind": {}
+ },
+ "screen": {
+  "at_home": false,
+  "battle_paused": false,
+  "codex_hunt": false,
+  "codex_open": false,
+  "debug_speed": 1.0,
+  "demo": "",
+  "detail_open": false,
+  "first_start_pending": false,
+  "scene": "res://main.tscn",
+  "settings_open": false,
+  "speed_index": 0,
+  "state": "fight",
+  "ui_root_visible": [
+   "ColorRect:@ColorRect@20 [0.0, 300.0, 360.0, 479.0]",
+   "HBoxContainer:@HBoxContainer@21 [8.0, 47.3803329467773, 1.0, 11.0]",
+   "PanelContainer:WhereAmI [6.0, 47.3803329467773, 52.0, 13.0]",
+   "HBoxContainer:@HBoxContainer@26 [240.0, 45.3803329467773, 112.0, 18.0]",
+   "HBoxContainer:@HBoxContainer@27 [278.0, 65.0, 78.0, 18.0]",
+   "HBoxContainer:BattleBar [8.0, 689.618469238281, 344.0, 52.0]",
+   "Button:@Button@646 [252.0, 63.0, 24.0, 24.0]",
+   "HBoxContainer:@HBoxContainer@647 [6.0, 306.0, 348.0, 375.618469238281]",
+   "Button:@Button@906 [8.0, 252.0, 44.0, 44.0]",
+   "HBoxContainer:@HBoxContainer@1160 [8.0, 62.3803329467773, 5.0, 6.0]"
+  ],
+  "world_map_open": false
+ }
+}

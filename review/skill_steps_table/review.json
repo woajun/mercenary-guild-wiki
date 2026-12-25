@@ -1,7 +1,7 @@
 {
  "title": "스킬 정보 숫자 정리 — 공격력 24 (15+9), 입문 · 능숙 · 달인도 같은 양식",
  "no": 1404,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "스킬",
@@ -13,7 +13,7 @@
  "items": [
   {
    "name": "화살비 스킬 정보 (전 · 후, 세로 360×640)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "68078616",
    "before": "steps_before.png",
    "after": "steps_after.png",
@@ -24,10 +24,11 @@
   },
   {
    "name": "용병 정보 스킬 줄",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "68078616",
    "desc": "공격력 30 (+9) → 공격력 30 (21+9) — 같은 모양 (회복력·고드름·× n번 줄도)."
   }
  ],
- "commit": "68078616"
+ "commit": "68078616",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/skill-steps-table commit 68078616 (#1403 포함)"
 }
