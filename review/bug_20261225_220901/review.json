@@ -1,30 +1,24 @@
 {
- "title": "리버턴을가는데 밀브리지를 들르는 동선이이상하고 리버턴 마을그림이 사라지는 버그",
- "status": "수정 중",
- "branch": "claude/map-reports (고치는 중)",
- "ask": "이 길로 바로 가면 될까요?",
+ "title": "리버턴은 지금 자리에서 바로 가고, 마을 그림은 늘 보임",
+ "status": "검수 대기",
+ "branch": "claude/map-reports",
+ "ask": "길과 마을 그림을 이렇게 할까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
+   "name": "신고한 화면 (v0.1.421)",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
-   "desc": "자리: 엘름 들판 · 밀브리지 옆길 (bee_queen) · 길 3/5 t_bee_queen_2 · 상태 won · 수배 bee_queen · 용병: 해럴드(shield Lv4) 62/112 x264 idle / 돌쇠(blade Lv7) 110/110 x252 idle / 에이린(bow Lv11) 112/112 x224 idle 쿨 w_caltrop 0.5s,w_lasso 5.4s · FPS 59 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
-  },
-  {
-   "name": "누르기 전 29.7초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+   "desc": "원인 ① 길: 바로 가는 길의 일부가 아직 안 열린 땅으로 셈돼 밀브리지로 돌아갔음 — 돌아가는 길도 같은 곳을 지나는데도\n원인 ② 그림: 못 가 본 마을은 2배 이상에서만 그림을 그렸음\n- 고침 ①: 돌아가는 길도 지나는 땅은 막힌 것으로 안 셈 · 돌아가는 길도 위험하면 짧은 길로 → 벌집 바위에서 리버턴까지 바로, 길이 300 → 149\n- 고침 ②: 못 가 본 마을도 어느 배율에서나 다른 마을과 같은 그림(1배 아래는 흰 점) · 이름이 보이던 마을은 이름 그대로\n- 확인: 신고 저장에서 용병 Lv 1~11 모두 바로 가는 길 · 0.7~3배, 고르기 전후 모두 마을 그림이 보임",
+   "status": "검수 대기"
   }
  ],
  "tags": [
   "버그",
-  "신고"
+  "신고",
+  "지도"
  ],
  "replaced": [],
  "view_scale": 1,
  "no": 1387,
- "rec": "고친 뒤 적음"
+ "rec": "이대로 — 되돌아가지 않아 길이 절반이고, 고르기 전후로 마을이 사라지지 않음"
 }

@@ -1,30 +1,25 @@
 {
- "title": "어떤보스는 그림이보이고 어떤보스는 점으로만 표현되네",
- "status": "수정 중",
- "branch": "claude/map-reports (고치는 중)",
- "ask": "못 만난 보스도 같은 액자로 보일까요?",
+ "title": "멀리 볼 때도 못 만난 보스는 같은 크기 액자에 그림자와 '?'",
+ "status": "검수 대기",
+ "branch": "claude/map-reports",
+ "ask": "못 만난 보스를 이렇게 보일까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
-   "after": "shot.png",
-   "scale": 1,
-   "status": "수정 중",
-   "desc": "자리: 엘름 들판 · 들판 샛길 가는 길 (v_bridge) · 길 1/2 v_bridge · 상태 home · 마을 · 용병: 해럴드(shield Lv4) 112/112 x211 idle / 돌쇠(blade Lv6) 110/110 x177 idle / 에이린(bow Lv10) 112/112 x143 idle · FPS 60 · 프레임 최대 118.0ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
-  },
-  {
-   "name": "누르기 전 29.8초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+   "name": "1배 지도 · 전 → 후",
+   "before": "before.png",
+   "after": "after.png",
+   "scale": 0.5,
+   "desc": "원인: 만난 보스만 큰 액자로 그리고, 못 만난 보스는 2배보다 멀면 작은 네모 점으로 그렸음\n- 고침: 1배부터 못 만난 보스와 굴도 같은 크기 액자 + 어두운 그림자 + '?' · 누르는 자리도 액자 크기\n- 겹치는 곳: '지금' 표시 · 만난 보스 · 마을 · 먼저 놓인 '?'와 겹치면 작은 '?' 액자로, 고른 곳은 늘 큰 액자\n- 함께 바뀜: 보스를 잡은 자리에서 여는 지도도 만난 보스가 큰 액자로 나옴\n- 그대로: 1배보다 더 멀면 '?' 액자 없음\n- 확인: 신고 저장 두 개로 1 · 1.7 · 2 · 3배에서 '?'끼리 겹침 0, 누른 곳과 고른 곳이 같음",
+   "status": "검수 대기"
   }
  ],
  "tags": [
   "버그",
-  "신고"
+  "신고",
+  "지도"
  ],
  "replaced": [],
  "view_scale": 1,
  "no": 1386,
- "rec": "고친 뒤 적음"
+ "rec": "이대로 — 만난 보스와 크기가 같아 보스 자리인 것이 바로 보이고, 누구인지는 여전히 모름"
 }
