@@ -1,7 +1,7 @@
 {
  "title": "땅속 — 넓히고 갈 곳 늘리기 (꾸민 그림은 되돌림)",
  "no": 1285,
- "status": "수정 중",
+ "status": "검수 완료",
  "date": "2026-12-25",
  "tags": [
   "지도"
@@ -11,5 +11,6 @@
  "rec": "",
  "items": [],
  "shelved": true,
- "later": true
+ "later": true,
+ "decision": "하기로 정함 (12/25) — 한 층씩, 1층은 새 묶음 under_wide_1에서"
 }
