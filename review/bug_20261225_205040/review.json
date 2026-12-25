@@ -1,33 +1,33 @@
 {
  "title": "지명 띠에서 '깊은 곳' 덧말이 빠짐 — 왼쪽 위와 같은 '고블린 덤불'",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/bug-place-names",
  "ask": "지명 띠의 '깊은 곳' 덧말을 빼고 왼쪽 위와 같은 이름만 띄우는데 이대로 갈까요?",
  "items": [
   {
    "name": "원인",
    "desc": "같은 원인 (#1349): 띠는 지명표 이름에 덧말을 붙였음 — 대상 보스(늑대 탄 고블린)가 나오는 순간 '고블린 덤불 깊은 곳', 왼쪽 위는 서 있는 보스 자리 이름 '고블린 덤불'",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/bug-place-names"
   },
   {
    "name": "고침",
    "desc": "#1349와 같은 고침 — 띠는 왼쪽 위 글 그대로, '깊은 곳' 덧말과 보스 등장 띠 없앰",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "branch": "claude/bug-place-names"
   },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 3/5 t_goblin_bush_2 · 상태 fight · 수배 wolf_rider · 용병: 돌쇠(blade Lv5) 108/108 x197 idle / 에이린(bow Lv9) 112/112 x198 idle 쿨 w_caltrop 1.3s,w_lasso 8.3s · 적 5/5: hunt_wolf 36/36 x384 idle / hunt_wolf 36/36 x404 idle / goblin 31/31 x424 idle / goblin 31/31 x444 idle · FPS 60 · 프레임 최대 147.2ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 21.5초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "104장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 23장)"
   }
  ],
@@ -38,5 +38,6 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1350,
- "rec": "이대로 — 같은 곳을 두 이름으로 부르지 않음"
+ "rec": "이대로 — 같은 곳을 두 이름으로 부르지 않음",
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-place-names commit df8652da"
 }

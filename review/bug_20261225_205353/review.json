@@ -1,6 +1,6 @@
 {
  "title": "지도의 꾸밈 랜드마크(풍차·선돌 등) 이름 숨김 — 그림만",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/bug-map-marks",
  "ask": "갈 수 없는 꾸밈 랜드마크는 지도에서 이름 없이 그림만 보임 → 적용 / 고칠 점",
  "items": [
@@ -8,14 +8,14 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 마른풀 비탈 · 엘름포드 옆길 (goblin_bush) · 길 3/5 t_goblin_bush_2 · 상태 won · 수배 wolf_rider · 용병: 돌쇠(blade Lv6) 7/110 x297 idle 쿨 w_cleave 1.4s,w_stab 2.3s / 에이린(bow Lv9) 112/112 x198 idle 쿨 w_caltrop 1.7s,w_lasso 6.7s,w_shot 1.0s · FPS 60 · 프레임 최대 145.0ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 38장)"
   }
  ],
@@ -27,5 +27,6 @@
  "view_scale": 1,
  "no": 1352,
  "rec": "적용 — 이름이 보이면 갈 수 있다(#1107)와 맞음. 땅 이름(풍차 들 등)과 갈 수 있는 곳의 이름은 그대로",
- "desc": "원인: 지도에서 랜드마크(풍차·선돌 같은 꾸밈 그림, 그물 지도의 점이 아님 — 누를 수 없음)를 그릴 때 1배부터 그 아래에 이름을 같이 썼음(world_map_draw._marks). 그래서 \"이름이 보이면 갈 수 있다\"는 규칙과 어긋나 눌러 보게 됨. 고친 것: 랜드마크 이름 줄을 지움, 그림은 그대로. 땅·지역 이름(풍차 들 등), 마을, 보스, 굴, 작은 장소 이름은 그대로. 숨긴 이름(노트 지도 랜드마크 26개, 같은 이름은 한 번): 등대 · 풍차 · 옛 폐허 · 선돌 · 세계수 · 거대한 나무 · 해골 바위 · 불의 산 · 외딴 섬 · 난파선 · 봉화탑 · 무너진 성터 · 무너진 초소 · 마족 진지 · 코볼트 채굴터 · 광산 입구 (이름 없는 굴·난파선 표지 둘). 같은 자리에 작은 장소 점이 있는 선돌(e_menhir) · 서리 선돌 · 광산 입구(mine_gate)는 그 점이 보이는 지도(걷는 길 판)에선 점 이름이 남음. 월드 지도에선 작은 장소 점이 숨겨져 이름이 안 보임. 확인: 헤드리스 오류 0, 랜드마크 목록은 --markcheck. 브랜치 claude/bug-map-marks 48882919"
+ "desc": "원인: 지도에서 랜드마크(풍차·선돌 같은 꾸밈 그림, 그물 지도의 점이 아님 — 누를 수 없음)를 그릴 때 1배부터 그 아래에 이름을 같이 썼음(world_map_draw._marks). 그래서 \"이름이 보이면 갈 수 있다\"는 규칙과 어긋나 눌러 보게 됨. 고친 것: 랜드마크 이름 줄을 지움, 그림은 그대로. 땅·지역 이름(풍차 들 등), 마을, 보스, 굴, 작은 장소 이름은 그대로. 숨긴 이름(노트 지도 랜드마크 26개, 같은 이름은 한 번): 등대 · 풍차 · 옛 폐허 · 선돌 · 세계수 · 거대한 나무 · 해골 바위 · 불의 산 · 외딴 섬 · 난파선 · 봉화탑 · 무너진 성터 · 무너진 초소 · 마족 진지 · 코볼트 채굴터 · 광산 입구 (이름 없는 굴·난파선 표지 둘). 같은 자리에 작은 장소 점이 있는 선돌(e_menhir) · 서리 선돌 · 광산 입구(mine_gate)는 그 점이 보이는 지도(걷는 길 판)에선 점 이름이 남음. 월드 지도에선 작은 장소 점이 숨겨져 이름이 안 보임. 확인: 헤드리스 오류 0, 랜드마크 목록은 --markcheck. 브랜치 claude/bug-map-marks 48882919",
+ "decision": "적용 결정 (12/25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bug-map-marks commit 48882919"
 }
