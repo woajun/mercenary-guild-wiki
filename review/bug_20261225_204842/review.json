@@ -1,22 +1,36 @@
 {
- "title": "이불뒤에 용병이있음",
- "status": "수정 중",
+ "title": "여관: 걸어 들어온 출전 용병이 침대 이불에 안 가려짐",
+ "status": "검수 대기",
  "branch": "claude/bug-inn-beds",
- "ask": "",
+ "ask": "출전 용병이 침대를 피해 빈 바닥에 서고, 걸어 들어올 때도 이불 앞으로 지나가는 이대로 갈까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 4/6 t_v_human~wolf_pass_3 · 상태 home · 마을 · 용병: 돌쇠(blade Lv5) 108/108 x211 idle / 에이린(bow Lv9) 112/112 x177 idle · FPS 59 · 프레임 최대 41.2ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
   },
   {
    "name": "누르기 전 29.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  },
+  {
+   "name": "고친 뒤: 출전 4명 + 쉬는 용병 둘·잠든 용병",
+   "after": "after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "출전 용병은 침대·탁자를 피해 빈 바닥(침대 오른쪽·탁자 오른쪽)에 섬 · 출전 1~3명도 같음 · 금고 방·영입 장면은 침대가 없어 그대로(같은 자리 계산)"
+  },
+  {
+   "name": "고친 뒤: 걸어 들어오는 중",
+   "after": "after_walk.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "문에서 들어와 침대 앞을 지날 때 다리까지 보임(이불 앞 겹) · 잠든 용병만 이불에 덮임"
   }
  ],
  "tags": [
@@ -25,5 +39,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1346
+ "no": 1346,
+ "rec": "이대로 — 원인: 빈 침대도 이불은 늘 그려지는데 잠든 사람이 있는 침대만 피해 첫 침대 자리에 섬 · 고침: 모든 침대를 피하고 출전 용병은 이불 앞 겹(6f188bf0)"
 }
