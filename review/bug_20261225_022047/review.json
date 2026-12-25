@@ -1,22 +1,32 @@
 {
  "title": "잡은 보스가 지도에 표시되고 그림자가 걷히게 — 신고 '늑대탄고블린 공략했는데도 지도에 표시가 안되고 그림자도 안걷혔어'",
- "status": "수정 중",
- "branch": "claude/near-village",
+ "status": "검수 완료",
+ "branch": "claude/near-village (73070cc3)",
  "ask": "",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘름포드 옆길 (even_wood) · 길 2/4 t_even_wood_1 · 상태 won · 수배 chief_0_0 · 용병: 돌쇠(bow Lv1) 96/108 x213 idle 쿨 w_shot 0.7s / 에이린(bow Lv8) 112/112 x191 idle 쿨 w_caltrop 8.1s,w_lasso 4.9s,w_shot 0.6s · FPS 59 · 프레임 최대 109.7ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
   },
   {
    "name": "누르기 전 18.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "98장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 18장)"
+  },
+  {
+   "name": "원인",
+   "status": "검수 완료",
+   "desc": "늑대 굴(우두머리 숲 늑대) 길을 바위 길목(늑대 탄 고블린 자리)에서 떠나 만들면, 그 굴 길 표가 출발 점인 바위 길목까지 '굴 안 점'으로 적어 둠 → 지도가 굴에 들어가기 전 굴 안 점은 숨겨서, 잡은 바위 길목이 점·금테·둘레 밝음까지 통째로 사라짐. 잡은 기록(st 2·수배 완료)은 제대로 남아 있었음."
+  },
+  {
+   "name": "고침",
+   "status": "검수 완료",
+   "desc": "굴 길 표의 출발 점은 굴 안 점으로 안 셈 (scripts/data/route_map_data.gd). 어느 보스 자리에서 굴로 떠나도 같은 문제 없음. 저장을 고치지 않아도 읽으면 바로 풀림 — 신고 저장 그대로 읽어 바위 길목 보임(vis 2)·잡음 금테 확인, 잡은 자리 중 안 보이는 곳 없음(구름 쉼터는 하늘 층이라 원래 따로)."
   }
  ],
  "tags": [
@@ -25,5 +35,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1311
+ "no": 1311,
+ "decision": "적용 (12/25, 버그) — 설치 기다림 (한 번에 설치) · refs/heads/claude/near-village commit 73070cc3"
 }

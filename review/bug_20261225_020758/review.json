@@ -1,22 +1,32 @@
 {
  "title": "마을 옆 밭길에는 밭 배경이 나오게 — 신고 '지도상위치는 마른풀이 아니라 밭 아닌가?'",
- "status": "수정 중",
- "branch": "claude/near-village",
+ "status": "검수 완료",
+ "branch": "claude/near-village (73070cc3)",
  "ask": "",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/10 v_human · 상태 fight · 수배 wolf_rider · 용병: 에이린(bow Lv7) 112/112 x169 motion:draw 스킬 w_shot 쿨 w_shot 0.7s,w_weakshot 6.6s / 돌쇠(blade Lv3) 96/106 x215 idle 쿨 w_stab 1.9s · 적 1/1: jackal 26/26 x232 idle · FPS 57 · 프레임 최대 145.1ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "104장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 33장)"
+  },
+  {
+   "name": "원인",
+   "status": "검수 완료",
+   "desc": "노트 영역 칸(areas.json)이 엘름포드 둘레(마을·엘름포드 밭 포함)를 '마른풀 비탈'로 칠해 둠 — 지도 그림은 갈아엎은 밭. 리버턴 둘레 밭(강어귀 숲 → 숲 가장자리 풀밭)·아르덴 둘레 밭(엘름 들판 → 풀밭)도 같은 어긋남."
+  },
+  {
+   "name": "고침",
+   "status": "검수 완료",
+   "desc": "지도 그림의 밭 색 칸 묶음 16곳을 뽑아, 그 위 길은 밭 배경(풍차 들 — 밀밭·이랑)·밭 이름(엘름포드 밭·리버턴 밭·아르덴 밭) (scripts/data/region_terr.gd FIELDS, where_am_i). 밀브리지·바람목 둘레 밭은 이미 풍차 들. 다시 걸어 이름 엘름포드 → 엘름포드 밭 → 마른풀 비탈(진짜 마른 풀밭) → 바위 길목. 노트 areas.json에도 같은 밭 영역을 S3에 부탁함 (들어가면 게임 표는 지워도 됨)."
   }
  ],
  "tags": [
@@ -25,5 +35,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1303
+ "no": 1303,
+ "decision": "적용 (12/25, 버그) — 설치 기다림 (한 번에 설치) · refs/heads/claude/near-village commit 73070cc3"
 }

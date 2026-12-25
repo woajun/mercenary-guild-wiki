@@ -1,21 +1,26 @@
 {
  "title": "용병 정보와 스킬 상세의 공격력이 같게 — 신고 '여기서는 10+2이면 용병정보에서는 공격력 12여야하지않아?'",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/merc-info-clear",
- "ask": "",
+ "ask": "신고 022015 묶음에서 함께 봐요.",
  "items": [
+  {
+   "name": "원인 · 고침",
+   "status": "검수 완료",
+   "desc": "원인: 스킬 상세는 무기 Lv 몫을 '+2'로 붙이고 용병 정보는 기본값 10만 보였고, 복장 몫은 두 곳 다 빠졌음. 고침: 두 곳이 같은 실제 값 '12 (+2)'(무기 Lv·무기 등급·복장 몫을 weapon_kit.parts 한 곳에서, 모든 직업·스킬). 신고 022015 묶음에서 함께 봐요. (오류: 다섯 신고 모두의 SCRIPT ERROR open_info는 용병 정보 무기 Lv 줄을 누를 때 — 인자 셋을 넷으로 고침)"
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 1/10 t_forked_path_1 · 상태 march · 수배 wolf_rider · 용병: 돌쇠(blade Lv3) 106/106 x169 walk / 에이린(bow Lv7) 112/112 x145 walk · FPS 60 · 프레임 최대 136.1ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
   },
   {
    "name": "누르기 전 9.2초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "75장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기"
   }
  ],
@@ -25,5 +30,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1307
+ "no": 1307,
+ "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/merc-info-clear commit 266e67ad"
 }

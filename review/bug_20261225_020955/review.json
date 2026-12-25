@@ -1,21 +1,26 @@
 {
  "title": "복장과 활 Lv로 더해진 공격력이 잘 보이게 — 신고 '복장과 활레벨로 공격력이 얼마나 플러스도ㅑㅆ는지가 잘 안보여'",
- "status": "수정 중",
+ "status": "검수 완료",
  "branch": "claude/merc-info-clear",
- "ask": "",
+ "ask": "신고 022015 묶음에서 함께 봐요.",
  "items": [
+  {
+   "name": "원인 · 고침",
+   "status": "검수 완료",
+   "desc": "원인: 스킬 줄엔 더해진 몫이 안 보이고 기본값만 있었음. 고침: '공격력 12 (+2)'처럼 더해진 몫을 초록으로, 숫자를 누르면 '활 Lv 7 +21% · 복장 +n%' 한 줄(줄 안 늘림). 신고 022015 묶음에서 함께 봐요. (오류: 다섯 신고 모두의 SCRIPT ERROR open_info는 용병 정보 무기 Lv 줄을 누를 때 — 인자 셋을 넷으로 고침)"
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 1/10 t_forked_path_1 · 상태 march · 수배 wolf_rider · 용병: 돌쇠(blade Lv3) 106/106 x169 walk / 에이린(bow Lv7) 112/112 x145 walk · FPS 57 · 프레임 최대 137.5ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Invalid call to function 'RefCounted(MainPassiveUi)::open_info (Callable)'. Expe"
   },
   {
    "name": "누르기 전 29.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "59장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 24장)"
   }
  ],
@@ -25,5 +30,6 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": 1306
+ "no": 1306,
+ "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/merc-info-clear commit 266e67ad"
 }
