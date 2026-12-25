@@ -1,0 +1,30 @@
+{
+ "title": "무기수련은 한명은 죽었는데 적용되는지 궁금해",
+ "status": "검수 완료",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 모래톱 가는 길 (bat_lord) · 길 4/6 t_bat_lord_3 · 상태 won · 수배 bat_lord · 용병: 돌쇠(blade Lv6) 0/110 x170 dead 쿨 w_cleave 2.9s,w_stab 1.1s / 에이린(bow Lv10) 52/112 x130 idle 쿨 w_lasso 6.5s · FPS 60 · 프레임 최대 147.9ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "검수 완료",
+   "desc": "31장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 17장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1373,
+ "decision": "질문 (12/25) — 답함: 쓰러진 용병도 무기 경험치를 똑같이 받음, 고칠 것 없음"
+}
