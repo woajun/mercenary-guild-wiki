@@ -1,7 +1,7 @@
 {
  "title": "바실리스크 움직임 — 정한 모습에 맞춤",
  "no": 1332,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "2026-12-25",
  "tags": [
   "몬스터",
@@ -15,23 +15,24 @@
    "name": "움직이는 그림: 걷기 → 물기 → 석화 시선 → 독 꼬리 휩쓸기 → 모래 숨기 → 맞음 → 약점 → 그로기 → 쓰러짐",
    "after": "motion.gif",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "걷기: 다리 여섯이 차례로 크게 들어 앞으로 디딤(전엔 1~2px라 몸만 출렁) · 나머지 장면은 정한 모습 그대로"
   },
   {
    "name": "모든 장면 한 장씩",
    "after": "stages.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "서기·걷기 여섯·물기·석화 시선·꼬리·모래 숨기·맞음·약점·그로기·쓰러짐"
   },
   {
    "name": "게임 속 그림 칸: 지도 받침·도감 지도·승급 칸·이정표(위 만난 뒤 · 아래 못 만난 실루엣과 눈) · 도감 칸·출정 카드·도감 큰 그림·결과 화면",
    "after": "pictures.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "모두 같은 몸 그림(Unit)이라 따로 고친 것 없음"
   }
  ],
- "check": "최신 claude/next-install 합침(react_art·unit_state 다툼 풂) · --headless --bounty=basilisk 처치까지(64초) ^ERROR 0 · 움직이는 그림 걷기·장면 4배로 봄"
+ "check": "최신 claude/next-install 합침(react_art·unit_state 다툼 풂) · --headless --bounty=basilisk 처치까지(64초) ^ERROR 0 · 움직이는 그림 걷기·장면 4배로 봄",
+ "decision": "적용 결정 (2026-12-25) — 설치 기다림 (한 번에 설치) · refs/heads/claude/basilisk-new commit ca205b62"
 }
