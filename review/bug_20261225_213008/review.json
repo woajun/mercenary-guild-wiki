@@ -1,0 +1,29 @@
+{
+ "title": "방금골렘잡았는데 도감에 왜 안뜨지?",
+ "status": "수정 중",
+ "branch": "claude/bug-codex-wander",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 길 3/6 t_bat_lord_4 · 상태 march · 수배 bat_lord · 용병: 돌쇠(blade Lv6) 0/110 x284 dead 쿨 w_cleave 2.9s,w_stab 1.1s / 에이린(bow Lv10) 112/112 x153 idle · FPS 59 · 프레임 최대 133.3ms · 오류: ERROR Mouse is not supported by this display server. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value. / SCRIPT ERROR Cannot call method 'get_global_transform' on a null value."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "118장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1368
+}

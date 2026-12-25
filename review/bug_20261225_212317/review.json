@@ -1,0 +1,29 @@
+{
+ "title": "걷는속도가 엄청 빠르게느껴져 일반 속도위 몇배야?",
+ "status": "수정 중",
+ "branch": "claude/road-walk-speed",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 누런 풀벌 · 돛대 만 · 오크 언덕 가는 길 (v_fort) · 길 0/2 v_fort · 상태 march · 수배 chief_0_3 · 용병: 돌쇠(blade Lv6) 110/110 x170 walk / 에이린(bow Lv9) 112/112 x146 walk · FPS 59 · 프레임 최대 137.8ms · 오류: SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo / SCRIPT ERROR Invalid access to property or key 'bounty_done' on a base object of type 'previo"
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1365
+}
