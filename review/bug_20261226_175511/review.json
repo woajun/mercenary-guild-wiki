@@ -1,22 +1,38 @@
 {
  "title": "지도에 이름이 보이는 마을은 카드에도 이름이 나옴",
- "status": "수정 중",
- "branch": "claude/town-card-name",
+ "status": "검수 대기",
+ "branch": "claude/town-card-name (40290de0, claude/next-install adab65c2 위)",
  "ask": "마을 카드를 이렇게 이름으로 보여 줄까요?",
  "items": [
+  {
+   "name": "전 → 후",
+   "before": "shot.png",
+   "after": "after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "까닭: 카드와 목표 줄이 '가 본 곳인가'만 봐서, 지도에 이름이 보여도 안 가 본 마을은 '?'와 보스용 '기운' 글로 나왔어요.\n고침: 지도에 이름이 보이는 마을은 카드에 그림과 이름, 아래 '남쪽 마을 · 이 길로 걸어감'으로, 목표 줄도 '목표: 밀브리지'로 나와요. 지도에 이름이 안 보이는 마을은 그대로 '?'지만 '기운' 글 없이 방향만('? · 남쪽 마을'), '기운'은 보스가 있을 수 있는 '?'에만 남아요."
+  },
+  {
+   "name": "셈과 확인 자세히",
+   "status": "검수 대기",
+   "fold": true,
+   "desc": "이름이 보이는가는 한 곳 step_map.town_named(마을·전초기지·항구 중 가 봤거나 · 지도에서 보이는 곳(_vis 2) · 지나간 곳 · 마차로 갈 수 있는 곳 — 지도 이름표와 같은 셈)에서 정하고, town_card(그림·이름·한 줄 앞 방향)·step_map.card_text·map_target 목표 줄이 그것을 써요. 간이 지도는 큰 지도와 같은 그리기라 따로 고칠 데가 없고, 갈림길 이정표(route_fork)는 원래 마을 이름을 그대로 써서 손대지 않았어요(S2·S3 파일 안 건드림). 확인: 신고 저장(report.json)을 맥 임시 파일로 불러 지도에서 밀브리지를 누름 → 카드 '밀브리지' · '남쪽 마을 · 이 길로 걸어감' · '목표: 밀브리지' (위 후 그림). import · 300 프레임 오류 0. 진짜 저장·합치기·설치 안 함."
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
-   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/4 even_wood · 상태 home · 마을 · 용병: 로저(blade Lv3) 106/106 x211 idle 쿨 w_stab 2.1s · FPS 60 · 프레임 최대 77.6ms · 오류: ERROR Mouse is not supported by this display server."
+   "status": "검수 대기",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/4 even_wood · 상태 home · 마을 · 용병: 로저(blade Lv3) 106/106 x211 idle 쿨 w_stab 2.1s · FPS 60 · 프레임 최대 77.6ms · 오류: ERROR Mouse is not supported by this display server.",
+   "fold": true
   },
   {
    "name": "누르기 전 29.5초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
-   "desc": "117장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 36장)"
+   "status": "검수 대기",
+   "desc": "117장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 36장)",
+   "fold": true
   }
  ],
  "tags": [
@@ -27,6 +43,5 @@
  "replaced": [],
  "view_scale": 1,
  "no": 1497,
- "rec": "넣기 — 지도와 카드가 같은 말을 하고, 마을에 싸움 같은 '기운' 글이 안 붙음",
- "todo": "쓴 글: 밀브리지가 조용한 기운으로 뜨는게 어색해"
+ "rec": "넣기 — 지도와 카드가 같은 말을 하고, 마을에 싸움 같은 '기운' 글이 안 붙음"
 }
