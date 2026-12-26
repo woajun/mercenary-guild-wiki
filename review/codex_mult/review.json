@@ -1,7 +1,7 @@
 {
  "title": "도감 기술 칸에서 '피해 ×0.4' 글자가 없어짐",
  "no": 1517,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "도감",
@@ -13,17 +13,18 @@
  "items": [
   {
    "name": "늪 히드라 상세",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "before": "before.png",
    "after": "after.png",
    "desc": "기술 칩 아래 회색 줄에서 '피해 ×0.4'·'피해 ×0.7'이 빠짐.\n'전원 · 독 4초', '맨 앞' 같은 나머지와 오른쪽 공격력 숫자는 그대로."
   },
   {
    "name": "바뀐 것",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "fold": true,
    "desc": "codex_boss_rows.skill_line에서 배율 한 줄만 뺌 (이 줄은 도감 기술 칩만 씀). #1491(db3ec949) 위에 한 커밋. 그림은 새 게임(출전 1명), 왼쪽 이름 쪽 · 오른쪽 기술 칸까지 내린 화면. 확인: 300프레임 · 상세 화면 직접 열어 오류 0."
   }
  ],
- "commit": "29d3c428"
+ "commit": "29d3c428",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/codex-mult commit 29d3c428"
 }
