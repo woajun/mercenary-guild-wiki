@@ -1,21 +1,21 @@
 {
- "title": "스킬 레벨업은 없앤 것이 맞는지 (입문 · 능숙 · 달인)",
- "status": "검수 완료",
- "branch": "",
- "ask": "",
+ "title": "없앤 '스킬 Lv UP!' 알림이 더는 안 뜸 (검술 UP!만 뜸)",
+ "status": "수정 중",
+ "branch": "claude/no-skill-up",
+ "ask": "고친 대로 넣을까요?",
  "items": [
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 완료",
+   "status": "수정 중",
    "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 2/6 t_forked_path_2 · 상태 fight · 수배 chief_0_3 · 용병: 로저(blade Lv5) 8/108 x189 motion:lunge 스킬 w_stab 쿨 w_cleave 2.2s,w_stab 3.2s · 적 2/2: forest_wolf 2/24 x207 idle / forest_wolf 2/24 x218 idle · FPS 60 · 프레임 최대 33.3ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 완료",
+   "status": "수정 중",
    "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
   }
  ],
@@ -25,6 +25,8 @@
  ],
  "replaced": [],
  "view_scale": 1,
- "no": "",
- "decision": "버그 아님 (12/26) — 스킬 Lv은 따로 안 오름, 화면의 세 단계는 검술 Lv을 따라 저절로 바뀜 · 세 단계를 둘지는 질문 #1540"
+ "no": 1540,
+ "rec": "넣기 — 스킬 레벨은 없앤 것이라 알림이 뜨면 헷갈림",
+ "cause": "검술 Lv 5 · 10 · 15 · 20이 될 때 옛 스킬 레벨업 알림을 띄우는 부분이 안 지워지고 남아 있었음",
+ "todo": "남은 알림을 지우는 중"
 }
