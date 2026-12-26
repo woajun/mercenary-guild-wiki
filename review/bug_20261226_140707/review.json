@@ -1,21 +1,29 @@
 {
  "title": "돛대 만에서 박쥐 동굴로 가는 바닷가 길에 바다가 보이게",
- "status": "수정 중",
- "branch": "claude/bat-coast (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/bat-coast 5e208b13",
  "ask": "바닷가 길에 바다를 보일까요?",
  "items": [
+  {
+   "name": "돛대항 → 박쥐 동굴, 굴 바로 앞 길 (신고와 같은 길)",
+   "before": "before.png",
+   "after": "after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "원인: 돛대항에서 굴까지 길 점 넷이 모두 바다 옆인데, 굴 바로 앞 점(t_bat_lord_3) 하나만 노트 지도에서 '엘름 들판' 칸이라 갈림길을 지나면 바다가 사라지고 풀밭 숲이 나왔음. 고침: 노트 지도에서 그 점 둘레를 '돛대 만'으로 넓혀 굴 앞까지 바다가 이어짐 · 굴 입구 배경은 그대로 · 새 그림 없음. 다른 길: 길 점 3,151곳을 전후로 견줘 이 점과, 같은 자리를 지나는 골렘 유적 → 박쥐 동굴 길 점 하나만 바뀜."
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "쓴 글: \"돞대만배경이 해안이면 흡혈박쥐쪽도 바다 보여야하는거 아니야?\" · 자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 길 3/6 t_bat_lord_4 · 상태 fight · 수배 bat_lord · 용병: 해럴드(shield Lv5) 115/115 x171 walk / 돌쇠(blade Lv7) 110/110 x147 walk / 에이린(bow Lv11) 112/112 x182 motion:sky_draw 스킬 w_arrowrain 쿨 w_arrowrain 14.1s · 적 3/3: cave_bat 64/64 x383 idle / cave_bat 64/64 x403 idle / cave_bat 64/64 x423 idle · FPS 60 · 프레임 최대 72.5ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.9초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
   }
  ],
