@@ -1,0 +1,33 @@
+{
+ "title": "안 만난 우두머리 고블린이 도감에 보이지 않게",
+ "status": "검수 완료",
+ "branch": "claude/map-silhouette (07a869e0, #1455)",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 상태 home · 마을 · 용병: 로저(blade Lv2) 104/104 x211 idle · FPS 60 · 프레임 최대 144.5ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "검수 완료",
+   "desc": "118장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 38장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1477,
+ "date": "12/26",
+ "cause": "첫 장면에서 작은 고블린을 만난 것을 우두머리 고블린을 만난 것으로 셌어요.",
+ "fix": "그 보스가 싸움에 실제로 나와야 도감이 열려요. 신고는 v0.1.426에서 왔고, 고침(#1455)은 v0.1.427에 이미 들어갔어요.",
+ "decision": "이미 고침 (12/26) — #1455 설치 v0.1.427"
+}
