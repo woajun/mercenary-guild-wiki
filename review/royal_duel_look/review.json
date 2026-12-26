@@ -1,7 +1,7 @@
 {
  "title": "투기장 대진표 · 다음 상대 · 우승 화면이 '돌아갈까요?' 판만큼 보기 좋아짐",
  "no": 1547,
- "status": "수정 중",
+ "status": "검수 대기",
  "date": "12/26",
  "tags": [
   "UI",
@@ -10,6 +10,51 @@
  "branch": "claude/royal-duel-look",
  "ask": "투기장 화면을 이 모양으로 바꿀까요?",
  "rec": "바꾸기 — 빈 곳이 줄고 상대와 상금이 한눈에 보임",
- "items": [],
- "todo": "대진표 · 다음 상대 · 우승 세 화면"
+ "items": [
+  {
+   "name": "대진표",
+   "before": "bracket_before.png",
+   "before_label": "전",
+   "after": "bracket_after.png",
+   "after_label": "후",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "commit": "d2a529a9",
+   "desc": "얼굴을 키우고 화면을 다 씀. 우리가 지나온 길은 금빛, 진 쪽은 어둡게, 이번 상대는 붉은 테. 맨 아래에 다음 상대와 상금."
+  },
+  {
+   "name": "다음 상대",
+   "before": "foe_before.png",
+   "before_label": "전",
+   "after": "foe_after.png",
+   "after_label": "후",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "commit": "d2a529a9",
+   "desc": "두 용병을 같은 틀로 마주 세움. 체력 막대와 상대 소지품 칸, 우리 스킬이 새로 보임. 장비 줄은 어디를 눌러도 바꿀 수 있음."
+  },
+  {
+   "name": "우승",
+   "before": "win_before.png",
+   "before_label": "전",
+   "after": "win_after.png",
+   "after_label": "후",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "commit": "d2a529a9",
+   "desc": "상금, 이긴 상대 넷, 투기장 벽에 걸린 얼굴을 판 하나에 모음."
+  },
+  {
+   "name": "졌을 때",
+   "before": "lose_before.png",
+   "before_label": "전",
+   "after": "lose_after.png",
+   "after_label": "후",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "commit": "d2a529a9",
+   "desc": "우승과 같은 틀. 진 상대는 붉은 테, 못 간 판은 빈 칸."
+  }
+ ],
+ "commit": "d2a529a9"
 }
