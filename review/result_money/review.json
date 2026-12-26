@@ -27,5 +27,5 @@
    "desc": "보스 현상금은 줄마다 보여요. 부산물과 상자 돈은 따로 남은 기록이 없어 '그 밖의 돈' 한 줄이에요. 전멸에서 머리를 잃은 보스는 현상금 줄 없이 옛 도장만 남고, 떨어뜨린 돈은 '받은 돈' 아래 빨간 줄이에요."
   }
  ],
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/result-money commit 745681d5"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/result-money commit 745681d5"
 }

@@ -33,5 +33,5 @@
    "desc": "나란히 서고 자기 보스 도장 때 말해요. 말풍선은 두 줄까지만 보여요. 말풍선이 도장을 가리지 않게, 셋부터는 벽의 '완료' 수배지 간격을 조금 좁혔어요."
   }
  ],
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/request-clap commit 7cfe1ae2"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/request-clap commit 7cfe1ae2"
 }

@@ -42,5 +42,5 @@
  "ask": "등급과 보유 수를 이렇게 모두 같은 모양으로 쓸까요?",
  "rec": "넣기 — 어느 화면에서나 이름, 등급, 보유 수를 같은 차례로 읽음",
  "commit": "b0eaf474",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/grade-all commit b0eaf474"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/grade-all commit b0eaf474"
 }

@@ -33,5 +33,5 @@
  "branch": "claude/scarecrow-field 84cd8d8e",
  "ask": "허수아비 왕을 풍차 밀밭에 이렇게 둘까요?",
  "rec": "넣기 — 허수아비는 밀밭에 가장 잘 어울리고, 신성국이 열리기 전에도 만날 수 있음",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/scarecrow-field commit 84cd8d8e"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/scarecrow-field commit 84cd8d8e"
 }

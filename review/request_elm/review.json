@@ -50,5 +50,5 @@
  "branch": "claude/request-elm 4a033287",
  "ask": "엘름 대륙 보스들의 부탁 글을 이대로 넣을까요?",
  "rec": "넣기 — 보스마다 누가 왜 부탁하는지 달라 고르는 재미가 생김",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/request-elm commit 4a033287"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/request-elm commit 4a033287"
 }

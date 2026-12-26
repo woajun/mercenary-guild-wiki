@@ -39,5 +39,5 @@
    "desc": "처음 목표 고르기(map_target)와 출정 목록(sortie)은 잡은 보스를 같은 랭크 안에서 뒤로 보내요."
   }
  ],
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bounty-once commit 5a5bd547"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/bounty-once commit 5a5bd547"
 }

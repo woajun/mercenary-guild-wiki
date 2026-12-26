@@ -42,5 +42,5 @@
  "commit": "e48c81ab",
  "cause": "거대 뿔토끼가 한 대에 10씩 때려서, 체력 100쯤인 처음 용병은 다 잡아 놓고도 먼저 쓰러졌어요.",
  "fix": "거대 뿔토끼의 한 대를 10에서 6으로 줄이고, 첫 보스를 잡기 전에는 가는 길에 센 떠돌이가 안 끼어들게 했어요. 일곱 직업 모두 5판 중 5판을 이겼어요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/first-hunt commit e48c81ab"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.430 · refs/heads/claude/first-hunt commit e48c81ab"
 }
