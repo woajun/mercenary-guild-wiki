@@ -1,0 +1,31 @@
+{
+ "title": "이정표 지도의 노란 실선을 다른 지도와 같은 점선으로",
+ "status": "수정 중",
+ "branch": "claude/fix-map-tap (만드는 중)",
+ "ask": "이정표 지도의 길을 점선으로 맞출까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"방금지도에 노란 실선 뭐지?\" · 자리: 엘름 들판 · 풍차 들 · 밀브리지 옆길 (golem_ruin) · 길 2/8 t_v_bridge~golem_ruin_5 · 상태 fight · 수배 giant_spider · 용병: 해럴드(shield Lv6) 115/115 x191 idle 쿨 w_block 1.9s / 돌쇠(blade Lv8) 110/110 x167 idle / 에이린(bow Lv12) 112/112 x123 idle 쿨 w_arrowrain 3.3s,w_rapid 0.7s · 적 4/4: cave_bat 64/64 x412 walk / cave_bat 64/64 x440 walk / cave_bat 64/64 x445 walk / cave_bat 64/64 x476 walk · FPS 60 · 프레임 최대 145.6ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "103장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 23장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1440,
+ "rec": "넣기 — 실선은 길이 아닌 곳을 곧게 가로질러 헷갈림",
+ "date": "12/26"
+}

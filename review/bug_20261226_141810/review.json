@@ -1,0 +1,30 @@
+{
+ "title": "방금뭐에죽은거지?",
+ "status": "검수 완료",
+ "branch": "",
+ "ask": "",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "자리: 엘름 들판 · 거울 웅덩이 옆길 (v_royal) · 길 0/6 v_royal · 상태 travel · 수배 giant_boar · 용병: 해럴드(shield Lv6) 0/118 x276 dead 쿨 w_bash 1.4s,w_block 5.0s / 에이린(bow Lv12) 0/112 x148 dead 쿨 w_arrowrain 1.9s,w_lasso 1.9s,w_rapid 8.6s / 돌쇠(relic Lv1) 0/112 x125 dead 쿨 w_holylight 1.0s · 적 1/1: shadow_wolf 97/336 x143 idle · FPS 58 · 프레임 최대 138.5ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "검수 완료",
+   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1445,
+ "decision": "답함 — 떠돌이 강적 그림자 늑대에게 쓰러짐, 화면에 보이는 것은 #1442"
+}

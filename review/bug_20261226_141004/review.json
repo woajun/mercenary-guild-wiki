@@ -1,0 +1,31 @@
+{
+ "title": "마을까지 돌아가지 않고 더 짧은 길로",
+ "status": "수정 중",
+ "branch": "claude/fix-town-route (만드는 중)",
+ "ask": "아르덴까지 짧은 길로 갈까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"아르덴갈때 오른쪽 아랫길이 낫지않아?\" · 자리: 엘름 들판 · 풍차 들 · 밀브리지 옆길 (golem_ruin) · 길 2/4 t_golem_ruin~bat_lord_1 · 상태 won · 수배 sleeping_golem · 용병: 해럴드(shield Lv6) 48/115 x316 idle 쿨 w_block 4.9s / 돌쇠(blade Lv8) 77/110 x298 idle 쿨 w_stab 0.2s / 에이린(bow Lv12) 112/112 x269 idle 쿨 w_arrowrain 5.1s,w_lasso 0.4s,w_rapid 1.5s · FPS 59 · 프레임 최대 137.3ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1438,
+ "rec": "넣기 — 밀브리지를 거쳐 빙 돌 까닭이 없음",
+ "date": "12/26"
+}

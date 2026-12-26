@@ -1,0 +1,31 @@
+{
+ "title": "0.3배 지도를 눌러도 확대되지 않게",
+ "status": "수정 중",
+ "branch": "claude/fix-map-tap (만드는 중)",
+ "ask": "0.3배에서 눌러도 배율을 그대로 둘까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"0.3배를하고싶은데 자꾸 확대돼\" · 자리: 누런 풀벌 · 돛대 만 · 바위 길목 옆길 (v_port) · 상태 home · 마을 · 용병: 해럴드(shield Lv5) 115/115 x211 idle / 돌쇠(blade Lv7) 110/110 x177 idle / 에이린(bow Lv11) 112/112 x143 idle · FPS 60 · 프레임 최대 147.5ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "111장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 37장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1436,
+ "rec": "그대로 — 확대는 [＋]와 두 손가락으로만",
+ "date": "12/26"
+}

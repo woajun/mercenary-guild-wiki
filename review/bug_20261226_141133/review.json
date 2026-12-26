@@ -1,0 +1,31 @@
+{
+ "title": "몸 Lv이 왜 올랐는지 오름 판에 한 줄",
+ "status": "수정 중",
+ "branch": "claude/fail-who (만드는 중)",
+ "ask": "몸 Lv 오름 판에 까닭 한 줄을 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"방금몸레벨업 왜한거지?\" · 자리: 엘름 들판 · 풍차 들 · 밀브리지 옆길 (golem_ruin) · 길 3/8 t_v_bridge~golem_ruin_2 · 상태 fight · 수배 giant_spider · 용병: 해럴드(shield Lv6) 115/115 x211 walk / 돌쇠(blade Lv8) 112/112 x187 walk / 에이린(bow Lv12) 112/112 x171 walk 쿨 w_arrowrain 10.5s,w_lasso 5.4s · 적 1/1: cave_bat 2/64 x301 walk · FPS 59 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 23.2초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "106장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 26장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1443,
+ "rec": "넣기 — 맞고 버텨서 올랐다는 걸 바로 알 수 있음",
+ "date": "12/26"
+}

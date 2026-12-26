@@ -1,0 +1,31 @@
+{
+ "title": "사냥 실패에 누구에게 쓰러졌는지, 누르면 도감으로",
+ "status": "수정 중",
+ "branch": "claude/fail-who (만드는 중)",
+ "ask": "누구에게 쓰러졌는지 이렇게 보일까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"사냥실패에서 뭐에죽었는지 나와서 도감에서 찾아보게할까?\" · 자리: 엘름 들판 · 거울 웅덩이 옆길 (v_royal) · 길 0/6 v_royal · 상태 travel · 수배 giant_boar · 용병: 해럴드(shield Lv6) 0/118 x276 dead 쿨 w_bash 1.4s,w_block 5.0s / 에이린(bow Lv12) 0/112 x148 dead 쿨 w_arrowrain 1.9s,w_lasso 1.9s,w_rapid 8.6s / 돌쇠(relic Lv1) 0/112 x125 dead 쿨 w_holylight 1.0s · 적 1/1: shadow_wolf 97/336 x143 idle · FPS 59 · 프레임 최대 138.5ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "77장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1442,
+ "rec": "넣기 — 왜 졌는지 알고 약점을 찾아 다시 도전할 수 있음",
+ "date": "12/26"
+}
