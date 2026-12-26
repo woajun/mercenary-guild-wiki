@@ -1,0 +1,35 @@
+{
+ "title": "옷장에서 지금 옷과 고른 옷의 차이가 한눈에 보임",
+ "status": "수정 중",
+ "branch": "claude/wardrobe-read",
+ "ask": "옷장을 이렇게 바꿀까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 슬라임 웅덩이 가는 길 (mirror_pool) · 길 1/3 p23_1 · 상태 won · 수배 doppel_slime · 용병: 로저(blade Lv4) 30/108 x285 idle 쿨 w_cleave 0.1s,w_stab 1.1s · FPS 60 · 프레임 최대 32.4ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고",
+  "옷"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1522,
+ "date": "12/26",
+ "rec": "넣기 — 같은 글이 두 번 나오지 않고, 무엇이 얼마나 좋아지는지 바로 보임",
+ "cause": "",
+ "fix": "",
+ "todo": "옷장 글과 칸을 읽기 쉽게 바꾸는 중 (신고 글: 가독성이 안좋아)"
+}
