@@ -57,5 +57,5 @@
  "commit": "06caeddf",
  "cause": "기억한 목표가 없으면 가장 싼 현상금을 저절로 골라 뒀어요.",
  "fix": "지난번에 고른 목표만 기억해요. 고른 적이 없거나 이미 잡은 보스면 비어 있어요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/map-no-goal commit 06caeddf"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.428 · refs/heads/claude/map-no-goal commit 06caeddf"
 }

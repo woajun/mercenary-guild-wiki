@@ -42,5 +42,5 @@
  "commit": "d4a95794",
  "cause": "첫 사냥터 슬라임의 공격이 원래 작은데, 혼자 싸우면 거기서 더 줄어 한 대에 1밖에 안 아팠어요.",
  "fix": "첫 사냥터 슬라임의 공격만 올렸어요. 이제 혼자 맞으면 꼬마 슬라임은 2, 보통 슬라임은 3이에요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/slime-atk commit d4a95794"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.428 · refs/heads/claude/slime-atk commit d4a95794"
 }

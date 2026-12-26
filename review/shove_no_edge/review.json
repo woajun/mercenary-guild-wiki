@@ -19,5 +19,5 @@
  ],
  "cause": "화면 끝에서 멈추는 규칙이 화면이 옮겨진 싸움에서는 자리를 잘못 셈해, 적이 왼쪽으로 순간이동했어요.",
  "fix": "그 규칙을 지웠어요. 밀리는 거리는 원래 있던 한도가 막아요. 방패전사도 밀 때마다 조금씩 앞으로 따라가요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/shove-no-edge commit cd2a0ce7"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.428 · refs/heads/claude/shove-no-edge commit cd2a0ce7"
 }
