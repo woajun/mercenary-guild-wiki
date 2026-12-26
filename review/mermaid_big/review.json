@@ -1,7 +1,7 @@
 {
  "title": "산호 왕국 길의 인어 공주가 1.5배로 커짐",
  "no": 1495,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "그림",
@@ -16,9 +16,10 @@
    "before": "before.png",
    "after": "after.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "• 공주가 처음의 1.5배예요. 늘린 그림이 아니라 이 크기로 새로 그려 점 크기가 고르게 보여요.\n• 헤엄칠 때 뻗은 팔은 턱에서 떼어 놨어요.\n• 도착한 왕국과 알현실의 공주는 그대로예요."
   }
  ],
- "commit": "2bffeb61"
+ "commit": "2bffeb61",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/mermaid-big commit 2bffeb61"
 }
