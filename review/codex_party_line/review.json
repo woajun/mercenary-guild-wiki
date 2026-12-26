@@ -1,15 +1,24 @@
 {
  "title": "도감의 체력과 공격력이 둘 다 몇 명 기준인지 한 줄로 보임",
  "no": 1532,
- "status": "수정 중",
+ "status": "검수 대기",
  "date": "12/26",
  "tags": [
   "도감",
   "화면"
  ],
- "branch": "claude/codex-party-line",
+ "branch": "claude/codex-party-line (35c76ed6)",
  "ask": "도감에 이렇게 적을까요?",
  "rec": "넣기 — 체력만 인원에 따라 달라진다고 착각하지 않게 됨",
- "items": [],
- "todo": "체력 옆 '(4명 기준)'을 빼고 둘 다 해당되는 한 줄로 바꾸는 중"
+ "items": [
+  {
+   "name": "고블린 상세",
+   "before": "goblin_before.png",
+   "after": "goblin_after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "체력 아래에 한 줄로 적었어요. 숫자는 지금 출전 인원이에요 (0명이면 4명).\n보스도 같아요. 인원에 따라 안 바뀌는 보스에는 이 줄이 없고, 피해를 주지 않는 몬스터는 체력만 적어요."
+  }
+ ],
+ "commit": "35c76ed6"
 }
