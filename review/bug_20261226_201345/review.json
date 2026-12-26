@@ -1,6 +1,6 @@
 {
  "title": "온기 아이콘이 걷는 중에도 싸우는 중에도 늘 같은 자리에 있음",
- "status": "검수 대기",
+ "status": "검수 완료",
  "branch": "claude/warm-icon-stay (037ac19a)",
  "ask": "고친 대로 넣을까요?",
  "items": [
@@ -11,7 +11,7 @@
    "before_label": "전",
    "after_label": "후",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "037ac19a",
    "desc": "왼쪽 위에 있던 온기 아이콘이 이제 전투 화면 아래쪽에 그대로 있어요."
   },
@@ -19,7 +19,7 @@
    "name": "포장도로에서 아이콘을 누름",
    "after": "paved.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "037ac19a",
    "desc": "설명이 카드를 가리지 않게 아이콘 위에 떠요."
   },
@@ -27,7 +27,7 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "자리: 엘름 들판 · 풍차 들 · 늑대 굴 옆길 (t_forked_path_1) · 길 7/10 r_forked_path_a1 · 상태 march · 수배 chief_0_3 · 용병: 로저(blade Lv5) 82/108 x189 idle · FPS 60 · 프레임 최대 114.4ms · 오류: ERROR Mouse is not supported by this display server.",
    "commit": "037ac19a"
   },
@@ -35,7 +35,7 @@
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)",
    "commit": "037ac19a"
   }
@@ -51,5 +51,6 @@
  "rec": "넣기",
  "commit": "037ac19a",
  "cause": "온기 아이콘이 [기습] 단추 옆에 붙어 있었는데, 싸울 때 [기습]이 사라지면 왼쪽 위로 옮겨 갔어요.",
- "fix": "[기습]이 보이든 안 보이든 늘 그 오른쪽 자리에 두었어요. 포장도로 아이콘도 같고, 눌러서 나오는 설명은 아이콘 위에 떠요."
+ "fix": "[기습]이 보이든 안 보이든 늘 그 오른쪽 자리에 두었어요. 포장도로 아이콘도 같고, 눌러서 나오는 설명은 아이콘 위에 떠요.",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/warm-icon-stay commit 037ac19a"
 }
