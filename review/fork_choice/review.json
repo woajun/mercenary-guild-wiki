@@ -1,7 +1,7 @@
 {
  "title": "갈림길이 한눈에 고르는 선택지로 보임",
  "no": 1502,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "지도",
@@ -13,7 +13,7 @@
  "items": [
   {
    "name": "갈래가 둘일 때 (모닥불 샛길)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "c06842e3",
    "before": "before.png",
    "before_label": "전",
@@ -24,12 +24,13 @@
   },
   {
    "name": "갈래가 셋일 때",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "c06842e3",
    "after": "three.png",
    "scale": 0.5,
    "desc": "한 줄에 셋. 넷이면 두 줄로 나뉘고, 던전 갈림도 같은 모양."
   }
  ],
- "commit": "c06842e3"
+ "commit": "c06842e3",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fork-choice commit c06842e3"
 }
