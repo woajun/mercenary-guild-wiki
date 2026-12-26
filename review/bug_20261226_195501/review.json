@@ -1,22 +1,37 @@
 {
  "title": "없앤 '스킬 Lv UP!' 알림이 더는 안 뜸 (검술 UP!만 뜸)",
- "status": "수정 중",
- "branch": "claude/no-skill-up",
+ "status": "검수 대기",
+ "branch": "claude/no-skill-up (aa31f593)",
  "ask": "고친 대로 넣을까요?",
  "items": [
+  {
+   "name": "이 알림이 이제 안 떠요",
+   "after": "levelup.png",
+   "scale": 2,
+   "status": "검수 대기",
+   "desc": "신고 영상의 장면이에요. 이제 바로 '검술 UP!'이 떠요."
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
-   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 2/6 t_forked_path_2 · 상태 fight · 수배 chief_0_3 · 용병: 로저(blade Lv5) 8/108 x189 motion:lunge 스킬 w_stab 쿨 w_cleave 2.2s,w_stab 3.2s · 적 2/2: forest_wolf 2/24 x207 idle / forest_wolf 2/24 x218 idle · FPS 60 · 프레임 최대 33.3ms · 오류: ERROR Mouse is not supported by this display server."
+   "status": "검수 대기",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 2/6 t_forked_path_2 · 상태 fight · 수배 chief_0_3 · 용병: 로저(blade Lv5) 8/108 x189 motion:lunge 스킬 w_stab 쿨 w_cleave 2.2s,w_stab 3.2s · 적 2/2: forest_wolf 2/24 x207 idle / forest_wolf 2/24 x218 idle · FPS 60 · 프레임 최대 33.3ms · 오류: ERROR Mouse is not supported by this display server.",
+   "fold": true
   },
   {
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
-   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+   "status": "검수 대기",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)",
+   "fold": true
+  },
+  {
+   "name": "확인한 기록",
+   "status": "검수 대기",
+   "fold": true,
+   "desc": "일곱 직업과 한손검·석궁·철퇴로 숙련 Lv 4→5, 9→10, 14→15, 19→20을 올려 봤어요. '스킬 Lv UP!'은 40번 → 0번이고, 숙련 알림은 전과 같이 한 번씩 떠요.\n공격력, 스킬 단계, 숙련 알림에 나오는 줄은 고치기 전과 모두 같아요.\n불꽃 활은 옛 방식으로 스킬이 크는 무기라 이 알림이 아직 떠요."
   }
  ],
  "tags": [
@@ -28,5 +43,6 @@
  "no": 1540,
  "rec": "넣기 — 스킬 레벨은 없앤 것이라 알림이 뜨면 헷갈림",
  "cause": "검술 Lv 5 · 10 · 15 · 20이 될 때 옛 스킬 레벨업 알림을 띄우는 부분이 안 지워지고 남아 있었음",
- "todo": "남은 알림을 지우는 중"
+ "commit": "aa31f593",
+ "fix": "무기 숙련을 따라 스킬이 크는 용병에게는 그 알림이 안 뜨게 함. '검술 UP!'과 입문·능숙·달인은 그대로"
 }
