@@ -7,7 +7,7 @@
   "현상금",
   "보스"
  ],
- "branch": "claude/bounty-once 0ba1343b",
+ "branch": "claude/bounty-once b1dffda2",
  "ask": "다시 잡을 때 현상금을 이렇게 없앨까요?",
  "rec": "넣기 — 수배지에 '완료'가 찍힌 보스라 자연스럽고, 새 보스를 찾아 나서게 됨",
  "items": [
