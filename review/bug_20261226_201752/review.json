@@ -1,0 +1,32 @@
+{
+ "title": "마을 앞에서 [바로 출발]을 누르면 지도 없이 그대로 걸어 들어감",
+ "status": "수정 중",
+ "branch": "claude/gate-walk-in",
+ "ask": "고친 대로 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 4/6 t_v_human~forked_path_3 · 상태 home · 마을 · 용병: 로저(blade Lv5) 108/108 x211 attack 스킬 w_cleave 쿨 w_cleave 0.4s · FPS 60 · 프레임 최대 147.2ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "113장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 36장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고",
+  "지도"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1562,
+ "rec": "넣기",
+ "todo": "성문 바로 앞인데 지도가 뜨고 얼굴이 직선으로 이동함"
+}

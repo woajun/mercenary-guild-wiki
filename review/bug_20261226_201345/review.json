@@ -1,0 +1,32 @@
+{
+ "title": "온기 아이콘이 걷는 중에도 싸우는 중에도 늘 같은 자리에 있음",
+ "status": "수정 중",
+ "branch": "claude/warm-icon-stay",
+ "ask": "고친 대로 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 늑대 굴 옆길 (t_forked_path_1) · 길 7/10 r_forked_path_a1 · 상태 march · 수배 chief_0_3 · 용병: 로저(blade Lv5) 82/108 x189 idle · FPS 60 · 프레임 최대 114.4ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고",
+  "UI"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1561,
+ "rec": "넣기",
+ "todo": "[기습] 단추가 사라지면 온기 아이콘이 왼쪽 위로 튐"
+}
