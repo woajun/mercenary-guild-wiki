@@ -1,25 +1,32 @@
 {
  "title": "도감 맨 위 제목 줄에 '4명 기준'이 한 번만 보임",
  "no": 1532,
- "status": "수정 중",
+ "status": "검수 대기",
  "date": "12/26",
  "tags": [
   "도감",
   "화면"
  ],
- "branch": "claude/codex-party-line (35c76ed6)",
+ "branch": "claude/codex-party-line (72ca8ca5)",
  "ask": "도감에 이렇게 적을까요?",
  "rec": "넣기 — 고블린만의 말이 아니라 도감 전체에 해당하는 말로 읽히고, 몬스터 칸은 '체력 43'만 남아 짧아짐",
  "items": [
+  {
+   "name": "숲 트롤 상세",
+   "before": "troll_before.png",
+   "after": "troll_after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "'전'은 지금 폰의 모습이에요. '4명 기준'은 맨 위 오른쪽에 하나만 있고, 아래로 내려도 그 자리에 있어요. 숫자는 지금 출전 인원이에요."
+  },
   {
    "name": "고블린 상세",
    "before": "goblin_before.png",
    "after": "goblin_after.png",
    "scale": 0.5,
-   "status": "수정 중",
-   "desc": "체력 아래에 한 줄로 적었어요. 숫자는 지금 출전 인원이에요 (0명이면 4명).\n보스도 같아요. 인원에 따라 안 바뀌는 보스에는 이 줄이 없고, 피해를 주지 않는 몬스터는 체력만 적어요."
+   "status": "검수 대기",
+   "desc": "'전'은 이미 적용하기로 한 #1528의 모습이에요. 지금 폰에서는 고블린의 체력이 안 나와요."
   }
  ],
- "commit": "35c76ed6",
- "todo": "체력 아래 긴 줄을 빼고 맨 위 제목 줄 오른쪽으로 옮기는 중"
+ "commit": "72ca8ca5"
 }
