@@ -1,7 +1,7 @@
 {
  "title": "도감 맨 위 제목 줄에 '4명 기준'이 한 번만 보임",
  "no": 1532,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "도감",
@@ -16,7 +16,7 @@
    "before": "troll_before.png",
    "after": "troll_after.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "'전'은 지금 폰의 모습이에요. '4명 기준'은 맨 위 오른쪽에 하나만 있고, 아래로 내려도 그 자리에 있어요. 숫자는 지금 출전 인원이에요."
   },
   {
@@ -24,9 +24,10 @@
    "before": "goblin_before.png",
    "after": "goblin_after.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "'전'은 이미 적용하기로 한 #1528의 모습이에요. 지금 폰에서는 고블린의 체력이 안 나와요."
   }
  ],
- "commit": "72ca8ca5"
+ "commit": "72ca8ca5",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/codex-party-line commit 72ca8ca5"
 }
