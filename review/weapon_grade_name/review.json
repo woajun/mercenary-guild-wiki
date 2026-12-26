@@ -1,15 +1,46 @@
 {
  "title": "용병 정보의 무기 이름 앞에 등급 (노말 대형검)",
  "no": 1466,
- "status": "수정 중",
+ "status": "검수 대기",
  "date": "12/26",
  "tags": [
   "용병",
   "무기",
   "화면"
  ],
- "branch": "claude/weapon-grade-name (만드는 중)",
+ "branch": "claude/weapon-grade-name",
  "ask": "무기 이름 앞에 등급을 이렇게 쓸까요?",
  "rec": "넣기 — 복장은 이미 '노말 ○○'로 쓰고 있어 무기도 똑같아짐",
- "items": []
+ "items": [
+  {
+   "name": "무엇이 바뀌나",
+   "status": "검수 대기",
+   "desc": "용병 정보 무기 상자의 이름 앞에 등급이 붙어요. 아래 복장 칸과 같은 모양이고 글자는 등급 색 그대로예요. 노말에도 붙어요.\n· '대형검' → '노말 대형검', '기사단 대검' → '언커먼 기사단 대검'\n· 가장 긴 이름 '유니크 전쟁군주의 쌍도끼'도 한 줄에 들어가고, [바꾸기]·[작전] 자리는 그대로예요.\n· 다른 화면은 바뀌지 않아요. 표에 없는 불꽃 활은 이름만 그대로 써요."
+  },
+  {
+   "name": "노말 대형검",
+   "before": "box0_before.png",
+   "after": "box0_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "'대형검' → '노말 대형검'"
+  },
+  {
+   "name": "언커먼 기사단 대검",
+   "before": "box1_before.png",
+   "after": "box1_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "'기사단 대검' → '언커먼 기사단 대검' (초록)"
+  },
+  {
+   "name": "가장 긴 이름 — 유니크 전쟁군주의 쌍도끼",
+   "before": "box2_before.png",
+   "after": "box2_after.png",
+   "scale": 1,
+   "status": "검수 대기",
+   "desc": "한 줄에 들어가고, [바꾸기]를 밀지 않아요"
+  }
+ ],
+ "commit": "e7d138c1"
 }
