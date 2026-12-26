@@ -1,0 +1,12950 @@
+{
+ "camera": {
+  "front_x": 170.0,
+  "ground_y": 250.0,
+  "scroll": 2675.06428800047,
+  "shake_left": 0.0,
+  "view_offset": [
+   0.0,
+   0.0
+  ],
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "world_pos": [
+   0.0,
+   0.0
+  ]
+ },
+ "darkness": {
+  "active": false,
+  "burning": false,
+  "cave": "",
+  "level": 1,
+  "ratio": 1.8,
+  "sight": 99.0,
+  "test_lv": 0,
+  "wide": 4.0
+ },
+ "dev_toggles": {
+  "bug_button": true,
+  "bug_record": true,
+  "can_save": true,
+  "dark_test_lv": 0,
+  "debug_speed": 1.0,
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace_walk": false,
+  "dev_region_lines": false,
+  "speed_index": 0,
+  "test_auto": false,
+  "test_mode": false
+ },
+ "enemies": [],
+ "files": {
+  "clip": "clip/",
+  "clip_frames": 112,
+  "clip_ms": [
+   1114165,
+   1114726,
+   1115225,
+   1115726,
+   1116226,
+   1116726,
+   1117242,
+   1117760,
+   1118242,
+   1118741,
+   1119241,
+   1119741,
+   1120242,
+   1120742,
+   1121242,
+   1121742,
+   1122242,
+   1122742,
+   1123242,
+   1123734,
+   1124233,
+   1124734,
+   1125234,
+   1125734,
+   1126234,
+   1126734,
+   1127234,
+   1127734,
+   1128242,
+   1128743,
+   1129242,
+   1129493,
+   1129609,
+   1129743,
+   1129859,
+   1129992,
+   1130109,
+   1130242,
+   1130359,
+   1130493,
+   1130609,
+   1130742,
+   1130859,
+   1130992,
+   1131118,
+   1131234,
+   1131351,
+   1131484,
+   1131601,
+   1131734,
+   1131851,
+   1131984,
+   1132101,
+   1132234,
+   1132359,
+   1132493,
+   1132609,
+   1132743,
+   1132860,
+   1132993,
+   1133109,
+   1133243,
+   1133359,
+   1133493,
+   1133618,
+   1133735,
+   1133851,
+   1133984,
+   1134101,
+   1134234,
+   1134351,
+   1134484,
+   1134601,
+   1134734,
+   1134870,
+   1134993,
+   1135110,
+   1135243,
+   1135365,
+   1135493,
+   1135609,
+   1135743,
+   1135860,
+   1135993,
+   1136110,
+   1136243,
+   1136360,
+   1136493,
+   1136628,
+   1136738,
+   1136851,
+   1136985,
+   1137101,
+   1137235,
+   1137351,
+   1137485,
+   1137601,
+   1137735,
+   1137852,
+   1137985,
+   1138102,
+   1138235,
+   1138351,
+   1138485,
+   1138602,
+   1138735,
+   1138851,
+   1138985,
+   1139102,
+   1139235,
+   1139352,
+   1139485
+  ],
+  "note": "",
+  "shot": "shot.png",
+  "trail": "trail.json"
+ },
+ "hunt_checkpoint": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "edge": true
+   }
+  },
+  "boss_log": {},
+  "boss_lost": {},
+  "bounty_done": {},
+  "closet": [],
+  "codex": {
+   "done": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "kills": {
+    "goblin": 4,
+    "horn_rabbit": 4,
+    "mini_slime": 9,
+    "slime": 2
+   },
+   "loot": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "slime": true
+   },
+   "met_at": {
+    "goblin": [
+     0,
+     3
+    ],
+    "horn_rabbit": [
+     0,
+     3
+    ],
+    "mini_slime": [
+     0,
+     3
+    ],
+    "slime": [
+     0,
+     3
+    ]
+   },
+   "races": {
+    "human": true
+   },
+   "seen": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "weapons": {
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {},
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "rank": 0
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "decree": {
+   "paid": [],
+   "took": []
+  },
+  "departed": [],
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": false,
+  "dev_region_lines": false,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_fresh": {},
+  "gold": 120,
+  "guild_told": 2,
+  "hunt": {
+   "at": "t_even_wood_1",
+   "bounty": "chief_0_0",
+   "down": [],
+   "goal": "even_wood",
+   "goods": {},
+   "held": 0,
+   "hp": {
+    "1": 104.0
+   },
+   "items": [],
+   "loose": 0,
+   "picked": true,
+   "prev": "t_even_wood_2",
+   "route": [
+    "t_even_wood_1",
+    "even_wood"
+   ],
+   "run": {
+    "bounty_first": false,
+    "bounty_gold": 0,
+    "clear_gold": 0,
+    "kill_gold": 0,
+    "kills": {
+     "horn_rabbit": 2,
+     "mini_slime": 5
+    },
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 0,
+      "uid": 1,
+      "xp": 0.0
+     }
+    ]
+   },
+   "tokens": [],
+   "trip": {
+    "bosses": [],
+    "gold": 0,
+    "lv0": {
+     "1": 2
+    },
+    "rank_rewards": [],
+    "team": [
+     {
+      "rank": 0,
+      "uid": 1,
+      "xp": 0.0
+     }
+    ],
+    "tough0": {
+     "1": 2
+    },
+    "xp": {
+     "1": 42.0
+    }
+   },
+   "walked": [
+    "v_human",
+    "t_even_wood_2",
+    "t_even_wood_1"
+   ]
+  },
+  "intel": {
+   "chief_0_0": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 10
+    },
+    "skills": {},
+    "tip": false
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "kraken_calm": 0,
+  "land_told": [],
+  "look_tickets": -1,
+  "map_tip": 1,
+  "market": [
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "헨리",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blunt": 1
+     },
+     "e_mast_base": {
+      "blunt": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "blunt": 0.0
+     },
+     "eye_color": "5a3418",
+     "eye_style": "dot",
+     "hair_color": "2b1d0e",
+     "hair_style": "bob",
+     "hat_on": true,
+     "job_lv": {
+      "blunt": 1
+     },
+     "job_xp": {
+      "blunt": 0.0
+     },
+     "loadout": [],
+     "look_desc": "검은 단발 · 갈색 눈",
+     "origin_job": "blunt",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blunt": {
+       "w_swing": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "f1c27d",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "rune_hammer",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": true,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "윌프레드",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 1,
+      "dagger": 1
+     },
+     "e_mast_base": {
+      "blade": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 0.0,
+      "dagger": 0.0
+     },
+     "eye_color": "1a1a1a",
+     "eye_style": "tall",
+     "hair_color": "6a4e23",
+     "hair_style": "long_wavy",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 1
+     },
+     "job_xp": {
+      "blade": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 웨이브 장발 (앞머리) · 검은 눈",
+     "origin_job": "blade",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_stab": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "c68642",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "town": "human"
+   }
+  ],
+  "market_at": "v_human",
+  "mercs": [
+   {
+    "accessory": "",
+    "bangs": false,
+    "body_type": "default",
+    "boss_kills": [],
+    "carry_item": "",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "로저",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 14.0,
+     "ambush": 4.0,
+     "big_hit": 1.0,
+     "cover": 15.0,
+     "f:kill": 6.0,
+     "f:pkill": 6.0,
+     "f:use:w_stab": 6.0,
+     "first_touch": 4.0,
+     "hit_fast": 18.0,
+     "hit_hard": 2.0,
+     "kill": 15.0,
+     "kill_one": 14.0,
+     "pkill": 19.0,
+     "surround": 2.0,
+     "surround_fight": 1.0,
+     "trade": 7.0,
+     "use:w_stab": 21.0
+    },
+    "e_mast": {
+     "blade": 2,
+     "dagger": 2
+    },
+    "e_mast_base": {},
+    "e_use": {},
+    "e_xp": {
+     "blade": 326.0128,
+     "dagger": 326.0128
+    },
+    "eye_color": "2a6ad0",
+    "eye_style": "low",
+    "hair_color": "2b1d0e",
+    "hair_style": "knight_cut",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 2
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "loadout": [],
+    "look_desc": "검은 기사 상고머리 · 파란 눈",
+    "origin_job": "blade",
+    "outfit": "blade:0",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_stab": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c68642",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 2,
+    "tough_xp": 143.177,
+    "uid": 1,
+    "wanted_x": [],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "v_human",
+  "net_seen": [
+   "v_human",
+   "t_even_wood_2",
+   "t_even_wood_1"
+  ],
+  "open_all": false,
+  "opened_chests": [],
+  "party_slots": 2,
+  "peek": "new_strong",
+  "play_sec": 918,
+  "promo_seen": [],
+  "rank_rewards_got": [],
+  "roster_cap": 5,
+  "ruin": {
+   "back": [],
+   "seen": []
+  },
+  "scrolls": {},
+  "sea_routes": [],
+  "skill_names": false,
+  "sky_at": "",
+  "sortie_shown": {},
+  "sound": true,
+  "speed_index": 0,
+  "step_rd": {},
+  "step_st": {
+   "v_human": 2
+  },
+  "storage": [],
+  "test_mode": false,
+  "torch_tip": false,
+  "town_back": [],
+  "vibrate": true,
+  "visited": [],
+  "warm": {},
+  "warm_kind": {}
+ },
+ "location": {
+  "current_bounty": "",
+  "kind": "village",
+  "land": "엘름 들판",
+  "land_index": 0,
+  "map_cam": [
+   662.0,
+   254.0
+  ],
+  "map_zoom": 1.83890991210938,
+  "name": "엘더숲 옆길",
+  "near_boss_point": "even_wood",
+  "net_at": "v_human",
+  "net_goal": "even_wood",
+  "net_prev": "",
+  "route_base": 0,
+  "route_cur": 2,
+  "route_list": [
+   "v_human",
+   "t_even_wood_2",
+   "t_even_wood_1",
+   "even_wood"
+  ],
+  "route_point": "t_even_wood_1",
+  "route_progress": "2/4",
+  "route_stop_i": -1,
+  "scroll": 2675.06428800047,
+  "sub_index": 3,
+  "sub_name": "풍차 들"
+ },
+ "log": {
+  "errors": [
+   {
+    "at": "servers/display/display_server.cpp:536 mouse_get_position()",
+    "kind": "ERROR",
+    "msg": "Mouse is not supported by this display server.",
+    "t": 8561,
+    "trace": ""
+   }
+  ],
+  "lines": [
+   "8.56 ERROR: Mouse is not supported by this display server. (servers/display/display_server.cpp:536)",
+   "9.30 저장된 진행을 불러왔습니다.",
+   "9.39 우리 용병단 D랭크! 짐 20칸 · 본거지: 여관 방",
+   "9.40 [company] E → D · 짐 20칸 · 본거지: 여관 방",
+   "11.02 [tab] 머무는 곳 v_royal → 아이콘 village_royal · 마을",
+   "13.05 [company] 배지 판 · 다음 C랭크까지 · D 이상 보스 3 / 5종",
+   "17.31 [company] 배지 판 · 다음 C랭크까지 · D 이상 보스 3 / 5종",
+   "37.77 버그 신고 저장: /var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents/bug_reports/20261226_153335",
+   "43.10 [town_hub] 왕성",
+   "44.85 [town_hub] 용병단",
+   "46.17 [sortie] 지도 v_royal · 갈 수 있는 곳 18 · 배율 1.89",
+   "58.73 [town] 카드 v_bridge · 고르기 [\"wagon\", \"walk\"] · 처음 wagon",
+   "58.74 [trail] v_royal → v_bridge · 길 138 · 무리 자리 0 · 샛길 0 · 1.2초",
+   "61.47 [where] 말풍선 golem_ruin (sleeping_golem) · 공략 완료",
+   "61.50 [step] 고름 golem_ruin · 바위 골렘",
+   "61.53 [trail] v_royal → golem_ruin · 길 406 · 무리 자리 11 · 샛길 0 · 1.6초",
+   "64.72 [where] 말풍선 giant_boar (giant_boar) · ???",
+   "64.72 [step] 고름 giant_boar · ?  ·  동쪽  ·  위험한 기운",
+   "64.72 [trail] v_royal → giant_boar · 길 88 · 무리 자리 3 · 샛길 0 · 0.7초",
+   "68.31 [where] 말풍선 bee_queen (bee_queen) · 공략 완료",
+   "68.33 [step] 고름 bee_queen · 꿀벌 여왕",
+   "68.33 [trail] v_royal → bee_queen · 길 227 · 무리 자리 6 · 샛길 0 · 1.6초",
+   "71.06 [where] 말풍선 giant_boar (giant_boar) · ???",
+   "71.06 [step] 고름 giant_boar · ?  ·  동쪽  ·  위험한 기운",
+   "71.06 [trail] v_royal → giant_boar · 길 88 · 무리 자리 3 · 샛길 0 · 0.7초",
+   "73.82 [where] 말풍선 golem_ruin (sleeping_golem) · 공략 완료",
+   "73.82 [step] 고름 golem_ruin · 바위 골렘",
+   "73.82 [trail] v_royal → golem_ruin · 길 406 · 무리 자리 11 · 샛길 0 · 1.6초",
+   "76.58 [town] 카드 v_bridge · 고르기 [\"wagon\", \"walk\"] · 처음 wagon",
+   "76.58 [trail] v_royal → v_bridge · 길 138 · 무리 자리 0 · 샛길 0 · 1.2초",
+   "84.66 [town] 카드 v_human · 고르기 [\"wagon\", \"walk\"] · 처음 wagon",
+   "84.67 [trail] v_royal → v_human · 길 274 · 무리 자리 0 · 샛길 0 · 1.6초",
+   "90.22 칸 2에 저장했습니다",
+   "113.52 [outfit] 로저 처음 옷 blade:0 견습 튜닉",
+   "113.52 [outfit] 세라엘 처음 옷 blunt:0 거친 털옷",
+   "113.52 [outfit] 크룬 처음 옷 staff:0 낡은 로브",
+   "113.55 용병단 숙소입니다. 정비를 마치면 아래 [지도] 탭",
+   "113.58 [tab] 머무는 곳 v_human → 아이콘 village · 마을",
+   "135.40 고블린 발견!",
+   "135.63 고블린 공략 완료! +20 G",
+   "144.99 누구와 첫 계약을 맺을까?",
+   "198.92 [bag] [가방] 판 · 소모품 0종 · 아이템 0칸",
+   "200.78 [codex] 사냥 중 도감 엶",
+   "203.50 [codex] 사냥 중 도감 엶",
+   "205.08 뿔토끼 발견!",
+   "211.28 뿔토끼 공략 완료! +20 G",
+   "220.78 [bag] [가방] 판 · 소모품 0종 · 아이템 0칸",
+   "231.39 슬라임 발견!",
+   "238.48 슬라임 공략 완료! +20 G",
+   "238.50 꼬마 슬라임 발견!",
+   "241.34 [growthe] 로저 검술 Lv 2 (경험치 105)",
+   "241.34 로저: 검술 Lv2",
+   "241.35 꼬마 슬라임 공략 완료! +20 G",
+   "485.18 로저: 몸 Lv 2 · 체력 +2",
+   "508.43 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "509.31 출전 칸이 열렸어요 (2칸)",
+   "640.11 [recruit_lock] 출전 칸 2 풀림 시작",
+   "640.88 [recruit_lock] 출전 칸 풀림",
+   "747.26 [guild] 지도 첫 줄: 길드가 알려 준 근처 현상금 — 골라서 출발하세요 · 알려 준 보스 [\"elder_wood\", \"even_wood\", \"forked_path\", \"goblin_bush\", \"slime_pool\"]",
+   "747.52 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.97",
+   "749.98 [town_hub] 용병단: 지금 화면",
+   "750.48 [town_hub] 영입",
+   "751.14 [town_hub] 용병단",
+   "752.16 [town_hub] 영입",
+   "753.06 [town_hub] 용병단",
+   "753.66 [town_hub] 영입",
+   "754.16 [town_hub] 용병단",
+   "755.48 [town_hub] 영입",
+   "755.95 [town_hub] 승급 심사",
+   "756.44 [town_hub] 여관",
+   "757.22 [town_hub] 영입",
+   "757.67 [town_hub] 가게",
+   "757.69 [shop] 가게 v_human · [\"hp_potion\", \"hp_potion:2\", \"cure_potion\", \"torch\", \"fire\", \"fire:2\", \"shield\", \"shield:2\", \"golem\", \"golem:2\"]",
+   "760.19 [town_hub] 여관",
+   "760.65 [town_hub] 영입",
+   "767.75 [town_hub] 승급 심사",
+   "768.40 [town_hub] 영입",
+   "769.55 [town_hub] 승급 심사",
+   "770.05 [town_hub] 여관",
+   "770.42 [town_hub] 영입",
+   "770.88 [town_hub] 승급 심사",
+   "771.42 [town_hub] 여관",
+   "771.94 [town_hub] 가게",
+   "771.95 [shop] 가게 v_human · [\"hp_potion\", \"hp_potion:2\", \"cure_potion\", \"torch\", \"fire\", \"fire:2\", \"shield\", \"shield:2\", \"golem\", \"golem:2\"]",
+   "772.37 [town_hub] 용병단",
+   "813.56 [bag] [가방] 판 · 소모품 0종 · 아이템 0칸",
+   "816.57 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.97",
+   "817.90 [where] 말풍선 goblin_bush (chief_0_2) · 만남",
+   "817.91 [step] 고름 goblin_bush · ?  ·  북서쪽  ·  조용한 기운",
+   "817.91 [trail] v_human → goblin_bush · 길 60 · 무리 자리 2 · 샛길 0 · 0.5초",
+   "822.77 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "825.89 [where] 말풍선 even_wood (chief_0_0) · 만남",
+   "825.89 [step] 고름 even_wood · ?  ·  남서쪽  ·  조용한 기운",
+   "825.89 [trail] v_human → even_wood · 길 35 · 무리 자리 1 · 샛길 0 · 0.5초",
+   "836.86 버그 신고 저장: /var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents/bug_reports/20261226_154654",
+   "946.72 [sortie] 출정 even_wood · 출발지 v_human · 지금 v_human",
+   "946.72 [sortie] 떠남 v_human → even_wood · 길 5 · 손그림 true",
+   "946.78 [net] 길 엘름포드 → 엘름포드 밭 · 엘름포드 → 엘름포드 밭",
+   "946.97 [net] 그물 길 자리 [428, 588, 666, 865] (출발 장면 122)",
+   "946.98 [net] 돌길 구간 [[-inf, 920.499996537167]] · 길이 865",
+   "946.98 [net] 갈래 1곳 · [\"갈림길(숲 너머 모닥불,엘름포드 밭)\"]",
+   "946.98 [hunt] 체크포인트 출발 · 엘름포드 (0번) · 남은 길 4점 · 주머니 0G",
+   "946.98 현상금 사냥 출발: 거대 뿔토끼",
+   "1006.71 버그 신고 저장: /var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents/bug_reports/20261226_154944",
+   "1037.72 버그 신고 저장: /var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents/bug_reports/20261226_155015",
+   "1043.96 [hunt] 체크포인트 무리 · 숲길 (2번) · 남은 길 2점 · 주머니 0G",
+   "1049.99 [net] 고름 엘름포드 밭 (깔아 둔 길 그대로)",
+   "1049.99 [hunt] 체크포인트 이정표 · 숲길 (2번) · 남은 길 2점 · 주머니 0G",
+   "1054.49 [hunt] 체크포인트 휴식 끝 · 숲길 (2번) · 남은 길 2점 · 주머니 0G",
+   "1054.94 현상금 대상 등장: 거대 뿔토끼!",
+   "1055.02 [tripmap] 카드 자리 간이 지도 켬",
+   "1064.57 [tripmap] 카드 자리 간이 지도 끔 → 카드",
+   "1091.49 로저 쓰러짐!",
+   "1091.51 [tripmap] 카드 자리 간이 지도 켬",
+   "1091.51 현상금 사냥 실패... 거대 뿔토끼에게 밀려 마을로 돌아갑니다.",
+   "1091.51 [rescue] 사냥 실패 · 쉼터 v_human",
+   "1114.15 버그 신고 저장: /var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents/bug_reports/20261226_155132",
+   "1115.39 [rescue] 구조대 종족 human (데려갈 곳 v_human) · 연막 1",
+   "1115.39 [rescue] 구조대 부름",
+   "1117.06 [trail] 구조대 엘름포드",
+   "1117.08 [map] 전투 지도 · 지금 t_even_wood_1 · 목표 even_wood",
+   "1118.35 숲속 야영지로 돌아왔습니다. 무기를 정비하세요.",
+   "1118.37 [tripmap] 카드 자리 간이 지도 끔 → 카드",
+   "1122.30 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1127.73 [town_hub] 용병단: 지금 화면",
+   "1128.30 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1131.14 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1132.43 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1133.64 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1134.95 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84",
+   "1136.71 [sortie] 지도 v_human · 갈 수 있는 곳 2 · 배율 1.84"
+  ]
+ },
+ "main_vars": {
+  "_ci": "Node2D:Main",
+  "_gray_cache": {
+   "-9223371041798091403": "<ImageTexture>",
+   "-9223371041848423058": "<ImageTexture>",
+   "-9223371041898754703": "<ImageTexture>"
+  },
+  "_sketch_mat": null,
+  "_stat_icons": {
+   "gold": "<ImageTexture>",
+   "hp": "<ImageTexture>"
+  },
+  "abyss_eye": "<RefCounted>",
+  "air_guard": "<RefCounted>",
+  "ambush": "<RefCounted>",
+  "ambush_ask": "<RefCounted>",
+  "ambush_cut": "<RefCounted>",
+  "ambush_found": "<RefCounted>",
+  "ambush_mark": "<RefCounted>",
+  "ambush_menu": "<RefCounted>",
+  "ambush_pick": {},
+  "aoe_gather": "<RefCounted>",
+  "arcane_doll": "<RefCounted>",
+  "at_home": true,
+  "atk_why": "<RefCounted>",
+  "auto_clear": "<RefCounted>",
+  "auto_depart": false,
+  "auto_go": "<RefCounted>",
+  "back_shot": "<RefCounted>",
+  "bag": "<RefCounted>",
+  "bag_pop": "<RefCounted>",
+  "bagrak": "<RefCounted>",
+  "band_h": 300.0,
+  "bat_lord": "<RefCounted>",
+  "battle_flow": "<RefCounted>",
+  "battle_paused": false,
+  "bee_queen": "<RefCounted>",
+  "blade_aura": "<RefCounted>",
+  "blast_arrow": "<RefCounted>",
+  "board": "<RefCounted>",
+  "boss_clues": {
+   "bands": "{Dictionary 1}"
+  },
+  "boss_codex": "<RefCounted>",
+  "boss_feat": "<RefCounted>",
+  "boss_kin": "<RefCounted>",
+  "boss_log": {},
+  "boss_lost": {},
+  "boss_revive": "<RefCounted>",
+  "boss_skills": "<RefCounted>",
+  "boss_stand": "<RefCounted>",
+  "bounty_done": {},
+  "breakdown": "<RefCounted>",
+  "bug_report": "<RefCounted>",
+  "caltrop_arrow": "<RefCounted>",
+  "camp_act": "<RefCounted>",
+  "camp_lute": "<RefCounted>",
+  "camp_meal": "<RefCounted>",
+  "can_save": true,
+  "card_style": "<StyleBoxFlat>",
+  "card_style_hot": "<StyleBoxFlat>",
+  "carry_home": "<RefCounted>",
+  "charge_backstep": "<RefCounted>",
+  "charge_through": "<RefCounted>",
+  "chest_peek": "<RefCounted>",
+  "clear_flow": "<RefCounted>",
+  "closet": [],
+  "codex": {
+   "done": "{Dictionary 4}",
+   "kills": "{Dictionary 4}",
+   "loot": "{Dictionary 3}",
+   "met_at": "{Dictionary 4}",
+   "races": "{Dictionary 1}",
+   "seen": "{Dictionary 4}",
+   "weapons": "{Dictionary 1}"
+  },
+  "codex_boss_rows": "<RefCounted>",
+  "codex_dump": "<RefCounted>",
+  "codex_fresh": {},
+  "codex_guide": "<RefCounted>",
+  "codex_intel": {},
+  "codex_lists": "<RefCounted>",
+  "codex_more": "<RefCounted>",
+  "codex_new": true,
+  "codex_regions": "<RefCounted>",
+  "codex_tab": "Button:@Button@2383",
+  "codex_where": "<RefCounted>",
+  "combat": "<RefCounted>",
+  "company": "<RefCounted>",
+  "company_badge": "<RefCounted>",
+  "company_rank": 0,
+  "cross_slash": "<RefCounted>",
+  "crystal_cave": "<RefCounted>",
+  "crystal_golem": "<RefCounted>",
+  "current_bounty": "",
+  "cut_seen": {},
+  "dagger_dive": "<RefCounted>",
+  "dagger_lv5": "<RefCounted>",
+  "dagger_rain": "<RefCounted>",
+  "dark_cave": "<RefCounted>",
+  "debug_speed": 1.0,
+  "deep_water": "<RefCounted>",
+  "delayed": [],
+  "demo": "",
+  "depart_scene": "<RefCounted>",
+  "deploy_log": "<RefCounted>",
+  "detail": "<RefCounted>",
+  "detail_body": "VBoxContainer:@VBoxContainer@2393",
+  "detail_new": "<RefCounted>",
+  "detail_pause": "Label:@Label@2389",
+  "detail_screen": "PanelContainer:@PanelContainer@2386",
+  "detail_unit": null,
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": "<RefCounted>",
+  "dev_peace_walk": false,
+  "dev_region_lines": false,
+  "dizzy": "<RefCounted>",
+  "dmg_stat": {},
+  "door_walk": "<RefCounted>",
+  "doppel": "<RefCounted>",
+  "doppel_skill": "<RefCounted>",
+  "dps_log": {
+   "@Node2D@1719:<Node2D#824516283136>": "{Dictionary 2}"
+  },
+  "dps_panel": null,
+  "dps_time": 21.933323,
+  "drag_merc": null,
+  "dragon_fly": "<RefCounted>",
+  "dungeon": "<RefCounted>",
+  "dungeon_deadend": "<RefCounted>",
+  "dungeon_fork": "<RefCounted>",
+  "dungeon_map": "<RefCounted>",
+  "dungeon_stairs": "<RefCounted>",
+  "e_reward": "<RefCounted>",
+  "empty_slot": "<RefCounted>",
+  "engaged": false,
+  "entrance_torch": "<RefCounted>",
+  "estuary_croc": "<RefCounted>",
+  "explore": "<RefCounted>",
+  "extra_skills": "<RefCounted>",
+  "fade_rect": "ColorRect:@ColorRect@2511",
+  "fallen_test": "<RefCounted>",
+  "fallen_town": "<RefCounted>",
+  "field_tick": "<RefCounted>",
+  "finale_left": 0.0,
+  "finale_slow": 0.0,
+  "finale_wait": null,
+  "fire_boar": "<RefCounted>",
+  "fire_element": "<RefCounted>",
+  "fire_light": "<RefCounted>",
+  "first_arrival": "<RefCounted>",
+  "first_contract": "<RefCounted>",
+  "first_dragon": "<RefCounted>",
+  "first_ride": "<RefCounted>",
+  "first_start": "<RefCounted>",
+  "foe_interrupt": "<RefCounted>",
+  "forest_witch": "<RefCounted>",
+  "fork_map_peek": "<RefCounted>",
+  "formation": "<RefCounted>",
+  "found_caves": [],
+  "frame_count": 58887,
+  "front_x": 170.0,
+  "frost_dragon": "<RefCounted>",
+  "frost_giant": "<RefCounted>",
+  "fx_layer": "Node2D:@Node2D@1718",
+  "game_ms": 635548.284818179,
+  "gear_fresh": {},
+  "gear_new": "<RefCounted>",
+  "giant_boar": "<RefCounted>",
+  "giant_mantis": "<RefCounted>",
+  "gold": 120,
+  "gold_label": "Label:@Label@1730",
+  "gold_mimic": "<RefCounted>",
+  "golem_boss": "<RefCounted>",
+  "golem_scroll": "<RefCounted>",
+  "groggy": "<RefCounted>",
+  "ground_y": 250.0,
+  "growth": "<RefCounted>",
+  "growth_e": "<RefCounted>",
+  "growth_e_learn": "<RefCounted>",
+  "guild_hall": "<RefCounted>",
+  "guild_known": "<RefCounted>",
+  "guild_told": 2,
+  "habit_counter": "<RefCounted>",
+  "hall_mood": "<RefCounted>",
+  "heavy_hit": "<RefCounted>",
+  "hidden_cave": "<RefCounted>",
+  "holy_brand": "<RefCounted>",
+  "holy_light": "<RefCounted>",
+  "home_btn": "Button:@Button@2385",
+  "home_ui": "Control:@Control@2370",
+  "hot_spring": "<RefCounted>",
+  "hud": "<RefCounted>",
+  "hunt_save": "<RefCounted>",
+  "icon_cache": {
+   "big_shield": "<ImageTexture>",
+   "bow": "<ImageTexture>",
+   "greatsword": "<ImageTexture>",
+   "mage_staff": "<ImageTexture>",
+   "mast:blade x1": "<ImageTexture>",
+   "mast:blade x2": "<ImageTexture>",
+   "mast:blunt x1": "<ImageTexture>",
+   "mast:bow x1": "<ImageTexture>",
+   "mast:relic x1": "<ImageTexture>",
+   "mast:shield x1": "<ImageTexture>",
+   "mast:staff x1": "<ImageTexture>",
+   "race:book": "<ImageTexture>",
+   "race:dwarf": "<ImageTexture>",
+   "race:elf": "<ImageTexture>",
+   "rk:big_shield#1 x1": "<ImageTexture>",
+   "rk:bow#1 x1": "<ImageTexture>",
+   "rk:greatsword#0 x1": "<ImageTexture>",
+   "rk:mage_staff#0 x1": "<ImageTexture>",
+   "rk:rune_hammer#0 x1": "<ImageTexture>",
+   "rune_hammer": "<ImageTexture>",
+   "skill:p_blade": "<ImageTexture>",
+   "skill:w_bash": "<ImageTexture>",
+   "skill:w_block": "<ImageTexture>",
+   "skill:w_bolt": "<ImageTexture>",
+   "skill:w_cleave": "<ImageTexture>",
+   "skill:w_shot": "<ImageTexture>",
+   "skill:w_smash": "<ImageTexture>",
+   "skill:w_stab": "<ImageTexture>",
+   "skill:w_swing": "<ImageTexture>",
+   "skill:w_weakshot": "<ImageTexture>"
+  },
+  "ildo": "<RefCounted>",
+  "inn": "<RefCounted>",
+  "intel": {
+   "chief_0_0": "{Dictionary 5}"
+  },
+  "intel_new_run": [],
+  "inventory": [],
+  "issen": "<RefCounted>",
+  "item_page": "<RefCounted>",
+  "jackal_boss": "<RefCounted>",
+  "job_arts": "<RefCounted>",
+  "journey": "<RefCounted>",
+  "king_decree": "<RefCounted>",
+  "knockdown": "<RefCounted>",
+  "kobold_kinds": "<RefCounted>",
+  "kraken_raid": "<RefCounted>",
+  "land_open": "<RefCounted>",
+  "land_told": [],
+  "lich_tomb": "<RefCounted>",
+  "lift": "<RefCounted>",
+  "light_blade": "<RefCounted>",
+  "light_orb": "<RefCounted>",
+  "look_ticket": "<RefCounted>",
+  "manticore": "<RefCounted>",
+  "map_crowd": "<RefCounted>",
+  "map_fog": "<RefCounted>",
+  "map_layer": "<RefCounted>",
+  "map_realm": "<RefCounted>",
+  "map_target": "<RefCounted>",
+  "map_test_go": "<RefCounted>",
+  "map_tip": 1,
+  "map_trials": "<RefCounted>",
+  "map_zoom_labels": "<RefCounted>",
+  "march_prep": "<RefCounted>",
+  "market_at": "v_human",
+  "market_offers": [
+   "{Dictionary 3}",
+   "{Dictionary 3}"
+  ],
+  "market_ui": "<RefCounted>",
+  "merc_viewer": "<RefCounted>",
+  "mercs": [
+   "unit:로저#1"
+  ],
+  "mimic": "<RefCounted>",
+  "modal_gate": "<RefCounted>",
+  "mon_range_cap": 100.0,
+  "monster_ai": "<RefCounted>",
+  "monsters": [],
+  "moon_deer": "<RefCounted>",
+  "moss_giant": "<RefCounted>",
+  "moving_maze": "<RefCounted>",
+  "name_go": "<RefCounted>",
+  "net_at": "v_human",
+  "net_goal": "even_wood",
+  "net_prev": "",
+  "net_seen": [
+   "v_human",
+   "t_even_wood_2",
+   "t_even_wood_1"
+  ],
+  "night_owl_king": "<RefCounted>",
+  "nimble_hands": "<RefCounted>",
+  "opened_chests": [],
+  "oracle": "<RefCounted>",
+  "orc_knight": "<RefCounted>",
+  "orc_overlord": "<RefCounted>",
+  "orc_shaman": "<RefCounted>",
+  "outfit_buy": "<RefCounted>",
+  "outfit_cards": "<RefCounted>",
+  "outfits": "<RefCounted>",
+  "parry_chain": "<RefCounted>",
+  "party_boxes": [
+   "{Dictionary 23}"
+  ],
+  "party_cards": "<RefCounted>",
+  "party_enter": "<RefCounted>",
+  "party_setup": "<RefCounted>",
+  "party_slots": 2,
+  "party_strip": "HBoxContainer:@HBoxContainer@2365",
+  "passive_reveal": "<RefCounted>",
+  "passive_ui": "<RefCounted>",
+  "passives": "<RefCounted>",
+  "pause_button": "Button:@Button@1746",
+  "paved_icon": "<RefCounted>",
+  "peek_mode": "new_strong",
+  "pending_test_mission": [],
+  "perch": "<RefCounted>",
+  "perch_state": {},
+  "pics": "<RefCounted>",
+  "place_banner": "<RefCounted>",
+  "place_icon": "<RefCounted>",
+  "plant_kin": "<RefCounted>",
+  "play_sec": 984.971576999986,
+  "pope_test": "<RefCounted>",
+  "portrait": true,
+  "pouch_loot": "<RefCounted>",
+  "pouch_view": "<RefCounted>",
+  "prey_mark": "<RefCounted>",
+  "priest_light": "<RefCounted>",
+  "projectiles": [],
+  "promo_pick": "<RefCounted>",
+  "promo_scene": "<RefCounted>",
+  "promo_seen": [],
+  "promo_trial": "<RefCounted>",
+  "rank_rewards_got": [],
+  "rank_stamp": "<RefCounted>",
+  "recruit_lock": "<RefCounted>",
+  "red_orc_vanguard": "<RefCounted>",
+  "region_lines": "<RefCounted>",
+  "rescue": "<RefCounted>",
+  "reserve_panel": null,
+  "reserve_pick_slot": -1,
+  "result": "<RefCounted>",
+  "result_body": "VBoxContainer:@VBoxContainer@2401",
+  "result_ok": "Button:@Button@2402",
+  "result_screen": "PanelContainer:@PanelContainer@2394",
+  "retire": "<RefCounted>",
+  "retreat_spill": "<RefCounted>",
+  "retreat_view": "<RefCounted>",
+  "return_report": "<RefCounted>",
+  "reveal": "<RefCounted>",
+  "revive": "<RefCounted>",
+  "reward_dim": null,
+  "reward_panel": null,
+  "reward_queue": [],
+  "rewards": "<RefCounted>",
+  "rider_fall": "<RefCounted>",
+  "rng": "<RandomNumberGenerator>",
+  "road_event": "<RefCounted>",
+  "road_merchant": "<RefCounted>",
+  "rock_eagle_boss": "<RefCounted>",
+  "roster_body": "VBoxContainer:@VBoxContainer@2508",
+  "roster_cap": 5,
+  "roster_screen": "PanelContainer:@PanelContainer@2496",
+  "route_chest": "<RefCounted>",
+  "route_fork": "<RefCounted>",
+  "route_mark": "<RefCounted>",
+  "route_scene": "<RefCounted>",
+  "route_walk": "<RefCounted>",
+  "route_waves": "<RefCounted>",
+  "ruin_test": "<RefCounted>",
+  "ruin_town": "<RefCounted>",
+  "run": {},
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "sand_scorpion": "<RefCounted>",
+  "sandbox": false,
+  "save_load": "<RefCounted>",
+  "save_slots": "<RefCounted>",
+  "save_timer": 4.2,
+  "scarecrow": "<RefCounted>",
+  "scenery": "<RefCounted>",
+  "scroll": 2675.06428800047,
+  "scroll_cast": "<RefCounted>",
+  "scroll_fx": "<RefCounted>",
+  "scroll_have": {},
+  "scroll_menu": "<RefCounted>",
+  "scroll_shop": "<RefCounted>",
+  "scrolls": "<RefCounted>",
+  "sea_routes": [],
+  "sea_turtle": "<RefCounted>",
+  "settings": "<RefCounted>",
+  "settings_body": "VBoxContainer:@VBoxContainer@2486",
+  "settings_button": "Button:@Button@2364",
+  "settings_screen": "PanelContainer:@PanelContainer@2477",
+  "settings_test_confirm": false,
+  "settle_pouch": "<RefCounted>",
+  "sfx": "Node:@Node@1707",
+  "shadow_wolf_king": "<RefCounted>",
+  "shake_left": 0.0,
+  "shake_px": 3.0,
+  "shelter_gate": "<RefCounted>",
+  "shield_charge": "<RefCounted>",
+  "shield_wall": "<RefCounted>",
+  "ship_ride": "<RefCounted>",
+  "shock": "<RefCounted>",
+  "shop_scene": "<RefCounted>",
+  "siren": "<RefCounted>",
+  "sit_rest": "<RefCounted>",
+  "skill_acquire": "<RefCounted>",
+  "skill_book": "<RefCounted>",
+  "skill_buttons": "<RefCounted>",
+  "skill_buy": "<RefCounted>",
+  "skill_element": "<RefCounted>",
+  "skill_hand": "<RefCounted>",
+  "skill_info": "<RefCounted>",
+  "skill_mode": "<RefCounted>",
+  "skill_page": "<RefCounted>",
+  "skill_pick": "<RefCounted>",
+  "skill_targets": "<RefCounted>",
+  "skill_try": "<RefCounted>",
+  "skill_use": "<RefCounted>",
+  "sky_at": "",
+  "sky_castle": "<RefCounted>",
+  "sky_folk": "<RefCounted>",
+  "slot_fx": "<RefCounted>",
+  "slot_pick": "<RefCounted>",
+  "smoke_cloud": "<RefCounted>",
+  "sortie": "<RefCounted>",
+  "sortie_card": "<RefCounted>",
+  "sortie_marks": "<RefCounted>",
+  "sortie_pick": "<RefCounted>",
+  "sortie_shown": {},
+  "sortie_tab": "Button:@Button@2380",
+  "sound_on": true,
+  "speed_button": "HBoxContainer:@HBoxContainer@1732",
+  "speed_index": 0,
+  "spirits": "<RefCounted>",
+  "spring_warm": "<RefCounted>",
+  "stag_beetle": "<RefCounted>",
+  "stance_dy": {},
+  "stance_x": {},
+  "state": "home",
+  "state_timer": 10.0,
+  "step_map": "<RefCounted>",
+  "step_rd": {},
+  "step_route": "<RefCounted>",
+  "step_st": {
+   "v_human": 2
+  },
+  "stepping_stones": "<RefCounted>",
+  "storage": [],
+  "storm_eel": "<RefCounted>",
+  "succubus": "<RefCounted>",
+  "tab_bar": "HBoxContainer:@HBoxContainer@2378",
+  "tactics": "<RefCounted>",
+  "target_rule": "<RefCounted>",
+  "tavern_recruit": "<RefCounted>",
+  "test_args": "<RefCounted>",
+  "test_auto": false,
+  "test_bar": "HBoxContainer:@HBoxContainer@1749",
+  "test_bounty": "",
+  "test_cells_force": false,
+  "test_cells_on": true,
+  "test_mode": false,
+  "test_pause": "<RefCounted>",
+  "test_runs": "<RefCounted>",
+  "test_setup": "<RefCounted>",
+  "test_summon_i": 0,
+  "test_table_open": {},
+  "test_time": 75.6816609999995,
+  "test_tools": "<RefCounted>",
+  "test_twin_solo": false,
+  "test_unit_god": true,
+  "throne_court": "<RefCounted>",
+  "throne_hall": "<RefCounted>",
+  "top_label": "Label:@Label@1726",
+  "torch_hand": "<RefCounted>",
+  "torch_tip": false,
+  "tornado": "<RefCounted>",
+  "touch_scroll": "<RefCounted>",
+  "tough": "<RefCounted>",
+  "town": "<RefCounted>",
+  "town_card": "<RefCounted>",
+  "town_hub": "<RefCounted>",
+  "trail_jump": "<RefCounted>",
+  "trail_pick": "<RefCounted>",
+  "trip": "<RefCounted>",
+  "trip_map": "<RefCounted>",
+  "try_arena": "<RefCounted>",
+  "try_foes": "<RefCounted>",
+  "try_monster": "<RefCounted>",
+  "ui_font": "<FontFile>",
+  "ui_kit": "<RefCounted>",
+  "ui_root": "Control:@Control@1723",
+  "venom_boss": "<RefCounted>",
+  "vibrate_on": true,
+  "view_pan": "<RefCounted>",
+  "viewer": false,
+  "viewer_play": false,
+  "vine_queen": "<RefCounted>",
+  "visited": [],
+  "wagon_ride": "<RefCounted>",
+  "walk_home": "<RefCounted>",
+  "wanted": "<RefCounted>",
+  "wanted_screen": "<RefCounted>",
+  "wanted_x": "<RefCounted>",
+  "wardrobe": "<RefCounted>",
+  "warm_kind": {},
+  "warm_left": {},
+  "weak_trait": "<RefCounted>",
+  "weapon_buy": "<RefCounted>",
+  "weapon_kit": "<RefCounted>",
+  "weapon_slot": "<RefCounted>",
+  "weapon_unique": "<RefCounted>",
+  "where_am_i": "<RefCounted>",
+  "won_time": 0.0,
+  "world": "Node2D:@Node2D@1706",
+  "world_map": "<RefCounted>",
+  "world_map_draw": "<RefCounted>",
+  "world_map_frame": "<RefCounted>",
+  "world_walk": "<RefCounted>",
+  "wreck_crab": "<RefCounted>",
+  "wreck_event": "<RefCounted>",
+  "wskills": "<RefCounted>"
+ },
+ "meta": {
+  "args": [],
+  "comment": "지도눌렀는데 목표가 선택되어있지않게 수정",
+  "content_scale": [
+   360.0,
+   640.0
+  ],
+  "debug_build": true,
+  "engine": "4.7.2-stable (official)",
+  "frame_count": 58887,
+  "game_ms": 635548.284818179,
+  "model": "iPhone14,2",
+  "os": "iOS",
+  "play_sec": 984.971576999986,
+  "portrait": true,
+  "safe_bottom": 31.3815165876777,
+  "safe_top": 43.3803317535545,
+  "time": "2026-12-26 15:52:08",
+  "unix": 1798267928.04859,
+  "uptime_s": 1149.816,
+  "user_dir": "/var/mobile/Containers/Data/Application/52789DA8-CBC4-4E31-9F0D-9875A25EC7DF/Documents",
+  "version": "0.1.425",
+  "window": [
+   1170.0,
+   2532.0
+  ]
+ },
+ "modules": {
+  "auto_clear": {
+   "_ask": null,
+   "_ask_goal": false,
+   "_ask_id": "",
+   "_ask_t": 0.0,
+   "_asked": {},
+   "_bar": null,
+   "_strip_mod": "#ffffffff",
+   "main": "Node2D:Main",
+   "skip": ""
+  },
+  "battle_flow": {
+   "main": "Node2D:Main"
+  },
+  "dark_cave": {
+   "_burn_ms": -1.0,
+   "_fade": 0.0,
+   "_fade_ms": 1139566.0,
+   "_flash_until": 0.0,
+   "_jumped": false,
+   "_veil": null,
+   "_was_on": false,
+   "main": "Node2D:Main",
+   "test_dusk": 0.0,
+   "test_lv": 0
+  },
+  "dev_peace": {
+   "_scroll": 2675.06428800047,
+   "main": "Node2D:Main",
+   "props": []
+  },
+  "dungeon": {
+   "_resuming": false,
+   "_test": false,
+   "_test_in": false,
+   "boss_done": false,
+   "cleared": [],
+   "floor_no": 0,
+   "gate": "",
+   "gate_prev": "",
+   "got": [],
+   "here": "",
+   "id": "",
+   "main": "Node2D:Main",
+   "path": [],
+   "seen": [],
+   "target": "",
+   "walked": []
+  },
+  "field_tick": {
+   "main": "Node2D:Main"
+  },
+  "hunt_save": {
+   "_pending": {},
+   "_res": {},
+   "cp": {
+    "ambush": "{Dictionary 0}",
+    "auto_depart": false,
+    "boss_clues": "{Dictionary 1}",
+    "boss_log": "{Dictionary 0}",
+    "boss_lost": "{Dictionary 0}",
+    "bounty_done": "{Dictionary 0}",
+    "closet": "[Array 0]",
+    "codex": "{Dictionary 7}",
+    "codex_fresh": "{Dictionary 0}",
+    "codex_intel": "{Dictionary 0}",
+    "codex_new": true,
+    "company": "{Dictionary 1}",
+    "custom_order": true,
+    "cut_seen": "{Dictionary 0}",
+    "decree": "{Dictionary 2}",
+    "departed": "[Array 0]",
+    "dev_codex_all": false,
+    "dev_map_all": false,
+    "dev_peace": false,
+    "dev_region_lines": false,
+    "dragon_statue": "{Dictionary 0}",
+    "first_start": "{Dictionary 1}",
+    "found_caves": "[Array 0]",
+    "gear_fresh": "{Dictionary 0}",
+    "gold": 120,
+    "guild_told": 2,
+    "hunt": "{Dictionary 16}",
+    "intel": "{Dictionary 1}",
+    "intel_v": 4,
+    "inventory": "[Array 0]",
+    "kraken_calm": 0,
+    "land_told": "[Array 0]",
+    "look_tickets": -1,
+    "map_tip": 1,
+    "market": "[Array 2]",
+    "market_at": "v_human",
+    "mercs": "[Array 1]",
+    "net_at": "v_human",
+    "net_seen": "[Array 3]",
+    "open_all": false,
+    "opened_chests": "[Array 0]",
+    "party_slots": 2,
+    "peek": "new_strong",
+    "play_sec": 918,
+    "promo_seen": "[Array 0]",
+    "rank_rewards_got": "[Array 0]",
+    "roster_cap": 5,
+    "ruin": "{Dictionary 2}",
+    "scrolls": "{Dictionary 0}",
+    "sea_routes": "[Array 0]",
+    "skill_names": false,
+    "sky_at": "",
+    "sortie_shown": "{Dictionary 0}",
+    "sound": true,
+    "speed_index": 0,
+    "step_rd": "{Dictionary 0}",
+    "step_st": "{Dictionary 1}",
+    "storage": "[Array 0]",
+    "test_mode": false,
+    "torch_tip": false,
+    "town_back": "[Array 0]",
+    "vibrate": true,
+    "visited": "[Array 0]",
+    "warm": "{Dictionary 0}",
+    "warm_kind": "{Dictionary 0}"
+   },
+   "done": 2,
+   "main": "Node2D:Main",
+   "picked": true
+  },
+  "route_walk": {
+   "_alerted": 1,
+   "_fought": false,
+   "_hold_from": 865.341646859861,
+   "_shown": 2,
+   "_spotted": false,
+   "catch": 0.0,
+   "gap": 0.0,
+   "main": "Node2D:Main",
+   "origin": 1810.16428800047,
+   "skip": false,
+   "strip": "<RefCounted>",
+   "walk_fast": 1.0,
+   "walking": false
+  },
+  "route_waves": {
+   "_count": "Label:@Label@2863",
+   "_cross": "Control:@Control@2864",
+   "_grace": 0.0,
+   "_log_t": 0.0,
+   "_rest_el": 1.44166133333333,
+   "_scroll0": 2386.16428800047,
+   "_sit_ms": 1139567,
+   "_sleep_sat": false,
+   "_spark_ms": 1054519,
+   "_spark_n": 452,
+   "_wandered": false,
+   "in_wave": false,
+   "main": "Node2D:Main",
+   "marks": [
+    665.59500634355
+   ],
+   "next": 1,
+   "rest_on": false,
+   "tap_hold": true,
+   "waves": [
+    "{Dictionary 8}"
+   ]
+  },
+  "view_pan": {
+   "_amb": false,
+   "_cap": 3.0,
+   "_early": false,
+   "_fc_on": false,
+   "_fcam": false,
+   "_fl": 297.990844726562,
+   "_flog": -311.641856444297,
+   "_fn": 1,
+   "_fr": 398.60898917675,
+   "_fx": 0.0,
+   "_hold_after": 0.0,
+   "_hold_all": 0.0,
+   "_hold_ours": [],
+   "_hold_pre": {},
+   "_hold_t": 0.0,
+   "_hold_u": null,
+   "_last_scroll": 2675.06428800047,
+   "_on": false,
+   "_peek": "",
+   "_peek_back": false,
+   "_peek_k": 1.0,
+   "_peek_t": 0.6,
+   "_peek_why": "엿보기 설정 '처음 보는 적 + 강한 무리'",
+   "_to": 0.0,
+   "_v": 0.0,
+   "_walk_t": 0.0,
+   "_walking": false,
+   "_wlog": -99.0585389999967,
+   "ahead": -1.0,
+   "main": "Node2D:Main",
+   "moves": 22,
+   "pinned": false,
+   "x": 0.0
+  },
+  "wagon_ride": {
+   "_scene": null,
+   "main": "Node2D:Main",
+   "riding": false
+  },
+  "walk_home": {
+   "_done": "<callable>",
+   "down": {},
+   "main": "Node2D:Main",
+   "mode": "",
+   "t": 0.0
+  },
+  "world_map": {
+   "_anim_t": null,
+   "_bar": "HBoxContainer:@HBoxContainer@6034",
+   "_close_btn": "Button:@Button@6038",
+   "_drag": false,
+   "_glow": "Panel:@Panel@2526",
+   "_goal0": "even_wood",
+   "_last_b": [
+    657.0,
+    273.0,
+    223.0,
+    287.0
+   ],
+   "_map": "Control:@Control@6015",
+   "_pick_row": "HBoxContainer:@HBoxContainer@6039",
+   "_pinch0": 0.0,
+   "_press": [
+    352.31,
+    681.16
+   ],
+   "_tipping": false,
+   "_top": "Control:@Control@6016",
+   "_touch": {},
+   "_trip": {},
+   "_unknown_lbl": "Label:@Label@14136",
+   "_vc": {
+    "elder_wood": 2,
+    "even_wood": 2,
+    "forked_path": 2,
+    "goblin_bush": 2,
+    "slime_pool": 2,
+    "t_even_wood_1": 2,
+    "t_even_wood_2": 2,
+    "v_human": 2,
+    "v_mine": 2
+   },
+   "_zoom_lbl": "Label:@Label@6023",
+   "cam": [
+    662.0,
+    254.0
+   ],
+   "go_btn": "Button:@Button@6035",
+   "main": "Node2D:Main",
+   "screen": "PanelContainer:WorldMap",
+   "sel": "even_wood",
+   "trip_btn": "Button:TripMap",
+   "zoom": 1.83890991210938
+  },
+  "world_walk": {
+   "_P": [
+    428.0,
+    588.444452918276,
+    665.59500634355,
+    865.341646859861
+   ],
+   "_arrive_at": -1,
+   "_base": 0,
+   "_cur": 2,
+   "_dead_at": -1,
+   "_fresh": false,
+   "_list": [
+    "v_human",
+    "t_even_wood_2",
+    "t_even_wood_1",
+    "even_wood"
+   ],
+   "_next": 1,
+   "_prev0": "",
+   "_regoal": false,
+   "_stand": {},
+   "arrive_next": false,
+   "first_step": "",
+   "forks": [
+    "{Dictionary 6}"
+   ],
+   "main": "Node2D:Main",
+   "nav": "<RefCounted>",
+   "stand_next": false,
+   "stop_i": -1,
+   "walked": [
+    "v_human",
+    "t_even_wood_2",
+    "t_even_wood_1"
+   ]
+  }
+ },
+ "party": [
+  {
+   "alive": true,
+   "buffs": {},
+   "cooldown": 0.0,
+   "deployed": true,
+   "dots": [],
+   "equip": {
+    "carry_item": "",
+    "loadout": [],
+    "origin_job": "blade",
+    "skill_hand": "",
+    "weapon_id": "greatsword",
+    "weapon_item": ""
+   },
+   "global": [
+    203.34,
+    250.0
+   ],
+   "hp": 104.0,
+   "id": 1,
+   "is_boss": false,
+   "is_merc": true,
+   "job": "blade",
+   "job_level": 2,
+   "job_lv": {
+    "blade": 2
+   },
+   "lv": 0,
+   "max_hp": 104.0,
+   "metas": {
+    "acq_hurt_by": "<WeakRef>",
+    "acq_hurt_ms": 1091489,
+    "amb_cast": true,
+    "died": true,
+    "doing_sid": "w_stab",
+    "hold_until": 720.405608354244,
+    "home_pos": [
+     211.0,
+     250.0
+    ],
+    "idle_t": 2.96717545191447,
+    "idle_tw": "<Tween>",
+    "pose_at": 719.625608354244,
+    "slot_out": 273.79083480835,
+    "stroll_until": 1140433
+   },
+   "mp": null,
+   "name": "로저",
+   "pos": [
+    203.34,
+    250.0
+   ],
+   "race": "human",
+   "rank": 0,
+   "shield_hp": 0.0,
+   "skill": "",
+   "skill_cd_total": {
+    "w_stab": 2.85078191757202
+   },
+   "skill_st": {
+    "blade": {
+     "w_stab": 1
+    }
+   },
+   "skill_timers": {
+    "w_stab": 2.56744858423869
+   },
+   "slot": 0,
+   "state": "walk",
+   "target_guess": "",
+   "vars": {
+    "_cache_key": "greatswordblade_base/blade#0.0|R|1|true|false|false|false|false|0|c0",
+    "_death_lift": 0.0,
+    "_death_ms": -1,
+    "_death_t": 0.0,
+    "_draw_off": [
+     0.0,
+     0.0
+    ],
+    "_eye_drop_t": 0.0,
+    "_eye_px": [
+     [
+      2.0,
+      -16.0
+     ],
+     [
+      2.0,
+      -15.0
+     ]
+    ],
+    "_ground_gap": 0.0,
+    "_hand": [
+     3.0,
+     -8.0
+    ],
+    "_head_top": [
+     -0.5,
+     -20.0
+    ],
+    "_ice_age": 0.0,
+    "_last_flash_ms": 1091489,
+    "_leg_strike": false,
+    "_outline": [
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      -3.0,
+      -5.0
+     ],
+     [
+      0.0,
+      -5.0
+     ],
+     [
+      -1.0,
+      -4.0
+     ],
+     [
+      2.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -5.0
+     ],
+     [
+      -4.0,
+      -4.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      -4.0,
+      -3.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      2.0,
+      -3.0
+     ],
+     [
+      5.0,
+      -3.0
+     ],
+     [
+      -4.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -2.0
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      5.0,
+      -2.0
+     ],
+     [
+      -4.0,
+      -1.0
+     ],
+     [
+      -3.0,
+      0.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      4.0,
+      0.0
+     ],
+     [
+      6.0,
+      -1.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      -4.0,
+      -6.0
+     ],
+     [
+      4.0,
+      -6.0
+     ],
+     [
+      -3.0,
+      -12.0
+     ],
+     [
+      3.0,
+      -12.0
+     ],
+     [
+      2.0,
+      -13.0
+     ],
+     [
+      -4.0,
+      -11.0
+     ],
+     [
+      4.0,
+      -11.0
+     ],
+     [
+      -4.0,
+      -10.0
+     ],
+     [
+      4.0,
+      -10.0
+     ],
+     [
+      -4.0,
+      -9.0
+     ],
+     [
+      4.0,
+      -9.0
+     ],
+     [
+      -4.0,
+      -8.0
+     ],
+     [
+      4.0,
+      -8.0
+     ],
+     [
+      -4.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      -3.0,
+      -20.0
+     ],
+     [
+      -2.0,
+      -21.0
+     ],
+     [
+      -1.0,
+      -21.0
+     ],
+     [
+      0.0,
+      -21.0
+     ],
+     [
+      2.0,
+      -20.0
+     ],
+     [
+      1.0,
+      -21.0
+     ],
+     [
+      -4.0,
+      -19.0
+     ],
+     [
+      3.0,
+      -19.0
+     ],
+     [
+      -5.0,
+      -18.0
+     ],
+     [
+      4.0,
+      -18.0
+     ],
+     [
+      -5.0,
+      -17.0
+     ],
+     [
+      4.0,
+      -17.0
+     ],
+     [
+      -5.0,
+      -16.0
+     ],
+     [
+      4.0,
+      -16.0
+     ],
+     [
+      -5.0,
+      -15.0
+     ],
+     [
+      -4.0,
+      -14.0
+     ],
+     [
+      4.0,
+      -15.0
+     ],
+     [
+      3.0,
+      -14.0
+     ],
+     [
+      -3.0,
+      -13.0
+     ]
+    ],
+    "_pix": {
+     "(-1, -1)": "#3a3026ff",
+     "(-1, -10)": "#6e6452ff",
+     "(-1, -11)": "#8a7e68ff",
+     "(-1, -12)": "#8a7e68ff",
+     "(-1, -13)": "#c68642ff",
+     "(-1, -14)": "#c68642ff",
+     "(-1, -15)": "#c68642ff",
+     "(-1, -16)": "#c68642ff",
+     "(-1, -17)": "#2b1d0eff",
+     "(-1, -18)": "#7a3a2eff",
+     "(-1, -19)": "#7a3a2eff",
+     "(-1, -20)": "#7a3a2eff",
+     "(-1, -5)": "#5e5444ff",
+     "(-1, -6)": "#8a7e68ff",
+     "(-1, -7)": "#8a7e68ff",
+     "(-1, -8)": "#4a3e30ff",
+     "(-1, -9)": "#8a7e68ff",
+     "(-2, -1)": "#3a3026ff",
+     "(-2, -10)": "#8a7e68ff",
+     "(-2, -11)": "#8a7e68ff",
+     "(-2, -12)": "#8a7e68ff",
+     "(-2, -13)": "#c68642ff",
+     "(-2, -14)": "#c68642ff",
+     "(-2, -15)": "#c68642ff",
+     "(-2, -16)": "#c68642ff",
+     "(-2, -17)": "#c68642ff",
+     "(-2, -18)": "#7a3a2eff",
+     "(-2, -19)": "#7a3a2eff",
+     "(-2, -2)": "#6e6452ff",
+     "(-2, -20)": "#7a3a2eff",
+     "(-2, -3)": "#6e6452ff",
+     "(-2, -4)": "#5e5444ff",
+     "(-2, -5)": "#5e5444ff",
+     "(-2, -6)": "#8a7e68ff",
+     "(-2, -7)": "#8a7e68ff",
+     "(-2, -8)": "#4a3e30ff",
+     "(-2, -9)": "#8a7e68ff",
+     "(-3, -1)": "#3a3026ff",
+     "(-3, -10)": "#8a7e68ff",
+     "(-3, -11)": "#8a7e68ff",
+     "(-3, -14)": "#c68642ff",
+     "(-3, -15)": "#c68642ff",
+     "(-3, -16)": "#c68642ff",
+     "(-3, -17)": "#7a3a2eff",
+     "(-3, -18)": "#7a3a2eff",
+     "(-3, -19)": "#7a3a2eff",
+     "(-3, -2)": "#6e6452ff",
+     "(-3, -3)": "#6e6452ff",
+     "(-3, -4)": "#5e5444ff",
+     "(-3, -6)": "#8a7e68ff",
+     "(-3, -7)": "#8a7e68ff",
+     "(-3, -8)": "#4a3e30ff",
+     "(-3, -9)": "#8a7e68ff",
+     "(-4, -15)": "#2b1d0eff",
+     "(-4, -16)": "#7a3a2eff",
+     "(-4, -17)": "#7a3a2eff",
+     "(-4, -18)": "#7a3a2eff",
+     "(0, -10)": "#8a7e68ff",
+     "(0, -11)": "#8a7e68ff",
+     "(0, -12)": "#8a7e68ff",
+     "(0, -13)": "#c68642ff",
+     "(0, -14)": "#c68642ff",
+     "(0, -15)": "#c68642ff",
+     "(0, -16)": "#c68642ff",
+     "(0, -17)": "#c68642ff",
+     "(0, -18)": "#7a3a2eff",
+     "(0, -19)": "#7a3a2eff",
+     "(0, -20)": "#7a3a2eff",
+     "(0, -6)": "#8a7e68ff",
+     "(0, -7)": "#8a7e68ff",
+     "(0, -8)": "#9a8e78ff",
+     "(0, -9)": "#8a7e68ff",
+     "(1, -10)": "#a87238ff",
+     "(1, -11)": "#8a7e68ff",
+     "(1, -12)": "#8a7e68ff",
+     "(1, -13)": "#c68642ff",
+     "(1, -14)": "#c68642ff",
+     "(1, -15)": "#c68642ff",
+     "(1, -16)": "#c68642ff",
+     "(1, -17)": "#c68642ff",
+     "(1, -18)": "#7a3a2eff",
+     "(1, -19)": "#7a3a2eff",
+     "(1, -20)": "#7a3a2eff",
+     "(1, -6)": "#8a7e68ff",
+     "(1, -7)": "#8a7e68ff",
+     "(1, -8)": "#4a3e30ff",
+     "(1, -9)": "#8a7e68ff",
+     "(2, -10)": "#a87238ff",
+     "(2, -11)": "#8a7e68ff",
+     "(2, -12)": "#8a7e68ff",
+     "(2, -14)": "#c68642ff",
+     "(2, -15)": "#173a72ff",
+     "(2, -16)": "#2a6ad0ff",
+     "(2, -17)": "#c68642ff",
+     "(2, -18)": "#c68642ff",
+     "(2, -19)": "#7a3a2eff",
+     "(2, -5)": "#5e5444ff",
+     "(2, -6)": "#8a7e68ff",
+     "(2, -7)": "#8a7e68ff",
+     "(2, -8)": "#c68642ff",
+     "(2, -9)": "#a87238ff",
+     "(3, -1)": "#3a3026ff",
+     "(3, -10)": "#8a7e68ff",
+     "(3, -11)": "#8a7e68ff",
+     "(3, -15)": "#c68642ff",
+     "(3, -16)": "#c68642ff",
+     "(3, -17)": "#c68642ff",
+     "(3, -18)": "#c68642ff",
+     "(3, -2)": "#6e6452ff",
+     "(3, -3)": "#6e6452ff",
+     "(3, -4)": "#5e5444ff",
+     "(3, -5)": "#5e5444ff",
+     "(3, -6)": "#8a7e68ff",
+     "(3, -7)": "#8a7e68ff",
+     "(3, -8)": "#c68642ff",
+     "(3, -9)": "#c68642ff",
+     "(4, -1)": "#3a3026ff",
+     "(4, -2)": "#6e6452ff",
+     "(4, -3)": "#6e6452ff",
+     "(4, -4)": "#5e5444ff",
+     "(5, -1)": "#3a3026ff"
+    },
+    "_pose": "",
+    "_rest_top": 0,
+    "_root_age": 0.0,
+    "_root_sink_t": 0.0,
+    "_sight_light": null,
+    "_st_from": {},
+    "_st_name": "move",
+    "_st_shown": {
+     "a": -1.5707963267949,
+     "behind": true,
+     "o": [
+      -1.0,
+      -1.0
+     ]
+    },
+    "_st_t": 720.225608354244,
+    "_st_wkey": "greatswordblade_base/blade#0.0|R|0|true|false|false|false|false|0|c0|-0.785|[]|",
+    "_st_wout": [
+     [
+      -2.0,
+      -14.0
+     ],
+     [
+      -1.0,
+      -15.0
+     ],
+     [
+      1.0,
+      -14.0
+     ],
+     [
+      0.0,
+      -15.0
+     ],
+     [
+      -2.0,
+      -13.0
+     ],
+     [
+      1.0,
+      -13.0
+     ],
+     [
+      -2.0,
+      -12.0
+     ],
+     [
+      1.0,
+      -12.0
+     ],
+     [
+      -2.0,
+      -11.0
+     ],
+     [
+      1.0,
+      -11.0
+     ],
+     [
+      -3.0,
+      -10.0
+     ],
+     [
+      -2.0,
+      -9.0
+     ],
+     [
+      1.0,
+      -10.0
+     ],
+     [
+      1.0,
+      -9.0
+     ],
+     [
+      -2.0,
+      -8.0
+     ],
+     [
+      1.0,
+      -8.0
+     ],
+     [
+      -3.0,
+      -7.0
+     ],
+     [
+      -2.0,
+      -6.0
+     ],
+     [
+      1.0,
+      -7.0
+     ],
+     [
+      1.0,
+      -6.0
+     ],
+     [
+      -2.0,
+      -5.0
+     ],
+     [
+      1.0,
+      -5.0
+     ],
+     [
+      -2.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      -2.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -3.0,
+      -1.0
+     ],
+     [
+      -2.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      -2.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -1.0,
+      1.0
+     ],
+     [
+      1.0,
+      2.0
+     ],
+     [
+      -1.0,
+      2.0
+     ],
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "_st_wpix": {
+     "(-1, -1)": "#5a606cff",
+     "(-1, -10)": "#d8dce4ff",
+     "(-1, -11)": "#9aa0acff",
+     "(-1, -12)": "#9aa0acff",
+     "(-1, -13)": "#d8dce4ff",
+     "(-1, -14)": "#f0f2f6ff",
+     "(-1, -2)": "#9aa0acff",
+     "(-1, -3)": "#d8dce4ff",
+     "(-1, -4)": "#d8dce4ff",
+     "(-1, -5)": "#9aa0acff",
+     "(-1, -6)": "#9aa0acff",
+     "(-1, -7)": "#d8dce4ff",
+     "(-1, -8)": "#9aa0acff",
+     "(-1, -9)": "#9aa0acff",
+     "(-2, -1)": "#5a606cff",
+     "(-2, -10)": "#d8dce4ff",
+     "(-2, -7)": "#d8dce4ff",
+     "(0, -10)": "#5a606cff",
+     "(0, -11)": "#5a606cff",
+     "(0, -12)": "#5a606cff",
+     "(0, -13)": "#5a606cff",
+     "(0, -14)": "#5a606cff",
+     "(0, -3)": "#5a606cff",
+     "(0, -4)": "#5a606cff",
+     "(0, -5)": "#5a606cff",
+     "(0, -6)": "#5a606cff",
+     "(0, -7)": "#5a606cff",
+     "(0, -8)": "#5a606cff",
+     "(0, -9)": "#5a606cff",
+     "(0, 0)": "#8a4a2aff",
+     "(0, 1)": "#5a2e1aff",
+     "(0, 2)": "#5a2e1aff",
+     "(1, -1)": "#5a606cff"
+    },
+    "_stance_pose": {
+     "a": -1.5707963267949,
+     "behind": true,
+     "o": [
+      -1.0,
+      -1.0
+     ]
+    },
+    "_thaw_t": 0.0,
+    "_was_asleep": false,
+    "_woutline": [
+     [
+      10.0,
+      -11.0
+     ],
+     [
+      8.0,
+      -11.0
+     ],
+     [
+      9.0,
+      -12.0
+     ],
+     [
+      7.0,
+      -10.0
+     ],
+     [
+      11.0,
+      -10.0
+     ],
+     [
+      10.0,
+      -9.0
+     ],
+     [
+      6.0,
+      -9.0
+     ],
+     [
+      9.0,
+      -8.0
+     ],
+     [
+      5.0,
+      -8.0
+     ],
+     [
+      8.0,
+      -7.0
+     ],
+     [
+      4.0,
+      -7.0
+     ],
+     [
+      7.0,
+      -6.0
+     ],
+     [
+      3.0,
+      -6.0
+     ],
+     [
+      6.0,
+      -5.0
+     ],
+     [
+      2.0,
+      -5.0
+     ],
+     [
+      5.0,
+      -4.0
+     ],
+     [
+      1.0,
+      -4.0
+     ],
+     [
+      4.0,
+      -3.0
+     ],
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.0,
+      -2.0
+     ],
+     [
+      0.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -3.0
+     ],
+     [
+      1.0,
+      -1.0
+     ],
+     [
+      2.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      -2.0,
+      1.0
+     ],
+     [
+      -1.0,
+      2.0
+     ]
+    ],
+    "_wpix": {
+     "(-1, -2)": "#5a606cff",
+     "(-1, 1)": "#5a2e1aff",
+     "(0, -1)": "#5a606cff",
+     "(0, 0)": "#8a4a2aff",
+     "(1, -2)": "#9aa0acff",
+     "(1, -3)": "#d8dce4ff",
+     "(1, 0)": "#5a606cff",
+     "(10, -10)": "#5a606cff",
+     "(2, -2)": "#5a606cff",
+     "(2, -3)": "#9aa0acff",
+     "(2, -4)": "#d8dce4ff",
+     "(3, -3)": "#5a606cff",
+     "(3, -4)": "#9aa0acff",
+     "(3, -5)": "#d8dce4ff",
+     "(4, -4)": "#5a606cff",
+     "(4, -5)": "#9aa0acff",
+     "(4, -6)": "#d8dce4ff",
+     "(5, -5)": "#5a606cff",
+     "(5, -6)": "#9aa0acff",
+     "(5, -7)": "#d8dce4ff",
+     "(6, -6)": "#5a606cff",
+     "(6, -7)": "#9aa0acff",
+     "(6, -8)": "#d8dce4ff",
+     "(7, -7)": "#5a606cff",
+     "(7, -8)": "#9aa0acff",
+     "(7, -9)": "#d8dce4ff",
+     "(8, -10)": "#d8dce4ff",
+     "(8, -8)": "#5a606cff",
+     "(8, -9)": "#9aa0acff",
+     "(9, -10)": "#9aa0acff",
+     "(9, -11)": "#f0f2f6ff",
+     "(9, -9)": "#5a606cff"
+    },
+    "accessory": "",
+    "alive": true,
+    "anim_time": 726.692052354238,
+    "asleep": false,
+    "atk": 4.0,
+    "attack_anim": 0.0,
+    "attack_cd": 1.2,
+    "attack_n": 0,
+    "attack_range": 0.0,
+    "attack_style": "",
+    "attack_total": 0.6,
+    "bangs": false,
+    "big_hit": false,
+    "bind_slow": 0.0,
+    "blades_out": false,
+    "body_size": [
+     12.0,
+     20.0
+    ],
+    "body_type": "default",
+    "boss_kills": [],
+    "burn_debug": false,
+    "burrowed": false,
+    "carry_item": "",
+    "carry_spent": false,
+    "cast_cancel": false,
+    "cast_key": "",
+    "cast_lv": 1,
+    "cast_sid": "",
+    "cast_t": 0.0,
+    "cast_total": 0.0,
+    "center_y": 0.0,
+    "charm_t": 0.0,
+    "cheer_hop": 0,
+    "clutch_t": 0.0,
+    "cooldown": 0.0,
+    "deployed": true,
+    "display_name": "로저",
+    "dot_acc": 0.0,
+    "dot_tick": 0.0,
+    "dots": [],
+    "down_t": 0.0,
+    "dragon_wpn": false,
+    "draw_scale": 1.0,
+    "e_acq": {
+     "after_hurt": 14.0,
+     "ambush": 4.0,
+     "big_hit": 1.0,
+     "cover": 15.0,
+     "f:kill": 6.0,
+     "f:pkill": 6.0,
+     "f:use:w_stab": 6.0,
+     "first_touch": 4.0,
+     "hit_fast": 18.0,
+     "hit_hard": 2.0,
+     "kill": 15.0,
+     "kill_one": 14.0,
+     "pkill": 19.0,
+     "surround": 2.0,
+     "surround_fight": 1.0,
+     "trade": 7.0,
+     "use:w_stab": 21.0
+    },
+    "e_mast": {
+     "blade": 2,
+     "dagger": 2
+    },
+    "e_mast_base": {},
+    "e_use": {},
+    "e_xp": {
+     "blade": 326.0128,
+     "dagger": 326.0128
+    },
+    "enraged": false,
+    "escaped": false,
+    "eye_color": "#2a6ad0ff",
+    "eye_style": "low",
+    "flap_t": 0.0,
+    "flash_k": 0.15,
+    "flip_face": false,
+    "floating": false,
+    "fly_lift": 0.0,
+    "fly_lift_to": 0.0,
+    "fly_t": 0.0,
+    "forced_motion": "",
+    "freeze_t": 0.0,
+    "fx_t": 0.0,
+    "giant_t": 0.0,
+    "gold": 1,
+    "groggy_cd": 0.0,
+    "groggy_mult": 1.0,
+    "groggy_t": 0.0,
+    "groggy_total": 0.0,
+    "guard_done": 119.2128,
+    "guard_k": 0.0,
+    "guard_t": 0.0,
+    "hair_color": "#2b1d0eff",
+    "hair_style": "knight_cut",
+    "hat_on": true,
+    "hit_flash": 0.0,
+    "hit_jitter": 0.0,
+    "home_x": 170.0,
+    "hp": 104.0,
+    "humanoid": false,
+    "immune_t": 0.0,
+    "is_boss": false,
+    "is_merc": true,
+    "job_lv": {
+     "blade": 2
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "land_k": 0.0,
+    "level": 0,
+    "loading": false,
+    "loadout": [],
+    "lock_x": "nan",
+    "look": "",
+    "look_desc": "검은 기사 상고머리 · 파란 눈",
+    "max_hp": 104.0,
+    "mon_id": "",
+    "mon_trait": "",
+    "notice_t": 0.0,
+    "noticed": true,
+    "origin_job": "blade",
+    "outfit": "blade:0",
+    "outfit_job": "",
+    "outfit_override": {},
+    "outfit_rank": -1,
+    "pack_front": null,
+    "palette": "",
+    "party_hp_k": 1.0,
+    "phase_home": 0.0,
+    "phase_t": 0.0,
+    "proj": "",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "regen_acc": 0.0,
+    "reveal_t": 0.0,
+    "root_t": 0.0,
+    "root_warn_t": 0.0,
+    "shield_hp": 0.0,
+    "shield_t": 0.0,
+    "show_hp": true,
+    "sight_cells": 0.0,
+    "sit_k": 0.0,
+    "skill_cd_total": {
+     "w_stab": 2.85078191757202
+    },
+    "skill_crit": 0.1,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": "{Dictionary 1}"
+    },
+    "skill_stop": {},
+    "skill_timers": {
+     "w_stab": 2.56744858423869
+    },
+    "skin_color": "#c68642ff",
+    "sky_left": [],
+    "slot": 0,
+    "slow_k": 0.0,
+    "slow_t": 0.0,
+    "smoke_k": 0.0,
+    "smoke_t": 0.0,
+    "speed": 30.0,
+    "squabble_cd": 0.0,
+    "squabble_t": 0.0,
+    "stance_ctx": "",
+    "stun_t": 0.0,
+    "summon_t": 0.0,
+    "surface_t": 0.0,
+    "taken_total": 203.9808,
+    "target_rules": {},
+    "tough_lv": 2,
+    "tough_xp": 324.647,
+    "trials": [],
+    "uid": 1,
+    "wake_t": 0.0,
+    "walking": true,
+    "wall_pop": 0,
+    "wall_t": 0.0,
+    "wanted_x": [],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "whip_debug": -9.0,
+    "xp_carry": 0.0,
+    "zzz_t": 0.0
+   }
+  }
+ ],
+ "perf": {
+  "draw_calls": 802.0,
+  "fps": 60.0,
+  "frame_ms_recent": [
+   [
+    1079573,
+    16.67
+   ],
+   [
+    1079589,
+    16.67
+   ],
+   [
+    1079606,
+    16.67
+   ],
+   [
+    1079623,
+    16.67
+   ],
+   [
+    1079639,
+    16.67
+   ],
+   [
+    1079656,
+    16.67
+   ],
+   [
+    1079673,
+    16.67
+   ],
+   [
+    1079689,
+    16.67
+   ],
+   [
+    1079706,
+    16.67
+   ],
+   [
+    1079723,
+    16.67
+   ],
+   [
+    1079739,
+    16.67
+   ],
+   [
+    1079756,
+    16.67
+   ],
+   [
+    1079773,
+    16.67
+   ],
+   [
+    1079789,
+    16.67
+   ],
+   [
+    1079806,
+    16.67
+   ],
+   [
+    1079823,
+    16.67
+   ],
+   [
+    1079839,
+    16.67
+   ],
+   [
+    1079856,
+    16.67
+   ],
+   [
+    1079873,
+    16.67
+   ],
+   [
+    1079889,
+    16.67
+   ],
+   [
+    1079906,
+    16.67
+   ],
+   [
+    1079923,
+    16.67
+   ],
+   [
+    1079940,
+    16.67
+   ],
+   [
+    1079956,
+    16.67
+   ],
+   [
+    1079973,
+    16.67
+   ],
+   [
+    1079989,
+    16.67
+   ],
+   [
+    1080006,
+    16.67
+   ],
+   [
+    1080023,
+    16.67
+   ],
+   [
+    1080039,
+    16.67
+   ],
+   [
+    1080056,
+    16.67
+   ],
+   [
+    1080073,
+    16.67
+   ],
+   [
+    1080089,
+    16.67
+   ],
+   [
+    1080106,
+    16.67
+   ],
+   [
+    1080123,
+    16.67
+   ],
+   [
+    1080139,
+    16.67
+   ],
+   [
+    1080156,
+    16.67
+   ],
+   [
+    1080173,
+    16.67
+   ],
+   [
+    1080189,
+    16.67
+   ],
+   [
+    1080206,
+    16.67
+   ],
+   [
+    1080223,
+    16.67
+   ],
+   [
+    1080240,
+    16.67
+   ],
+   [
+    1080256,
+    16.67
+   ],
+   [
+    1080273,
+    16.67
+   ],
+   [
+    1080289,
+    16.67
+   ],
+   [
+    1080306,
+    16.67
+   ],
+   [
+    1080323,
+    16.67
+   ],
+   [
+    1080340,
+    16.67
+   ],
+   [
+    1080356,
+    16.67
+   ],
+   [
+    1080373,
+    16.67
+   ],
+   [
+    1080390,
+    16.67
+   ],
+   [
+    1080406,
+    16.67
+   ],
+   [
+    1080423,
+    16.67
+   ],
+   [
+    1080439,
+    16.67
+   ],
+   [
+    1080456,
+    16.67
+   ],
+   [
+    1080473,
+    16.67
+   ],
+   [
+    1080490,
+    16.67
+   ],
+   [
+    1080506,
+    16.67
+   ],
+   [
+    1080523,
+    16.67
+   ],
+   [
+    1080539,
+    16.67
+   ],
+   [
+    1080556,
+    16.67
+   ],
+   [
+    1080573,
+    16.67
+   ],
+   [
+    1080589,
+    16.67
+   ],
+   [
+    1080606,
+    16.67
+   ],
+   [
+    1080623,
+    16.67
+   ],
+   [
+    1080640,
+    16.67
+   ],
+   [
+    1080656,
+    16.67
+   ],
+   [
+    1080673,
+    16.67
+   ],
+   [
+    1080690,
+    16.67
+   ],
+   [
+    1080706,
+    16.67
+   ],
+   [
+    1080723,
+    16.67
+   ],
+   [
+    1080740,
+    16.67
+   ],
+   [
+    1080756,
+    16.67
+   ],
+   [
+    1080773,
+    16.67
+   ],
+   [
+    1080789,
+    16.67
+   ],
+   [
+    1080806,
+    16.67
+   ],
+   [
+    1080823,
+    16.67
+   ],
+   [
+    1080840,
+    16.67
+   ],
+   [
+    1080856,
+    16.67
+   ],
+   [
+    1080873,
+    16.67
+   ],
+   [
+    1080890,
+    16.67
+   ],
+   [
+    1080906,
+    16.67
+   ],
+   [
+    1080923,
+    16.67
+   ],
+   [
+    1080940,
+    16.67
+   ],
+   [
+    1080956,
+    16.67
+   ],
+   [
+    1080973,
+    16.67
+   ],
+   [
+    1080989,
+    16.67
+   ],
+   [
+    1081006,
+    16.67
+   ],
+   [
+    1081023,
+    16.67
+   ],
+   [
+    1081039,
+    16.67
+   ],
+   [
+    1081056,
+    16.67
+   ],
+   [
+    1081073,
+    16.67
+   ],
+   [
+    1081090,
+    16.67
+   ],
+   [
+    1081106,
+    16.67
+   ],
+   [
+    1081123,
+    16.67
+   ],
+   [
+    1081140,
+    16.67
+   ],
+   [
+    1081156,
+    16.67
+   ],
+   [
+    1081173,
+    16.67
+   ],
+   [
+    1081190,
+    16.67
+   ],
+   [
+    1081206,
+    16.67
+   ],
+   [
+    1081223,
+    16.67
+   ],
+   [
+    1081239,
+    16.67
+   ],
+   [
+    1081256,
+    16.67
+   ],
+   [
+    1081273,
+    16.67
+   ],
+   [
+    1081290,
+    16.67
+   ],
+   [
+    1081306,
+    16.67
+   ],
+   [
+    1081323,
+    16.67
+   ],
+   [
+    1081339,
+    16.67
+   ],
+   [
+    1081356,
+    16.67
+   ],
+   [
+    1081373,
+    16.67
+   ],
+   [
+    1081390,
+    16.67
+   ],
+   [
+    1081406,
+    16.67
+   ],
+   [
+    1081423,
+    16.67
+   ],
+   [
+    1081440,
+    16.67
+   ],
+   [
+    1081456,
+    16.67
+   ],
+   [
+    1081473,
+    16.67
+   ],
+   [
+    1081490,
+    16.67
+   ],
+   [
+    1081506,
+    16.67
+   ],
+   [
+    1081523,
+    16.67
+   ],
+   [
+    1081539,
+    16.67
+   ],
+   [
+    1081556,
+    16.67
+   ],
+   [
+    1081573,
+    16.67
+   ],
+   [
+    1081589,
+    16.67
+   ],
+   [
+    1081606,
+    16.67
+   ],
+   [
+    1081623,
+    16.67
+   ],
+   [
+    1081640,
+    16.67
+   ],
+   [
+    1081656,
+    16.67
+   ],
+   [
+    1081673,
+    16.67
+   ],
+   [
+    1081690,
+    16.67
+   ],
+   [
+    1081706,
+    16.67
+   ],
+   [
+    1081723,
+    16.67
+   ],
+   [
+    1081740,
+    16.67
+   ],
+   [
+    1081756,
+    16.67
+   ],
+   [
+    1081773,
+    16.67
+   ],
+   [
+    1081790,
+    16.67
+   ],
+   [
+    1081806,
+    16.67
+   ],
+   [
+    1081823,
+    16.67
+   ],
+   [
+    1081840,
+    16.67
+   ],
+   [
+    1081856,
+    16.67
+   ],
+   [
+    1081873,
+    16.67
+   ],
+   [
+    1081890,
+    16.67
+   ],
+   [
+    1081906,
+    16.67
+   ],
+   [
+    1081923,
+    16.67
+   ],
+   [
+    1081940,
+    16.67
+   ],
+   [
+    1081956,
+    16.67
+   ],
+   [
+    1081973,
+    16.67
+   ],
+   [
+    1081990,
+    16.67
+   ],
+   [
+    1082006,
+    16.67
+   ],
+   [
+    1082023,
+    16.67
+   ],
+   [
+    1082039,
+    16.67
+   ],
+   [
+    1082056,
+    16.67
+   ],
+   [
+    1082073,
+    16.67
+   ],
+   [
+    1082089,
+    16.67
+   ],
+   [
+    1082106,
+    16.67
+   ],
+   [
+    1082123,
+    16.67
+   ],
+   [
+    1082140,
+    16.67
+   ],
+   [
+    1082156,
+    16.67
+   ],
+   [
+    1082173,
+    16.67
+   ],
+   [
+    1082189,
+    16.67
+   ],
+   [
+    1082206,
+    16.67
+   ],
+   [
+    1082223,
+    16.67
+   ],
+   [
+    1082240,
+    16.67
+   ],
+   [
+    1082256,
+    16.67
+   ],
+   [
+    1082273,
+    16.67
+   ],
+   [
+    1082289,
+    16.67
+   ],
+   [
+    1082306,
+    16.67
+   ],
+   [
+    1082323,
+    16.67
+   ],
+   [
+    1082340,
+    16.67
+   ],
+   [
+    1082356,
+    16.67
+   ],
+   [
+    1082373,
+    16.67
+   ],
+   [
+    1082390,
+    16.67
+   ],
+   [
+    1082406,
+    16.67
+   ],
+   [
+    1082423,
+    16.67
+   ],
+   [
+    1082440,
+    16.67
+   ],
+   [
+    1082456,
+    16.67
+   ],
+   [
+    1082473,
+    16.67
+   ],
+   [
+    1082489,
+    16.67
+   ],
+   [
+    1082506,
+    16.67
+   ],
+   [
+    1082523,
+    16.67
+   ],
+   [
+    1082539,
+    16.67
+   ],
+   [
+    1082556,
+    16.67
+   ],
+   [
+    1082573,
+    16.67
+   ],
+   [
+    1082590,
+    16.67
+   ],
+   [
+    1082606,
+    16.67
+   ],
+   [
+    1082623,
+    16.67
+   ],
+   [
+    1082640,
+    16.67
+   ],
+   [
+    1082656,
+    16.67
+   ],
+   [
+    1082673,
+    16.67
+   ],
+   [
+    1082690,
+    16.67
+   ],
+   [
+    1082706,
+    16.67
+   ],
+   [
+    1082723,
+    16.67
+   ],
+   [
+    1082740,
+    16.67
+   ],
+   [
+    1082756,
+    16.67
+   ],
+   [
+    1082773,
+    16.67
+   ],
+   [
+    1082790,
+    16.67
+   ],
+   [
+    1082806,
+    16.67
+   ],
+   [
+    1082823,
+    16.67
+   ],
+   [
+    1082840,
+    16.67
+   ],
+   [
+    1082856,
+    16.67
+   ],
+   [
+    1082873,
+    16.67
+   ],
+   [
+    1082890,
+    16.67
+   ],
+   [
+    1082906,
+    16.67
+   ],
+   [
+    1082923,
+    16.67
+   ],
+   [
+    1082940,
+    16.67
+   ],
+   [
+    1082956,
+    16.67
+   ],
+   [
+    1082973,
+    16.67
+   ],
+   [
+    1082989,
+    16.67
+   ],
+   [
+    1083006,
+    16.67
+   ],
+   [
+    1083023,
+    16.67
+   ],
+   [
+    1083040,
+    16.67
+   ],
+   [
+    1083056,
+    16.67
+   ],
+   [
+    1083073,
+    16.67
+   ],
+   [
+    1083090,
+    16.67
+   ],
+   [
+    1083106,
+    16.67
+   ],
+   [
+    1083123,
+    16.67
+   ],
+   [
+    1083140,
+    16.67
+   ],
+   [
+    1083156,
+    16.67
+   ],
+   [
+    1083173,
+    16.67
+   ],
+   [
+    1083190,
+    16.67
+   ],
+   [
+    1083206,
+    16.67
+   ],
+   [
+    1083223,
+    16.67
+   ],
+   [
+    1083240,
+    16.67
+   ],
+   [
+    1083256,
+    16.67
+   ],
+   [
+    1083273,
+    16.67
+   ],
+   [
+    1083290,
+    16.67
+   ],
+   [
+    1083306,
+    16.67
+   ],
+   [
+    1083323,
+    16.67
+   ],
+   [
+    1083340,
+    16.67
+   ],
+   [
+    1083356,
+    16.67
+   ],
+   [
+    1083373,
+    16.67
+   ],
+   [
+    1083390,
+    16.67
+   ],
+   [
+    1083406,
+    16.67
+   ],
+   [
+    1083423,
+    16.67
+   ],
+   [
+    1083440,
+    16.67
+   ],
+   [
+    1083456,
+    16.67
+   ],
+   [
+    1083473,
+    16.67
+   ],
+   [
+    1083490,
+    16.67
+   ],
+   [
+    1083506,
+    16.67
+   ],
+   [
+    1083523,
+    16.67
+   ],
+   [
+    1083540,
+    16.67
+   ],
+   [
+    1083556,
+    16.67
+   ],
+   [
+    1083573,
+    16.67
+   ],
+   [
+    1083590,
+    16.67
+   ],
+   [
+    1083606,
+    16.67
+   ],
+   [
+    1083623,
+    16.67
+   ],
+   [
+    1083640,
+    16.67
+   ],
+   [
+    1083656,
+    16.67
+   ],
+   [
+    1083673,
+    16.67
+   ],
+   [
+    1083690,
+    16.67
+   ],
+   [
+    1083706,
+    16.67
+   ],
+   [
+    1083723,
+    16.67
+   ],
+   [
+    1083740,
+    16.67
+   ],
+   [
+    1083757,
+    16.67
+   ],
+   [
+    1083773,
+    16.67
+   ],
+   [
+    1083790,
+    16.67
+   ],
+   [
+    1083806,
+    16.67
+   ],
+   [
+    1083823,
+    16.67
+   ],
+   [
+    1083840,
+    16.67
+   ],
+   [
+    1083856,
+    16.67
+   ],
+   [
+    1083873,
+    16.67
+   ],
+   [
+    1083890,
+    16.67
+   ],
+   [
+    1083906,
+    16.67
+   ],
+   [
+    1083923,
+    16.67
+   ],
+   [
+    1083940,
+    16.67
+   ],
+   [
+    1083957,
+    16.67
+   ],
+   [
+    1083973,
+    16.67
+   ],
+   [
+    1083990,
+    16.67
+   ],
+   [
+    1084007,
+    16.67
+   ],
+   [
+    1084023,
+    16.67
+   ],
+   [
+    1084040,
+    16.67
+   ],
+   [
+    1084056,
+    16.67
+   ],
+   [
+    1084073,
+    16.67
+   ],
+   [
+    1084090,
+    16.67
+   ],
+   [
+    1084107,
+    16.67
+   ],
+   [
+    1084123,
+    16.67
+   ],
+   [
+    1084140,
+    16.67
+   ],
+   [
+    1084156,
+    16.67
+   ],
+   [
+    1084173,
+    16.67
+   ],
+   [
+    1084190,
+    16.67
+   ],
+   [
+    1084206,
+    16.67
+   ],
+   [
+    1084223,
+    16.67
+   ],
+   [
+    1084240,
+    16.67
+   ],
+   [
+    1084256,
+    16.67
+   ],
+   [
+    1084273,
+    16.67
+   ],
+   [
+    1084290,
+    16.67
+   ],
+   [
+    1084306,
+    16.67
+   ],
+   [
+    1084323,
+    16.67
+   ],
+   [
+    1084340,
+    16.67
+   ],
+   [
+    1084356,
+    16.67
+   ],
+   [
+    1084373,
+    16.67
+   ],
+   [
+    1084390,
+    16.67
+   ],
+   [
+    1084406,
+    16.67
+   ],
+   [
+    1084423,
+    16.67
+   ],
+   [
+    1084440,
+    16.67
+   ],
+   [
+    1084457,
+    16.67
+   ],
+   [
+    1084473,
+    16.67
+   ],
+   [
+    1084490,
+    16.67
+   ],
+   [
+    1084506,
+    16.67
+   ],
+   [
+    1084523,
+    16.67
+   ],
+   [
+    1084540,
+    16.67
+   ],
+   [
+    1084556,
+    16.67
+   ],
+   [
+    1084573,
+    16.67
+   ],
+   [
+    1084590,
+    16.67
+   ],
+   [
+    1084606,
+    16.67
+   ],
+   [
+    1084623,
+    16.67
+   ],
+   [
+    1084640,
+    16.67
+   ],
+   [
+    1084656,
+    16.67
+   ],
+   [
+    1084673,
+    16.67
+   ],
+   [
+    1084690,
+    16.67
+   ],
+   [
+    1084706,
+    16.67
+   ],
+   [
+    1084723,
+    16.67
+   ],
+   [
+    1084740,
+    16.67
+   ],
+   [
+    1084757,
+    16.67
+   ],
+   [
+    1084773,
+    16.67
+   ],
+   [
+    1084790,
+    16.67
+   ],
+   [
+    1084806,
+    16.67
+   ],
+   [
+    1084823,
+    16.67
+   ],
+   [
+    1084840,
+    16.67
+   ],
+   [
+    1084856,
+    16.67
+   ],
+   [
+    1084873,
+    16.67
+   ],
+   [
+    1084890,
+    16.67
+   ],
+   [
+    1084907,
+    16.67
+   ],
+   [
+    1084923,
+    16.67
+   ],
+   [
+    1084940,
+    16.67
+   ],
+   [
+    1084956,
+    16.67
+   ],
+   [
+    1084973,
+    16.67
+   ],
+   [
+    1084990,
+    16.67
+   ],
+   [
+    1085006,
+    16.67
+   ],
+   [
+    1085023,
+    16.67
+   ],
+   [
+    1085040,
+    16.67
+   ],
+   [
+    1085057,
+    16.67
+   ],
+   [
+    1085073,
+    16.67
+   ],
+   [
+    1085090,
+    16.67
+   ],
+   [
+    1085107,
+    16.67
+   ],
+   [
+    1085123,
+    16.67
+   ],
+   [
+    1085140,
+    16.67
+   ],
+   [
+    1085157,
+    16.67
+   ],
+   [
+    1085173,
+    16.67
+   ],
+   [
+    1085190,
+    16.67
+   ],
+   [
+    1085207,
+    16.67
+   ],
+   [
+    1085223,
+    16.67
+   ],
+   [
+    1085240,
+    16.67
+   ],
+   [
+    1085257,
+    16.67
+   ],
+   [
+    1085273,
+    16.67
+   ],
+   [
+    1085290,
+    16.67
+   ],
+   [
+    1085306,
+    16.67
+   ],
+   [
+    1085323,
+    16.67
+   ],
+   [
+    1085340,
+    16.67
+   ],
+   [
+    1085357,
+    16.67
+   ],
+   [
+    1085373,
+    16.67
+   ],
+   [
+    1085390,
+    16.67
+   ],
+   [
+    1085407,
+    16.67
+   ],
+   [
+    1085423,
+    16.67
+   ],
+   [
+    1085440,
+    16.67
+   ],
+   [
+    1085457,
+    16.67
+   ],
+   [
+    1085473,
+    16.67
+   ],
+   [
+    1085490,
+    16.67
+   ],
+   [
+    1085507,
+    16.67
+   ],
+   [
+    1085523,
+    16.67
+   ],
+   [
+    1085540,
+    16.67
+   ],
+   [
+    1085557,
+    16.67
+   ],
+   [
+    1085573,
+    16.67
+   ],
+   [
+    1085590,
+    16.67
+   ],
+   [
+    1085607,
+    16.67
+   ],
+   [
+    1085623,
+    16.67
+   ],
+   [
+    1085640,
+    16.67
+   ],
+   [
+    1085657,
+    16.67
+   ],
+   [
+    1085673,
+    16.67
+   ],
+   [
+    1085690,
+    16.67
+   ],
+   [
+    1085707,
+    16.67
+   ],
+   [
+    1085723,
+    16.67
+   ],
+   [
+    1085740,
+    16.67
+   ],
+   [
+    1085757,
+    16.67
+   ],
+   [
+    1085773,
+    16.67
+   ],
+   [
+    1085790,
+    16.67
+   ],
+   [
+    1085806,
+    16.67
+   ],
+   [
+    1085823,
+    16.67
+   ],
+   [
+    1085840,
+    16.67
+   ],
+   [
+    1085857,
+    16.67
+   ],
+   [
+    1085873,
+    16.67
+   ],
+   [
+    1085890,
+    16.67
+   ],
+   [
+    1085907,
+    16.67
+   ],
+   [
+    1085923,
+    16.67
+   ],
+   [
+    1085940,
+    16.67
+   ],
+   [
+    1085957,
+    16.67
+   ],
+   [
+    1085973,
+    16.67
+   ],
+   [
+    1085990,
+    16.67
+   ],
+   [
+    1086007,
+    16.67
+   ],
+   [
+    1086023,
+    16.67
+   ],
+   [
+    1086040,
+    16.67
+   ],
+   [
+    1086057,
+    16.67
+   ],
+   [
+    1086073,
+    16.67
+   ],
+   [
+    1086090,
+    16.67
+   ],
+   [
+    1086106,
+    16.67
+   ],
+   [
+    1086123,
+    16.67
+   ],
+   [
+    1086140,
+    16.67
+   ],
+   [
+    1086157,
+    16.67
+   ],
+   [
+    1086173,
+    16.67
+   ],
+   [
+    1086190,
+    16.67
+   ],
+   [
+    1086207,
+    16.67
+   ],
+   [
+    1086223,
+    16.67
+   ],
+   [
+    1086240,
+    16.67
+   ],
+   [
+    1086257,
+    16.67
+   ],
+   [
+    1086273,
+    16.67
+   ],
+   [
+    1086290,
+    16.67
+   ],
+   [
+    1086307,
+    16.67
+   ],
+   [
+    1086323,
+    16.67
+   ],
+   [
+    1086340,
+    16.67
+   ],
+   [
+    1086357,
+    16.67
+   ],
+   [
+    1086373,
+    16.67
+   ],
+   [
+    1086390,
+    16.67
+   ],
+   [
+    1086407,
+    16.67
+   ],
+   [
+    1086423,
+    16.67
+   ],
+   [
+    1086440,
+    16.67
+   ],
+   [
+    1086457,
+    16.67
+   ],
+   [
+    1086473,
+    16.67
+   ],
+   [
+    1086490,
+    16.67
+   ],
+   [
+    1086507,
+    16.67
+   ],
+   [
+    1086523,
+    16.67
+   ],
+   [
+    1086540,
+    16.67
+   ],
+   [
+    1086557,
+    16.67
+   ],
+   [
+    1086573,
+    16.67
+   ],
+   [
+    1086590,
+    16.67
+   ],
+   [
+    1086607,
+    16.67
+   ],
+   [
+    1086623,
+    16.67
+   ],
+   [
+    1086640,
+    16.67
+   ],
+   [
+    1086657,
+    16.67
+   ],
+   [
+    1086673,
+    16.67
+   ],
+   [
+    1086690,
+    16.67
+   ],
+   [
+    1086707,
+    16.67
+   ],
+   [
+    1086723,
+    16.67
+   ],
+   [
+    1086740,
+    16.67
+   ],
+   [
+    1086757,
+    16.67
+   ],
+   [
+    1086773,
+    16.67
+   ],
+   [
+    1086790,
+    16.67
+   ],
+   [
+    1086807,
+    16.67
+   ],
+   [
+    1086823,
+    16.67
+   ],
+   [
+    1086840,
+    16.67
+   ],
+   [
+    1086857,
+    16.67
+   ],
+   [
+    1086873,
+    16.67
+   ],
+   [
+    1086890,
+    16.67
+   ],
+   [
+    1086907,
+    16.67
+   ],
+   [
+    1086923,
+    16.67
+   ],
+   [
+    1086940,
+    16.67
+   ],
+   [
+    1086957,
+    16.67
+   ],
+   [
+    1086973,
+    16.67
+   ],
+   [
+    1086990,
+    16.67
+   ],
+   [
+    1087007,
+    16.67
+   ],
+   [
+    1087023,
+    16.67
+   ],
+   [
+    1087040,
+    16.67
+   ],
+   [
+    1087057,
+    16.67
+   ],
+   [
+    1087073,
+    16.67
+   ],
+   [
+    1087090,
+    16.67
+   ],
+   [
+    1087107,
+    16.67
+   ],
+   [
+    1087123,
+    16.67
+   ],
+   [
+    1087140,
+    16.67
+   ],
+   [
+    1087157,
+    16.67
+   ],
+   [
+    1087173,
+    16.67
+   ],
+   [
+    1087190,
+    16.67
+   ],
+   [
+    1087207,
+    16.67
+   ],
+   [
+    1087223,
+    16.67
+   ],
+   [
+    1087240,
+    16.67
+   ],
+   [
+    1087256,
+    16.67
+   ],
+   [
+    1087273,
+    16.67
+   ],
+   [
+    1087290,
+    16.67
+   ],
+   [
+    1087307,
+    16.67
+   ],
+   [
+    1087323,
+    16.67
+   ],
+   [
+    1087340,
+    16.67
+   ],
+   [
+    1087357,
+    16.67
+   ],
+   [
+    1087373,
+    16.67
+   ],
+   [
+    1087390,
+    16.67
+   ],
+   [
+    1087407,
+    16.67
+   ],
+   [
+    1087423,
+    16.67
+   ],
+   [
+    1087440,
+    16.67
+   ],
+   [
+    1087457,
+    16.67
+   ],
+   [
+    1087473,
+    16.67
+   ],
+   [
+    1087490,
+    16.67
+   ],
+   [
+    1087507,
+    16.67
+   ],
+   [
+    1087523,
+    16.67
+   ],
+   [
+    1087540,
+    16.67
+   ],
+   [
+    1087557,
+    16.67
+   ],
+   [
+    1087573,
+    16.67
+   ],
+   [
+    1087590,
+    16.67
+   ],
+   [
+    1087607,
+    16.67
+   ],
+   [
+    1087623,
+    16.67
+   ],
+   [
+    1087640,
+    16.67
+   ],
+   [
+    1087658,
+    16.67
+   ],
+   [
+    1087674,
+    16.67
+   ],
+   [
+    1087690,
+    16.67
+   ],
+   [
+    1087706,
+    16.67
+   ],
+   [
+    1087723,
+    16.67
+   ],
+   [
+    1087742,
+    16.67
+   ],
+   [
+    1087757,
+    16.67
+   ],
+   [
+    1087773,
+    16.67
+   ],
+   [
+    1087790,
+    16.67
+   ],
+   [
+    1087807,
+    16.67
+   ],
+   [
+    1087823,
+    16.67
+   ],
+   [
+    1087840,
+    16.67
+   ],
+   [
+    1087857,
+    16.67
+   ],
+   [
+    1087874,
+    16.67
+   ],
+   [
+    1087890,
+    16.67
+   ],
+   [
+    1087907,
+    16.67
+   ],
+   [
+    1087923,
+    16.67
+   ],
+   [
+    1087940,
+    16.67
+   ],
+   [
+    1087957,
+    16.67
+   ],
+   [
+    1087974,
+    16.67
+   ],
+   [
+    1087990,
+    16.67
+   ],
+   [
+    1088007,
+    16.67
+   ],
+   [
+    1088024,
+    16.67
+   ],
+   [
+    1088040,
+    16.67
+   ],
+   [
+    1088057,
+    16.67
+   ],
+   [
+    1088073,
+    16.67
+   ],
+   [
+    1088090,
+    16.67
+   ],
+   [
+    1088108,
+    16.67
+   ],
+   [
+    1088123,
+    16.67
+   ],
+   [
+    1088140,
+    16.67
+   ],
+   [
+    1088157,
+    16.67
+   ],
+   [
+    1088173,
+    16.67
+   ],
+   [
+    1088190,
+    16.67
+   ],
+   [
+    1088206,
+    16.67
+   ],
+   [
+    1088224,
+    16.67
+   ],
+   [
+    1088240,
+    16.67
+   ],
+   [
+    1088256,
+    16.67
+   ],
+   [
+    1088274,
+    16.67
+   ],
+   [
+    1088290,
+    16.67
+   ],
+   [
+    1088307,
+    16.67
+   ],
+   [
+    1088324,
+    16.67
+   ],
+   [
+    1088340,
+    16.67
+   ],
+   [
+    1088357,
+    16.67
+   ],
+   [
+    1088373,
+    16.67
+   ],
+   [
+    1088390,
+    16.67
+   ],
+   [
+    1088407,
+    16.67
+   ],
+   [
+    1088424,
+    16.67
+   ],
+   [
+    1088440,
+    16.67
+   ],
+   [
+    1088457,
+    16.67
+   ],
+   [
+    1088473,
+    16.67
+   ],
+   [
+    1088490,
+    16.67
+   ],
+   [
+    1088507,
+    16.67
+   ],
+   [
+    1088523,
+    16.67
+   ],
+   [
+    1088540,
+    16.67
+   ],
+   [
+    1088557,
+    16.67
+   ],
+   [
+    1088573,
+    16.67
+   ],
+   [
+    1088590,
+    16.67
+   ],
+   [
+    1088607,
+    16.67
+   ],
+   [
+    1088623,
+    16.67
+   ],
+   [
+    1088640,
+    16.67
+   ],
+   [
+    1088657,
+    16.67
+   ],
+   [
+    1088673,
+    16.67
+   ],
+   [
+    1088691,
+    16.67
+   ],
+   [
+    1088707,
+    16.67
+   ],
+   [
+    1088723,
+    16.67
+   ],
+   [
+    1088740,
+    16.67
+   ],
+   [
+    1088757,
+    16.67
+   ],
+   [
+    1088774,
+    16.67
+   ],
+   [
+    1088790,
+    16.67
+   ],
+   [
+    1088807,
+    16.67
+   ],
+   [
+    1088824,
+    16.67
+   ],
+   [
+    1088840,
+    16.67
+   ],
+   [
+    1088857,
+    16.67
+   ],
+   [
+    1088874,
+    16.67
+   ],
+   [
+    1088890,
+    16.67
+   ],
+   [
+    1088907,
+    16.67
+   ],
+   [
+    1088924,
+    16.67
+   ],
+   [
+    1088940,
+    16.67
+   ],
+   [
+    1088957,
+    16.67
+   ],
+   [
+    1088973,
+    16.67
+   ],
+   [
+    1088990,
+    16.67
+   ],
+   [
+    1089007,
+    16.67
+   ],
+   [
+    1089024,
+    16.67
+   ],
+   [
+    1089040,
+    16.67
+   ],
+   [
+    1089057,
+    16.67
+   ],
+   [
+    1089074,
+    16.67
+   ],
+   [
+    1089090,
+    16.67
+   ],
+   [
+    1089107,
+    16.67
+   ],
+   [
+    1089124,
+    16.67
+   ],
+   [
+    1089140,
+    16.67
+   ],
+   [
+    1089157,
+    16.67
+   ],
+   [
+    1089174,
+    16.67
+   ],
+   [
+    1089190,
+    16.67
+   ],
+   [
+    1089207,
+    16.67
+   ],
+   [
+    1089224,
+    16.67
+   ],
+   [
+    1089240,
+    16.67
+   ],
+   [
+    1089257,
+    16.67
+   ],
+   [
+    1089273,
+    16.67
+   ],
+   [
+    1089290,
+    16.67
+   ],
+   [
+    1089307,
+    16.67
+   ],
+   [
+    1089324,
+    16.67
+   ],
+   [
+    1089340,
+    16.67
+   ],
+   [
+    1089357,
+    16.67
+   ],
+   [
+    1089374,
+    16.67
+   ],
+   [
+    1089390,
+    16.67
+   ],
+   [
+    1089407,
+    16.67
+   ],
+   [
+    1089423,
+    16.67
+   ],
+   [
+    1089440,
+    16.67
+   ],
+   [
+    1089457,
+    16.67
+   ],
+   [
+    1089474,
+    16.67
+   ],
+   [
+    1089490,
+    16.67
+   ],
+   [
+    1089507,
+    16.67
+   ],
+   [
+    1089524,
+    16.67
+   ],
+   [
+    1089540,
+    16.67
+   ],
+   [
+    1089557,
+    16.67
+   ],
+   [
+    1089574,
+    16.67
+   ],
+   [
+    1089590,
+    16.67
+   ],
+   [
+    1089607,
+    16.67
+   ],
+   [
+    1089624,
+    16.67
+   ],
+   [
+    1089640,
+    16.67
+   ],
+   [
+    1089657,
+    16.67
+   ],
+   [
+    1089674,
+    16.67
+   ],
+   [
+    1089691,
+    16.67
+   ],
+   [
+    1089706,
+    16.67
+   ],
+   [
+    1089724,
+    16.67
+   ],
+   [
+    1089740,
+    16.67
+   ],
+   [
+    1089757,
+    16.67
+   ],
+   [
+    1089774,
+    16.67
+   ],
+   [
+    1089790,
+    16.67
+   ],
+   [
+    1089807,
+    16.67
+   ],
+   [
+    1089824,
+    16.67
+   ],
+   [
+    1089840,
+    16.67
+   ],
+   [
+    1089857,
+    16.67
+   ],
+   [
+    1089873,
+    16.67
+   ],
+   [
+    1089890,
+    16.67
+   ],
+   [
+    1089906,
+    16.67
+   ],
+   [
+    1089923,
+    16.67
+   ],
+   [
+    1089940,
+    16.67
+   ],
+   [
+    1089957,
+    16.67
+   ],
+   [
+    1089974,
+    16.67
+   ],
+   [
+    1089990,
+    16.67
+   ],
+   [
+    1090007,
+    16.67
+   ],
+   [
+    1090024,
+    16.67
+   ],
+   [
+    1090040,
+    16.67
+   ],
+   [
+    1090057,
+    16.67
+   ],
+   [
+    1090074,
+    16.67
+   ],
+   [
+    1090090,
+    16.67
+   ],
+   [
+    1090107,
+    16.67
+   ],
+   [
+    1090123,
+    16.67
+   ],
+   [
+    1090140,
+    16.67
+   ],
+   [
+    1090157,
+    16.67
+   ],
+   [
+    1090174,
+    16.67
+   ],
+   [
+    1090190,
+    16.67
+   ],
+   [
+    1090208,
+    16.67
+   ],
+   [
+    1090224,
+    16.67
+   ],
+   [
+    1090240,
+    16.67
+   ],
+   [
+    1090257,
+    16.67
+   ],
+   [
+    1090273,
+    16.67
+   ],
+   [
+    1090290,
+    16.67
+   ],
+   [
+    1090307,
+    16.67
+   ],
+   [
+    1090324,
+    16.67
+   ],
+   [
+    1090341,
+    16.67
+   ],
+   [
+    1090357,
+    16.67
+   ],
+   [
+    1090374,
+    16.67
+   ],
+   [
+    1090390,
+    16.67
+   ],
+   [
+    1090407,
+    16.67
+   ],
+   [
+    1090423,
+    16.67
+   ],
+   [
+    1090440,
+    16.67
+   ],
+   [
+    1090457,
+    16.67
+   ],
+   [
+    1090474,
+    16.67
+   ],
+   [
+    1090490,
+    16.67
+   ],
+   [
+    1090507,
+    16.67
+   ],
+   [
+    1090524,
+    16.67
+   ],
+   [
+    1090540,
+    16.67
+   ],
+   [
+    1090557,
+    16.67
+   ],
+   [
+    1090574,
+    16.67
+   ],
+   [
+    1090590,
+    16.67
+   ],
+   [
+    1090607,
+    16.67
+   ],
+   [
+    1090624,
+    16.67
+   ],
+   [
+    1090640,
+    16.67
+   ],
+   [
+    1090657,
+    16.67
+   ],
+   [
+    1090674,
+    16.67
+   ],
+   [
+    1090690,
+    16.67
+   ],
+   [
+    1090707,
+    16.67
+   ],
+   [
+    1090724,
+    16.67
+   ],
+   [
+    1090740,
+    16.67
+   ],
+   [
+    1090757,
+    16.67
+   ],
+   [
+    1090773,
+    16.67
+   ],
+   [
+    1090790,
+    16.67
+   ],
+   [
+    1090807,
+    16.67
+   ],
+   [
+    1090824,
+    16.67
+   ],
+   [
+    1090840,
+    16.67
+   ],
+   [
+    1090857,
+    16.67
+   ],
+   [
+    1090874,
+    16.67
+   ],
+   [
+    1090890,
+    16.67
+   ],
+   [
+    1090907,
+    16.67
+   ],
+   [
+    1090924,
+    16.67
+   ],
+   [
+    1090940,
+    16.67
+   ],
+   [
+    1090957,
+    16.67
+   ],
+   [
+    1090974,
+    16.67
+   ],
+   [
+    1090990,
+    16.67
+   ],
+   [
+    1091007,
+    16.67
+   ],
+   [
+    1091025,
+    16.67
+   ],
+   [
+    1091040,
+    16.67
+   ],
+   [
+    1091056,
+    16.67
+   ],
+   [
+    1091073,
+    16.67
+   ],
+   [
+    1091090,
+    16.67
+   ],
+   [
+    1091107,
+    16.67
+   ],
+   [
+    1091123,
+    16.67
+   ],
+   [
+    1091141,
+    16.67
+   ],
+   [
+    1091157,
+    16.67
+   ],
+   [
+    1091174,
+    16.67
+   ],
+   [
+    1091190,
+    16.67
+   ],
+   [
+    1091208,
+    16.67
+   ],
+   [
+    1091224,
+    16.67
+   ],
+   [
+    1091240,
+    16.67
+   ],
+   [
+    1091257,
+    16.67
+   ],
+   [
+    1091274,
+    16.67
+   ],
+   [
+    1091290,
+    16.67
+   ],
+   [
+    1091307,
+    16.67
+   ],
+   [
+    1091323,
+    16.67
+   ],
+   [
+    1091340,
+    16.67
+   ],
+   [
+    1091358,
+    16.67
+   ],
+   [
+    1091373,
+    16.67
+   ],
+   [
+    1091390,
+    16.67
+   ],
+   [
+    1091407,
+    16.67
+   ],
+   [
+    1091423,
+    16.67
+   ],
+   [
+    1091440,
+    16.67
+   ],
+   [
+    1091457,
+    16.67
+   ],
+   [
+    1091474,
+    16.67
+   ],
+   [
+    1091491,
+    16.67
+   ],
+   [
+    1091508,
+    16.67
+   ],
+   [
+    1091540,
+    16.67
+   ],
+   [
+    1091546,
+    16.67
+   ],
+   [
+    1091557,
+    16.67
+   ],
+   [
+    1091579,
+    16.67
+   ],
+   [
+    1091590,
+    16.67
+   ],
+   [
+    1091613,
+    16.67
+   ],
+   [
+    1091624,
+    16.67
+   ],
+   [
+    1091646,
+    16.67
+   ],
+   [
+    1091657,
+    16.67
+   ],
+   [
+    1091680,
+    16.67
+   ],
+   [
+    1091690,
+    16.67
+   ],
+   [
+    1091709,
+    16.67
+   ],
+   [
+    1091724,
+    16.67
+   ],
+   [
+    1091747,
+    16.67
+   ],
+   [
+    1091757,
+    16.67
+   ],
+   [
+    1091780,
+    16.67
+   ],
+   [
+    1091791,
+    16.67
+   ],
+   [
+    1091814,
+    16.67
+   ],
+   [
+    1091824,
+    16.67
+   ],
+   [
+    1091842,
+    16.67
+   ],
+   [
+    1091858,
+    16.67
+   ],
+   [
+    1091880,
+    16.67
+   ],
+   [
+    1091891,
+    16.67
+   ],
+   [
+    1091914,
+    16.67
+   ],
+   [
+    1091924,
+    16.67
+   ],
+   [
+    1091947,
+    16.67
+   ],
+   [
+    1091957,
+    16.67
+   ],
+   [
+    1091980,
+    16.67
+   ],
+   [
+    1091991,
+    16.67
+   ],
+   [
+    1092014,
+    16.67
+   ],
+   [
+    1092024,
+    16.67
+   ],
+   [
+    1092047,
+    16.67
+   ],
+   [
+    1092057,
+    16.67
+   ],
+   [
+    1092080,
+    16.67
+   ],
+   [
+    1092091,
+    16.67
+   ],
+   [
+    1092113,
+    16.67
+   ],
+   [
+    1092124,
+    16.67
+   ],
+   [
+    1092147,
+    16.67
+   ],
+   [
+    1092157,
+    16.67
+   ],
+   [
+    1092180,
+    16.67
+   ],
+   [
+    1092191,
+    16.67
+   ],
+   [
+    1092214,
+    16.67
+   ],
+   [
+    1092224,
+    16.67
+   ],
+   [
+    1092247,
+    16.67
+   ],
+   [
+    1092257,
+    16.67
+   ],
+   [
+    1092280,
+    16.67
+   ],
+   [
+    1092291,
+    16.67
+   ],
+   [
+    1092314,
+    16.67
+   ],
+   [
+    1092324,
+    16.67
+   ],
+   [
+    1092347,
+    16.67
+   ],
+   [
+    1092357,
+    16.67
+   ],
+   [
+    1092380,
+    16.67
+   ],
+   [
+    1092391,
+    16.67
+   ],
+   [
+    1092414,
+    16.67
+   ],
+   [
+    1092424,
+    16.67
+   ],
+   [
+    1092447,
+    16.67
+   ],
+   [
+    1092457,
+    16.67
+   ],
+   [
+    1092481,
+    16.67
+   ],
+   [
+    1092491,
+    16.67
+   ],
+   [
+    1092514,
+    16.67
+   ],
+   [
+    1092524,
+    16.67
+   ],
+   [
+    1092547,
+    16.67
+   ],
+   [
+    1092572,
+    16.67
+   ],
+   [
+    1092580,
+    16.67
+   ],
+   [
+    1092590,
+    16.67
+   ],
+   [
+    1092607,
+    16.67
+   ],
+   [
+    1092623,
+    16.67
+   ],
+   [
+    1092640,
+    16.67
+   ],
+   [
+    1092657,
+    16.67
+   ],
+   [
+    1092674,
+    16.67
+   ],
+   [
+    1092690,
+    16.67
+   ],
+   [
+    1092707,
+    16.67
+   ],
+   [
+    1092723,
+    16.67
+   ],
+   [
+    1092740,
+    16.67
+   ],
+   [
+    1092757,
+    16.67
+   ],
+   [
+    1092774,
+    16.67
+   ],
+   [
+    1092790,
+    16.67
+   ],
+   [
+    1092807,
+    16.67
+   ],
+   [
+    1092824,
+    16.67
+   ],
+   [
+    1092840,
+    16.67
+   ],
+   [
+    1092857,
+    16.67
+   ],
+   [
+    1092874,
+    16.67
+   ],
+   [
+    1092891,
+    16.67
+   ],
+   [
+    1092907,
+    16.67
+   ],
+   [
+    1092924,
+    16.67
+   ],
+   [
+    1092941,
+    16.67
+   ],
+   [
+    1092957,
+    16.67
+   ],
+   [
+    1092974,
+    16.67
+   ],
+   [
+    1092990,
+    16.67
+   ],
+   [
+    1093007,
+    16.67
+   ],
+   [
+    1093024,
+    16.67
+   ],
+   [
+    1093041,
+    16.67
+   ],
+   [
+    1093057,
+    16.67
+   ],
+   [
+    1093080,
+    16.67
+   ],
+   [
+    1093090,
+    16.67
+   ],
+   [
+    1093107,
+    16.67
+   ],
+   [
+    1093123,
+    16.67
+   ],
+   [
+    1093140,
+    16.67
+   ],
+   [
+    1093157,
+    16.67
+   ],
+   [
+    1093173,
+    16.67
+   ],
+   [
+    1093190,
+    16.67
+   ],
+   [
+    1093207,
+    16.67
+   ],
+   [
+    1093224,
+    16.67
+   ],
+   [
+    1093240,
+    16.67
+   ],
+   [
+    1093257,
+    16.67
+   ],
+   [
+    1093274,
+    16.67
+   ],
+   [
+    1093290,
+    16.67
+   ],
+   [
+    1093307,
+    16.67
+   ],
+   [
+    1093324,
+    16.67
+   ],
+   [
+    1093340,
+    16.67
+   ],
+   [
+    1093357,
+    16.67
+   ],
+   [
+    1093374,
+    16.67
+   ],
+   [
+    1093390,
+    16.67
+   ],
+   [
+    1093407,
+    16.67
+   ],
+   [
+    1093424,
+    16.67
+   ],
+   [
+    1093440,
+    16.67
+   ],
+   [
+    1093457,
+    16.67
+   ],
+   [
+    1093474,
+    16.67
+   ],
+   [
+    1093491,
+    16.67
+   ],
+   [
+    1093507,
+    16.67
+   ],
+   [
+    1093524,
+    16.67
+   ],
+   [
+    1093540,
+    16.67
+   ],
+   [
+    1093557,
+    16.67
+   ],
+   [
+    1093574,
+    16.67
+   ],
+   [
+    1093597,
+    16.67
+   ],
+   [
+    1093607,
+    16.67
+   ],
+   [
+    1093623,
+    16.67
+   ],
+   [
+    1093640,
+    16.67
+   ],
+   [
+    1093657,
+    16.67
+   ],
+   [
+    1093673,
+    16.67
+   ],
+   [
+    1093690,
+    16.67
+   ],
+   [
+    1093707,
+    16.67
+   ],
+   [
+    1093724,
+    16.67
+   ],
+   [
+    1093740,
+    16.67
+   ],
+   [
+    1093757,
+    16.67
+   ],
+   [
+    1093774,
+    16.67
+   ],
+   [
+    1093790,
+    16.67
+   ],
+   [
+    1093807,
+    16.67
+   ],
+   [
+    1093824,
+    16.67
+   ],
+   [
+    1093840,
+    16.67
+   ],
+   [
+    1093857,
+    16.67
+   ],
+   [
+    1093874,
+    16.67
+   ],
+   [
+    1093891,
+    16.67
+   ],
+   [
+    1093907,
+    16.67
+   ],
+   [
+    1093924,
+    16.67
+   ],
+   [
+    1093940,
+    16.67
+   ],
+   [
+    1093957,
+    16.67
+   ],
+   [
+    1093974,
+    16.67
+   ],
+   [
+    1093990,
+    16.67
+   ],
+   [
+    1094007,
+    16.67
+   ],
+   [
+    1094024,
+    16.67
+   ],
+   [
+    1094040,
+    16.67
+   ],
+   [
+    1094057,
+    16.67
+   ],
+   [
+    1094074,
+    16.67
+   ],
+   [
+    1094090,
+    16.67
+   ],
+   [
+    1094114,
+    16.67
+   ],
+   [
+    1094123,
+    16.67
+   ],
+   [
+    1094140,
+    16.67
+   ],
+   [
+    1094157,
+    16.67
+   ],
+   [
+    1094173,
+    16.67
+   ],
+   [
+    1094190,
+    16.67
+   ],
+   [
+    1094207,
+    16.67
+   ],
+   [
+    1094223,
+    16.67
+   ],
+   [
+    1094240,
+    16.67
+   ],
+   [
+    1094257,
+    16.67
+   ],
+   [
+    1094274,
+    16.67
+   ],
+   [
+    1094290,
+    16.67
+   ],
+   [
+    1094307,
+    16.67
+   ],
+   [
+    1094324,
+    16.67
+   ],
+   [
+    1094340,
+    16.67
+   ],
+   [
+    1094357,
+    16.67
+   ],
+   [
+    1094374,
+    16.67
+   ],
+   [
+    1094390,
+    16.67
+   ],
+   [
+    1094407,
+    16.67
+   ],
+   [
+    1094424,
+    16.67
+   ],
+   [
+    1094440,
+    16.67
+   ],
+   [
+    1094457,
+    16.67
+   ],
+   [
+    1094474,
+    16.67
+   ],
+   [
+    1094490,
+    16.67
+   ],
+   [
+    1094507,
+    16.67
+   ],
+   [
+    1094524,
+    16.67
+   ],
+   [
+    1094541,
+    16.67
+   ],
+   [
+    1094557,
+    16.67
+   ],
+   [
+    1094574,
+    16.67
+   ],
+   [
+    1094590,
+    16.67
+   ],
+   [
+    1094607,
+    16.67
+   ],
+   [
+    1094630,
+    16.67
+   ],
+   [
+    1094640,
+    16.67
+   ],
+   [
+    1094657,
+    16.67
+   ],
+   [
+    1094673,
+    16.67
+   ],
+   [
+    1094690,
+    16.67
+   ],
+   [
+    1094707,
+    16.67
+   ],
+   [
+    1094723,
+    16.67
+   ],
+   [
+    1094740,
+    16.67
+   ],
+   [
+    1094757,
+    16.67
+   ],
+   [
+    1094774,
+    16.67
+   ],
+   [
+    1094790,
+    16.67
+   ],
+   [
+    1094807,
+    16.67
+   ],
+   [
+    1094824,
+    16.67
+   ],
+   [
+    1094840,
+    16.67
+   ],
+   [
+    1094857,
+    16.67
+   ],
+   [
+    1094874,
+    16.67
+   ],
+   [
+    1094890,
+    16.67
+   ],
+   [
+    1094907,
+    16.67
+   ],
+   [
+    1094924,
+    16.67
+   ],
+   [
+    1094940,
+    16.67
+   ],
+   [
+    1094957,
+    16.67
+   ],
+   [
+    1094974,
+    16.67
+   ],
+   [
+    1094990,
+    16.67
+   ],
+   [
+    1095007,
+    16.67
+   ],
+   [
+    1095024,
+    16.67
+   ],
+   [
+    1095040,
+    16.67
+   ],
+   [
+    1095057,
+    16.67
+   ],
+   [
+    1095074,
+    16.67
+   ],
+   [
+    1095090,
+    16.67
+   ],
+   [
+    1095107,
+    16.67
+   ],
+   [
+    1095124,
+    16.67
+   ],
+   [
+    1095147,
+    16.67
+   ],
+   [
+    1095156,
+    16.67
+   ],
+   [
+    1095173,
+    16.67
+   ],
+   [
+    1095190,
+    16.67
+   ],
+   [
+    1095207,
+    16.67
+   ],
+   [
+    1095223,
+    16.67
+   ],
+   [
+    1095240,
+    16.67
+   ],
+   [
+    1095257,
+    16.67
+   ],
+   [
+    1095274,
+    16.67
+   ],
+   [
+    1095290,
+    16.67
+   ],
+   [
+    1095307,
+    16.67
+   ],
+   [
+    1095323,
+    16.67
+   ],
+   [
+    1095340,
+    16.67
+   ],
+   [
+    1095357,
+    16.67
+   ],
+   [
+    1114150,
+    125.04
+   ],
+   [
+    1114156,
+    24.74
+   ],
+   [
+    1114164,
+    16.67
+   ],
+   [
+    1114174,
+    16.67
+   ],
+   [
+    1114190,
+    20.83
+   ],
+   [
+    1114206,
+    20.0
+   ],
+   [
+    1114224,
+    17.5
+   ],
+   [
+    1114241,
+    16.55
+   ],
+   [
+    1114258,
+    16.92
+   ],
+   [
+    1114273,
+    15.16
+   ],
+   [
+    1114291,
+    18.23
+   ],
+   [
+    1114308,
+    16.88
+   ],
+   [
+    1114323,
+    15.53
+   ],
+   [
+    1114340,
+    16.67
+   ],
+   [
+    1114357,
+    16.63
+   ],
+   [
+    1114374,
+    16.65
+   ],
+   [
+    1114401,
+    16.67
+   ],
+   [
+    1114406,
+    16.18
+   ],
+   [
+    1114424,
+    16.67
+   ],
+   [
+    1114441,
+    16.67
+   ],
+   [
+    1114457,
+    16.67
+   ],
+   [
+    1114474,
+    16.67
+   ],
+   [
+    1114491,
+    16.67
+   ],
+   [
+    1114507,
+    15.28
+   ],
+   [
+    1114524,
+    15.28
+   ],
+   [
+    1114540,
+    15.28
+   ],
+   [
+    1114557,
+    15.28
+   ],
+   [
+    1114574,
+    15.28
+   ],
+   [
+    1114591,
+    15.86
+   ],
+   [
+    1114608,
+    16.67
+   ],
+   [
+    1114624,
+    16.64
+   ],
+   [
+    1114641,
+    16.61
+   ],
+   [
+    1114657,
+    16.67
+   ],
+   [
+    1114674,
+    16.67
+   ],
+   [
+    1114691,
+    16.67
+   ],
+   [
+    1114708,
+    16.67
+   ],
+   [
+    1114724,
+    16.67
+   ],
+   [
+    1114741,
+    16.67
+   ],
+   [
+    1114757,
+    16.64
+   ],
+   [
+    1114774,
+    16.67
+   ],
+   [
+    1114798,
+    16.67
+   ],
+   [
+    1114807,
+    16.31
+   ],
+   [
+    1114824,
+    16.67
+   ],
+   [
+    1114840,
+    16.67
+   ],
+   [
+    1114857,
+    16.67
+   ],
+   [
+    1114874,
+    16.67
+   ],
+   [
+    1114890,
+    16.67
+   ],
+   [
+    1114907,
+    16.67
+   ],
+   [
+    1114924,
+    16.67
+   ],
+   [
+    1114940,
+    16.67
+   ],
+   [
+    1114957,
+    16.67
+   ],
+   [
+    1114974,
+    16.67
+   ],
+   [
+    1114991,
+    16.67
+   ],
+   [
+    1115007,
+    16.67
+   ],
+   [
+    1115024,
+    16.67
+   ],
+   [
+    1115041,
+    16.67
+   ],
+   [
+    1115057,
+    16.67
+   ],
+   [
+    1115074,
+    16.67
+   ],
+   [
+    1115091,
+    16.67
+   ],
+   [
+    1115107,
+    16.67
+   ],
+   [
+    1115124,
+    16.67
+   ],
+   [
+    1115141,
+    16.67
+   ],
+   [
+    1115157,
+    16.67
+   ],
+   [
+    1115174,
+    16.67
+   ],
+   [
+    1115191,
+    16.67
+   ],
+   [
+    1115207,
+    16.67
+   ],
+   [
+    1115224,
+    16.67
+   ],
+   [
+    1115241,
+    16.67
+   ],
+   [
+    1115257,
+    16.67
+   ],
+   [
+    1115276,
+    16.67
+   ],
+   [
+    1115291,
+    16.67
+   ],
+   [
+    1115315,
+    16.67
+   ],
+   [
+    1115323,
+    16.67
+   ],
+   [
+    1115340,
+    16.67
+   ],
+   [
+    1115357,
+    16.67
+   ],
+   [
+    1115374,
+    16.67
+   ],
+   [
+    1115392,
+    16.67
+   ],
+   [
+    1115407,
+    16.67
+   ],
+   [
+    1115424,
+    16.67
+   ],
+   [
+    1115441,
+    16.67
+   ],
+   [
+    1115457,
+    16.67
+   ],
+   [
+    1115474,
+    16.67
+   ],
+   [
+    1115491,
+    16.67
+   ],
+   [
+    1115507,
+    16.67
+   ],
+   [
+    1115524,
+    16.67
+   ],
+   [
+    1115541,
+    16.67
+   ],
+   [
+    1115557,
+    16.67
+   ],
+   [
+    1115574,
+    16.67
+   ],
+   [
+    1115591,
+    16.67
+   ],
+   [
+    1115607,
+    16.67
+   ],
+   [
+    1115624,
+    16.67
+   ],
+   [
+    1115641,
+    16.67
+   ],
+   [
+    1115657,
+    16.67
+   ],
+   [
+    1115674,
+    16.67
+   ],
+   [
+    1115691,
+    16.67
+   ],
+   [
+    1115707,
+    16.67
+   ],
+   [
+    1115724,
+    16.67
+   ],
+   [
+    1115741,
+    16.67
+   ],
+   [
+    1115757,
+    16.67
+   ],
+   [
+    1115774,
+    16.67
+   ],
+   [
+    1115791,
+    16.67
+   ],
+   [
+    1115807,
+    16.67
+   ],
+   [
+    1115832,
+    16.67
+   ],
+   [
+    1115840,
+    16.67
+   ],
+   [
+    1115857,
+    16.67
+   ],
+   [
+    1115874,
+    16.67
+   ],
+   [
+    1115890,
+    16.67
+   ],
+   [
+    1115907,
+    16.67
+   ],
+   [
+    1115924,
+    16.67
+   ],
+   [
+    1115940,
+    16.67
+   ],
+   [
+    1115957,
+    16.67
+   ],
+   [
+    1115974,
+    16.67
+   ],
+   [
+    1115991,
+    16.67
+   ],
+   [
+    1116007,
+    16.67
+   ],
+   [
+    1116024,
+    16.67
+   ],
+   [
+    1116040,
+    16.67
+   ],
+   [
+    1116057,
+    16.67
+   ],
+   [
+    1116074,
+    16.67
+   ],
+   [
+    1116091,
+    16.67
+   ],
+   [
+    1116107,
+    16.67
+   ],
+   [
+    1116124,
+    16.67
+   ],
+   [
+    1116141,
+    16.67
+   ],
+   [
+    1116157,
+    16.67
+   ],
+   [
+    1116174,
+    16.67
+   ],
+   [
+    1116191,
+    16.67
+   ],
+   [
+    1116207,
+    16.67
+   ],
+   [
+    1116224,
+    16.67
+   ],
+   [
+    1116241,
+    16.67
+   ],
+   [
+    1116257,
+    16.67
+   ],
+   [
+    1116274,
+    16.67
+   ],
+   [
+    1116291,
+    16.67
+   ],
+   [
+    1116307,
+    16.67
+   ],
+   [
+    1116324,
+    16.67
+   ],
+   [
+    1116348,
+    16.67
+   ],
+   [
+    1116357,
+    16.67
+   ],
+   [
+    1116374,
+    16.67
+   ],
+   [
+    1116390,
+    16.67
+   ],
+   [
+    1116407,
+    16.67
+   ],
+   [
+    1116424,
+    16.67
+   ],
+   [
+    1116441,
+    16.67
+   ],
+   [
+    1116457,
+    16.67
+   ],
+   [
+    1116474,
+    16.67
+   ],
+   [
+    1116491,
+    16.67
+   ],
+   [
+    1116507,
+    16.67
+   ],
+   [
+    1116524,
+    16.67
+   ],
+   [
+    1116541,
+    16.67
+   ],
+   [
+    1116557,
+    16.67
+   ],
+   [
+    1116574,
+    16.67
+   ],
+   [
+    1116591,
+    16.67
+   ],
+   [
+    1116607,
+    16.67
+   ],
+   [
+    1116624,
+    16.67
+   ],
+   [
+    1116641,
+    16.67
+   ],
+   [
+    1116657,
+    16.67
+   ],
+   [
+    1116674,
+    16.67
+   ],
+   [
+    1116691,
+    16.67
+   ],
+   [
+    1116707,
+    16.67
+   ],
+   [
+    1116724,
+    16.67
+   ],
+   [
+    1116741,
+    16.67
+   ],
+   [
+    1116757,
+    16.67
+   ],
+   [
+    1116774,
+    16.67
+   ],
+   [
+    1116791,
+    16.67
+   ],
+   [
+    1116807,
+    16.67
+   ],
+   [
+    1116824,
+    16.67
+   ],
+   [
+    1116841,
+    16.67
+   ],
+   [
+    1116865,
+    16.67
+   ],
+   [
+    1116873,
+    16.67
+   ],
+   [
+    1116890,
+    16.67
+   ],
+   [
+    1116907,
+    16.67
+   ],
+   [
+    1116924,
+    16.67
+   ],
+   [
+    1116940,
+    16.67
+   ],
+   [
+    1116957,
+    16.67
+   ],
+   [
+    1116974,
+    16.67
+   ],
+   [
+    1116990,
+    16.67
+   ],
+   [
+    1117007,
+    16.67
+   ],
+   [
+    1117024,
+    16.67
+   ],
+   [
+    1117041,
+    16.67
+   ],
+   [
+    1117057,
+    16.67
+   ],
+   [
+    1117135,
+    25.23
+   ],
+   [
+    1117139,
+    16.67
+   ],
+   [
+    1117148,
+    16.67
+   ],
+   [
+    1117157,
+    16.67
+   ],
+   [
+    1117174,
+    16.67
+   ],
+   [
+    1117190,
+    16.67
+   ],
+   [
+    1117207,
+    16.67
+   ],
+   [
+    1117224,
+    16.67
+   ],
+   [
+    1117241,
+    16.67
+   ],
+   [
+    1117257,
+    16.67
+   ],
+   [
+    1117274,
+    16.67
+   ],
+   [
+    1117291,
+    16.67
+   ],
+   [
+    1117308,
+    16.67
+   ],
+   [
+    1117324,
+    16.67
+   ],
+   [
+    1117341,
+    16.67
+   ],
+   [
+    1117358,
+    16.67
+   ],
+   [
+    1117374,
+    16.67
+   ],
+   [
+    1117398,
+    16.67
+   ],
+   [
+    1117407,
+    16.67
+   ],
+   [
+    1117424,
+    16.67
+   ],
+   [
+    1117441,
+    16.67
+   ],
+   [
+    1117478,
+    16.67
+   ],
+   [
+    1117493,
+    16.67
+   ],
+   [
+    1117508,
+    16.67
+   ],
+   [
+    1117526,
+    16.67
+   ],
+   [
+    1117540,
+    16.67
+   ],
+   [
+    1117559,
+    16.67
+   ],
+   [
+    1117573,
+    16.67
+   ],
+   [
+    1117592,
+    16.67
+   ],
+   [
+    1117607,
+    16.67
+   ],
+   [
+    1117626,
+    16.67
+   ],
+   [
+    1117640,
+    16.67
+   ],
+   [
+    1117659,
+    16.67
+   ],
+   [
+    1117673,
+    16.67
+   ],
+   [
+    1117692,
+    16.67
+   ],
+   [
+    1117707,
+    16.67
+   ],
+   [
+    1117725,
+    16.67
+   ],
+   [
+    1117740,
+    16.67
+   ],
+   [
+    1117759,
+    16.67
+   ],
+   [
+    1117775,
+    16.67
+   ],
+   [
+    1117790,
+    16.67
+   ],
+   [
+    1117809,
+    16.67
+   ],
+   [
+    1117824,
+    16.67
+   ],
+   [
+    1117842,
+    16.67
+   ],
+   [
+    1117857,
+    16.67
+   ],
+   [
+    1117875,
+    16.67
+   ],
+   [
+    1117890,
+    16.67
+   ],
+   [
+    1117909,
+    16.67
+   ],
+   [
+    1117934,
+    16.67
+   ],
+   [
+    1117948,
+    16.67
+   ],
+   [
+    1117967,
+    16.67
+   ],
+   [
+    1117981,
+    16.67
+   ],
+   [
+    1118000,
+    16.67
+   ],
+   [
+    1118014,
+    16.67
+   ],
+   [
+    1118033,
+    16.67
+   ],
+   [
+    1118048,
+    16.67
+   ],
+   [
+    1118067,
+    16.67
+   ],
+   [
+    1118070,
+    16.67
+   ],
+   [
+    1118074,
+    16.67
+   ],
+   [
+    1118090,
+    16.67
+   ],
+   [
+    1118107,
+    16.67
+   ],
+   [
+    1118124,
+    16.67
+   ],
+   [
+    1118141,
+    16.67
+   ],
+   [
+    1118157,
+    16.67
+   ],
+   [
+    1118174,
+    16.67
+   ],
+   [
+    1118191,
+    16.67
+   ],
+   [
+    1118207,
+    16.67
+   ],
+   [
+    1118224,
+    16.67
+   ],
+   [
+    1118241,
+    16.67
+   ],
+   [
+    1118258,
+    16.67
+   ],
+   [
+    1118274,
+    16.67
+   ],
+   [
+    1118291,
+    16.67
+   ],
+   [
+    1118308,
+    16.67
+   ],
+   [
+    1118325,
+    16.67
+   ],
+   [
+    1118341,
+    16.67
+   ],
+   [
+    1118374,
+    16.67
+   ],
+   [
+    1118384,
+    16.67
+   ],
+   [
+    1118394,
+    16.67
+   ],
+   [
+    1118407,
+    16.67
+   ],
+   [
+    1118424,
+    16.67
+   ],
+   [
+    1118440,
+    16.67
+   ],
+   [
+    1118457,
+    16.67
+   ],
+   [
+    1118474,
+    16.67
+   ],
+   [
+    1118490,
+    16.67
+   ],
+   [
+    1118507,
+    16.67
+   ],
+   [
+    1118524,
+    16.67
+   ],
+   [
+    1118540,
+    16.67
+   ],
+   [
+    1118557,
+    16.67
+   ],
+   [
+    1118574,
+    16.67
+   ],
+   [
+    1118590,
+    16.67
+   ],
+   [
+    1118607,
+    16.67
+   ],
+   [
+    1118624,
+    16.67
+   ],
+   [
+    1118641,
+    16.67
+   ],
+   [
+    1118657,
+    16.67
+   ],
+   [
+    1118674,
+    16.67
+   ],
+   [
+    1118690,
+    16.67
+   ],
+   [
+    1118707,
+    16.67
+   ],
+   [
+    1118724,
+    16.67
+   ],
+   [
+    1118741,
+    16.67
+   ],
+   [
+    1118757,
+    16.67
+   ],
+   [
+    1118774,
+    16.67
+   ],
+   [
+    1118791,
+    16.67
+   ],
+   [
+    1118807,
+    16.67
+   ],
+   [
+    1118824,
+    16.67
+   ],
+   [
+    1118841,
+    16.67
+   ],
+   [
+    1118857,
+    16.67
+   ],
+   [
+    1118874,
+    16.67
+   ],
+   [
+    1118891,
+    16.67
+   ],
+   [
+    1118907,
+    16.67
+   ],
+   [
+    1118924,
+    16.67
+   ],
+   [
+    1118941,
+    16.67
+   ],
+   [
+    1118957,
+    16.67
+   ],
+   [
+    1118974,
+    16.67
+   ],
+   [
+    1118990,
+    16.67
+   ],
+   [
+    1119007,
+    16.67
+   ],
+   [
+    1119024,
+    16.67
+   ],
+   [
+    1119041,
+    16.67
+   ],
+   [
+    1119057,
+    16.67
+   ],
+   [
+    1119074,
+    16.67
+   ],
+   [
+    1119091,
+    16.67
+   ],
+   [
+    1119107,
+    16.67
+   ],
+   [
+    1119124,
+    16.67
+   ],
+   [
+    1119141,
+    16.67
+   ],
+   [
+    1119157,
+    16.67
+   ],
+   [
+    1119174,
+    16.67
+   ],
+   [
+    1119190,
+    16.67
+   ],
+   [
+    1119207,
+    16.67
+   ],
+   [
+    1119224,
+    16.67
+   ],
+   [
+    1119240,
+    16.67
+   ],
+   [
+    1119257,
+    16.67
+   ],
+   [
+    1119274,
+    16.67
+   ],
+   [
+    1119290,
+    16.67
+   ],
+   [
+    1119307,
+    16.67
+   ],
+   [
+    1119324,
+    16.67
+   ],
+   [
+    1119341,
+    16.67
+   ],
+   [
+    1119357,
+    16.67
+   ],
+   [
+    1119374,
+    16.67
+   ],
+   [
+    1119391,
+    16.67
+   ],
+   [
+    1119407,
+    16.67
+   ],
+   [
+    1119424,
+    16.67
+   ],
+   [
+    1119441,
+    16.67
+   ],
+   [
+    1119457,
+    16.67
+   ],
+   [
+    1119474,
+    16.67
+   ],
+   [
+    1119490,
+    16.67
+   ],
+   [
+    1119507,
+    16.67
+   ],
+   [
+    1119524,
+    16.67
+   ],
+   [
+    1119541,
+    16.67
+   ],
+   [
+    1119557,
+    16.67
+   ],
+   [
+    1119574,
+    16.67
+   ],
+   [
+    1119591,
+    16.67
+   ],
+   [
+    1119607,
+    16.67
+   ],
+   [
+    1119624,
+    16.67
+   ],
+   [
+    1119641,
+    16.67
+   ],
+   [
+    1119657,
+    16.67
+   ],
+   [
+    1119674,
+    16.67
+   ],
+   [
+    1119691,
+    16.67
+   ],
+   [
+    1119707,
+    16.67
+   ],
+   [
+    1119724,
+    16.67
+   ],
+   [
+    1119741,
+    16.67
+   ],
+   [
+    1119757,
+    16.67
+   ],
+   [
+    1119774,
+    16.67
+   ],
+   [
+    1119791,
+    16.67
+   ],
+   [
+    1119807,
+    16.67
+   ],
+   [
+    1119824,
+    16.67
+   ],
+   [
+    1119841,
+    16.67
+   ],
+   [
+    1119857,
+    16.67
+   ],
+   [
+    1119874,
+    16.67
+   ],
+   [
+    1119891,
+    16.67
+   ],
+   [
+    1119907,
+    16.67
+   ],
+   [
+    1119924,
+    16.67
+   ],
+   [
+    1119941,
+    16.67
+   ],
+   [
+    1119957,
+    16.67
+   ],
+   [
+    1119974,
+    16.67
+   ],
+   [
+    1119991,
+    16.67
+   ],
+   [
+    1120007,
+    16.67
+   ],
+   [
+    1120024,
+    16.67
+   ],
+   [
+    1120041,
+    16.67
+   ],
+   [
+    1120057,
+    16.67
+   ],
+   [
+    1120074,
+    16.67
+   ],
+   [
+    1120091,
+    16.67
+   ],
+   [
+    1120107,
+    16.67
+   ],
+   [
+    1120124,
+    16.67
+   ],
+   [
+    1120141,
+    16.67
+   ],
+   [
+    1120157,
+    16.67
+   ],
+   [
+    1120174,
+    16.67
+   ],
+   [
+    1120191,
+    16.67
+   ],
+   [
+    1120207,
+    16.67
+   ],
+   [
+    1120224,
+    16.67
+   ],
+   [
+    1120241,
+    16.67
+   ],
+   [
+    1120257,
+    16.67
+   ],
+   [
+    1120274,
+    16.67
+   ],
+   [
+    1120291,
+    16.67
+   ],
+   [
+    1120307,
+    16.67
+   ],
+   [
+    1120324,
+    16.67
+   ],
+   [
+    1120341,
+    16.67
+   ],
+   [
+    1120357,
+    16.67
+   ],
+   [
+    1120374,
+    16.67
+   ],
+   [
+    1120391,
+    16.67
+   ],
+   [
+    1120407,
+    16.67
+   ],
+   [
+    1120424,
+    16.67
+   ],
+   [
+    1120441,
+    16.67
+   ],
+   [
+    1120457,
+    16.67
+   ],
+   [
+    1120474,
+    16.67
+   ],
+   [
+    1120491,
+    16.67
+   ],
+   [
+    1120508,
+    16.67
+   ],
+   [
+    1120524,
+    16.67
+   ],
+   [
+    1120541,
+    16.67
+   ],
+   [
+    1120557,
+    16.67
+   ],
+   [
+    1120574,
+    16.67
+   ],
+   [
+    1120591,
+    16.67
+   ],
+   [
+    1120607,
+    16.67
+   ],
+   [
+    1120624,
+    16.67
+   ],
+   [
+    1120641,
+    16.67
+   ],
+   [
+    1120657,
+    16.67
+   ],
+   [
+    1120674,
+    16.67
+   ],
+   [
+    1120691,
+    16.67
+   ],
+   [
+    1120707,
+    16.67
+   ],
+   [
+    1120724,
+    16.67
+   ],
+   [
+    1120741,
+    16.67
+   ],
+   [
+    1120757,
+    16.67
+   ],
+   [
+    1120774,
+    16.67
+   ],
+   [
+    1120792,
+    16.67
+   ],
+   [
+    1120807,
+    16.67
+   ],
+   [
+    1120824,
+    16.67
+   ],
+   [
+    1120841,
+    16.67
+   ],
+   [
+    1120857,
+    16.67
+   ],
+   [
+    1120874,
+    16.67
+   ],
+   [
+    1120891,
+    16.67
+   ],
+   [
+    1120907,
+    16.67
+   ],
+   [
+    1120924,
+    16.67
+   ],
+   [
+    1120941,
+    16.67
+   ],
+   [
+    1120958,
+    16.67
+   ],
+   [
+    1120974,
+    16.67
+   ],
+   [
+    1120991,
+    16.67
+   ],
+   [
+    1121008,
+    16.67
+   ],
+   [
+    1121024,
+    16.67
+   ],
+   [
+    1121041,
+    16.67
+   ],
+   [
+    1121057,
+    16.67
+   ],
+   [
+    1121074,
+    16.67
+   ],
+   [
+    1121091,
+    16.67
+   ],
+   [
+    1121107,
+    16.67
+   ],
+   [
+    1121124,
+    16.67
+   ],
+   [
+    1121141,
+    16.67
+   ],
+   [
+    1121158,
+    16.67
+   ],
+   [
+    1121174,
+    16.67
+   ],
+   [
+    1121191,
+    16.67
+   ],
+   [
+    1121207,
+    16.67
+   ],
+   [
+    1121224,
+    16.67
+   ],
+   [
+    1121241,
+    16.67
+   ],
+   [
+    1121258,
+    16.67
+   ],
+   [
+    1121274,
+    16.67
+   ],
+   [
+    1121291,
+    16.67
+   ],
+   [
+    1121307,
+    16.67
+   ],
+   [
+    1121324,
+    16.67
+   ],
+   [
+    1121341,
+    16.67
+   ],
+   [
+    1121357,
+    16.67
+   ],
+   [
+    1121374,
+    16.67
+   ],
+   [
+    1121391,
+    16.67
+   ],
+   [
+    1121408,
+    16.67
+   ],
+   [
+    1121424,
+    16.67
+   ],
+   [
+    1121441,
+    16.67
+   ],
+   [
+    1121458,
+    16.67
+   ],
+   [
+    1121474,
+    16.67
+   ],
+   [
+    1121491,
+    16.67
+   ],
+   [
+    1121508,
+    16.67
+   ],
+   [
+    1121524,
+    16.67
+   ],
+   [
+    1121541,
+    16.67
+   ],
+   [
+    1121558,
+    16.67
+   ],
+   [
+    1121574,
+    16.67
+   ],
+   [
+    1121591,
+    16.67
+   ],
+   [
+    1121607,
+    16.67
+   ],
+   [
+    1121624,
+    16.67
+   ],
+   [
+    1121641,
+    16.67
+   ],
+   [
+    1121658,
+    16.67
+   ],
+   [
+    1121674,
+    16.67
+   ],
+   [
+    1121691,
+    16.67
+   ],
+   [
+    1121708,
+    16.67
+   ],
+   [
+    1121724,
+    16.67
+   ],
+   [
+    1121741,
+    16.67
+   ],
+   [
+    1121758,
+    16.67
+   ],
+   [
+    1121774,
+    16.67
+   ],
+   [
+    1121791,
+    16.67
+   ],
+   [
+    1121808,
+    16.67
+   ],
+   [
+    1121824,
+    16.67
+   ],
+   [
+    1121841,
+    16.67
+   ],
+   [
+    1121857,
+    16.67
+   ],
+   [
+    1121874,
+    16.67
+   ],
+   [
+    1121891,
+    16.67
+   ],
+   [
+    1121907,
+    16.67
+   ],
+   [
+    1121924,
+    16.67
+   ],
+   [
+    1121941,
+    16.67
+   ],
+   [
+    1121958,
+    16.67
+   ],
+   [
+    1121974,
+    16.67
+   ],
+   [
+    1121991,
+    16.67
+   ],
+   [
+    1122008,
+    16.67
+   ],
+   [
+    1122024,
+    16.67
+   ],
+   [
+    1122041,
+    16.67
+   ],
+   [
+    1122058,
+    16.67
+   ],
+   [
+    1122074,
+    16.67
+   ],
+   [
+    1122092,
+    16.67
+   ],
+   [
+    1122108,
+    16.67
+   ],
+   [
+    1122124,
+    16.67
+   ],
+   [
+    1122141,
+    16.67
+   ],
+   [
+    1122194,
+    16.67
+   ],
+   [
+    1122203,
+    33.13
+   ],
+   [
+    1122215,
+    18.06
+   ],
+   [
+    1122224,
+    16.68
+   ],
+   [
+    1122241,
+    16.67
+   ],
+   [
+    1122257,
+    16.67
+   ],
+   [
+    1122274,
+    16.67
+   ],
+   [
+    1122306,
+    16.67
+   ],
+   [
+    1122315,
+    16.67
+   ],
+   [
+    1122324,
+    16.67
+   ],
+   [
+    1122341,
+    16.67
+   ],
+   [
+    1122357,
+    16.67
+   ],
+   [
+    1122374,
+    16.67
+   ],
+   [
+    1122391,
+    18.06
+   ],
+   [
+    1122407,
+    18.06
+   ],
+   [
+    1122424,
+    18.06
+   ],
+   [
+    1122441,
+    18.06
+   ],
+   [
+    1122457,
+    18.03
+   ],
+   [
+    1122474,
+    16.67
+   ],
+   [
+    1122491,
+    16.67
+   ],
+   [
+    1122508,
+    16.67
+   ],
+   [
+    1122524,
+    16.67
+   ],
+   [
+    1122541,
+    16.67
+   ],
+   [
+    1122558,
+    16.67
+   ],
+   [
+    1122574,
+    16.67
+   ],
+   [
+    1122591,
+    16.67
+   ],
+   [
+    1122608,
+    16.67
+   ],
+   [
+    1122624,
+    16.67
+   ],
+   [
+    1122641,
+    16.67
+   ],
+   [
+    1122658,
+    16.67
+   ],
+   [
+    1122674,
+    16.67
+   ],
+   [
+    1122691,
+    16.67
+   ],
+   [
+    1122707,
+    16.67
+   ],
+   [
+    1122724,
+    16.67
+   ],
+   [
+    1122741,
+    16.67
+   ],
+   [
+    1122757,
+    16.67
+   ],
+   [
+    1122774,
+    16.67
+   ],
+   [
+    1122791,
+    16.67
+   ],
+   [
+    1122808,
+    16.67
+   ],
+   [
+    1122824,
+    16.67
+   ],
+   [
+    1122841,
+    16.67
+   ],
+   [
+    1122857,
+    16.67
+   ],
+   [
+    1122874,
+    16.67
+   ],
+   [
+    1122891,
+    16.67
+   ],
+   [
+    1122907,
+    16.67
+   ],
+   [
+    1122924,
+    16.67
+   ],
+   [
+    1122941,
+    16.67
+   ],
+   [
+    1122958,
+    16.67
+   ],
+   [
+    1122974,
+    16.67
+   ],
+   [
+    1122991,
+    16.67
+   ],
+   [
+    1123007,
+    16.67
+   ],
+   [
+    1123024,
+    16.67
+   ],
+   [
+    1123041,
+    16.67
+   ],
+   [
+    1123058,
+    16.67
+   ],
+   [
+    1123074,
+    16.67
+   ],
+   [
+    1123091,
+    16.67
+   ],
+   [
+    1123108,
+    16.67
+   ],
+   [
+    1123124,
+    16.67
+   ],
+   [
+    1123141,
+    16.67
+   ],
+   [
+    1123158,
+    16.67
+   ],
+   [
+    1123174,
+    16.67
+   ],
+   [
+    1123191,
+    16.67
+   ],
+   [
+    1123207,
+    16.67
+   ],
+   [
+    1123224,
+    16.67
+   ],
+   [
+    1123241,
+    16.67
+   ],
+   [
+    1123258,
+    16.67
+   ],
+   [
+    1123274,
+    16.67
+   ],
+   [
+    1123291,
+    16.67
+   ],
+   [
+    1123308,
+    16.67
+   ],
+   [
+    1123325,
+    16.67
+   ],
+   [
+    1123341,
+    16.67
+   ],
+   [
+    1123357,
+    16.67
+   ],
+   [
+    1123374,
+    16.67
+   ],
+   [
+    1123391,
+    16.67
+   ],
+   [
+    1123407,
+    16.67
+   ],
+   [
+    1123451,
+    16.67
+   ],
+   [
+    1123465,
+    26.41
+   ],
+   [
+    1123473,
+    18.06
+   ],
+   [
+    1123483,
+    18.06
+   ],
+   [
+    1123499,
+    18.06
+   ],
+   [
+    1123516,
+    18.06
+   ],
+   [
+    1123533,
+    17.99
+   ],
+   [
+    1123549,
+    16.67
+   ],
+   [
+    1123566,
+    16.67
+   ],
+   [
+    1123583,
+    16.67
+   ],
+   [
+    1123599,
+    16.67
+   ],
+   [
+    1123616,
+    16.67
+   ],
+   [
+    1123633,
+    16.67
+   ],
+   [
+    1123649,
+    16.67
+   ],
+   [
+    1123666,
+    16.67
+   ],
+   [
+    1123682,
+    16.67
+   ],
+   [
+    1123699,
+    16.67
+   ],
+   [
+    1123716,
+    16.67
+   ],
+   [
+    1123733,
+    16.67
+   ],
+   [
+    1123749,
+    16.67
+   ],
+   [
+    1123766,
+    16.67
+   ],
+   [
+    1123782,
+    16.67
+   ],
+   [
+    1123799,
+    16.67
+   ],
+   [
+    1123816,
+    16.67
+   ],
+   [
+    1123832,
+    16.67
+   ],
+   [
+    1123849,
+    16.67
+   ],
+   [
+    1123866,
+    16.67
+   ],
+   [
+    1123883,
+    16.67
+   ],
+   [
+    1123899,
+    16.67
+   ],
+   [
+    1123916,
+    16.67
+   ],
+   [
+    1123933,
+    16.67
+   ],
+   [
+    1123949,
+    16.67
+   ],
+   [
+    1123966,
+    16.67
+   ],
+   [
+    1123983,
+    16.67
+   ],
+   [
+    1123999,
+    16.67
+   ],
+   [
+    1124016,
+    16.67
+   ],
+   [
+    1124033,
+    16.67
+   ],
+   [
+    1124049,
+    16.67
+   ],
+   [
+    1124066,
+    16.67
+   ],
+   [
+    1124083,
+    16.67
+   ],
+   [
+    1124099,
+    16.67
+   ],
+   [
+    1124116,
+    16.67
+   ],
+   [
+    1124133,
+    16.67
+   ],
+   [
+    1124149,
+    16.67
+   ],
+   [
+    1124166,
+    16.67
+   ],
+   [
+    1124183,
+    16.67
+   ],
+   [
+    1124199,
+    16.67
+   ],
+   [
+    1124216,
+    16.67
+   ],
+   [
+    1124232,
+    16.67
+   ],
+   [
+    1124249,
+    16.67
+   ],
+   [
+    1124266,
+    16.67
+   ],
+   [
+    1124283,
+    16.67
+   ],
+   [
+    1124299,
+    16.67
+   ],
+   [
+    1124316,
+    16.67
+   ],
+   [
+    1124333,
+    16.67
+   ],
+   [
+    1124349,
+    16.67
+   ],
+   [
+    1124366,
+    16.67
+   ],
+   [
+    1124383,
+    16.67
+   ],
+   [
+    1124399,
+    16.67
+   ],
+   [
+    1124416,
+    16.67
+   ],
+   [
+    1124433,
+    16.67
+   ],
+   [
+    1124449,
+    16.67
+   ],
+   [
+    1124466,
+    16.67
+   ],
+   [
+    1124483,
+    16.67
+   ],
+   [
+    1124499,
+    16.67
+   ],
+   [
+    1124516,
+    16.67
+   ],
+   [
+    1124533,
+    16.67
+   ],
+   [
+    1124549,
+    16.67
+   ],
+   [
+    1124566,
+    16.67
+   ],
+   [
+    1124583,
+    16.67
+   ],
+   [
+    1124599,
+    16.67
+   ],
+   [
+    1124616,
+    16.67
+   ],
+   [
+    1124633,
+    16.67
+   ],
+   [
+    1124649,
+    16.67
+   ],
+   [
+    1124666,
+    16.67
+   ],
+   [
+    1124683,
+    16.67
+   ],
+   [
+    1124699,
+    16.67
+   ],
+   [
+    1124716,
+    16.67
+   ],
+   [
+    1124733,
+    16.67
+   ],
+   [
+    1124749,
+    16.67
+   ],
+   [
+    1124766,
+    16.67
+   ],
+   [
+    1124783,
+    16.67
+   ],
+   [
+    1124800,
+    16.67
+   ],
+   [
+    1124816,
+    16.67
+   ],
+   [
+    1124833,
+    16.67
+   ],
+   [
+    1124849,
+    16.67
+   ],
+   [
+    1124866,
+    16.67
+   ],
+   [
+    1124883,
+    16.67
+   ],
+   [
+    1124899,
+    16.67
+   ],
+   [
+    1124916,
+    16.67
+   ],
+   [
+    1124933,
+    16.67
+   ],
+   [
+    1124949,
+    16.67
+   ],
+   [
+    1124966,
+    16.67
+   ],
+   [
+    1124983,
+    16.67
+   ],
+   [
+    1124999,
+    16.67
+   ],
+   [
+    1125016,
+    16.67
+   ],
+   [
+    1125033,
+    16.67
+   ],
+   [
+    1125049,
+    16.67
+   ],
+   [
+    1125066,
+    16.67
+   ],
+   [
+    1125083,
+    16.67
+   ],
+   [
+    1125099,
+    16.67
+   ],
+   [
+    1125116,
+    16.67
+   ],
+   [
+    1125133,
+    16.67
+   ],
+   [
+    1125149,
+    16.67
+   ],
+   [
+    1125166,
+    16.67
+   ],
+   [
+    1125183,
+    16.67
+   ],
+   [
+    1125199,
+    16.67
+   ],
+   [
+    1125216,
+    16.67
+   ],
+   [
+    1125233,
+    16.67
+   ],
+   [
+    1125250,
+    16.67
+   ],
+   [
+    1125266,
+    16.67
+   ],
+   [
+    1125283,
+    16.67
+   ],
+   [
+    1125299,
+    16.67
+   ],
+   [
+    1125316,
+    16.67
+   ],
+   [
+    1125333,
+    16.67
+   ],
+   [
+    1125349,
+    16.67
+   ],
+   [
+    1125366,
+    16.67
+   ],
+   [
+    1125383,
+    16.67
+   ],
+   [
+    1125399,
+    16.67
+   ],
+   [
+    1125416,
+    16.67
+   ],
+   [
+    1125433,
+    16.67
+   ],
+   [
+    1125449,
+    16.67
+   ],
+   [
+    1125466,
+    16.67
+   ],
+   [
+    1125483,
+    16.67
+   ],
+   [
+    1125499,
+    16.67
+   ],
+   [
+    1125516,
+    16.67
+   ],
+   [
+    1125533,
+    16.67
+   ],
+   [
+    1125549,
+    16.67
+   ],
+   [
+    1125566,
+    16.67
+   ],
+   [
+    1125583,
+    16.67
+   ],
+   [
+    1125599,
+    16.67
+   ],
+   [
+    1125616,
+    16.67
+   ],
+   [
+    1125633,
+    16.67
+   ],
+   [
+    1125650,
+    16.67
+   ],
+   [
+    1125666,
+    16.67
+   ],
+   [
+    1125683,
+    16.67
+   ],
+   [
+    1125700,
+    16.67
+   ],
+   [
+    1125716,
+    16.67
+   ],
+   [
+    1125733,
+    16.67
+   ],
+   [
+    1125750,
+    16.67
+   ],
+   [
+    1125766,
+    16.67
+   ],
+   [
+    1125783,
+    16.67
+   ],
+   [
+    1125800,
+    16.67
+   ],
+   [
+    1125816,
+    16.67
+   ],
+   [
+    1125833,
+    16.67
+   ],
+   [
+    1125849,
+    16.67
+   ],
+   [
+    1125866,
+    16.67
+   ],
+   [
+    1125883,
+    16.67
+   ],
+   [
+    1125899,
+    16.67
+   ],
+   [
+    1125916,
+    16.67
+   ],
+   [
+    1125933,
+    16.67
+   ],
+   [
+    1125949,
+    16.67
+   ],
+   [
+    1125966,
+    16.67
+   ],
+   [
+    1125983,
+    16.67
+   ],
+   [
+    1125999,
+    16.67
+   ],
+   [
+    1126016,
+    16.67
+   ],
+   [
+    1126033,
+    16.67
+   ],
+   [
+    1126049,
+    16.67
+   ],
+   [
+    1126066,
+    16.67
+   ],
+   [
+    1126083,
+    16.67
+   ],
+   [
+    1126099,
+    16.67
+   ],
+   [
+    1126116,
+    16.67
+   ],
+   [
+    1126133,
+    16.67
+   ],
+   [
+    1126149,
+    16.67
+   ],
+   [
+    1126166,
+    16.67
+   ],
+   [
+    1126183,
+    16.67
+   ],
+   [
+    1126199,
+    16.67
+   ],
+   [
+    1126216,
+    16.67
+   ],
+   [
+    1126233,
+    16.67
+   ],
+   [
+    1126250,
+    16.67
+   ],
+   [
+    1126266,
+    16.67
+   ],
+   [
+    1126283,
+    16.67
+   ],
+   [
+    1126299,
+    16.67
+   ],
+   [
+    1126316,
+    16.67
+   ],
+   [
+    1126333,
+    16.67
+   ],
+   [
+    1126349,
+    16.67
+   ],
+   [
+    1126366,
+    16.67
+   ],
+   [
+    1126383,
+    16.67
+   ],
+   [
+    1126399,
+    16.67
+   ],
+   [
+    1126416,
+    16.67
+   ],
+   [
+    1126433,
+    16.67
+   ],
+   [
+    1126450,
+    16.67
+   ],
+   [
+    1126466,
+    16.67
+   ],
+   [
+    1126483,
+    16.67
+   ],
+   [
+    1126499,
+    16.67
+   ],
+   [
+    1126516,
+    16.67
+   ],
+   [
+    1126533,
+    16.67
+   ],
+   [
+    1126549,
+    16.67
+   ],
+   [
+    1126566,
+    16.67
+   ],
+   [
+    1126583,
+    16.67
+   ],
+   [
+    1126599,
+    16.67
+   ],
+   [
+    1126616,
+    16.67
+   ],
+   [
+    1126633,
+    16.67
+   ],
+   [
+    1126650,
+    16.67
+   ],
+   [
+    1126666,
+    16.67
+   ],
+   [
+    1126683,
+    16.67
+   ],
+   [
+    1126699,
+    16.67
+   ],
+   [
+    1126716,
+    16.67
+   ],
+   [
+    1126733,
+    16.67
+   ],
+   [
+    1126749,
+    16.67
+   ],
+   [
+    1126766,
+    16.67
+   ],
+   [
+    1126784,
+    16.67
+   ],
+   [
+    1126799,
+    16.67
+   ],
+   [
+    1126816,
+    16.67
+   ],
+   [
+    1126833,
+    16.67
+   ],
+   [
+    1126850,
+    16.67
+   ],
+   [
+    1126866,
+    16.67
+   ],
+   [
+    1126883,
+    16.67
+   ],
+   [
+    1126900,
+    16.67
+   ],
+   [
+    1126916,
+    16.67
+   ],
+   [
+    1126933,
+    16.67
+   ],
+   [
+    1126950,
+    16.67
+   ],
+   [
+    1126966,
+    16.67
+   ],
+   [
+    1126983,
+    16.67
+   ],
+   [
+    1127000,
+    16.67
+   ],
+   [
+    1127016,
+    16.67
+   ],
+   [
+    1127033,
+    16.67
+   ],
+   [
+    1127050,
+    16.67
+   ],
+   [
+    1127066,
+    16.67
+   ],
+   [
+    1127083,
+    16.67
+   ],
+   [
+    1127100,
+    16.67
+   ],
+   [
+    1127116,
+    16.67
+   ],
+   [
+    1127133,
+    16.67
+   ],
+   [
+    1127150,
+    16.67
+   ],
+   [
+    1127166,
+    16.67
+   ],
+   [
+    1127183,
+    16.67
+   ],
+   [
+    1127200,
+    16.67
+   ],
+   [
+    1127216,
+    16.67
+   ],
+   [
+    1127233,
+    16.67
+   ],
+   [
+    1127250,
+    16.67
+   ],
+   [
+    1127266,
+    16.67
+   ],
+   [
+    1127283,
+    16.67
+   ],
+   [
+    1127300,
+    16.67
+   ],
+   [
+    1127316,
+    16.67
+   ],
+   [
+    1127333,
+    16.67
+   ],
+   [
+    1127350,
+    16.67
+   ],
+   [
+    1127366,
+    16.67
+   ],
+   [
+    1127383,
+    16.67
+   ],
+   [
+    1127400,
+    16.67
+   ],
+   [
+    1127417,
+    16.67
+   ],
+   [
+    1127433,
+    16.67
+   ],
+   [
+    1127450,
+    16.67
+   ],
+   [
+    1127467,
+    16.67
+   ],
+   [
+    1127483,
+    16.67
+   ],
+   [
+    1127500,
+    16.67
+   ],
+   [
+    1127516,
+    16.67
+   ],
+   [
+    1127533,
+    16.67
+   ],
+   [
+    1127550,
+    16.67
+   ],
+   [
+    1127567,
+    16.67
+   ],
+   [
+    1127583,
+    16.67
+   ],
+   [
+    1127600,
+    16.67
+   ],
+   [
+    1127616,
+    16.67
+   ],
+   [
+    1127633,
+    16.67
+   ],
+   [
+    1127650,
+    16.67
+   ],
+   [
+    1127667,
+    16.67
+   ],
+   [
+    1127683,
+    16.67
+   ],
+   [
+    1127700,
+    16.67
+   ],
+   [
+    1127716,
+    16.67
+   ],
+   [
+    1127733,
+    16.67
+   ],
+   [
+    1127750,
+    16.67
+   ],
+   [
+    1127766,
+    16.67
+   ],
+   [
+    1127783,
+    16.67
+   ],
+   [
+    1127800,
+    16.67
+   ],
+   [
+    1127816,
+    16.67
+   ],
+   [
+    1127833,
+    16.67
+   ],
+   [
+    1127850,
+    16.67
+   ],
+   [
+    1127866,
+    16.67
+   ],
+   [
+    1127883,
+    16.67
+   ],
+   [
+    1127900,
+    16.67
+   ],
+   [
+    1127916,
+    16.67
+   ],
+   [
+    1127933,
+    16.67
+   ],
+   [
+    1127950,
+    16.67
+   ],
+   [
+    1127966,
+    16.67
+   ],
+   [
+    1127983,
+    16.67
+   ],
+   [
+    1128000,
+    16.67
+   ],
+   [
+    1128016,
+    16.67
+   ],
+   [
+    1128033,
+    16.67
+   ],
+   [
+    1128050,
+    16.67
+   ],
+   [
+    1128067,
+    16.67
+   ],
+   [
+    1128083,
+    16.67
+   ],
+   [
+    1128100,
+    16.67
+   ],
+   [
+    1128116,
+    16.67
+   ],
+   [
+    1128133,
+    16.67
+   ],
+   [
+    1128198,
+    16.67
+   ],
+   [
+    1128207,
+    26.46
+   ],
+   [
+    1128215,
+    18.06
+   ],
+   [
+    1128224,
+    18.06
+   ],
+   [
+    1128241,
+    18.06
+   ],
+   [
+    1128258,
+    18.06
+   ],
+   [
+    1128275,
+    17.8
+   ],
+   [
+    1128306,
+    16.67
+   ],
+   [
+    1128316,
+    16.67
+   ],
+   [
+    1128325,
+    16.67
+   ],
+   [
+    1128341,
+    16.67
+   ],
+   [
+    1128358,
+    16.67
+   ],
+   [
+    1128375,
+    16.67
+   ],
+   [
+    1128391,
+    16.67
+   ],
+   [
+    1128408,
+    16.67
+   ],
+   [
+    1128425,
+    16.67
+   ],
+   [
+    1128441,
+    16.67
+   ],
+   [
+    1128458,
+    16.67
+   ],
+   [
+    1128475,
+    16.67
+   ],
+   [
+    1128491,
+    16.67
+   ],
+   [
+    1128508,
+    16.67
+   ],
+   [
+    1128525,
+    16.67
+   ],
+   [
+    1128541,
+    16.67
+   ],
+   [
+    1128558,
+    16.67
+   ],
+   [
+    1128575,
+    16.67
+   ],
+   [
+    1128591,
+    16.67
+   ],
+   [
+    1128608,
+    16.67
+   ],
+   [
+    1128625,
+    16.67
+   ],
+   [
+    1128641,
+    16.67
+   ],
+   [
+    1128658,
+    16.67
+   ],
+   [
+    1128675,
+    16.67
+   ],
+   [
+    1128691,
+    16.67
+   ],
+   [
+    1128708,
+    16.67
+   ],
+   [
+    1128725,
+    16.67
+   ],
+   [
+    1128742,
+    16.67
+   ],
+   [
+    1128758,
+    16.67
+   ],
+   [
+    1128775,
+    16.67
+   ],
+   [
+    1128792,
+    16.67
+   ],
+   [
+    1128808,
+    16.67
+   ],
+   [
+    1128825,
+    16.67
+   ],
+   [
+    1128841,
+    16.67
+   ],
+   [
+    1128858,
+    16.67
+   ],
+   [
+    1128875,
+    16.67
+   ],
+   [
+    1128891,
+    16.67
+   ],
+   [
+    1128908,
+    16.67
+   ],
+   [
+    1128925,
+    16.67
+   ],
+   [
+    1128941,
+    16.67
+   ],
+   [
+    1128958,
+    16.67
+   ],
+   [
+    1128975,
+    16.67
+   ],
+   [
+    1128991,
+    16.67
+   ],
+   [
+    1129008,
+    16.67
+   ],
+   [
+    1129024,
+    16.67
+   ],
+   [
+    1129041,
+    16.67
+   ],
+   [
+    1129058,
+    16.67
+   ],
+   [
+    1129075,
+    16.67
+   ],
+   [
+    1129091,
+    16.67
+   ],
+   [
+    1129108,
+    16.67
+   ],
+   [
+    1129125,
+    16.67
+   ],
+   [
+    1129141,
+    16.67
+   ],
+   [
+    1129158,
+    16.67
+   ],
+   [
+    1129175,
+    16.67
+   ],
+   [
+    1129191,
+    16.67
+   ],
+   [
+    1129208,
+    16.67
+   ],
+   [
+    1129225,
+    16.67
+   ],
+   [
+    1129241,
+    16.67
+   ],
+   [
+    1129258,
+    16.67
+   ],
+   [
+    1129275,
+    16.67
+   ],
+   [
+    1129291,
+    16.67
+   ],
+   [
+    1129308,
+    16.67
+   ],
+   [
+    1129325,
+    16.67
+   ],
+   [
+    1129341,
+    16.67
+   ],
+   [
+    1129358,
+    16.67
+   ],
+   [
+    1129375,
+    16.67
+   ],
+   [
+    1129391,
+    16.67
+   ],
+   [
+    1129408,
+    16.67
+   ],
+   [
+    1129425,
+    16.67
+   ],
+   [
+    1129441,
+    16.67
+   ],
+   [
+    1129458,
+    16.67
+   ],
+   [
+    1129475,
+    16.67
+   ],
+   [
+    1129491,
+    16.67
+   ],
+   [
+    1129508,
+    16.67
+   ],
+   [
+    1129525,
+    16.67
+   ],
+   [
+    1129541,
+    16.67
+   ],
+   [
+    1129558,
+    16.67
+   ],
+   [
+    1129575,
+    16.67
+   ],
+   [
+    1129591,
+    16.67
+   ],
+   [
+    1129608,
+    16.67
+   ],
+   [
+    1129625,
+    16.67
+   ],
+   [
+    1129641,
+    16.67
+   ],
+   [
+    1129658,
+    16.67
+   ],
+   [
+    1129675,
+    16.67
+   ],
+   [
+    1129691,
+    16.67
+   ],
+   [
+    1129708,
+    16.67
+   ],
+   [
+    1129725,
+    16.67
+   ],
+   [
+    1129741,
+    16.67
+   ],
+   [
+    1129758,
+    16.67
+   ],
+   [
+    1129775,
+    16.67
+   ],
+   [
+    1129792,
+    16.67
+   ],
+   [
+    1129808,
+    16.67
+   ],
+   [
+    1129825,
+    16.67
+   ],
+   [
+    1129841,
+    16.67
+   ],
+   [
+    1129858,
+    16.67
+   ],
+   [
+    1129875,
+    16.67
+   ],
+   [
+    1129892,
+    16.67
+   ],
+   [
+    1129908,
+    16.67
+   ],
+   [
+    1129925,
+    16.67
+   ],
+   [
+    1129941,
+    16.67
+   ],
+   [
+    1129958,
+    16.67
+   ],
+   [
+    1129975,
+    16.67
+   ],
+   [
+    1129991,
+    16.67
+   ],
+   [
+    1130008,
+    16.67
+   ],
+   [
+    1130025,
+    16.67
+   ],
+   [
+    1130041,
+    16.67
+   ],
+   [
+    1130058,
+    16.67
+   ],
+   [
+    1130075,
+    16.67
+   ],
+   [
+    1130091,
+    16.67
+   ],
+   [
+    1130108,
+    16.67
+   ],
+   [
+    1130125,
+    16.67
+   ],
+   [
+    1130141,
+    16.67
+   ],
+   [
+    1130158,
+    16.67
+   ],
+   [
+    1130175,
+    16.67
+   ],
+   [
+    1130191,
+    16.67
+   ],
+   [
+    1130209,
+    16.67
+   ],
+   [
+    1130225,
+    16.67
+   ],
+   [
+    1130241,
+    16.67
+   ],
+   [
+    1130258,
+    16.67
+   ],
+   [
+    1130275,
+    16.67
+   ],
+   [
+    1130292,
+    16.67
+   ],
+   [
+    1130308,
+    16.67
+   ],
+   [
+    1130325,
+    16.67
+   ],
+   [
+    1130341,
+    16.67
+   ],
+   [
+    1130358,
+    16.67
+   ],
+   [
+    1130375,
+    16.67
+   ],
+   [
+    1130392,
+    16.67
+   ],
+   [
+    1130408,
+    16.67
+   ],
+   [
+    1130425,
+    16.67
+   ],
+   [
+    1130442,
+    16.67
+   ],
+   [
+    1130458,
+    16.67
+   ],
+   [
+    1130475,
+    16.67
+   ],
+   [
+    1130492,
+    16.67
+   ],
+   [
+    1130508,
+    16.67
+   ],
+   [
+    1130525,
+    16.67
+   ],
+   [
+    1130541,
+    16.67
+   ],
+   [
+    1130558,
+    16.67
+   ],
+   [
+    1130575,
+    16.67
+   ],
+   [
+    1130592,
+    16.67
+   ],
+   [
+    1130608,
+    16.67
+   ],
+   [
+    1130625,
+    16.67
+   ],
+   [
+    1130642,
+    16.67
+   ],
+   [
+    1130658,
+    16.67
+   ],
+   [
+    1130675,
+    16.67
+   ],
+   [
+    1130692,
+    16.67
+   ],
+   [
+    1130708,
+    16.67
+   ],
+   [
+    1130725,
+    16.67
+   ],
+   [
+    1130742,
+    16.67
+   ],
+   [
+    1130758,
+    16.67
+   ],
+   [
+    1130775,
+    16.67
+   ],
+   [
+    1130792,
+    16.67
+   ],
+   [
+    1130808,
+    16.67
+   ],
+   [
+    1130825,
+    16.67
+   ],
+   [
+    1130842,
+    16.67
+   ],
+   [
+    1130858,
+    16.67
+   ],
+   [
+    1130875,
+    16.67
+   ],
+   [
+    1130892,
+    16.67
+   ],
+   [
+    1130908,
+    16.67
+   ],
+   [
+    1130926,
+    16.67
+   ],
+   [
+    1130942,
+    16.67
+   ],
+   [
+    1130958,
+    16.67
+   ],
+   [
+    1130975,
+    16.67
+   ],
+   [
+    1130992,
+    16.67
+   ],
+   [
+    1131040,
+    16.67
+   ],
+   [
+    1131048,
+    26.65
+   ],
+   [
+    1131057,
+    18.06
+   ],
+   [
+    1131066,
+    18.06
+   ],
+   [
+    1131083,
+    18.06
+   ],
+   [
+    1131100,
+    18.06
+   ],
+   [
+    1131117,
+    17.68
+   ],
+   [
+    1131148,
+    16.67
+   ],
+   [
+    1131157,
+    16.67
+   ],
+   [
+    1131166,
+    16.67
+   ],
+   [
+    1131183,
+    16.67
+   ],
+   [
+    1131200,
+    16.67
+   ],
+   [
+    1131216,
+    16.67
+   ],
+   [
+    1131233,
+    16.67
+   ],
+   [
+    1131250,
+    16.67
+   ],
+   [
+    1131266,
+    16.67
+   ],
+   [
+    1131283,
+    16.67
+   ],
+   [
+    1131300,
+    16.67
+   ],
+   [
+    1131317,
+    16.67
+   ],
+   [
+    1131333,
+    16.67
+   ],
+   [
+    1131350,
+    16.67
+   ],
+   [
+    1131366,
+    16.67
+   ],
+   [
+    1131383,
+    16.67
+   ],
+   [
+    1131400,
+    16.67
+   ],
+   [
+    1131416,
+    16.67
+   ],
+   [
+    1131433,
+    16.67
+   ],
+   [
+    1131450,
+    16.67
+   ],
+   [
+    1131467,
+    16.67
+   ],
+   [
+    1131483,
+    16.67
+   ],
+   [
+    1131500,
+    16.67
+   ],
+   [
+    1131517,
+    16.67
+   ],
+   [
+    1131533,
+    16.67
+   ],
+   [
+    1131550,
+    16.67
+   ],
+   [
+    1131567,
+    16.67
+   ],
+   [
+    1131583,
+    16.67
+   ],
+   [
+    1131600,
+    16.67
+   ],
+   [
+    1131617,
+    16.67
+   ],
+   [
+    1131633,
+    16.67
+   ],
+   [
+    1131650,
+    16.67
+   ],
+   [
+    1131667,
+    16.67
+   ],
+   [
+    1131684,
+    16.67
+   ],
+   [
+    1131700,
+    16.67
+   ],
+   [
+    1131717,
+    16.67
+   ],
+   [
+    1131733,
+    16.67
+   ],
+   [
+    1131750,
+    16.67
+   ],
+   [
+    1131767,
+    16.67
+   ],
+   [
+    1131784,
+    16.67
+   ],
+   [
+    1131800,
+    16.67
+   ],
+   [
+    1131817,
+    16.67
+   ],
+   [
+    1131833,
+    16.67
+   ],
+   [
+    1131850,
+    16.67
+   ],
+   [
+    1131867,
+    16.67
+   ],
+   [
+    1131883,
+    16.67
+   ],
+   [
+    1131900,
+    16.67
+   ],
+   [
+    1131917,
+    16.67
+   ],
+   [
+    1131933,
+    16.67
+   ],
+   [
+    1131950,
+    16.67
+   ],
+   [
+    1131967,
+    16.67
+   ],
+   [
+    1131984,
+    16.67
+   ],
+   [
+    1132000,
+    16.67
+   ],
+   [
+    1132017,
+    16.67
+   ],
+   [
+    1132033,
+    16.67
+   ],
+   [
+    1132050,
+    16.67
+   ],
+   [
+    1132067,
+    16.67
+   ],
+   [
+    1132083,
+    16.67
+   ],
+   [
+    1132100,
+    16.67
+   ],
+   [
+    1132117,
+    16.67
+   ],
+   [
+    1132134,
+    16.67
+   ],
+   [
+    1132150,
+    16.67
+   ],
+   [
+    1132167,
+    16.67
+   ],
+   [
+    1132183,
+    16.67
+   ],
+   [
+    1132201,
+    16.67
+   ],
+   [
+    1132217,
+    16.67
+   ],
+   [
+    1132233,
+    16.67
+   ],
+   [
+    1132250,
+    16.67
+   ],
+   [
+    1132267,
+    16.67
+   ],
+   [
+    1132284,
+    16.67
+   ],
+   [
+    1132331,
+    16.67
+   ],
+   [
+    1132339,
+    16.67
+   ],
+   [
+    1132349,
+    16.67
+   ],
+   [
+    1132358,
+    16.67
+   ],
+   [
+    1132375,
+    16.67
+   ],
+   [
+    1132392,
+    16.67
+   ],
+   [
+    1132408,
+    16.67
+   ],
+   [
+    1132440,
+    16.67
+   ],
+   [
+    1132449,
+    16.67
+   ],
+   [
+    1132458,
+    16.67
+   ],
+   [
+    1132475,
+    16.67
+   ],
+   [
+    1132492,
+    16.67
+   ],
+   [
+    1132508,
+    16.67
+   ],
+   [
+    1132525,
+    16.67
+   ],
+   [
+    1132542,
+    16.67
+   ],
+   [
+    1132558,
+    16.67
+   ],
+   [
+    1132575,
+    16.67
+   ],
+   [
+    1132592,
+    16.67
+   ],
+   [
+    1132608,
+    16.67
+   ],
+   [
+    1132625,
+    16.67
+   ],
+   [
+    1132642,
+    16.67
+   ],
+   [
+    1132658,
+    16.67
+   ],
+   [
+    1132675,
+    16.67
+   ],
+   [
+    1132692,
+    16.67
+   ],
+   [
+    1132708,
+    16.67
+   ],
+   [
+    1132725,
+    16.67
+   ],
+   [
+    1132742,
+    16.67
+   ],
+   [
+    1132759,
+    16.67
+   ],
+   [
+    1132775,
+    16.67
+   ],
+   [
+    1132792,
+    16.67
+   ],
+   [
+    1132808,
+    16.67
+   ],
+   [
+    1132825,
+    16.67
+   ],
+   [
+    1132842,
+    16.67
+   ],
+   [
+    1132858,
+    16.67
+   ],
+   [
+    1132875,
+    16.67
+   ],
+   [
+    1132892,
+    16.67
+   ],
+   [
+    1132908,
+    16.67
+   ],
+   [
+    1132925,
+    16.67
+   ],
+   [
+    1132942,
+    16.67
+   ],
+   [
+    1132958,
+    16.67
+   ],
+   [
+    1132976,
+    16.67
+   ],
+   [
+    1132992,
+    16.67
+   ],
+   [
+    1133008,
+    16.67
+   ],
+   [
+    1133025,
+    16.67
+   ],
+   [
+    1133042,
+    16.67
+   ],
+   [
+    1133058,
+    16.67
+   ],
+   [
+    1133075,
+    16.67
+   ],
+   [
+    1133092,
+    16.67
+   ],
+   [
+    1133108,
+    16.67
+   ],
+   [
+    1133125,
+    16.67
+   ],
+   [
+    1133142,
+    16.67
+   ],
+   [
+    1133158,
+    16.67
+   ],
+   [
+    1133175,
+    16.67
+   ],
+   [
+    1133192,
+    16.67
+   ],
+   [
+    1133209,
+    16.67
+   ],
+   [
+    1133225,
+    16.67
+   ],
+   [
+    1133242,
+    16.67
+   ],
+   [
+    1133258,
+    16.67
+   ],
+   [
+    1133275,
+    16.67
+   ],
+   [
+    1133292,
+    16.67
+   ],
+   [
+    1133309,
+    16.67
+   ],
+   [
+    1133325,
+    16.67
+   ],
+   [
+    1133342,
+    16.67
+   ],
+   [
+    1133359,
+    16.67
+   ],
+   [
+    1133375,
+    16.67
+   ],
+   [
+    1133392,
+    16.67
+   ],
+   [
+    1133409,
+    16.67
+   ],
+   [
+    1133425,
+    16.67
+   ],
+   [
+    1133442,
+    16.67
+   ],
+   [
+    1133459,
+    16.67
+   ],
+   [
+    1133475,
+    16.67
+   ],
+   [
+    1133492,
+    16.67
+   ],
+   [
+    1133540,
+    16.67
+   ],
+   [
+    1133548,
+    26.76
+   ],
+   [
+    1133558,
+    18.06
+   ],
+   [
+    1133567,
+    18.06
+   ],
+   [
+    1133583,
+    18.06
+   ],
+   [
+    1133600,
+    18.06
+   ],
+   [
+    1133617,
+    17.58
+   ],
+   [
+    1133648,
+    16.67
+   ],
+   [
+    1133658,
+    16.67
+   ],
+   [
+    1133667,
+    16.67
+   ],
+   [
+    1133684,
+    16.67
+   ],
+   [
+    1133700,
+    16.67
+   ],
+   [
+    1133717,
+    16.67
+   ],
+   [
+    1133733,
+    16.67
+   ],
+   [
+    1133751,
+    16.67
+   ],
+   [
+    1133767,
+    16.67
+   ],
+   [
+    1133783,
+    16.67
+   ],
+   [
+    1133800,
+    16.67
+   ],
+   [
+    1133817,
+    16.67
+   ],
+   [
+    1133833,
+    16.67
+   ],
+   [
+    1133850,
+    16.67
+   ],
+   [
+    1133867,
+    16.67
+   ],
+   [
+    1133883,
+    16.67
+   ],
+   [
+    1133900,
+    16.67
+   ],
+   [
+    1133917,
+    16.67
+   ],
+   [
+    1133933,
+    16.67
+   ],
+   [
+    1133950,
+    16.67
+   ],
+   [
+    1133967,
+    16.67
+   ],
+   [
+    1133983,
+    16.67
+   ],
+   [
+    1134000,
+    16.67
+   ],
+   [
+    1134017,
+    16.67
+   ],
+   [
+    1134034,
+    16.67
+   ],
+   [
+    1134050,
+    16.67
+   ],
+   [
+    1134067,
+    16.67
+   ],
+   [
+    1134084,
+    16.67
+   ],
+   [
+    1134100,
+    16.67
+   ],
+   [
+    1134117,
+    16.67
+   ],
+   [
+    1134133,
+    16.67
+   ],
+   [
+    1134150,
+    16.67
+   ],
+   [
+    1134167,
+    16.67
+   ],
+   [
+    1134183,
+    16.67
+   ],
+   [
+    1134200,
+    16.67
+   ],
+   [
+    1134217,
+    16.67
+   ],
+   [
+    1134233,
+    16.67
+   ],
+   [
+    1134251,
+    16.67
+   ],
+   [
+    1134267,
+    16.67
+   ],
+   [
+    1134283,
+    16.67
+   ],
+   [
+    1134300,
+    16.67
+   ],
+   [
+    1134317,
+    16.67
+   ],
+   [
+    1134333,
+    16.67
+   ],
+   [
+    1134350,
+    16.67
+   ],
+   [
+    1134367,
+    16.67
+   ],
+   [
+    1134384,
+    16.67
+   ],
+   [
+    1134400,
+    16.67
+   ],
+   [
+    1134417,
+    16.67
+   ],
+   [
+    1134434,
+    16.67
+   ],
+   [
+    1134450,
+    16.67
+   ],
+   [
+    1134467,
+    16.67
+   ],
+   [
+    1134484,
+    16.67
+   ],
+   [
+    1134500,
+    16.67
+   ],
+   [
+    1134517,
+    16.67
+   ],
+   [
+    1134533,
+    16.67
+   ],
+   [
+    1134550,
+    16.67
+   ],
+   [
+    1134567,
+    16.67
+   ],
+   [
+    1134584,
+    16.67
+   ],
+   [
+    1134600,
+    16.67
+   ],
+   [
+    1134617,
+    16.67
+   ],
+   [
+    1134634,
+    16.67
+   ],
+   [
+    1134650,
+    16.67
+   ],
+   [
+    1134667,
+    16.67
+   ],
+   [
+    1134683,
+    16.67
+   ],
+   [
+    1134701,
+    16.67
+   ],
+   [
+    1134717,
+    16.67
+   ],
+   [
+    1134734,
+    16.67
+   ],
+   [
+    1134750,
+    16.67
+   ],
+   [
+    1134767,
+    16.67
+   ],
+   [
+    1134783,
+    16.67
+   ],
+   [
+    1134800,
+    16.67
+   ],
+   [
+    1134848,
+    16.67
+   ],
+   [
+    1134858,
+    16.67
+   ],
+   [
+    1134866,
+    16.67
+   ],
+   [
+    1134876,
+    16.67
+   ],
+   [
+    1134892,
+    16.67
+   ],
+   [
+    1134908,
+    16.67
+   ],
+   [
+    1134925,
+    16.67
+   ],
+   [
+    1134956,
+    16.67
+   ],
+   [
+    1134966,
+    16.67
+   ],
+   [
+    1134975,
+    16.67
+   ],
+   [
+    1134992,
+    16.67
+   ],
+   [
+    1135009,
+    16.67
+   ],
+   [
+    1135025,
+    16.67
+   ],
+   [
+    1135042,
+    16.67
+   ],
+   [
+    1135058,
+    16.67
+   ],
+   [
+    1135075,
+    16.67
+   ],
+   [
+    1135092,
+    16.67
+   ],
+   [
+    1135108,
+    16.67
+   ],
+   [
+    1135125,
+    16.67
+   ],
+   [
+    1135142,
+    16.67
+   ],
+   [
+    1135159,
+    16.67
+   ],
+   [
+    1135175,
+    16.67
+   ],
+   [
+    1135193,
+    16.67
+   ],
+   [
+    1135208,
+    16.67
+   ],
+   [
+    1135225,
+    16.67
+   ],
+   [
+    1135242,
+    16.67
+   ],
+   [
+    1135259,
+    16.67
+   ],
+   [
+    1135275,
+    16.67
+   ],
+   [
+    1135292,
+    16.67
+   ],
+   [
+    1135308,
+    16.67
+   ],
+   [
+    1135325,
+    16.67
+   ],
+   [
+    1135342,
+    16.67
+   ],
+   [
+    1135364,
+    16.67
+   ],
+   [
+    1135375,
+    16.67
+   ],
+   [
+    1135392,
+    16.67
+   ],
+   [
+    1135408,
+    16.67
+   ],
+   [
+    1135425,
+    16.67
+   ],
+   [
+    1135442,
+    16.67
+   ],
+   [
+    1135458,
+    16.67
+   ],
+   [
+    1135476,
+    16.67
+   ],
+   [
+    1135492,
+    16.67
+   ],
+   [
+    1135509,
+    16.67
+   ],
+   [
+    1135525,
+    16.67
+   ],
+   [
+    1135542,
+    16.67
+   ],
+   [
+    1135559,
+    16.67
+   ],
+   [
+    1135575,
+    16.67
+   ],
+   [
+    1135592,
+    16.67
+   ],
+   [
+    1135608,
+    16.67
+   ],
+   [
+    1135625,
+    16.67
+   ],
+   [
+    1135642,
+    16.67
+   ],
+   [
+    1135659,
+    16.67
+   ],
+   [
+    1135675,
+    16.67
+   ],
+   [
+    1135692,
+    16.67
+   ],
+   [
+    1135708,
+    16.67
+   ],
+   [
+    1135725,
+    16.67
+   ],
+   [
+    1135742,
+    16.67
+   ],
+   [
+    1135759,
+    16.67
+   ],
+   [
+    1135775,
+    16.67
+   ],
+   [
+    1135792,
+    16.67
+   ],
+   [
+    1135809,
+    16.67
+   ],
+   [
+    1135825,
+    16.67
+   ],
+   [
+    1135842,
+    16.67
+   ],
+   [
+    1135858,
+    16.67
+   ],
+   [
+    1135875,
+    16.67
+   ],
+   [
+    1135892,
+    16.67
+   ],
+   [
+    1135909,
+    16.67
+   ],
+   [
+    1135925,
+    16.67
+   ],
+   [
+    1135942,
+    16.67
+   ],
+   [
+    1135959,
+    16.67
+   ],
+   [
+    1135975,
+    16.67
+   ],
+   [
+    1135992,
+    16.67
+   ],
+   [
+    1136009,
+    16.67
+   ],
+   [
+    1136033,
+    16.67
+   ],
+   [
+    1136042,
+    16.67
+   ],
+   [
+    1136059,
+    16.67
+   ],
+   [
+    1136075,
+    16.67
+   ],
+   [
+    1136092,
+    16.67
+   ],
+   [
+    1136109,
+    16.67
+   ],
+   [
+    1136126,
+    16.67
+   ],
+   [
+    1136142,
+    16.67
+   ],
+   [
+    1136159,
+    16.67
+   ],
+   [
+    1136175,
+    16.67
+   ],
+   [
+    1136192,
+    16.67
+   ],
+   [
+    1136209,
+    16.67
+   ],
+   [
+    1136225,
+    16.67
+   ],
+   [
+    1136242,
+    16.67
+   ],
+   [
+    1136259,
+    16.67
+   ],
+   [
+    1136275,
+    16.67
+   ],
+   [
+    1136292,
+    16.67
+   ],
+   [
+    1136309,
+    16.67
+   ],
+   [
+    1136325,
+    16.67
+   ],
+   [
+    1136342,
+    16.67
+   ],
+   [
+    1136359,
+    16.67
+   ],
+   [
+    1136375,
+    16.67
+   ],
+   [
+    1136392,
+    16.67
+   ],
+   [
+    1136409,
+    16.67
+   ],
+   [
+    1136426,
+    16.67
+   ],
+   [
+    1136442,
+    16.67
+   ],
+   [
+    1136459,
+    16.67
+   ],
+   [
+    1136476,
+    16.67
+   ],
+   [
+    1136492,
+    16.67
+   ],
+   [
+    1136509,
+    16.67
+   ],
+   [
+    1136525,
+    16.67
+   ],
+   [
+    1136542,
+    16.67
+   ],
+   [
+    1136559,
+    16.67
+   ],
+   [
+    1136607,
+    16.67
+   ],
+   [
+    1136615,
+    26.86
+   ],
+   [
+    1136624,
+    18.06
+   ],
+   [
+    1136635,
+    18.06
+   ],
+   [
+    1136650,
+    18.06
+   ],
+   [
+    1136667,
+    18.06
+   ],
+   [
+    1136684,
+    17.46
+   ],
+   [
+    1136715,
+    16.67
+   ],
+   [
+    1136724,
+    16.67
+   ],
+   [
+    1136734,
+    16.67
+   ],
+   [
+    1136750,
+    16.67
+   ],
+   [
+    1136767,
+    16.67
+   ],
+   [
+    1136784,
+    16.67
+   ],
+   [
+    1136800,
+    16.67
+   ],
+   [
+    1136817,
+    16.67
+   ],
+   [
+    1136833,
+    16.67
+   ],
+   [
+    1136850,
+    16.67
+   ],
+   [
+    1136867,
+    16.67
+   ],
+   [
+    1136884,
+    16.67
+   ],
+   [
+    1136900,
+    16.67
+   ],
+   [
+    1136917,
+    16.67
+   ],
+   [
+    1136934,
+    16.67
+   ],
+   [
+    1136950,
+    16.67
+   ],
+   [
+    1136967,
+    16.67
+   ],
+   [
+    1136984,
+    16.67
+   ],
+   [
+    1137000,
+    16.67
+   ],
+   [
+    1137017,
+    16.67
+   ],
+   [
+    1137034,
+    16.67
+   ],
+   [
+    1137050,
+    16.67
+   ],
+   [
+    1137067,
+    16.67
+   ],
+   [
+    1137084,
+    16.67
+   ],
+   [
+    1137100,
+    16.67
+   ],
+   [
+    1137117,
+    16.67
+   ],
+   [
+    1137134,
+    16.67
+   ],
+   [
+    1137150,
+    16.67
+   ],
+   [
+    1137167,
+    16.67
+   ],
+   [
+    1137184,
+    16.67
+   ],
+   [
+    1137200,
+    16.67
+   ],
+   [
+    1137217,
+    16.67
+   ],
+   [
+    1137234,
+    16.67
+   ],
+   [
+    1137251,
+    16.67
+   ],
+   [
+    1137267,
+    16.67
+   ],
+   [
+    1137284,
+    16.67
+   ],
+   [
+    1137300,
+    16.67
+   ],
+   [
+    1137317,
+    16.67
+   ],
+   [
+    1137334,
+    16.67
+   ],
+   [
+    1137350,
+    16.67
+   ],
+   [
+    1137367,
+    16.67
+   ],
+   [
+    1137384,
+    16.67
+   ],
+   [
+    1137400,
+    16.67
+   ],
+   [
+    1137417,
+    16.67
+   ],
+   [
+    1137434,
+    16.67
+   ],
+   [
+    1137450,
+    16.67
+   ],
+   [
+    1137467,
+    16.67
+   ],
+   [
+    1137484,
+    16.67
+   ],
+   [
+    1137501,
+    16.67
+   ],
+   [
+    1137517,
+    16.67
+   ],
+   [
+    1137534,
+    16.67
+   ],
+   [
+    1137551,
+    16.67
+   ],
+   [
+    1137567,
+    16.67
+   ],
+   [
+    1137584,
+    16.67
+   ],
+   [
+    1137600,
+    16.67
+   ],
+   [
+    1137617,
+    16.67
+   ],
+   [
+    1137634,
+    16.67
+   ],
+   [
+    1137650,
+    16.67
+   ],
+   [
+    1137667,
+    16.67
+   ],
+   [
+    1137684,
+    16.67
+   ],
+   [
+    1137700,
+    16.67
+   ],
+   [
+    1137717,
+    16.67
+   ],
+   [
+    1137734,
+    16.67
+   ],
+   [
+    1137750,
+    16.67
+   ],
+   [
+    1137767,
+    16.67
+   ],
+   [
+    1137784,
+    16.67
+   ],
+   [
+    1137800,
+    16.67
+   ],
+   [
+    1137817,
+    16.67
+   ],
+   [
+    1137834,
+    16.67
+   ],
+   [
+    1137851,
+    16.67
+   ],
+   [
+    1137867,
+    16.67
+   ],
+   [
+    1137884,
+    16.67
+   ],
+   [
+    1137900,
+    16.67
+   ],
+   [
+    1137917,
+    16.67
+   ],
+   [
+    1137934,
+    16.67
+   ],
+   [
+    1137950,
+    16.67
+   ],
+   [
+    1137967,
+    16.67
+   ],
+   [
+    1137984,
+    16.67
+   ],
+   [
+    1138000,
+    16.67
+   ],
+   [
+    1138017,
+    16.67
+   ],
+   [
+    1138034,
+    16.67
+   ],
+   [
+    1138051,
+    16.67
+   ],
+   [
+    1138067,
+    16.67
+   ],
+   [
+    1138084,
+    16.67
+   ],
+   [
+    1138100,
+    16.67
+   ],
+   [
+    1138117,
+    16.67
+   ],
+   [
+    1138134,
+    16.67
+   ],
+   [
+    1138151,
+    16.67
+   ],
+   [
+    1138167,
+    16.67
+   ],
+   [
+    1138184,
+    16.67
+   ],
+   [
+    1138201,
+    16.67
+   ],
+   [
+    1138217,
+    16.67
+   ],
+   [
+    1138234,
+    16.67
+   ],
+   [
+    1138250,
+    16.67
+   ],
+   [
+    1138267,
+    16.67
+   ],
+   [
+    1138284,
+    16.67
+   ],
+   [
+    1138301,
+    16.67
+   ],
+   [
+    1138317,
+    16.67
+   ],
+   [
+    1138334,
+    16.67
+   ],
+   [
+    1138350,
+    16.67
+   ],
+   [
+    1138367,
+    16.67
+   ],
+   [
+    1138384,
+    16.67
+   ],
+   [
+    1138401,
+    16.67
+   ],
+   [
+    1138417,
+    16.67
+   ],
+   [
+    1138434,
+    16.67
+   ],
+   [
+    1138450,
+    16.67
+   ],
+   [
+    1138467,
+    16.67
+   ],
+   [
+    1138484,
+    16.67
+   ],
+   [
+    1138500,
+    16.67
+   ],
+   [
+    1138517,
+    16.67
+   ],
+   [
+    1138534,
+    16.67
+   ],
+   [
+    1138550,
+    16.67
+   ],
+   [
+    1138567,
+    16.67
+   ],
+   [
+    1138584,
+    16.67
+   ],
+   [
+    1138601,
+    16.67
+   ],
+   [
+    1138617,
+    16.67
+   ],
+   [
+    1138634,
+    16.67
+   ],
+   [
+    1138650,
+    16.67
+   ],
+   [
+    1138667,
+    16.67
+   ],
+   [
+    1138684,
+    16.67
+   ],
+   [
+    1138700,
+    16.67
+   ],
+   [
+    1138717,
+    16.67
+   ],
+   [
+    1138734,
+    16.67
+   ],
+   [
+    1138751,
+    16.67
+   ],
+   [
+    1138768,
+    16.67
+   ],
+   [
+    1138784,
+    16.67
+   ],
+   [
+    1138800,
+    16.67
+   ],
+   [
+    1138817,
+    16.67
+   ],
+   [
+    1138834,
+    16.67
+   ],
+   [
+    1138850,
+    16.67
+   ],
+   [
+    1138867,
+    16.67
+   ],
+   [
+    1138884,
+    16.67
+   ],
+   [
+    1138900,
+    16.67
+   ],
+   [
+    1138917,
+    16.67
+   ],
+   [
+    1138934,
+    16.67
+   ],
+   [
+    1138951,
+    16.67
+   ],
+   [
+    1138967,
+    16.67
+   ],
+   [
+    1138984,
+    16.67
+   ],
+   [
+    1139001,
+    16.67
+   ],
+   [
+    1139017,
+    16.67
+   ],
+   [
+    1139034,
+    16.67
+   ],
+   [
+    1139051,
+    16.67
+   ],
+   [
+    1139067,
+    16.67
+   ],
+   [
+    1139084,
+    16.67
+   ],
+   [
+    1139101,
+    16.67
+   ],
+   [
+    1139117,
+    16.67
+   ],
+   [
+    1139134,
+    16.67
+   ],
+   [
+    1139151,
+    16.67
+   ],
+   [
+    1139167,
+    16.67
+   ],
+   [
+    1139184,
+    16.67
+   ],
+   [
+    1139200,
+    16.67
+   ],
+   [
+    1139217,
+    16.67
+   ],
+   [
+    1139234,
+    16.67
+   ],
+   [
+    1139250,
+    16.67
+   ],
+   [
+    1139267,
+    16.67
+   ],
+   [
+    1139284,
+    16.67
+   ],
+   [
+    1139301,
+    16.67
+   ],
+   [
+    1139317,
+    16.67
+   ],
+   [
+    1139334,
+    16.67
+   ],
+   [
+    1139350,
+    16.67
+   ],
+   [
+    1139367,
+    16.67
+   ],
+   [
+    1139384,
+    16.67
+   ],
+   [
+    1139400,
+    16.67
+   ],
+   [
+    1139417,
+    16.67
+   ],
+   [
+    1139434,
+    16.67
+   ],
+   [
+    1139450,
+    16.67
+   ],
+   [
+    1139467,
+    16.67
+   ],
+   [
+    1139484,
+    16.67
+   ],
+   [
+    1139500,
+    16.67
+   ],
+   [
+    1139517,
+    16.67
+   ],
+   [
+    1139534,
+    16.67
+   ],
+   [
+    1139551,
+    16.67
+   ],
+   [
+    1139567,
+    16.67
+   ]
+  ],
+  "nodes": 4358.0,
+  "objects": 13064.0,
+  "orphans": 1.0,
+  "process_ms": 6.783,
+  "recorder": {
+   "clip_frames": 112,
+   "clip_kb": 821.6,
+   "clip_size": [
+    148,
+    320
+   ],
+   "enc_ms_avg_worker": 0.517,
+   "frames": 58887,
+   "main_ms_per_frame": 0.1592,
+   "read_ms_avg": 1.11,
+   "read_ms_max": 8.434,
+   "reads": 7870,
+   "rec_fps": 8.0,
+   "rec_on": true,
+   "trail_ms_per_frame": 0.0033
+  },
+  "static_mem_mb": 812.664602279663
+ },
+ "projectiles": {
+  "delayed": 0,
+  "n": 0
+ },
+ "save": {
+  "ambush": {},
+  "auto_depart": false,
+  "boss_clues": {
+   "bands": {
+    "edge": true
+   }
+  },
+  "boss_log": {},
+  "boss_lost": {},
+  "bounty_done": {},
+  "closet": [],
+  "codex": {
+   "done": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "kills": {
+    "goblin": 4,
+    "horn_rabbit": 4,
+    "mini_slime": 9,
+    "slime": 2
+   },
+   "loot": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "slime": true
+   },
+   "met_at": {
+    "goblin": [
+     0,
+     3
+    ],
+    "horn_rabbit": [
+     0,
+     3
+    ],
+    "mini_slime": [
+     0,
+     3
+    ],
+    "slime": [
+     0,
+     3
+    ]
+   },
+   "races": {
+    "human": true
+   },
+   "seen": {
+    "goblin": true,
+    "horn_rabbit": true,
+    "mini_slime": true,
+    "slime": true
+   },
+   "weapons": {
+    "greatsword": true
+   }
+  },
+  "codex_fresh": {},
+  "codex_intel": {},
+  "codex_new": true,
+  "company": {
+   "rank": 0
+  },
+  "custom_order": true,
+  "cut_seen": {},
+  "decree": {
+   "paid": [],
+   "took": []
+  },
+  "departed": [],
+  "dev_codex_all": false,
+  "dev_map_all": false,
+  "dev_peace": false,
+  "dev_region_lines": false,
+  "dragon_statue": {},
+  "first_start": {
+   "registered": true
+  },
+  "found_caves": [],
+  "gear_fresh": {},
+  "gold": 120,
+  "guild_told": 2,
+  "intel": {
+   "chief_0_0": {
+    "fails": 1,
+    "new": false,
+    "seen": {
+     "0": 10
+    },
+    "skills": {},
+    "tip": false
+   }
+  },
+  "intel_v": 4,
+  "inventory": [],
+  "kraken_calm": 0,
+  "land_told": [],
+  "look_tickets": -1,
+  "map_tip": 1,
+  "market": [
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": false,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "헨리",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blunt": 1
+     },
+     "e_mast_base": {
+      "blunt": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "blunt": 0.0
+     },
+     "eye_color": "5a3418",
+     "eye_style": "dot",
+     "hair_color": "2b1d0e",
+     "hair_style": "bob",
+     "hat_on": true,
+     "job_lv": {
+      "blunt": 1
+     },
+     "job_xp": {
+      "blunt": 0.0
+     },
+     "loadout": [],
+     "look_desc": "검은 단발 · 갈색 눈",
+     "origin_job": "blunt",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blunt": {
+       "w_swing": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "f1c27d",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "rune_hammer",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "town": "human"
+   },
+   {
+    "merc": {
+     "accessory": "",
+     "bangs": true,
+     "body_type": "default",
+     "boss_kills": [],
+     "carry_item": "",
+     "carry_spent": false,
+     "deployed": true,
+     "display_name": "윌프레드",
+     "dragon_wpn": false,
+     "e_acq": {},
+     "e_mast": {
+      "blade": 1,
+      "dagger": 1
+     },
+     "e_mast_base": {
+      "blade": 1
+     },
+     "e_use": {},
+     "e_xp": {
+      "blade": 0.0,
+      "dagger": 0.0
+     },
+     "eye_color": "1a1a1a",
+     "eye_style": "tall",
+     "hair_color": "6a4e23",
+     "hair_style": "long_wavy",
+     "hat_on": true,
+     "job_lv": {
+      "blade": 1
+     },
+     "job_xp": {
+      "blade": 0.0
+     },
+     "loadout": [],
+     "look_desc": "갈색 웨이브 장발 (앞머리) · 검은 눈",
+     "origin_job": "blade",
+     "outfit": "",
+     "promo_trial": false,
+     "race": "human",
+     "rank": 0,
+     "rank_xp": 0.0,
+     "rare_look": false,
+     "skill_hand": "",
+     "skill_modes": {},
+     "skill_st": {
+      "blade": {
+       "w_stab": 1
+      }
+     },
+     "skill_stop": {},
+     "skin_color": "c68642",
+     "slot": -1,
+     "start_gift": null,
+     "target_rules": {},
+     "tough_lv": 0,
+     "tough_xp": 0.0,
+     "uid": 0,
+     "wanted_x": [],
+     "weapon_id": "greatsword",
+     "weapon_item": "",
+     "xp_carry": 0.0
+    },
+    "price": 280,
+    "town": "human"
+   }
+  ],
+  "market_at": "v_human",
+  "mercs": [
+   {
+    "accessory": "",
+    "bangs": false,
+    "body_type": "default",
+    "boss_kills": [],
+    "carry_item": "",
+    "carry_spent": false,
+    "deployed": true,
+    "display_name": "로저",
+    "dragon_wpn": false,
+    "e_acq": {
+     "after_hurt": 14.0,
+     "ambush": 4.0,
+     "big_hit": 1.0,
+     "cover": 15.0,
+     "f:kill": 6.0,
+     "f:pkill": 6.0,
+     "f:use:w_stab": 6.0,
+     "first_touch": 4.0,
+     "hit_fast": 18.0,
+     "hit_hard": 2.0,
+     "kill": 15.0,
+     "kill_one": 14.0,
+     "pkill": 19.0,
+     "surround": 2.0,
+     "surround_fight": 1.0,
+     "trade": 7.0,
+     "use:w_stab": 21.0
+    },
+    "e_mast": {
+     "blade": 2,
+     "dagger": 2
+    },
+    "e_mast_base": {},
+    "e_use": {},
+    "e_xp": {
+     "blade": 326.0128,
+     "dagger": 326.0128
+    },
+    "eye_color": "2a6ad0",
+    "eye_style": "low",
+    "hair_color": "2b1d0e",
+    "hair_style": "knight_cut",
+    "hat_on": true,
+    "job_lv": {
+     "blade": 2
+    },
+    "job_xp": {
+     "blade": 0.0
+    },
+    "loadout": [],
+    "look_desc": "검은 기사 상고머리 · 파란 눈",
+    "origin_job": "blade",
+    "outfit": "blade:0",
+    "promo_trial": false,
+    "race": "human",
+    "rank": 0,
+    "rank_xp": 0.0,
+    "rare_look": false,
+    "skill_hand": "",
+    "skill_modes": {},
+    "skill_st": {
+     "blade": {
+      "w_stab": 1
+     }
+    },
+    "skill_stop": {},
+    "skin_color": "c68642",
+    "slot": 0,
+    "start_gift": null,
+    "target_rules": {},
+    "tough_lv": 2,
+    "tough_xp": 324.647,
+    "uid": 1,
+    "wanted_x": [],
+    "weapon_id": "greatsword",
+    "weapon_item": "",
+    "xp_carry": 0.0
+   }
+  ],
+  "net_at": "v_human",
+  "net_seen": [
+   "v_human",
+   "t_even_wood_2",
+   "t_even_wood_1"
+  ],
+  "open_all": false,
+  "opened_chests": [],
+  "party_slots": 2,
+  "peek": "new_strong",
+  "play_sec": 984,
+  "promo_seen": [],
+  "rank_rewards_got": [],
+  "roster_cap": 5,
+  "ruin": {
+   "back": [],
+   "seen": []
+  },
+  "scrolls": {},
+  "sea_routes": [],
+  "skill_names": false,
+  "sky_at": "",
+  "sortie_shown": {},
+  "sound": true,
+  "speed_index": 0,
+  "step_rd": {},
+  "step_st": {
+   "v_human": 2
+  },
+  "storage": [],
+  "test_mode": false,
+  "torch_tip": false,
+  "town_back": [],
+  "vibrate": true,
+  "visited": [],
+  "warm": {},
+  "warm_kind": {}
+ },
+ "screen": {
+  "at_home": true,
+  "battle_paused": false,
+  "codex_hunt": false,
+  "codex_open": false,
+  "debug_speed": 1.0,
+  "demo": "",
+  "detail_open": false,
+  "first_start_pending": false,
+  "scene": "res://main.tscn",
+  "settings_open": false,
+  "speed_index": 0,
+  "state": "home",
+  "ui_root_visible": [
+   "ColorRect:@ColorRect@1724 [0.0, 300.0, 360.0, 479.0]",
+   "HBoxContainer:@HBoxContainer@1725 [8.0, 47.3803329467773, 1.0, 11.0]",
+   "PanelContainer:WhereAmI [6.0, 47.3803329467773, 48.0, 13.0]",
+   "HBoxContainer:@HBoxContainer@1731 [240.0, 45.3803329467773, 112.0, 18.0]",
+   "Button:@Button@2364 [334.0, 63.0, 24.0, 24.0]",
+   "HBoxContainer:@HBoxContainer@2365 [6.0, 306.0, 348.0, 327.618469238281]",
+   "PanelContainer:WorldMap [0.0, 0.0, 360.0, 779.0]",
+   "HBoxContainer:@HBoxContainer@2378 [8.0, 689.618469238281, 344.0, 52.0]"
+  ],
+  "world_map_open": true
+ }
+}

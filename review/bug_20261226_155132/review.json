@@ -1,0 +1,31 @@
+{
+ "title": "첫 사냥 거대 뿔토끼를 처음 용병 혼자서도 이기게",
+ "status": "수정 중",
+ "branch": "claude/first-hunt (만드는 중)",
+ "ask": "첫 사냥을 이만큼 쉽게 할까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"거대뿔토기는 맨 첫사냥이니까 성공할 수 있게 난이도 조정\" · 자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 2/4 t_even_wood_1 · 상태 travel · 수배 chief_0_0 · 용병: 로저(blade Lv2) 0/104 x322 dead 쿨 w_stab 2.6s · 적 1/1: horn_rabbit 1/40 x343 idle · FPS 60 · 프레임 최대 136.1ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.5초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1459,
+ "rec": "넣기 — 첫 판에서 지면 게임을 그만두기 쉬움",
+ "date": "12/26"
+}
