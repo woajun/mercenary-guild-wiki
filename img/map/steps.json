@@ -9,7 +9,7 @@
   "elder_wood": ["web_wood", "v_cat"],
   "slime_pool": ["mirror_pool"],
   "mirror_pool": ["slime_den"],
-  "v_bridge": ["v_royal", "v_port", "v_market", "bee_queen", "giant_mantis"],
+  "v_bridge": ["v_royal", "v_port", "v_market", "bee_queen", "scarecrow_king", "giant_mantis"],
   "v_royal": ["giant_boar"],
   "slime_den": ["v_market", "web_wood"],
   "v_market": ["c1", "c2", "ogre_wood"],
@@ -51,8 +51,7 @@
   "v_hermit": ["old_shrine", "mist_marsh"],
   "v_elf": ["c14", "elf_d", "moss_golem"],
   "v_gate": ["v_isle", "bell_gargoyle"],
-  "v_isle": ["c17", "v_holy", "scarecrow_king"],
-  "scarecrow_king": ["bell_gargoyle"],
+  "v_isle": ["c17", "v_holy", "bell_gargoyle"],
   "v_holy": ["v_pilgrim", "gold_lion"],
   "gold_lion": ["c6"],
   "c17": ["kraken"],
@@ -77,7 +76,7 @@
  "gates": {"c13": "mine_gate", "lich": "s_cave1"},
  "seeds": {"붉은 황무지": [[540, 430], [512, 440], [566, 455], [566, 490], [545, 470]]},
  "regions": {
-  "엘름 들판": ["v_human", "even_wood", "slime_pool", "goblin_bush", "elder_wood", "mirror_pool", "v_bridge", "v_royal", "v_port"],
+  "엘름 들판": ["v_human", "even_wood", "slime_pool", "goblin_bush", "elder_wood", "mirror_pool", "v_bridge", "v_royal", "v_port", "scarecrow_king"],
   "누런 풀벌": ["forked_path", "wolf_pass", "orc_hill", "orc_camp", "v_fort"],
   "붉은 황무지": ["waste_nest", "c11"],
   "강어귀 숲": ["slime_den", "web_wood", "ogre_wood", "old_castle", "v_market", "c1", "c2", "v_spell", "arcane_doll", "stag_beetle"],
@@ -87,7 +86,7 @@
   "불탄 땅": ["fire_boar", "ash_nest"],
   "잿빛 대륙": ["c5", "v_ashfort", "sunken_ruin", "v_demon", "basilisk_pond", "hydra_marsh", "v_slave"],
   "엘프 땅": ["v_tree", "old_shrine", "c3", "mist_marsh", "v_hermit", "v_elf", "c14"],
-  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur", "mino_dock", "isle_b", "scarecrow_king", "bell_gargoyle", "gold_lion", "fallen_paladin"],
+  "동쪽 군도": ["c17", "v_isle", "v_pilgrim", "c6", "v_holy", "minotaur", "mino_dock", "isle_b", "bell_gargoyle", "gold_lion", "fallen_paladin"],
   "붉은 모래 대륙": ["c15", "v_beast", "v_oasis", "v_forge", "c7", "c16"]
  }
 }
