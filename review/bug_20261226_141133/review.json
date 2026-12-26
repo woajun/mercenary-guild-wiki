@@ -1,21 +1,29 @@
 {
  "title": "몸 Lv이 왜 올랐는지 오름 판에 한 줄",
- "status": "수정 중",
- "branch": "claude/fail-who (만드는 중)",
+ "status": "검수 완료",
+ "branch": "claude/fail-who",
  "ask": "몸 Lv 오름 판에 까닭 한 줄을 넣을까요?",
  "items": [
+  {
+   "name": "몸 Lv UP 판 — 전/후",
+   "before": "before_tough.png",
+   "after": "after_tough.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "바뀐 것: '몸 Lv UP!' 판의 Lv 아래 작은 하늘색 한 줄 '맞고 버텨서 튼튼해졌어요' (다른 오름 판의 까닭 줄과 같은 자리·글씨) · 오르는 규칙과 수치는 그대로"
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "쓴 글: \"방금몸레벨업 왜한거지?\" · 자리: 엘름 들판 · 풍차 들 · 밀브리지 옆길 (golem_ruin) · 길 3/8 t_v_bridge~golem_ruin_2 · 상태 fight · 수배 giant_spider · 용병: 해럴드(shield Lv6) 115/115 x211 walk / 돌쇠(blade Lv8) 112/112 x187 walk / 에이린(bow Lv12) 112/112 x171 walk 쿨 w_arrowrain 10.5s,w_lasso 5.4s · 적 1/1: cave_bat 2/64 x301 walk · FPS 59 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 23.2초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "106장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 26장)"
   }
  ],
@@ -27,5 +35,8 @@
  "view_scale": 1,
  "no": 1443,
  "rec": "넣기 — 안 맞아도 사냥하면 조금 오르는데, 까닭이 안 보여서 헷갈림",
- "date": "12/26"
+ "date": "12/26",
+ "decision": "안 넣음 (12/26) — 안 맞아도 조금 올라서 한 줄로 쓰면 더 의아함 · 설명은 i 화면(#1463)에만",
+ "cause": "체력 Lv은 맞거나 막아 낸 피해로 오르고, 안 맞아도 적을 잡으면 조금 올라요.",
+ "fix": "오름 판은 그대로 두고, i 설명에서 알려 줘요 (#1463)."
 }
