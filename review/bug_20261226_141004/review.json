@@ -1,6 +1,6 @@
 {
  "title": "무너진 터에서 아르덴까지 바로 가는 짧은 길로",
- "status": "검수 대기",
+ "status": "수정 중",
  "branch": "claude/open-between (1bc0940a — claude/next-install 003b6fe6 위)",
  "ask": "가 본 두 곳 사이의 땅을 열어 바로 가게 할까요?",
  "items": [
@@ -8,25 +8,25 @@
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "쓴 글: \"아르덴갈때 오른쪽 아랫길이 낫지않아?\" · 자리: 엘름 들판 · 풍차 들 · 밀브리지 옆길 (golem_ruin) · 길 2/4 t_golem_ruin~bat_lord_1 · 상태 won · 수배 sleeping_golem · 용병: 해럴드(shield Lv6) 48/115 x316 idle 쿨 w_block 4.9s / 돌쇠(blade Lv8) 77/110 x298 idle 쿨 w_stab 0.2s / 에이린(bow Lv12) 112/112 x269 idle 쿨 w_arrowrain 5.1s,w_lasso 0.4s,w_rapid 1.5s · FPS 59 · 프레임 최대 137.3ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.6초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "검수 대기",
+   "status": "수정 중",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
   },
   {
    "name": "원인과 고친 것",
-   "status": "검수 대기",
+   "status": "수정 중",
    "commit": "1bc0940a",
    "desc": "원인: 열린 점마다 맑은 둘레를 '가장 가까운 닫힌 점까지 거리의 절반' 원으로만 잡았음(지도 짙은 안개 map_fog · 걷는 길 고르기 step_route._land_open). 아르덴은 동쪽 멧돼지 숲(안 연 보스 자리)까지 가까워 원이 사방으로 작아졌고, 닫힌 곳이 없는 서쪽 무너진 터 쪽까지 어두워져 바로 가는 길(121)이 닫힌 땅을 지난다고 막혀 밀브리지로 돌아감(313). 고친 것: 원에 더해, 그 자리에서 가장 가까운 열린 점이 가장 가까운 닫힌 큰 점(보스·굴·마을·전초기지·던전 — 안 들른 옆길 장소는 안 셈)보다 가깝고, 둘의 가운데에서 6px(CLIP_PAD)만큼 열린 점 쪽이며, 열린 점에서 64px(OPEN_MAX, 임시) 안이면 열린 땅. 닫힌 점 쪽 경계는 지금처럼 가운데에서 CLIP_PAD 앞, 바다 끝·점 없는 먼 땅은 한도로 안 밝아짐. 짙은 안개·맑은 둘레·걷는 길 고르기가 한 셈(map_fog.land_open)을 씀. 여는 차례(step_map '?')·못 가는 곳은 그대로. 확인(신고 저장): 무너진 터 → 아르덴 = 바로(121, 길 위 닫힌 땅 0/73 — 전 13/73) · 닫힌 큰 점 가운데 새로 열린 땅에 든 것 0 · 옆길 작은 장소 몇 곳(갈대 호숫가 등)은 가까운 열린 점 둘레라 밝아짐(점 표시·여는 차례는 그대로) · 안개 셈 1.5초 → 1.0초 · ^ERROR 0."
   },
   {
    "name": "월드 지도 — 무너진 터에서 아르덴 목표 (세로 360×640)",
-   "status": "검수 대기",
+   "status": "수정 중",
    "commit": "1bc0940a",
    "before": "map_before.png",
    "before_label": "전",
