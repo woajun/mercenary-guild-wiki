@@ -1,21 +1,36 @@
 {
  "title": "사냥 실패에 누구에게 쓰러졌는지, 누르면 도감으로",
- "status": "수정 중",
- "branch": "claude/fail-who (만드는 중)",
+ "status": "검수 완료",
+ "branch": "claude/fail-who",
  "ask": "누구에게 쓰러졌는지 이렇게 보일까요?",
  "items": [
+  {
+   "name": "사냥 실패 판 — 전/후",
+   "before": "before_fail.png",
+   "after": "after_fail.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "바뀐 것: '사냥 실패' 판 빈자리에 용병단을 쓰러뜨린 몬스터 그림(도감 칸과 같은 그림·크기, 보스는 금빛 테)과 '○○에게 쓰러졌어요' 한 줄 · [구조대 부르기]는 그대로 · 쓰러뜨린 몬스터 = 마지막으로 쓰러진 용병에게 마지막 피해를 준 몬스터, 화상·독으로 쓰러지면 그것을 건 몬스터, 모르면 그때 싸우던 가장 센 몬스터 · 로그 '현상금 사냥 실패... ○○에게 밀려'도 같은 값 (전: 늘 수배지 대상 이름 '거대 뿔토끼' → 후: 실제로 쓰러뜨린 '뿔토끼') · 찍은 장면: 엘름포드 밭, 혼자 간 사제가 뿔토끼에게 짐 (시험용으로 체력을 낮춤)"
+  },
+  {
+   "name": "그림을 누르면 도감 상세",
+   "after": "after_codex.png",
+   "scale": 1,
+   "status": "검수 완료",
+   "desc": "바뀐 것: 그림을 누르면 사냥 중 도감이 그 몬스터 상세로 열림 · 위·아래 [← 돌아가기]면 도감이 닫히고 다시 사냥 실패 판 (그대로 남아 있음)"
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "쓴 글: \"사냥실패에서 뭐에죽었는지 나와서 도감에서 찾아보게할까?\" · 자리: 엘름 들판 · 거울 웅덩이 옆길 (v_royal) · 길 0/6 v_royal · 상태 travel · 수배 giant_boar · 용병: 해럴드(shield Lv6) 0/118 x276 dead 쿨 w_bash 1.4s,w_block 5.0s / 에이린(bow Lv12) 0/112 x148 dead 쿨 w_arrowrain 1.9s,w_lasso 1.9s,w_rapid 8.6s / 돌쇠(relic Lv1) 0/112 x125 dead 쿨 w_holylight 1.0s · 적 1/1: shadow_wolf 97/336 x143 idle · FPS 59 · 프레임 최대 138.5ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.7초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 완료",
    "desc": "77장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
   }
  ],
@@ -27,5 +42,8 @@
  "view_scale": 1,
  "no": 1442,
  "rec": "넣기 — 왜 졌는지 알고 약점을 찾아 다시 도전할 수 있음",
- "date": "12/26"
+ "date": "12/26",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fail-who (커밋 기다림)",
+ "cause": "사냥에 져도 누구에게 쓰러졌는지 화면에 나오지 않았어요.",
+ "fix": "쓰러뜨린 몬스터의 그림과 이름이 나오고, 그림을 누르면 도감이 열려요."
 }
