@@ -1,0 +1,14 @@
+{
+ "title": "던전 갈림길도 새 갈림길 카드와 같은 모양",
+ "no": 1557,
+ "status": "수정 중",
+ "date": "12/26",
+ "tags": [
+  "UI"
+ ],
+ "branch": "claude/panel-dungeon-fork",
+ "ask": "이 판으로 바꿀까요?",
+ "rec": "바꾸기",
+ "items": [],
+ "todo": "#1545 판 점검 — #1543의 판 틀을 씀"
+}

@@ -1,0 +1,31 @@
+{
+ "title": "늑대 굴에 들어가면 우두머리 숲 늑대가 꼭 나옴",
+ "status": "수정 중",
+ "branch": "claude/wolf-den-boss",
+ "ask": "이 고침을 넣을까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 늑대 굴 옆길 (t_forked_path_1) · 길 5/10 forked_path · 상태 march · 수배 chief_0_3 · 용병: 로저(blade Lv4) 108/108 x172 walk · FPS 60 · 프레임 최대 146.1ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.5초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "112장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 32장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1546,
+ "rec": "넣기",
+ "todo": "신고: \"늑대보스가 왜 안나오고 그냐유다시돌아가네 보스가 안나와\""
+}
