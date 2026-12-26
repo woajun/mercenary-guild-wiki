@@ -1,22 +1,13 @@
 {
  "title": "골렘이 갑자기 다른 자리로 옮겨 가지 않게",
- "status": "수정 중",
- "branch": "claude/golem-jump (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/golem-jump 9df73c04",
  "ask": "골렘이 순간이동하던 것을 이렇게 고칠까요?",
  "items": [
   {
-   "name": "누른 순간 화면",
-   "after": "shot.png",
-   "scale": 1,
-   "status": "수정 중",
-   "desc": "쓴 글: \"방금 어떻게 골렘이 순간이동한거지?\" · 자리: 누런 풀벌 · 돛대 만 · 무너진 터 옆길 (bat_lord) · 길 2/4 t_golem_ruin~bat_lord_1 · 상태 fight · 수배 sleeping_golem · 용병: 해럴드(shield Lv5) 101/115 x390 idle 쿨 w_block 3.8s / 돌쇠(blade Lv7) 110/110 x299 motion:lunge 스킬 w_stab 쿨 w_cleave 2.3s,w_stab 2.5s / 에이린(bow Lv11) 112/112 x269 idle 쿨 w_arrowrain 6.0s,w_lasso 1.5s,w_shot 0.4s · 적 1/1: sleeping_golem 453/760 x346 idle · FPS 59 · 프레임 최대 137.0ms · 오류: ERROR Mouse is not supported by this display server."
-  },
-  {
-   "name": "누르기 전 29.6초 (움직이는 그림)",
-   "after": "clip.gif",
-   "scale": 0.411,
-   "status": "수정 중",
-   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 38장)"
+   "name": "원인 · 고침",
+   "status": "검수 대기",
+   "desc": "• 찾음 (trail.json 0.1초 자리): 56.3초 → 56.4초 사이 바위 골렘만 x 537 → 346으로 한 번에 옮김. 그때 해럴드(방패)가 막기(w_block)로 골렘을 막고 있었고, 돌진·회오리·올가미 끌기는 그 순간 아님 (회오리는 2.5초 동안 조금씩 다가오고, 올가미는 52.8초).\n• 원인: 방패벽 '막으며 밀기'의 한 걸음이 적을 오른쪽으로 밀 때 '화면 오른쪽 끝 너머로는 안 밀림'을 화면 x(360 − 14 = 346)로 잘랐음. 이 싸움은 시점을 177px 넘긴 상태라 골렘의 세계 x가 537이었는데, 그 346으로 잘려 오른쪽으로 밀리는 대신 왼쪽으로 191px 튀어 용병들 뒤로 넘어감.\n• 고침 (한 곳, shield_wall._shove_step): 화면 오른쪽 끝을 세계 x(화면 폭 + 시점 넘김 − 14)로. 밀리는 거리·피해·한도는 그대로. 시점을 넘기지 않은 싸움은 지금과 같음. 같은 자르기를 하는 곳은 이 한 곳뿐이라 막기로 밀리는 다른 보스·몬스터도 같이 고쳐짐.\n• 확인: --import · --quit-after 300 오류 0 (재현은 안 함)."
   }
  ],
  "tags": [
