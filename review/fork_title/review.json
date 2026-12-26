@@ -1,7 +1,7 @@
 {
  "title": "갈림길 판에서 3초 뒤 저절로 출발이 없어지고, [계속 가기]와 [샛길]로 고름",
  "no": 1519,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "지도",
@@ -13,7 +13,7 @@
  "items": [
   {
    "name": "보물상자 샛길이 있는 갈림길",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "fe29a9e9",
    "before": "before.png",
    "before_label": "전",
@@ -23,5 +23,6 @@
    "desc": "[출발 ▶] 옆 숫자가 없어지고 고를 때까지 기다림 (큰길·던전 갈림도 같음). 가던 길은 [계속 가기]에 목적지를 작은 줄로, 옆길은 [샛길]. 샛길이 없는 갈림은 카드 이름 그대로."
   }
  ],
- "commit": "fe29a9e9"
+ "commit": "fe29a9e9",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fork-title commit fe29a9e9"
 }
