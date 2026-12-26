@@ -1,7 +1,7 @@
 {
  "title": "교황도 부탁 한 장",
  "no": 1430,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "마을",
@@ -13,7 +13,7 @@
  "items": [
   {
    "name": "대성당 — 명 받기 전 (세로 360×640)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "eaa859d2",
    "after": "pope_before.png",
    "after_label": "후",
@@ -22,7 +22,7 @@
   },
   {
    "name": "대성당 — 상 받은 뒤 (세로 360×640)",
-   "status": "검수 대기",
+   "status": "검수 완료",
    "commit": "eaa859d2",
    "after": "pope_paid.png",
    "after_label": "후",
@@ -32,5 +32,6 @@
  ],
  "commit": "eaa859d2",
  "rule": "루미나스 [대성당] 장면 아래 명 한 장 '순례 바닷길을 막은 크라켄을 잡아 다오' — 크라켄(못 만났으면 그림자) · B · 상금 8,000G(임시, 왕 3,000G C와 드워프 왕 20,000G A 사이). 왕의 명과 같은 틀·같은 표 한 줄. [받기] → 붉은 인장(교황 십자 · 왕 왕관 · 드워프 왕 망치) + [지도에서 보기](크라켄 자리) → 잡고 오면 '완료' 도장 + 상금 [받기] → 대성당 벽에 우리 문장 깃발, 끝낸 명은 작은 종이. 안 받고 먼저 잡아도 되고, 이미 크라켄을 잡은 저장은 처음부터 완료. 껐다 켜도 이어짐(저장 decree). [대성당] 칸 빨간 점은 왕성과 같음(받을 명·받을 상). 아카데미 부탁은 아카데미가 들어갈 때.",
- "test": "--popetest=take (받기 → 크라켄 104초 → 완료 → +8,000G → 깃발 → 저장 다시 읽어도 상 받음) · --popetest=skip (이미 잡은 저장 → 바로 완료 → +8,000G) · --fallentest=take · --import · --quit-after 300 ^ERROR 0"
+ "test": "--popetest=take (받기 → 크라켄 104초 → 완료 → +8,000G → 깃발 → 저장 다시 읽어도 상 받음) · --popetest=skip (이미 잡은 저장 → 바로 완료 → +8,000G) · --fallentest=take · --import · --quit-after 300 ^ERROR 0",
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/crown-orders commit eaa859d2"
 }
