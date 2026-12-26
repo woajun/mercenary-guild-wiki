@@ -1,0 +1,18 @@
+{
+ "title": "마을마다 찾아오는 용병 랭크가 다름 — 멀고 큰 마을일수록 높음",
+ "no": 1468,
+ "status": "수정 중",
+ "date": "12/26",
+ "tags": [
+  "용병",
+  "영입",
+  "마을"
+ ],
+ "branch": "claude/town-recruit-rank (만드는 중)",
+ "ask": "마을마다 이 확률로 찾아오게 할까요?",
+ "rec": "넣기 — 센 용병을 찾으러 먼 마을까지 갈 까닭이 생김",
+ "replaced": [
+  "recruit_by_company"
+ ],
+ "items": []
+}
