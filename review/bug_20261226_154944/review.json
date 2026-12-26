@@ -39,5 +39,5 @@
  "cause": "아이콘과 빠른 걸음이 마을 사이 길에만 붙어 있고, 사냥 길의 돌길은 그림만 돌길이었어요.",
  "fix": "사냥 길에서도 돌길을 걷는 동안 아이콘이 뜨고 3배로 걸어요. 흙길로 가면 2배로 돌아와요.",
  "commit": "f9bc6f9b",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/paved-hunt commit f9bc6f9b"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.427 · refs/heads/claude/paved-hunt commit f9bc6f9b"
 }

@@ -44,7 +44,7 @@
  "rec": "넣기 — 이미 아는 마을인데 모른다고 하면 안 맞음",
  "date": "12/26",
  "commit": "86cae5d6",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-town-route commit 86cae5d6",
+ "decision": "적용 결정 (12/26) — 설치 v0.1.427 · refs/heads/claude/fix-town-route commit 86cae5d6",
  "cause": "사냥 중에는 걸어 본 길로 이어진 곳만 고를 수 있었어요. 마차로만 다닌 마을은 길을 모르는 곳으로 나왔어요.",
  "fix": "가 본 마을이면 어떻게 갔든 사냥 중에도 고를 수 있어요."
 }

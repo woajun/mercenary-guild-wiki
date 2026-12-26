@@ -37,7 +37,7 @@
  "rec": "넣기 — 실선은 길이 아닌 곳을 곧게 가로질러 헷갈림",
  "date": "12/26",
  "commit": "f8aeb3e4",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-map-tap commit f8aeb3e4",
+ "decision": "적용 결정 (12/26) — 설치 v0.1.427 · refs/heads/claude/fix-map-tap commit f8aeb3e4",
  "cause": "가는 길에 점선이 있는데, 다음 갈림길까지만 노란 실선을 한 번 더 겹쳐 그리고 있었어요.",
  "fix": "실선을 지우고 점선 한 겹만 남겼어요."
 }
