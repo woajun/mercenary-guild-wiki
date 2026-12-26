@@ -41,5 +41,5 @@
  "commit": "f2eafe39",
  "cause": "샛길을 골라도 큰길을 고를 때와 똑같이 이정표를 지나 앞으로 걸어서, 어느 길로 들어섰는지 눈으로 구별되지 않았어요.",
  "fix": "샛길을 고르면 용병들이 돌아서 왼쪽으로 걸어 나가고, 화면이 잠깐 어두워진 뒤 샛길에서 왼쪽 끝부터 걸어 들어와요. 큰길은 지금처럼 앞으로 쭉 가요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fork-turn commit f2eafe39"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.432 · refs/heads/claude/fork-turn commit f2eafe39"
 }

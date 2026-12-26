@@ -31,5 +31,5 @@
  "cause": "칸 높이를 늘 고정해 두고 무기 그림을 칸 맨 아래에 붙여서, 이름이 짧으면 그 사이가 비었어요",
  "fix": "무기 그림을 이름 바로 아래에 붙이고 칸 높이를 내용만큼으로 해 빈칸을 없앴어요",
  "commit": "6fcc22cd",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/wardrobe-gap commit 6fcc22cd"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.432 · refs/heads/claude/wardrobe-gap commit 6fcc22cd"
 }

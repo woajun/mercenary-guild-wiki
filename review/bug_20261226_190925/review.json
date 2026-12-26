@@ -58,5 +58,5 @@
  "cause": "두 옷의 효과를 같은 모양으로 두 번 쓰고, 차이는 '%p'로 따로 적어 좋아진 것인지 알기 어려웠어요",
  "fix": "두 옷을 위에 나란히 놓고, 효과마다 '6% → 8%' 한 줄로 비교해 나아지면 초록·나빠지면 붉게 보여요",
  "commit": "8ff91066",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/wardrobe-read commit 8ff91066"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.432 · refs/heads/claude/wardrobe-read commit 8ff91066"
 }

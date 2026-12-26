@@ -30,5 +30,5 @@
  "cause": "한글은 글자 사이 어디서나 줄이 바뀔 수 있어, 좁은 칸에서 낱말 가운데가 끊겼어요",
  "fix": "낱말 안 글자 사이엔 줄이 안 바뀌게 막고, 옷 이름의 첫 띄어쓰기에서만 두 줄로 나뉘게 했어요",
  "commit": "1097deac",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/wardrobe-name commit 1097deac"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.432 · refs/heads/claude/wardrobe-name commit 1097deac"
 }
