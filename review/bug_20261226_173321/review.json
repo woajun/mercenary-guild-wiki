@@ -1,0 +1,32 @@
+{
+ "title": "갈림길 지도에 고를 길이 모두 보이고, 왜 멈췄는지 알게",
+ "status": "수정 중",
+ "branch": "claude/fork-panel",
+ "ask": "갈림길 지도를 이렇게 바꿀까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 1/4 t_even_wood_2 · 상태 march · 수배 chief_0_0 · 용병: 로저(blade Lv3) 102/104 x256 idle · FPS 61 · 프레임 최대 121.2ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "121장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고",
+  "지도"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1488,
+ "rec": "넣기 — 무엇을 고르는지 한눈에 보임",
+ "todo": "쓴 글: 이 이정표 간이지도 왜뜬지 모르겟고 어색해 · [들르기]가 안 보이고 [그냥 가기]만 보인 까닭 찾는 중"
+}
