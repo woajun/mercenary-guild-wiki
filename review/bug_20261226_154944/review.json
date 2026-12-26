@@ -1,0 +1,31 @@
+{
+ "title": "사냥 길에서도 포장도로를 걸으면 아이콘과 속도 보너스",
+ "status": "수정 중",
+ "branch": "claude/paved-hunt (만드는 중)",
+ "ask": "사냥 길의 포장도로에도 아이콘과 속도 보너스를 줄까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"지금 포장도로인디 아이콘이 안나오네\" · 자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 길 0/4 v_human · 상태 march · 수배 chief_0_0 · 용병: 로저(blade Lv2) 104/104 x170 walk · FPS 60 · 프레임 최대 141.7ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.7초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 39장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1457,
+ "rec": "넣기 — 같은 돌길인데 어떤 때만 빠르면 헷갈림",
+ "date": "12/26"
+}
