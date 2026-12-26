@@ -18,5 +18,7 @@
   }
  ],
  "commit": "1590882f",
- "decision": "적용 결정 (12/26) — 설치 v0.1.426 · refs/heads/claude/fix-red-floor commit 1590882f"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.426 · refs/heads/claude/fix-red-floor commit 1590882f",
+ "cause": "보스가 쓰러지면 붉은 예고를 지우는 일도 함께 멈춰서 땅에 남았어요.",
+ "fix": "보스가 쓰러지거나 싸움이 끝나면 예고가 저절로 지워져요. 다른 보스도 같아요."
 }

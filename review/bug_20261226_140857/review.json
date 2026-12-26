@@ -20,5 +20,7 @@
  "rec": "넣기 — 싸우다 갑자기 자리가 바뀌면 이상해 보임",
  "date": "12/26",
  "commit": "9df73c04",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/golem-jump commit 9df73c04"
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/golem-jump commit 9df73c04",
+ "cause": "화면이 옆으로 움직인 싸움에서 방패로 밀면, 화면 끝자리를 잘못 계산해 골렘이 뒤로 튀었어요.",
+ "fix": "화면이 움직인 만큼 더해 계산해요. 방패에 밀리는 다른 몬스터도 함께 고쳐졌어요."
 }

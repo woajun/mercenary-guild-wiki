@@ -64,5 +64,7 @@
  "rec": "넣기 — 만났을 때의 놀라움을 지킴",
  "date": "12/26",
  "commit": "07a869e0",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/map-silhouette commit 07a869e0"
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/map-silhouette commit 07a869e0",
+ "cause": "첫 장면에서 만난 작은 고블린과 뿔토끼를 같은 종류의 보스를 만난 것으로 셌어요.",
+ "fix": "그 보스가 싸움에 실제로 나와야 만난 것으로 세고, 그 전에는 실루엣으로 보여요."
 }

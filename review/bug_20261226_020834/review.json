@@ -56,5 +56,7 @@
  "rec": "그대로 — 확대는 [＋]와 두 손가락으로만",
  "date": "12/26",
  "commit": "f8aeb3e4",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-map-tap commit f8aeb3e4"
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-map-tap commit f8aeb3e4",
+ "cause": "0.3배에서 지도를 누르면 그 자리로 확대되게 만들어져 있었고, 두 손가락을 뗄 때도 누른 것으로 쳤어요.",
+ "fix": "0.3배에서는 눌러도 고르기만 해요. 확대는 [＋]와 두 손가락으로만 돼요."
 }

@@ -37,5 +37,7 @@
  "rec": "넣기 — 지도에서 바다 옆을 걷고 있으니 배경도 같아야 함",
  "date": "12/26",
  "commit": "5e208b13",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bat-coast commit 5e208b13"
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/bat-coast commit 5e208b13",
+ "cause": "굴 바로 앞 길 한 칸만 지도에서 들판으로 칠해져 있어 바다가 끊겼어요.",
+ "fix": "그 칸을 바닷가로 바꿔 굴 앞까지 바다가 이어져요."
 }
