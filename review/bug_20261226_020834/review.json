@@ -56,5 +56,5 @@
  "rec": "그대로 — 확대는 [＋]와 두 손가락으로만",
  "date": "12/26",
  "commit": "f8aeb3e4",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · #1440과 한 커밋이라 #1440이 정해지면 함께 합침 · refs/heads/claude/fix-map-tap commit f8aeb3e4"
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fix-map-tap commit f8aeb3e4"
 }
