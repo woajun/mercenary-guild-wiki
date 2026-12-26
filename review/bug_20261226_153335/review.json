@@ -1,0 +1,31 @@
+{
+ "title": "배지 판의 보스 그림을 얼굴이 가운데 오게",
+ "status": "수정 중",
+ "branch": "claude/badge-boss-face (만드는 중)",
+ "ask": "배지 판의 보스 그림을 이렇게 맞출까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"용병단 열었을때 사마귀 머리가 잘 초점이 안맞아\" · 자리: 엘름 들판 · 거울 웅덩이 옆길 (v_royal) · 상태 home · 마을 · 용병: 해럴드(shield Lv6) 118/118 x211 idle / 에이린(bow Lv12) 112/112 x177 idle / 돌쇠(relic Lv1) 112/112 x143 idle · FPS 61 · 프레임 최대 142.9ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 8.9초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "73장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1454,
+ "rec": "넣기 — 작은 칸이라 얼굴이 보여야 누군지 앎",
+ "date": "12/26"
+}

@@ -1,0 +1,31 @@
+{
+ "title": "골렘이 갑자기 다른 자리로 옮겨 가지 않게",
+ "status": "수정 중",
+ "branch": "claude/golem-jump (만드는 중)",
+ "ask": "골렘이 순간이동하던 것을 이렇게 고칠까요?",
+ "items": [
+  {
+   "name": "누른 순간 화면",
+   "after": "shot.png",
+   "scale": 1,
+   "status": "수정 중",
+   "desc": "쓴 글: \"방금 어떻게 골렘이 순간이동한거지?\" · 자리: 누런 풀벌 · 돛대 만 · 무너진 터 옆길 (bat_lord) · 길 2/4 t_golem_ruin~bat_lord_1 · 상태 fight · 수배 sleeping_golem · 용병: 해럴드(shield Lv5) 101/115 x390 idle 쿨 w_block 3.8s / 돌쇠(blade Lv7) 110/110 x299 motion:lunge 스킬 w_stab 쿨 w_cleave 2.3s,w_stab 2.5s / 에이린(bow Lv11) 112/112 x269 idle 쿨 w_arrowrain 6.0s,w_lasso 1.5s,w_shot 0.4s · 적 1/1: sleeping_golem 453/760 x346 idle · FPS 59 · 프레임 최대 137.0ms · 오류: ERROR Mouse is not supported by this display server."
+  },
+  {
+   "name": "누르기 전 29.6초 (움직이는 그림)",
+   "after": "clip.gif",
+   "scale": 0.411,
+   "status": "수정 중",
+   "desc": "119장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 38장)"
+  }
+ ],
+ "tags": [
+  "버그",
+  "신고"
+ ],
+ "replaced": [],
+ "view_scale": 1,
+ "no": 1453,
+ "rec": "넣기 — 싸우다 갑자기 자리가 바뀌면 이상해 보임",
+ "date": "12/26"
+}
