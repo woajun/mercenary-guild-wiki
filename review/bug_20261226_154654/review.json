@@ -1,22 +1,57 @@
 {
  "title": "지도에서 보스를 눌러도 안 만난 보스는 실루엣 그대로",
- "status": "수정 중",
- "branch": "claude/map-silhouette (만드는 중)",
+ "status": "검수 대기",
+ "branch": "claude/map-silhouette 07a869e0",
  "ask": "안 만난 보스를 눌러도 실루엣으로 둘까요?",
  "items": [
+  {
+   "name": "보스를 누른 월드 지도 — 신고 저장 그대로 불러와 우두머리 고블린 누름",
+   "before": "before.png",
+   "after": "after.png",
+   "scale": 0.5,
+   "status": "검수 대기",
+   "desc": "원인: 우두머리 고블린(chief_0_2)·거대 뿔토끼(chief_0_0)는 수배지의 몬스터가 일반 고블린·뿔토끼와 같은 id(goblin·horn_rabbit — 큰 개체)라, '만남'을 도감의 그 몬스터 seen으로 셈(boss_codex.met_real → explore.met). 튜토리얼 동안만 막아 두었고(#826) 길드 등록이 끝나면 첫 장면에서 본 고블린·뿔토끼로 두 보스가 '만남'이 됐음. 그래서 지도 네모(world_map._met)·아래 카드·말풍선('[where] … 만남')·목표 줄은 만남, 한 칸 지도 카드 글만 따로 '?'였음.\n어디서 만난 것으로 쳤나: 신고 저장 codex.seen에 goblin·horn_rabbit, met_at 둘 다 [0, 3](첫 시작 땅), 잡은 수 고블린 4·뿔토끼 2 — 첫 장면 마차 습격 고블린과 마을 가는 길 뿔토끼. boss_log·bounty_done·boss_lost는 비어 있음 = 두 보스는 실제로 만난 적 없음.\n고침: ① 수배지 대상이 일반 몬스터 id인 보스(우두머리)는 그 보스가 싸움에 나와야 만남 — 새 기록 codex.bosses(수배지 id, spawn_wave에서 적음, 저장은 codex에 같이) 또는 그 보스에게 진 기록(boss_lost)·잡은 기록 ② 지도 네모(world_map._met)·이정표 지도 갈래 끝(fork_pick_map·route_fork)·여정 판(journey)도 몬스터 id 대신 같은 met_real로 — 이름·그림·카드·말풍선·목표 줄이 한 셈 ③ 튜토리얼 막음(#826)은 ①이 대신해 지움 ④ 도감 → 노트 뽑기(codex_dump)는 bosses도 채워 그대로.\n확인(신고 저장): 누르기 전·뒤 모두 만남 false, 지도 이름 '고블린 덤불'·'엘름포드 밭' + 실루엣, 카드 '고블린 덤불 · 모르는 보스'(땅 이름은 보임 — 지도 이름과 같게, step_map), 목표 '아직 못 본 보스 · 44G', 말풍선 '만남' 없음. --import·--quit-after 300 ^ERROR 0.",
+   "table": [
+    [
+     "",
+     "전",
+     "후"
+    ],
+    [
+     "누르기 전 지도 네모",
+     "만남 (그림·이름 '우두머리 고블린')",
+     "실루엣 · '고블린 덤불'"
+    ],
+    [
+     "누른 뒤 목표 줄",
+     "목표: 우두머리 고블린",
+     "목표: 아직 못 본 보스"
+    ],
+    [
+     "한 칸 지도 카드 글",
+     "? · 북서쪽 · 조용한 기운",
+     "고블린 덤불 · 모르는 보스"
+    ]
+   ]
+  },
   {
    "name": "누른 순간 화면",
    "after": "shot.png",
    "scale": 1,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "쓴 글: \"보스를 누르면 실루엣이 갑자기 다 공개돼\" · 자리: 엘름 들판 · 풍차 들 · 엘더숲 옆길 (v_human) · 상태 home · 마을 · 용병: 로저(blade Lv2) 104/104 x211 idle · FPS 60 · 프레임 최대 33.3ms · 오류: ERROR Mouse is not supported by this display server."
   },
   {
    "name": "누르기 전 29.8초 (움직이는 그림)",
    "after": "clip.gif",
    "scale": 0.411,
-   "status": "수정 중",
+   "status": "검수 대기",
    "desc": "120장 · 148×320 · 끝 장 = 누른 순간 · 실제 빠르기 · 왼쪽 위 '-n초' 표 = 10초보다 앞(초당 2장, 40장)"
+  },
+  {
+   "name": "남은 것 (이번엔 안 고침)",
+   "status": "검수 대기",
+   "desc": "승급 화면(promo_pick·promo_trial·wanted_x 수배지 그림 줄)은 아직 몬스터 id(explore.met)로 셈 — 우두머리가 승급 지정 보스가 되면 같은 일이 생길 수 있음. 요청 밖이라 그대로."
   }
  ],
  "tags": [
