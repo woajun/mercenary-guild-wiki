@@ -31,5 +31,5 @@
  ],
  "commit": "d44e9104",
  "fix": "싸우는 중에 멈추면 싸움 화면 전체를 한 번에 멈춰요. 효과, 피해 숫자, 쓰러지는 몸까지 그 자리에 서 있다가 풀면 이어서 움직여요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/time-stop commit d44e9104"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.431 · refs/heads/claude/time-stop commit d44e9104"
 }

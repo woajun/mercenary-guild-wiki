@@ -46,5 +46,5 @@
    "desc": "이미 잡은 보스는 현상금도 물건도 없음 (#1494와 같은 규칙). 시험: 큰 슬라임 첫 사냥 → 100G + 체력 포션 2, 거대 거미 첫 사냥 → 200G + 은잎 활"
   }
  ],
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/request-gift (next-install과 충돌을 푼 뒤 합침)"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.431 · refs/heads/claude/request-gift (next-install과 충돌을 푼 뒤 합침)"
 }

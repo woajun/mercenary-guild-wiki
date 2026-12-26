@@ -26,5 +26,5 @@
  "commit": "2c05cb4a",
  "cause": "보스가 뒤로 밀려나면 궁수는 멀리서도 닿아 그 자리에 섰고, 궁수를 앞지르지 못하는 마법사는 닿지 않는 뒤에 묶여 있었어요.",
  "fix": "뒤에 선 마법사나 사제도 닿을 만큼, 앞의 궁수가 조금 더 나서게 했어요. 서는 차례는 그대로예요.",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/mage-range commit 2c05cb4a"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.431 · refs/heads/claude/mage-range commit 2c05cb4a"
 }

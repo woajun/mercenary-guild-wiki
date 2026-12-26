@@ -33,5 +33,5 @@
  "cause": "이정표 앞에서 싸우다 용병들이 이정표를 지나쳐 밀려났는데, 싸움이 끝난 그 자리에서 바로 길 고르기 판이 떠서 이정표가 용병들 뒤에 있었어요.",
  "fix": "이정표를 지나쳤으면 용병들이 뒤돌아 걸어 이정표 바로 앞에 선 뒤에 판이 떠요. 고르면 이정표를 지나 걸어가고, 되돌아가기는 그대로 뒤로 가요.",
  "commit": "b2fd0e13",
- "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/fork-stand commit b2fd0e13"
+ "decision": "적용 결정 (12/26) — 설치 v0.1.431 · refs/heads/claude/fork-stand commit b2fd0e13"
 }
