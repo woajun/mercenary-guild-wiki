@@ -1,7 +1,7 @@
 {
  "title": "왕국 투기장의 싸움 배경과 지도 그림",
  "no": 1529,
- "status": "검수 대기",
+ "status": "검수 완료",
  "date": "12/26",
  "tags": [
   "배경",
@@ -15,22 +15,23 @@
    "name": "앉아서 구경할 때",
    "after": "sit.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "가운데 귀빈석은 비워 뒀어요. 나중에 왕자를 앉힐 자리예요."
   },
   {
    "name": "이겨서 환호할 때",
    "after": "cheer.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "관중이 가운데부터 양옆으로 일어나 팔과 깃발을 흔들어요."
   },
   {
    "name": "지도에 놓을 투기장",
    "after": "map.png",
    "scale": 0.5,
-   "status": "검수 대기",
+   "status": "검수 완료",
    "desc": "아르덴 왼쪽에 임시로 얹어 본 모습이에요. 정확한 자리는 대회를 넣을 때 정해요."
   }
- ]
+ ],
+ "decision": "적용 결정 (12/26) — 설치 기다림 (한 번에 설치) · refs/heads/claude/arena-scene commit 64d5c8b5"
 }
