@@ -1,0 +1,14 @@
+{
+ "title": "알현 — 용병들이 무기를 두고 빈손으로 들어감",
+ "no": 1434,
+ "status": "수정 중",
+ "date": "12/26",
+ "tags": [
+  "마을",
+  "화면"
+ ],
+ "branch": "claude/audience-unarmed (claude/audience 2c490ac9 위)",
+ "ask": "왕과 교황 앞에 빈손으로 들어가게 할까요?",
+ "rec": "넣기 — 예를 갖춘 느낌이 나고, 창을 든 근위병이 더 돋보임",
+ "items": []
+}
